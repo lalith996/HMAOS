@@ -1,0 +1,1 @@
+farm_id,block_id,plot_id,crop,date,observation_timestamp,arrival_timestamp,soil_water_value,soil_water_unit,calibration_source,weather_information_cutoff,recommended_water_litres,delivered_water_litres,water_cap_litres,policy_version,comparator_policy,abstained,override_reason,labor_minutes,energy_kwh,source_id

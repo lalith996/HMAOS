@@ -1,0 +1,21 @@
+[
+  {
+    "id": "soere-dataset",
+    "title": "SOERE-PRO Sénégal measured soil, fertilizer, management and harvest records",
+    "summary": "A long-running field trial at Sangalkam, Senegal records soil chemistry, crop harvests and fertilizer treatments by plot and cycle. These observations can evaluate historical prediction but do not document HMAOS actions.",
+    "url": "https://doi.org/10.18167/DVN1/CHZ81W",
+    "license": "CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "nasa-power-daily",
+    "title": "NASA POWER daily weather API",
+    "summary": "Daily gridded weather estimates, including temperature and precipitation, can supply time-stamped environmental inputs for an irrigation scenario. They are not direct on-farm sensor readings and do not establish irrigation benefit.",
+    "url": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/"
+  },
+  {
+    "id": "site-description",
+    "title": "SOERE-PRO Sénégal experimental site",
+    "summary": "The experimental site is located at Sangalkam near Dakar, approximately 14°47′34″N, 17°13′30″W.",
+    "url": "https://valor-pro.hub.inrae.fr/les-sites-experimentaux/soere-pro-senegal"
+  }
+]

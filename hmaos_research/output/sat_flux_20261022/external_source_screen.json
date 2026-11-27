@@ -1,0 +1,8 @@
+{
+  "source_url": "https://ndownloader.figshare.com/files/44540243",
+  "doi": "10.15482/USDA.ADC/1529368",
+  "file": "data/raw/sat_external_screen_20261022/2000_East_Cotton_Calendar.xlsx",
+  "sha256": "630674f04348e7f612d9ebd2b30a0e0ac933d6c37af5b1ad362b7770f11c800f",
+  "finding": "Dated irrigation descriptions without event water amounts; this calendar alone cannot provide quantitative forcing. No cotton soil-water target files read in this screen.",
+  "scope": "One candidate calendar screened, not proof that all Bushland sources lack irrigation amounts."
+}

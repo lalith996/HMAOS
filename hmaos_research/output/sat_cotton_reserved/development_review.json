@@ -1,0 +1,670 @@
+{
+  "leave_one_experiment_out": {
+    "2014_F013B4_CO_ISOS": {
+      "cost": {
+        "abstentions": 65,
+        "correct": 102,
+        "coverage": 0.6264367816091954,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.30459770114942564,
+        "missed_alerts": 0,
+        "positive_targets": 89,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 61,
+        "correct": 105,
+        "coverage": 0.6494252873563219,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.32000000000000034,
+        "missed_alerts": 1,
+        "positive_targets": 89,
+        "queries": 9
+      },
+      "persistence": {
+        "abstentions": 19,
+        "correct": 116,
+        "coverage": 0.8908045977011494,
+        "decisions": 174,
+        "false_alarms": 13,
+        "loss_per_decision": 0.8126436781609192,
+        "missed_alerts": 26,
+        "positive_targets": 89,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 59,
+        "correct": 106,
+        "coverage": 0.6609195402298851,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.33609195402298886,
+        "missed_alerts": 2,
+        "positive_targets": 89,
+        "queries": 9
+      },
+      "query_all": {
+        "abstentions": 59,
+        "correct": 106,
+        "coverage": 0.6609195402298851,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.35057471264367834,
+        "missed_alerts": 2,
+        "positive_targets": 89,
+        "queries": 30
+      },
+      "value_of_record": {
+        "abstentions": 62,
+        "correct": 104,
+        "coverage": 0.6436781609195402,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.32137931034482786,
+        "missed_alerts": 1,
+        "positive_targets": 89,
+        "queries": 6
+      }
+    },
+    "2016_F013B4_CO_ITR": {
+      "cost": {
+        "abstentions": 251,
+        "correct": 1058,
+        "coverage": 0.8132440476190477,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.2102678571428569,
+        "missed_alerts": 31,
+        "positive_targets": 257,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 231,
+        "correct": 1077,
+        "coverage": 0.828125,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.20815476190476173,
+        "missed_alerts": 32,
+        "positive_targets": 257,
+        "queries": 43
+      },
+      "persistence": {
+        "abstentions": 128,
+        "correct": 1114,
+        "coverage": 0.9047619047619048,
+        "decisions": 1344,
+        "false_alarms": 7,
+        "loss_per_decision": 0.3502976190476197,
+        "missed_alerts": 95,
+        "positive_targets": 257,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 227,
+        "correct": 1081,
+        "coverage": 0.8311011904761905,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.20565476190476173,
+        "missed_alerts": 32,
+        "positive_targets": 257,
+        "queries": 35
+      },
+      "query_all": {
+        "abstentions": 234,
+        "correct": 1081,
+        "coverage": 0.8258928571428571,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.2133928571428577,
+        "missed_alerts": 25,
+        "positive_targets": 257,
+        "queries": 320
+      },
+      "value_of_record": {
+        "abstentions": 237,
+        "correct": 1075,
+        "coverage": 0.8236607142857143,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.19857142857142807,
+        "missed_alerts": 28,
+        "positive_targets": 257,
+        "queries": 39
+      }
+    },
+    "2019_F013B4_CO_PIT": {
+      "cost": {
+        "abstentions": 128,
+        "correct": 393,
+        "coverage": 0.7575757575757576,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.19469696969696934,
+        "missed_alerts": 6,
+        "positive_targets": 150,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 127,
+        "correct": 394,
+        "coverage": 0.759469696969697,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.19787878787878754,
+        "missed_alerts": 6,
+        "positive_targets": 150,
+        "queries": 19
+      },
+      "persistence": {
+        "abstentions": 48,
+        "correct": 451,
+        "coverage": 0.9090909090909091,
+        "decisions": 528,
+        "false_alarms": 6,
+        "loss_per_decision": 0.25151515151515125,
+        "missed_alerts": 23,
+        "positive_targets": 150,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 125,
+        "correct": 396,
+        "coverage": 0.7632575757575758,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.19537878787878757,
+        "missed_alerts": 6,
+        "positive_targets": 150,
+        "queries": 18
+      },
+      "query_all": {
+        "abstentions": 128,
+        "correct": 397,
+        "coverage": 0.7575757575757576,
+        "decisions": 528,
+        "false_alarms": 0,
+        "loss_per_decision": 0.19545454545454544,
+        "missed_alerts": 3,
+        "positive_targets": 150,
+        "queries": 120
+      },
+      "value_of_record": {
+        "abstentions": 125,
+        "correct": 397,
+        "coverage": 0.7632575757575758,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.18803030303030271,
+        "missed_alerts": 5,
+        "positive_targets": 150,
+        "queries": 19
+      }
+    },
+    "2021_F013B4_CO_ISSWC": {
+      "cost": {
+        "abstentions": 252,
+        "correct": 960,
+        "coverage": 0.8123603871928519,
+        "decisions": 1343,
+        "false_alarms": 100,
+        "loss_per_decision": 0.3538346984363383,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 250,
+        "correct": 973,
+        "coverage": 0.813849590469099,
+        "decisions": 1343,
+        "false_alarms": 89,
+        "loss_per_decision": 0.3405807892777382,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 45
+      },
+      "persistence": {
+        "abstentions": 48,
+        "correct": 1094,
+        "coverage": 0.964259121370067,
+        "decisions": 1343,
+        "false_alarms": 108,
+        "loss_per_decision": 0.45927029039463924,
+        "missed_alerts": 93,
+        "positive_targets": 600,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 236,
+        "correct": 974,
+        "coverage": 0.8242740134028295,
+        "decisions": 1343,
+        "false_alarms": 102,
+        "loss_per_decision": 0.35225614296351626,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 29
+      },
+      "query_all": {
+        "abstentions": 259,
+        "correct": 978,
+        "coverage": 0.8071481757259866,
+        "decisions": 1343,
+        "false_alarms": 82,
+        "loss_per_decision": 0.3307520476545071,
+        "missed_alerts": 24,
+        "positive_targets": 600,
+        "queries": 240
+      },
+      "value_of_record": {
+        "abstentions": 242,
+        "correct": 973,
+        "coverage": 0.8198064035740878,
+        "decisions": 1343,
+        "false_alarms": 97,
+        "loss_per_decision": 0.3488309754281478,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 44
+      }
+    },
+    "2022_F013B4_CO_IRATE": {
+      "cost": {
+        "abstentions": 101,
+        "correct": 246,
+        "coverage": 0.7255434782608695,
+        "decisions": 368,
+        "false_alarms": 19,
+        "loss_per_decision": 0.28967391304347767,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 101,
+        "correct": 247,
+        "coverage": 0.7255434782608695,
+        "decisions": 368,
+        "false_alarms": 18,
+        "loss_per_decision": 0.29010869565217334,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 18
+      },
+      "persistence": {
+        "abstentions": 16,
+        "correct": 306,
+        "coverage": 0.9565217391304348,
+        "decisions": 368,
+        "false_alarms": 24,
+        "loss_per_decision": 0.39565217391304336,
+        "missed_alerts": 22,
+        "positive_targets": 183,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 98,
+        "correct": 249,
+        "coverage": 0.7336956521739131,
+        "decisions": 368,
+        "false_alarms": 19,
+        "loss_per_decision": 0.28934782608695603,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 14
+      },
+      "query_all": {
+        "abstentions": 99,
+        "correct": 248,
+        "coverage": 0.7309782608695652,
+        "decisions": 368,
+        "false_alarms": 19,
+        "loss_per_decision": 0.3072826086956518,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 64
+      },
+      "value_of_record": {
+        "abstentions": 99,
+        "correct": 247,
+        "coverage": 0.7309782608695652,
+        "decisions": 368,
+        "false_alarms": 20,
+        "loss_per_decision": 0.29706521739130387,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 16
+      }
+    }
+  },
+  "parser": {
+    "2014_F013B4_CO_ISOS": {
+      "exclusions": {
+        "incomplete_or_invalid_profile": 9
+      },
+      "plots": 11,
+      "tubes": 66,
+      "valid_plot_dates": 174
+    },
+    "2016_F013B4_CO_ITR": {
+      "exclusions": {
+        "incomplete_or_invalid_profile": 64
+      },
+      "plots": 64,
+      "tubes": 64,
+      "valid_plot_dates": 1344
+    },
+    "2019_F013B4_CO_PIT": {
+      "exclusions": {
+        "outside_crop_season": 24
+      },
+      "plots": 24,
+      "tubes": 24,
+      "valid_plot_dates": 528
+    },
+    "2021_F013B4_CO_ISSWC": {
+      "exclusions": {},
+      "plots": 48,
+      "tubes": 48,
+      "valid_plot_dates": 1343
+    },
+    "2022_F013B4_CO_IRATE": {
+      "exclusions": {},
+      "plots": 16,
+      "tubes": 16,
+      "valid_plot_dates": 368
+    }
+  },
+  "request_margin_grid": {
+    "2014_F013B4_CO_ISOS": {
+      "0": {
+        "abstentions": 59,
+        "correct": 106,
+        "coverage": 0.6609195402298851,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.3381609195402302,
+        "missed_alerts": 2,
+        "positive_targets": 89,
+        "queries": 12
+      },
+      "0.02": {
+        "abstentions": 59,
+        "correct": 106,
+        "coverage": 0.6609195402298851,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.33747126436781644,
+        "missed_alerts": 2,
+        "positive_targets": 89,
+        "queries": 11
+      },
+      "0.05": {
+        "abstentions": 62,
+        "correct": 104,
+        "coverage": 0.6436781609195402,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.32137931034482786,
+        "missed_alerts": 1,
+        "positive_targets": 89,
+        "queries": 6
+      },
+      "0.1": {
+        "abstentions": 65,
+        "correct": 102,
+        "coverage": 0.6264367816091954,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.3059770114942532,
+        "missed_alerts": 0,
+        "positive_targets": 89,
+        "queries": 2
+      },
+      "0.2": {
+        "abstentions": 65,
+        "correct": 102,
+        "coverage": 0.6264367816091954,
+        "decisions": 174,
+        "false_alarms": 7,
+        "loss_per_decision": 0.30459770114942564,
+        "missed_alerts": 0,
+        "positive_targets": 89,
+        "queries": 0
+      }
+    },
+    "2016_F013B4_CO_ITR": {
+      "0": {
+        "abstentions": 231,
+        "correct": 1080,
+        "coverage": 0.828125,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.20074404761904724,
+        "missed_alerts": 29,
+        "positive_targets": 257,
+        "queries": 60
+      },
+      "0.02": {
+        "abstentions": 231,
+        "correct": 1080,
+        "coverage": 0.828125,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.20047619047619009,
+        "missed_alerts": 29,
+        "positive_targets": 257,
+        "queries": 57
+      },
+      "0.05": {
+        "abstentions": 237,
+        "correct": 1075,
+        "coverage": 0.8236607142857143,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.19857142857142807,
+        "missed_alerts": 28,
+        "positive_targets": 257,
+        "queries": 39
+      },
+      "0.1": {
+        "abstentions": 246,
+        "correct": 1063,
+        "coverage": 0.8169642857142857,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.20910714285714263,
+        "missed_alerts": 31,
+        "positive_targets": 257,
+        "queries": 12
+      },
+      "0.2": {
+        "abstentions": 251,
+        "correct": 1058,
+        "coverage": 0.8132440476190477,
+        "decisions": 1344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.2102678571428569,
+        "missed_alerts": 31,
+        "positive_targets": 257,
+        "queries": 0
+      }
+    },
+    "2019_F013B4_CO_PIT": {
+      "0": {
+        "abstentions": 125,
+        "correct": 397,
+        "coverage": 0.7632575757575758,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.1909848484848482,
+        "missed_alerts": 5,
+        "positive_targets": 150,
+        "queries": 32
+      },
+      "0.02": {
+        "abstentions": 125,
+        "correct": 397,
+        "coverage": 0.7632575757575758,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.19053030303030274,
+        "missed_alerts": 5,
+        "positive_targets": 150,
+        "queries": 30
+      },
+      "0.05": {
+        "abstentions": 125,
+        "correct": 397,
+        "coverage": 0.7632575757575758,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.18803030303030271,
+        "missed_alerts": 5,
+        "positive_targets": 150,
+        "queries": 19
+      },
+      "0.1": {
+        "abstentions": 127,
+        "correct": 394,
+        "coverage": 0.759469696969697,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.1944696969696966,
+        "missed_alerts": 6,
+        "positive_targets": 150,
+        "queries": 4
+      },
+      "0.2": {
+        "abstentions": 128,
+        "correct": 393,
+        "coverage": 0.7575757575757576,
+        "decisions": 528,
+        "false_alarms": 1,
+        "loss_per_decision": 0.19469696969696934,
+        "missed_alerts": 6,
+        "positive_targets": 150,
+        "queries": 0
+      }
+    },
+    "2021_F013B4_CO_ISSWC": {
+      "0": {
+        "abstentions": 245,
+        "correct": 974,
+        "coverage": 0.8175725986597171,
+        "decisions": 1343,
+        "false_alarms": 95,
+        "loss_per_decision": 0.3423082650781849,
+        "missed_alerts": 29,
+        "positive_targets": 600,
+        "queries": 56
+      },
+      "0.02": {
+        "abstentions": 242,
+        "correct": 974,
+        "coverage": 0.8198064035740878,
+        "decisions": 1343,
+        "false_alarms": 97,
+        "loss_per_decision": 0.3464780342516772,
+        "missed_alerts": 30,
+        "positive_targets": 600,
+        "queries": 51
+      },
+      "0.05": {
+        "abstentions": 242,
+        "correct": 973,
+        "coverage": 0.8198064035740878,
+        "decisions": 1343,
+        "false_alarms": 97,
+        "loss_per_decision": 0.3488309754281478,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 44
+      },
+      "0.1": {
+        "abstentions": 251,
+        "correct": 962,
+        "coverage": 0.8131049888309755,
+        "decisions": 1343,
+        "false_alarms": 99,
+        "loss_per_decision": 0.3527922561429653,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 10
+      },
+      "0.2": {
+        "abstentions": 252,
+        "correct": 960,
+        "coverage": 0.8123603871928519,
+        "decisions": 1343,
+        "false_alarms": 100,
+        "loss_per_decision": 0.3538346984363383,
+        "missed_alerts": 31,
+        "positive_targets": 600,
+        "queries": 0
+      }
+    },
+    "2022_F013B4_CO_IRATE": {
+      "0": {
+        "abstentions": 99,
+        "correct": 247,
+        "coverage": 0.7309782608695652,
+        "decisions": 368,
+        "false_alarms": 20,
+        "loss_per_decision": 0.298043478260869,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 19
+      },
+      "0.02": {
+        "abstentions": 99,
+        "correct": 247,
+        "coverage": 0.7309782608695652,
+        "decisions": 368,
+        "false_alarms": 20,
+        "loss_per_decision": 0.298043478260869,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 19
+      },
+      "0.05": {
+        "abstentions": 99,
+        "correct": 247,
+        "coverage": 0.7309782608695652,
+        "decisions": 368,
+        "false_alarms": 20,
+        "loss_per_decision": 0.29706521739130387,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 16
+      },
+      "0.1": {
+        "abstentions": 100,
+        "correct": 246,
+        "coverage": 0.7282608695652174,
+        "decisions": 368,
+        "false_alarms": 20,
+        "loss_per_decision": 0.2947826086956516,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 4
+      },
+      "0.2": {
+        "abstentions": 101,
+        "correct": 246,
+        "coverage": 0.7255434782608695,
+        "decisions": 368,
+        "false_alarms": 19,
+        "loss_per_decision": 0.28967391304347767,
+        "missed_alerts": 2,
+        "positive_targets": 183,
+        "queries": 0
+      }
+    }
+  },
+  "selection_rule": "lowest equal-experiment mean loss among margins with at least one request in every development experiment"
+}

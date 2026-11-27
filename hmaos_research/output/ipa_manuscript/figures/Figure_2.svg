@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="269.424pt" viewBox="0 0 516.6 269.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-03T21:25:36.811655</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 269.424 
+L 516.6 269.424 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.755 118.13544 
+L 120.195 118.13544 
+Q 127.728 118.13544 127.728 114.31008 
+L 127.728 42.90336 
+Q 127.728 39.078 120.195 39.078 
+L 19.755 39.078 
+Q 12.222 39.078 12.222 42.90336 
+L 12.222 114.31008 
+Q 12.222 118.13544 19.755 118.13544 
+z
+" clip-path="url(#p4f2658d5ce)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 145.305 118.13544 
+L 245.745 118.13544 
+Q 253.278 118.13544 253.278 114.31008 
+L 253.278 42.90336 
+Q 253.278 39.078 245.745 39.078 
+L 145.305 39.078 
+Q 137.772 39.078 137.772 42.90336 
+L 137.772 114.31008 
+Q 137.772 118.13544 145.305 118.13544 
+z
+" clip-path="url(#p4f2658d5ce)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 270.855 118.13544 
+L 371.295 118.13544 
+Q 378.828 118.13544 378.828 114.31008 
+L 378.828 42.90336 
+Q 378.828 39.078 371.295 39.078 
+L 270.855 39.078 
+Q 263.322 39.078 263.322 42.90336 
+L 263.322 114.31008 
+Q 263.322 118.13544 270.855 118.13544 
+z
+" clip-path="url(#p4f2658d5ce)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 396.405 118.13544 
+L 496.845 118.13544 
+Q 504.378 118.13544 504.378 114.31008 
+L 504.378 42.90336 
+Q 504.378 39.078 496.845 39.078 
+L 396.405 39.078 
+Q 388.872 39.078 388.872 42.90336 
+L 388.872 114.31008 
+Q 388.872 118.13544 396.405 118.13544 
+z
+" clip-path="url(#p4f2658d5ce)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 152.838 225.24552 
+L 363.762 225.24552 
+Q 371.295 225.24552 371.295 221.42016 
+L 371.295 170.41536 
+Q 371.295 166.59 363.762 166.59 
+L 152.838 166.59 
+Q 145.305 166.59 145.305 170.41536 
+L 145.305 221.42016 
+Q 145.305 225.24552 152.838 225.24552 
+z
+" clip-path="url(#p4f2658d5ce)" style="fill: #e5f1ec; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(34.052344 69.202032)">Dated sources</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(33.719531 81.204767)">units · support</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(32.704688 93.207501)">source identity</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(159.907813 69.202032)">Evidence gate</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(145.724219 81.204767)">arrived before issue</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(150.53125 93.207501)">missing → abstain</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(274.382812 69.202423)">Common predictor</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(271.2375 81.204376)">transparent request</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(273.340625 93.207111)">shared comparator</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(400.275781 69.202032)">Resource approval</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(406.139063 81.204767)">permission caps</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(407.377344 93.207501)">logged decision</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 122.196566 78.60672 
+Q 132.75079 78.60672 141.404357 78.60672 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 137.404357 76.60672 
+L 141.404357 78.60672 
+L 137.404357 80.60672 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 247.746566 78.60672 
+Q 258.30079 78.60672 266.954357 78.60672 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 262.954357 76.60672 
+L 266.954357 78.60672 
+L 262.954357 80.60672 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 373.296566 78.60672 
+Q 383.85079 78.60672 392.504357 78.60672 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 388.504357 76.60672 
+L 392.504357 78.60672 
+L 388.504357 80.60672 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(182.841406 192.51444)">Separate retrieval experiment</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(170.453125 204.517174)">Reference-document recovery only</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 407.302501 120.532827 
+Q 371.294751 144.913128 336.860836 168.22781 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 341.294342 167.641271 
+L 336.860836 168.22781 
+L 339.051709 164.329082 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #b9534c" x="258.3" y="249.4728" transform="rotate(-0 258.3 249.4728)">No actuator connection and no measured intervention outcome</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p4f2658d5ce">
+   <rect x="7.2" y="7.2" width="502.2" height="255.024"/>
+  </clipPath>
+ </defs>
+</svg>

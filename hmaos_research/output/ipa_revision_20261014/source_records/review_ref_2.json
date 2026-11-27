@@ -1,0 +1,895 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          12
+        ]
+      ],
+      "date-time": "2026-10-12T02:59:10Z",
+      "timestamp": 1791773950293,
+      "version": "4.3.4"
+    },
+    "reference-count": 68,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2026-04-01T00:00:00Z",
+          "timestamp": 1775001600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              1
+            ]
+          ],
+          "date-time": "2026-04-01T00:00:00Z",
+          "timestamp": 1775001600000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              2,
+              9
+            ]
+          ],
+          "date-time": "2026-02-09T00:00:00Z",
+          "timestamp": 1770595200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          4
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compag.2026.111448",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          12
+        ]
+      ],
+      "date-time": "2026-02-12T14:25:15Z",
+      "timestamp": 1770906315000
+    },
+    "page": "111448",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "special_numbering": "C",
+    "title": [
+      "Optimizing irrigation decisions with Seq2Seq modeling and deep reinforcement learning"
+    ],
+    "prefix": "10.1016",
+    "volume": "245",
+    "author": [
+      {
+        "given": "Adityo Julian Tri Wibowo",
+        "family": "Mukti",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cem",
+        "family": "Ertal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4473-6223",
+        "authenticated-orcid": false,
+        "given": "Akin",
+        "family": "Delibasi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "10",
+        "key": "10.1016/j.compag.2026.111448_b1",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/s18103408",
+        "article-title": "Dynamic neural network modelling of soil moisture content for predictive irrigation scheduling",
+        "volume": "18",
+        "author": "Adeyemi",
+        "year": "2018",
+        "journal-title": "Sensors"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compag.2026.111448_b2",
+        "doi-asserted-by": "crossref",
+        "first-page": "353",
+        "DOI": "10.3390/su9030353",
+        "article-title": "Advanced monitoring and management systems for improving sustainability in precision irrigation",
+        "volume": "9",
+        "author": "Adeyemi",
+        "year": "2017",
+        "journal-title": "Sustainability"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b3",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.conengprac.2024.106183",
+        "article-title": "A semi-centralized multi-agent RL framework for efficient irrigation scheduling",
+        "volume": "155",
+        "author": "Agyeman",
+        "year": "2025",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b4",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.conengprac.2024.105908",
+        "article-title": "Learning-based multi-agent MPC for irrigation scheduling",
+        "volume": "147",
+        "author": "Agyeman",
+        "year": "2024",
+        "journal-title": "Control Eng. Pract."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b5",
+        "article-title": "An LSTM-based mixed-integer model predictive control for irrigation scheduling",
+        "volume": "101",
+        "author": "Agyeman",
+        "year": "2022",
+        "journal-title": "Can. J. Chem. Eng."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b6",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2022.107480",
+        "article-title": "Irrigation optimization with a deep reinforcement learning model: Case study on a site in Portugal",
+        "volume": "263",
+        "author": "Alibabaei",
+        "year": "2022",
+        "journal-title": "Agricult. Water. Manag."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b7",
+        "series-title": "Crop Evapotranspiration-Guidelines for Computing Crop Water Requirements-FAO Irrigation and Drainage Paper 56",
+        "first-page": "D05109",
+        "author": "Allen",
+        "year": "1998"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compag.2026.111448_b8",
+        "doi-asserted-by": "crossref",
+        "first-page": "1891",
+        "DOI": "10.1111/nph.19762",
+        "article-title": "Tree water uptake patterns across the globe",
+        "volume": "242",
+        "author": "Bachofen",
+        "year": "2024",
+        "journal-title": "New Phytol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b9",
+        "series-title": "Noise Reduction in Speech Processing",
+        "first-page": "1",
+        "article-title": "Pearson correlation coefficient",
+        "author": "Benesty",
+        "year": "2009"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b10",
+        "article-title": "Scheduled sampling for sequence prediction with recurrent neural networks",
+        "volume": "28",
+        "author": "Bengio",
+        "year": "2015",
+        "journal-title": "Adv. Neural Inf. Process. Syst."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compag.2026.111448_b11",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1145/3533382",
+        "article-title": "Deep learning for time series forecasting: Tutorial and literature survey",
+        "volume": "55",
+        "author": "Benidis",
+        "year": "2022",
+        "journal-title": "ACM Comput. Surv."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b12",
+        "series-title": "Water for prosperity and peace | UN world water development report",
+        "author": "Bonazzi",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b13",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2021.107324",
+        "article-title": "Smart irrigation monitoring and control strategies for improving water use efficiency in precision agriculture: A review",
+        "volume": "260",
+        "author": "Bwambale",
+        "year": "2022",
+        "journal-title": "Agricult. Water. Manag."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b14",
+        "unstructured": "Cavers, C., Heard, J., 2001. Managing crops for excess water stress. In: Proc. 2nd Annual Manitoba Agronomists Conference. pp. 27\u201332."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b15",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2023.108440",
+        "article-title": "Multi-objective deficit drip irrigation optimization of citrus yield, fruit quality and water use efficiency using NSGA-II in seasonal arid area of Southwest China",
+        "volume": "287",
+        "author": "Chen",
+        "year": "2023",
+        "journal-title": "Agricult. Water. Manag."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b16",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2021.106838",
+        "article-title": "A reinforcement learning approach to irrigation decision-making for rice using weather forecasts",
+        "volume": "250",
+        "author": "Chen",
+        "year": "2021",
+        "journal-title": "Agricult. Water. Manag."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b17",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2021.106481",
+        "article-title": "Low-cost open-source platform for irrigation automation",
+        "volume": "190",
+        "author": "de Moura Campos",
+        "year": "2021",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b18",
+        "series-title": "2022 21st ACM/IEEE International Conference on Information Processing in Sensor Networks",
+        "first-page": "41",
+        "article-title": "DRLIC: Deep reinforcement learning for irrigation control",
+        "author": "Ding",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b19",
+        "series-title": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+        "first-page": "2527",
+        "article-title": "Multi-horizon time series forecasting with temporal attention learning",
+        "author": "Fan",
+        "year": "2019"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111448_b20",
+        "doi-asserted-by": "crossref",
+        "first-page": "4826",
+        "DOI": "10.1038/s41467-024-49244-7",
+        "article-title": "Global critical soil moisture thresholds of plant water stress",
+        "volume": "15",
+        "author": "Fu",
+        "year": "2024",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.compag.2026.111448_b21",
+        "doi-asserted-by": "crossref",
+        "first-page": "1662",
+        "DOI": "10.1111/pce.12684",
+        "article-title": "Deep roots and soil structure",
+        "volume": "39",
+        "author": "Gao",
+        "year": "2016",
+        "journal-title": "Plant Cell Environ."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compag.2026.111448_b22",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1061/(ASCE)IR.1943-4774.0001464",
+        "article-title": "Irrigation scheduling approaches and applications: A review",
+        "volume": "146",
+        "author": "Gu",
+        "year": "2020",
+        "journal-title": "J. Irrig. Drain. Eng."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b23",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2020.105801",
+        "article-title": "Neural network soil moisture model for irrigation scheduling",
+        "volume": "180",
+        "author": "Gu",
+        "year": "2021",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111448_b24",
+        "doi-asserted-by": "crossref",
+        "first-page": "441",
+        "DOI": "10.1007/s00271-020-00709-9",
+        "article-title": "Physiological responses of orange trees subject to regulated deficit irrigation and partial root drying",
+        "volume": "39",
+        "author": "Jamshidi",
+        "year": "2021",
+        "journal-title": "Irrig. Sci."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b25",
+        "series-title": "Proceedings of the 2013 Conference on Empirical Methods in Natural Language Processing",
+        "first-page": "1700",
+        "article-title": "Recurrent continuous translation models",
+        "author": "Kalchbrenner",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b26",
+        "article-title": "Assessing the value of deep reinforcement learning for irrigation scheduling",
+        "volume": "7",
+        "author": "Kelly",
+        "year": "2024",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b27",
+        "series-title": "Plant Growth and Yield as Affected by Wet Soil Conditions Due to Flooding or Over-Irrigation",
+        "author": "Klt",
+        "year": "2004"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.compag.2026.111448_b28",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/w14101598",
+        "article-title": "Crop water productivity, applied water productivity and economic decision making",
+        "volume": "14",
+        "author": "Letseku",
+        "year": "2022",
+        "journal-title": "Water"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b29",
+        "series-title": "Deep reinforcement learning: An overview",
+        "author": "Li",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b30",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jhydrol.2020.124888",
+        "article-title": "Efficient irrigation water allocation and its impact on agricultural sustainability and water scarcity under uncertainty",
+        "volume": "586",
+        "author": "Li",
+        "year": "2020",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b31",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jhydrol.2020.124692",
+        "article-title": "Comparison of the use of a physical-based model with data assimilation and machine learning methods for simulating soil water dynamics",
+        "volume": "584",
+        "author": "Li",
+        "year": "2020",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b32",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.geoderma.2021.115651",
+        "article-title": "An attention-aware LSTM model for soil moisture and soil temperature prediction",
+        "volume": "409",
+        "author": "Li",
+        "year": "2022",
+        "journal-title": "Geoderma"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111448_b33",
+        "doi-asserted-by": "crossref",
+        "first-page": "1748",
+        "DOI": "10.1016/j.ijforecast.2021.03.012",
+        "article-title": "Temporal Fusion Transformers for interpretable multi-horizon time series forecasting",
+        "volume": "37",
+        "author": "Lim",
+        "year": "2021",
+        "journal-title": "Int. J. Forecast."
+      },
+      {
+        "issue": "2194",
+        "key": "10.1016/j.compag.2026.111448_b34",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1098/rsta.2020.0209",
+        "article-title": "Time-series forecasting with deep learning: a survey",
+        "volume": "379",
+        "author": "Lim",
+        "year": "2021",
+        "journal-title": "Phil. Trans. R. Soc. A"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b35",
+        "series-title": "Itransformer: Inverted transformers are effective for time series forecasting",
+        "author": "Liu",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b36",
+        "series-title": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing",
+        "first-page": "3285",
+        "article-title": "Scheduled sampling based on decoding steps for neural machine translation",
+        "author": "Liu",
+        "year": "2021"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.compag.2026.111448_b37",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/ijerph18084341",
+        "article-title": "Impact of fertilizer on crop yield and C:N:P stoichiometry in arid and semi-arid soil",
+        "volume": "18",
+        "author": "Liu",
+        "year": "2021",
+        "journal-title": "Int. J. Environ. Res. Public Health"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b38",
+        "doi-asserted-by": "crossref",
+        "first-page": "48898",
+        "DOI": "10.1109/ACCESS.2024.3378257",
+        "article-title": "Hybrid transformer network for soil moisture estimation in precision irrigation",
+        "volume": "12",
+        "author": "Madhukumar",
+        "year": "2024",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compag.2026.111448_b39",
+        "doi-asserted-by": "crossref",
+        "first-page": "173",
+        "DOI": "10.2489/jswc.64.3.173",
+        "article-title": "Soil and nutrient retention in winter-flooded ricefields with implications for watershed management",
+        "volume": "64",
+        "author": "Manley",
+        "year": "2009",
+        "journal-title": "J. Soil Water Conserv."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111448_b40",
+        "doi-asserted-by": "crossref",
+        "first-page": "14157",
+        "DOI": "10.1038/s41598-025-97303-w",
+        "article-title": "Implementation of a wireless sensor network for irrigation management in drip irrigation systems",
+        "volume": "15",
+        "author": "Meri\u00e7",
+        "year": "2025",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b41",
+        "series-title": "Introduction to Time Series Analysis and Forecasting",
+        "author": "Montgomery",
+        "year": "2015"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b42",
+        "series-title": "Soil water dynamics",
+        "author": "O\u2019Geen",
+        "year": "2013"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.compag.2026.111448_b43",
+        "doi-asserted-by": "crossref",
+        "first-page": "2647",
+        "DOI": "10.5194/bg-17-2647-2020",
+        "article-title": "Large-scale biospheric drought response intensifies linearly with drought duration in arid regions",
+        "volume": "17",
+        "author": "Orth",
+        "year": "2020",
+        "journal-title": "Biogeosciences"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b44",
+        "series-title": "Proceedings of the 2020 3rd International Conference on Computational Intelligence and Intelligent Systems",
+        "first-page": "1",
+        "article-title": "Soil moisture prediction using machine learning techniques",
+        "author": "Paul",
+        "year": "2021"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111448_b45",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1029/2023RG000828",
+        "article-title": "Soil moisture memory: State-of-the-art and the way forward",
+        "volume": "62",
+        "author": "Rahmati",
+        "year": "2024",
+        "journal-title": "Rev. Geophys."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.compag.2026.111448_b46",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pwat.0000169",
+        "article-title": "Deep reinforcement learning for irrigation scheduling using high-dimensional sensor feedback",
+        "volume": "2",
+        "author": "Saikai",
+        "year": "2023",
+        "journal-title": "PLOS Water"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compag.2026.111448_b47",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.heliyon.2024.e27795",
+        "article-title": "Attention-based models for multivariate time series forecasting: Multi-step solar irradiation prediction",
+        "volume": "10",
+        "author": "Sakib",
+        "year": "2024",
+        "journal-title": "Heliyon"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b48",
+        "series-title": "Proximal policy optimization algorithms",
+        "author": "Schulman",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b49",
+        "doi-asserted-by": "crossref",
+        "first-page": "461",
+        "DOI": "10.1016/j.cherd.2023.04.028",
+        "article-title": "Exploring the potential of time-series transformers for process modeling and control in chemical systems: An inevitable paradigm shift?",
+        "volume": "194",
+        "author": "Sitapure",
+        "year": "2023",
+        "journal-title": "Chem. Eng. Res. Des."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b50",
+        "series-title": "2017 IEEE International Symposium on Parallel and Distributed Processing with Applications and 2017 IEEE International Conference on Ubiquitous Computing and Communications",
+        "first-page": "1334",
+        "article-title": "Reinforcement learning control for water-efficient agricultural irrigation",
+        "author": "Sun",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b51",
+        "series-title": "Digitising the Industry Internet of Things Connecting the Physical, Digital and Virtualworlds",
+        "first-page": "129",
+        "article-title": "Internet of food and farm 2020",
+        "author": "Sundmaeker",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b52",
+        "series-title": "Proceedings of the 27th International Conference on Neural Information Processing Systems - Volume 2",
+        "first-page": "3104",
+        "article-title": "Sequence to sequence learning with neural networks",
+        "author": "Sutskever",
+        "year": "2014"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b53",
+        "series-title": "Reinforcement Learning: An Introduction",
+        "author": "Sutton",
+        "year": "2018"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111448_b54",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/horticulturae10040352",
+        "article-title": "Physiological and growth responses of W. Murcott Tangor grafted on four rootstocks under water restriction",
+        "volume": "10",
+        "author": "Tobar",
+        "year": "2024",
+        "journal-title": "Horticulturae"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b55",
+        "series-title": "Proceedings of the 31st International Conference on Neural Information Processing Systems",
+        "first-page": "6000",
+        "article-title": "Attention is all you need",
+        "author": "Vaswani",
+        "year": "2017"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compag.2026.111448_b56",
+        "doi-asserted-by": "crossref",
+        "first-page": "1377",
+        "DOI": "10.1093/plcell/koae055",
+        "article-title": "Not so hidden anymore: advances and challenges in understanding root growth under water deficits",
+        "volume": "36",
+        "author": "Voothuluru",
+        "year": "2024",
+        "journal-title": "Plant Cell"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111448_b57",
+        "doi-asserted-by": "crossref",
+        "first-page": "917",
+        "DOI": "10.5194/hess-28-917-2024",
+        "article-title": "A comprehensive study of deep learning for soil moisture prediction",
+        "volume": "28",
+        "author": "Wang",
+        "year": "2024",
+        "journal-title": "Hydrol. Earth Syst. Sci."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b58",
+        "series-title": "TimeXer: Empowering transformers for time series forecasting with exogenous variables",
+        "author": "Wang",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b59",
+        "series-title": "A multi-horizon quantile recurrent forecaster",
+        "author": "Wen",
+        "year": "2017"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111448_b60",
+        "doi-asserted-by": "crossref",
+        "first-page": "270",
+        "DOI": "10.1162/neco.1989.1.2.270",
+        "article-title": "A learning algorithm for continually running fully recurrent neural networks",
+        "volume": "1",
+        "author": "Williams",
+        "year": "1989",
+        "journal-title": "Neural Comput."
+      },
+      {
+        "issue": "C5",
+        "key": "10.1016/j.compag.2026.111448_b61",
+        "doi-asserted-by": "crossref",
+        "first-page": "8995",
+        "DOI": "10.1029/JC090iC05p08995",
+        "article-title": "Statistics for the evaluation and comparison of models",
+        "volume": "90",
+        "author": "Willmott",
+        "year": "1985",
+        "journal-title": "J. Geophys. Res.: Ocean."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b62",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jhydrol.2024.131336",
+        "article-title": "Estimating soil moisture content in citrus orchards using multi-temporal sentinel-1A data-based LSTM and PSO-LSTM models",
+        "volume": "637",
+        "author": "Wu",
+        "year": "2024",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b63",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2024.108972",
+        "article-title": "Estimation of soil moisture in drip-irrigated citrus orchards using multi-modal UAV remote sensing",
+        "volume": "302",
+        "author": "Wu",
+        "year": "2024",
+        "journal-title": "Agricult. Water. Manag."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b64",
+        "series-title": "Thirsty Crops: Our food and clothes: eating up nature and wearing out the environment?",
+        "author": "WWF",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b65",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2019.105959",
+        "article-title": "Cropping system productivity and evapotranspiration in the semiarid Loess Plateau of China under future temperature and precipitation changes: An APSIM-based analysis of rotational vs. continuous systems",
+        "volume": "229",
+        "author": "Yang",
+        "year": "2020",
+        "journal-title": "Agricult. Water. Manag."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b66",
+        "series-title": "2023 11th International Conference on Agro-Geoinformatics",
+        "first-page": "1",
+        "article-title": "Optimizing irrigation scheduling using deep reinforcement learning",
+        "author": "Zhao",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111448_b67",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.7717/peerj.15851",
+        "article-title": "Prediction of soil moisture using BiGRU-LSTM model with STL decomposition in Qinghai\u2013Tibet Plateau",
+        "volume": "11",
+        "author": "Zhao",
+        "year": "2023",
+        "journal-title": "PeerJ"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.compag.2026.111448_b68",
+        "first-page": "11106",
+        "article-title": "Informer: Beyond efficient transformer for long sequence time-series forecasting",
+        "volume": "35",
+        "author": "Zhou",
+        "year": "2021",
+        "journal-title": "Proc. AAAI Conf. Artif. Intell."
+      }
+    ],
+    "container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168169926000438?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168169926000438?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          10
+        ]
+      ],
+      "date-time": "2026-03-10T10:07:47Z",
+      "timestamp": 1773137267000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168169926000438"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4
+        ]
+      ]
+    },
+    "references-count": 68,
+    "alternative-id": [
+      "S0168169926000438"
+    ],
+    "URL": "https://doi.org/10.1016/j.compag.2026.111448",
+    "relation": {},
+    "ISSN": [
+      "0168-1699"
+    ],
+    "issn-type": [
+      {
+        "value": "0168-1699",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          4
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Optimizing irrigation decisions with Seq2Seq modeling and deep reinforcement learning",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Computers and Electronics in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.compag.2026.111448",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "111448"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {"id":"fao56-maize-water", "crop":"maize", "reference_type":"grass_reference_eto",
+   "crop_coefficient_initial":0.3, "crop_coefficient_mid":1.2, "crop_coefficient_end":0.35,
+   "readily_available_fraction":0.55,
+   "url":"https://www.fao.org/4/x0490e/x0490e0b.htm",
+   "stress_url":"https://www.fao.org/4/x0490e/x0490e0e.htm",
+   "interpretation":"FAO-56 general maize values; calendar stage lengths and local applicability remain experiment assumptions."},
+  {"id":"fao56-sunflower-water", "crop":"sunflower", "reference_type":"grass_reference_eto",
+   "crop_coefficient_initial":0.35, "crop_coefficient_mid":1.15, "crop_coefficient_end":0.35,
+   "readily_available_fraction":0.45,
+   "url":"https://www.fao.org/4/x0490e/x0490e0b.htm",
+   "stress_url":"https://www.fao.org/4/x0490e/x0490e0e.htm",
+   "interpretation":"Distractor for a source/crop mismatch check; not a calibrated sunflower model."}
+]

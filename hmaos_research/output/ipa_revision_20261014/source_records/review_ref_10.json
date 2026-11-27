@@ -1,0 +1,1206 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          10
+        ]
+      ],
+      "date-time": "2026-10-10T18:08:46Z",
+      "timestamp": 1791655726176,
+      "version": "4.3.4"
+    },
+    "reference-count": 92,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              8
+            ]
+          ],
+          "date-time": "2026-06-08T00:00:00Z",
+          "timestamp": 1780876800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100018907",
+        "name": "EMBRAPII",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100018907",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003545",
+        "name": "Minist\u00e9rio da Ci\u00eancia, Tecnologia e Inova\u00e7\u00e3o",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "056/ 2023"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "056/ 2023"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003545",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Smart Agricultural Technology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.atech.2026.102283",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          12
+        ]
+      ],
+      "date-time": "2026-06-12T15:54:35Z",
+      "timestamp": 1781279675000
+    },
+    "page": "102283",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "special_numbering": "C",
+    "title": [
+      "Digital twins in agriculture: A systematic literature review on modeling, semantics, and interoperability"
+    ],
+    "prefix": "10.1016",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9700-6147",
+        "authenticated-orcid": false,
+        "given": "Pedro Henrique",
+        "family": "Morgan Pereira",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giovana",
+        "family": "Costa Piazza",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Khalid",
+        "family": "Usman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luan",
+        "family": "Santos Comelli da Silveira",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vin\u00edcius",
+        "family": "Cella Ceriotti",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuri",
+        "family": "de Souza Pazin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4655-8889",
+        "authenticated-orcid": false,
+        "given": "Edison",
+        "family": "Pignaton de Freitas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "4",
+        "key": "10.1016/j.atech.2026.102283_bib0001",
+        "doi-asserted-by": "crossref",
+        "first-page": "254",
+        "DOI": "10.1038/s41893-020-0510-0",
+        "article-title": "Digital agriculture to design sustainable agricultural systems",
+        "volume": "3",
+        "author": "Basso",
+        "year": "2020",
+        "journal-title": "Nat. Sustainability"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.atech.2026.102283_bib0002",
+        "doi-asserted-by": "crossref",
+        "first-page": "1260",
+        "DOI": "10.1002/aepp.13145",
+        "article-title": "Who drives the digital revolution in agriculture? A review of supply-side trends, players and challenges",
+        "volume": "43",
+        "author": "Birner",
+        "year": "2021",
+        "journal-title": "Appl. Econ. Perspect. Policy"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.atech.2026.102283_bib0003",
+        "first-page": "373",
+        "article-title": "Digital transformation for sustainable future-agriculture 4.0: a review",
+        "volume": "27",
+        "author": "Dayiouglu",
+        "year": "2021",
+        "journal-title": "J. Agric. Sci./Tarim Bilim. Derg."
+      },
+      {
+        "issue": "S1",
+        "key": "10.1016/j.atech.2026.102283_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "21",
+        "DOI": "10.1111/agec.12300",
+        "article-title": "Will digital technologies transform agriculture in developing countries?",
+        "volume": "47",
+        "author": "Deichmann",
+        "year": "2016",
+        "journal-title": "Agric. Econ."
+      },
+      {
+        "issue": "19",
+        "key": "10.1016/j.atech.2026.102283_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "3136",
+        "DOI": "10.3390/rs12193136",
+        "article-title": "Applications of remote sensing in precision agriculture: a review",
+        "volume": "12",
+        "author": "Sishodia",
+        "year": "2020",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "218",
+        "DOI": "10.1016/j.compag.2018.12.039",
+        "article-title": "Evolution of internet of things (IoT) and its significant impact in the field of precision agriculture",
+        "volume": "157",
+        "author": "Khanna",
+        "year": "2019",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.atech.2026.102283_bib0007",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.njas.2019.100315",
+        "article-title": "A review of social science on digital agriculture, smart farming and agriculture 4.0: New contributions and a future research agenda",
+        "volume": "90",
+        "author": "Klerkx",
+        "year": "2019",
+        "journal-title": "NJAS Wagening. J. Life Sci."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.atech.2026.102283_bib0008",
+        "doi-asserted-by": "crossref",
+        "first-page": "5083",
+        "DOI": "10.1002/jsfa.9346",
+        "article-title": "Priorities for science to overcome hurdles thwarting the full promise of the \u2018digital agriculture\u2019revolution",
+        "volume": "100",
+        "author": "Shepherd",
+        "year": "2020",
+        "journal-title": "J. Sci. Food Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0009",
+        "series-title": "IEEE Standard Computer Dictionary: Compilation of IEEE Standard Computer Glossaries",
+        "author": "Geraci",
+        "year": "1991"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.atech.2026.102283_bib0010",
+        "first-page": "22",
+        "article-title": "Advancements in sensor-based technologies for precision agriculture: an exploration of interoperability, analytics and deployment strategies",
+        "volume": "58",
+        "author": "Shukla",
+        "year": "2023",
+        "journal-title": "Eng. Proc."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.atech.2026.102283_bib0011",
+        "doi-asserted-by": "crossref",
+        "first-page": "14",
+        "DOI": "10.3390/network5020014",
+        "article-title": "State of the art in internet of things standards and protocols for precision agriculture with an approach to semantic interoperability",
+        "volume": "5",
+        "author": "Roccatello",
+        "year": "2025",
+        "journal-title": "Network"
+      },
+      {
+        "issue": "36",
+        "key": "10.1016/j.atech.2026.102283_bib0012",
+        "first-page": "4",
+        "article-title": "Digital twin: origin to future",
+        "volume": "4",
+        "author": "Singh",
+        "year": "2021",
+        "journal-title": "Appl. Syst. Innov."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "108952",
+        "DOI": "10.1109/ACCESS.2020.2998358",
+        "article-title": "Digital twin: enabling technologies, challenges and open research",
+        "volume": "8",
+        "author": "Fuller",
+        "year": "2020",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "346",
+        "DOI": "10.1016/j.jmsy.2020.06.017",
+        "article-title": "Review of digital twin about concepts, technologies, and industrial applications",
+        "volume": "58",
+        "author": "Liu",
+        "year": "2021",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.atech.2026.102283_bib0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "1016",
+        "DOI": "10.1016/j.ifacol.2018.08.474",
+        "article-title": "Digital twin in manufacturing: a categorical literature review and classification",
+        "volume": "51",
+        "author": "Kritzinger",
+        "year": "2018",
+        "journal-title": "IFAC-PapersOnline"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.atech.2026.102283_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "151",
+        "DOI": "10.3390/buildings11040151",
+        "article-title": "Differentiating digital twin from digital shadow: elucidating a paradigm shift to expedite a smart, sustainable built environment",
+        "volume": "11",
+        "author": "Sepasgozar",
+        "year": "2021",
+        "journal-title": "Buildings"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0017",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jclepro.2023.135920",
+        "article-title": "Development of a digital twin for smart farming: irrigation management system for water saving",
+        "volume": "388",
+        "author": "Alves",
+        "year": "2023",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0018",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.110451",
+        "article-title": "Digital twin-driven system for efficient tomato harvesting in greenhouses",
+        "volume": "236",
+        "author": "Lang",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0019",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.107183",
+        "article-title": "Digital twins in greenhouse horticulture: a review",
+        "volume": "199",
+        "author": "Ariesen-Verschuur",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.atech.2026.102283_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "4448",
+        "DOI": "10.1002/ett.4448",
+        "article-title": "Importance of semantic interoperability in smart agriculture systems",
+        "volume": "33",
+        "author": "Khatoon",
+        "year": "2022",
+        "journal-title": "Trans. Emerg. Telecommun. Technol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0021",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2020.105942",
+        "article-title": "Introducing digital twins to agriculture",
+        "volume": "184",
+        "author": "Pylianidis",
+        "year": "2021",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0022",
+        "article-title": "Digital twins in agriculture: a state-of-the-art review",
+        "volume": "3",
+        "author": "Purcell",
+        "year": "2023",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.atech.2026.102283_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "903",
+        "DOI": "10.3390/agriculture15090903",
+        "article-title": "A comprehensive review of digital twins technology in agriculture",
+        "volume": "15",
+        "author": "Zhang",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0024",
+        "article-title": "Agricultural digital twin for smart farming: A review",
+        "volume": "4",
+        "author": "Subeesh",
+        "year": "2026",
+        "journal-title": "Green Technol. Sustainability"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0025",
+        "series-title": "Technical Report",
+        "article-title": "Guidelines for Performing Systematic Literature Reviews in Software Engineering",
+        "author": "Kitchenham",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0026",
+        "series-title": "Systematic Reviews in the Social Sciences: A Practical Guide",
+        "author": "Petticrew",
+        "year": "2006"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0027",
+        "series-title": "Proceedings of the 12th International Conference on Evaluation and Assessment in Software Engineering",
+        "first-page": "68",
+        "article-title": "Systematic mapping studies in software engineering",
+        "author": "Petersen",
+        "year": "2008"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0028",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.infsof.2015.03.007",
+        "article-title": "Guidelines for conducting systematic mapping studies in software engineering: an update",
+        "volume": "64",
+        "author": "Petersen",
+        "year": "2015",
+        "journal-title": "Inf. Softw. Technol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.atech.2026.102283_bib0029",
+        "doi-asserted-by": "crossref",
+        "first-page": "159",
+        "DOI": "10.2307/2529310",
+        "article-title": "The measurement of observer agreement for categorical data",
+        "volume": "33",
+        "author": "Landis",
+        "year": "1977",
+        "journal-title": "Biometrics"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.atech.2026.102283_bib0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "257",
+        "DOI": "10.35470/2226-4116-2019-8-4-257-261",
+        "article-title": "The multi-agent approach for developing a cyber-physical system for managing precise farms with digital twins of plants",
+        "volume": "8",
+        "author": "Laryukhin",
+        "year": "2019",
+        "journal-title": "Cybern. Phys."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0031",
+        "series-title": "2020 RIVF International Conference on Computing and Communication Technologies (RIVF)",
+        "first-page": "1",
+        "article-title": "Data architecture for digital twin of commercial greenhouse production",
+        "author": "Howard",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0032",
+        "series-title": "2020 Fourth World Conference on Smart Trends in Systems, Security and Sustainability",
+        "first-page": "522",
+        "article-title": "Developing a smart cyber-physical system based on digital twins of plants",
+        "author": "Skobelev",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0033",
+        "series-title": "2020 IEEE International Conference on Smart Computing (SMARTCOMP)",
+        "first-page": "268",
+        "article-title": "Multi-agent approach for developing a digital twin of wheat",
+        "author": "Skobelev",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0034",
+        "series-title": "Towards a Distributed Digital Twin of the Agricultural Landscape",
+        "author": "Moshrefzadeh",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0035",
+        "series-title": "2021 IEEE International Conference on Intelligence and Security Informatics (ISI)",
+        "first-page": "1",
+        "article-title": "Cyber-physical system security surveillance using knowledge graph based digital twins-a smart farming usecase",
+        "author": "Chukkapalli",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0036",
+        "series-title": "2021 International Conference on Information Technology and Nanotechnology (ITNT)",
+        "first-page": "1",
+        "article-title": "Digital twin of rice as a decision-making service for precise farming, based on environmental datasets from the fields",
+        "author": "Skobelev",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0037",
+        "series-title": "2022 63rd International Scientific Conference on Information Technology and Management Science of Riga Technical University (ITMS)",
+        "first-page": "1",
+        "article-title": "Application of multi-perspective modelling approach for building digital twin in smart agriculture",
+        "author": "Zake",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0038",
+        "series-title": "2022 VIII International Conference on Information Technology and Nanotechnology (ITNT)",
+        "first-page": "1",
+        "article-title": "Development of crop-simulation multiagent system for smart digital twin of plant",
+        "author": "Skobelev",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0039",
+        "series-title": "2022 International Conference on INnovations in Intelligent SysTems and Applications (INISTA)",
+        "first-page": "1",
+        "article-title": "Further advances in models and methods for digital twins of plants",
+        "author": "Skobelev",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0040",
+        "series-title": "2022 IEEE 2nd International Conference on Digital Twins and Parallel Intelligence (DTPI)",
+        "first-page": "1",
+        "article-title": "A case study of digital twin for greenhouse horticulture production flow",
+        "author": "Howard",
+        "year": "2022"
+      },
+      {
+        "issue": "19",
+        "key": "10.1016/j.atech.2026.102283_bib0041",
+        "doi-asserted-by": "crossref",
+        "first-page": "85",
+        "DOI": "10.1016/j.ifacol.2022.09.188",
+        "article-title": "A monitoring digital twin for services of controlled environment agriculture",
+        "volume": "55",
+        "author": "Gonz\u00e1lez",
+        "year": "2022",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "issue": "19",
+        "key": "10.1016/j.atech.2026.102283_bib0042",
+        "doi-asserted-by": "crossref",
+        "first-page": "7393",
+        "DOI": "10.3390/s22197393",
+        "article-title": "Digital twinning of hydroponic grow beds in intelligent aquaponic systems",
+        "volume": "22",
+        "author": "Reyes Yanes",
+        "year": "2022",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0043",
+        "series-title": "PoEM Workshops",
+        "first-page": "1",
+        "article-title": "Integration of hypermedia-agents, microservices and digital twin for smart agriculture",
+        "author": "Kalyani",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0044",
+        "series-title": "Proceedings of the 2023 7th International Conference on Intelligent Systems, Metaheuristics & Swarm Intelligence",
+        "first-page": "132",
+        "article-title": "Concept and development of a multi-agent digital twin of plant focused on broccoli",
+        "author": "Skobelev",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0045",
+        "series-title": "2023 IX International Conference on Information Technology and Nanotechnology (ITNT)",
+        "first-page": "1",
+        "article-title": "Development of a digital twin of plant based on the principles of emergent intelligence",
+        "author": "Skobelev",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0046",
+        "series-title": "2023 International Balkan Conference on Communications and Networking (BalkanCom)",
+        "first-page": "1",
+        "article-title": "Digital twin middleware for smart farm IoT networks",
+        "author": "Cakir",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0047",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108181",
+        "article-title": "Digital twin perception and modeling method for feeding behavior of dairy cows",
+        "volume": "214",
+        "author": "Zhang",
+        "year": "2023",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0048",
+        "article-title": "Digital twin-based intelligent fish farming with artificial intelligence internet of things (AIoT)",
+        "volume": "5",
+        "author": "Ubina",
+        "year": "2023",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.atech.2026.102283_bib0049",
+        "doi-asserted-by": "crossref",
+        "first-page": "461",
+        "DOI": "10.1080/17445760.2023.2235653",
+        "article-title": "Digital twin deployment for smart agriculture in cloud-fog-edge infrastructure",
+        "volume": "38",
+        "author": "Kalyani",
+        "year": "2023",
+        "journal-title": "Int. J. Parallel Emergent Distrib. Syst."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0050",
+        "series-title": "GIL-Jahrestagung, Resiliente Agri-Food-Systeme",
+        "article-title": "For5g: systematic approach for creating digital twins of cherry orchards",
+        "volume": "vol. 43",
+        "author": "Meyer",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0051",
+        "series-title": "IET Conference Proceedings",
+        "first-page": "20",
+        "article-title": "Human-centric interoperability method for greenhouse digital twins in metaverse era",
+        "volume": "vol. 2023",
+        "author": "Pang",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0052",
+        "series-title": "2023 24th International Conference on Control Systems and Computer Science (CSCS)",
+        "first-page": "48",
+        "article-title": "Smart digital-twin hub concept for rice yield prediction and monitoring from multivariate time series data",
+        "author": "Khatraty",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0053",
+        "series-title": "Proceedings of the 19th International Symposium on Software Engineering for Adaptive and Self-Managing Systems",
+        "first-page": "175",
+        "article-title": "GreenhouseDT: an exemplar for digital twins",
+        "author": "Kamburjan",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0054",
+        "series-title": "2024 IEEE International Conference on Technology, Informatics, Management, Engineering and Environment (TIME-E)",
+        "first-page": "180",
+        "article-title": "A microservices-driven digital twin model for precision farming in a controlled indoor environment",
+        "author": "Lubis",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "73906",
+        "DOI": "10.1109/ACCESS.2024.3402537",
+        "article-title": "Hybrid digital twin model for greenhouse and underground environments",
+        "volume": "12",
+        "author": "Palacios J\u00e1tiva",
+        "year": "2024",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0056",
+        "series-title": "2024 X International Conference on Information Technology and Nanotechnology (ITNT)",
+        "first-page": "1",
+        "article-title": "Multiparametric variety models in digital twin of plant for winter wheat",
+        "author": "Skobelev",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0057",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109395",
+        "article-title": "Construction method and case study of digital twin system for combine harvester",
+        "volume": "226",
+        "author": "Yin",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0058",
+        "doi-asserted-by": "crossref",
+        "first-page": "285",
+        "DOI": "10.1016/j.future.2024.03.023",
+        "article-title": "Digital twin framework for smart greenhouse management using next-gen mobile networks and machine learning",
+        "volume": "156",
+        "author": "Rahman",
+        "year": "2024",
+        "journal-title": "Future Gener. Comput. Syst."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0059",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.108733",
+        "article-title": "A 3D functional plant modelling framework for agricultural digital twins",
+        "volume": "218",
+        "author": "Mitsanis",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.atech.2026.102283_bib0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "1561",
+        "DOI": "10.1038/s41467-024-45725-x",
+        "article-title": "An agricultural digital twin for mandarins demonstrates the potential for individualized agriculture",
+        "volume": "15",
+        "author": "Kim",
+        "year": "2024",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0061",
+        "doi-asserted-by": "crossref",
+        "unstructured": "P. Skobelev, A. Tabachinskiy, A. Strizhakov, E. Kudryakov, E. Simonova, Experimental studies of the digital twin of plant based on ontologies and multi-agent technologies, 20 (2024) 624\u2013632. 10.37394/232015.2024.20.60.",
+        "DOI": "10.37394/232015.2024.20.60"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0062",
+        "series-title": "Proceedings of the 2nd International Workshop on Middleware for Digital Twins",
+        "first-page": "13",
+        "article-title": "Smart agriculture framework with digital twin: a monitoring model based on clustering and prediction of multivariate time series",
+        "author": "Khatraty",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0063",
+        "series-title": "2025 6th International Conference on Electronics and Sustainable Communication Systems (ICESC)",
+        "first-page": "1794",
+        "article-title": "A multilingual LLM-driven digital twin framework for climate resilient precision agriculture",
+        "author": "Alexander",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0064",
+        "series-title": "2025 IEEE International Conference on Communications Workshops (ICC Workshops)",
+        "first-page": "781",
+        "article-title": "Digital twins for hydroponic farms management: communication needs and challenges",
+        "author": "Stiri",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0065",
+        "series-title": "2025 MIPRO 48th ICT and Electronics Convention",
+        "first-page": "1875",
+        "article-title": "Interoperability as an enabler for digital twin based decision making in smart agriculture",
+        "author": "Ili\u0107",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0066",
+        "series-title": "2025 International Conference on Metaverse Computing, Networking and Applications (MetaCom)",
+        "first-page": "197",
+        "article-title": "MetaFarm: toward solar smart farm with metaverse through modbus interworking",
+        "author": "Lee",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0067",
+        "doi-asserted-by": "crossref",
+        "first-page": "214079",
+        "DOI": "10.1109/ACCESS.2025.3642007",
+        "article-title": "Greenhouse 3-D UAV coverage path planning based on a DT-Driven DBO-GA hybrid framework",
+        "volume": "13",
+        "author": "Wu",
+        "year": "2025",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.atech.2026.102283_bib0068",
+        "doi-asserted-by": "crossref",
+        "first-page": "1778",
+        "DOI": "10.1016/j.ifacol.2025.09.299",
+        "article-title": "A data efficient framework for water management in agriculture through the digital twin and the internet of things",
+        "volume": "59",
+        "author": "Preite",
+        "year": "2025",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0069",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ecoinf.2025.103063",
+        "article-title": "A digital twin-enabled fog-edge-assisted IoAT framework for Oryza sativa disease identification and classification",
+        "volume": "87",
+        "author": "Rajareddy",
+        "year": "2025",
+        "journal-title": "Ecol. Inf."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "2419",
+        "DOI": "10.1016/j.procs.2025.01.302",
+        "article-title": "Digital twin enhanced with machine learning algorithms for irrigation management using sensor data",
+        "volume": "253",
+        "author": "Tancredi",
+        "year": "2025",
+        "journal-title": "Procedia Comput. Sci."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0071",
+        "article-title": "Digital twin technology for cotton canopy development: a water-stress perspective",
+        "volume": "12",
+        "author": "Liu",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0072",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compind.2025.104347",
+        "article-title": "A platform to support the fast development of digital twins for agricultural holdings",
+        "volume": "172",
+        "author": "Laguna",
+        "year": "2025",
+        "journal-title": "Comput. Ind."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0073",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.asoc.2025.112985",
+        "article-title": "Dynamic light optimization in vertical farming using an IoT-driven digital twin framework and artificial intelligence",
+        "volume": "174",
+        "author": "Alves",
+        "year": "2025",
+        "journal-title": "Appl. Soft Comput."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0074",
+        "article-title": "Interoperable agricultural digital twins with reinforcement learning intelligence",
+        "volume": "12",
+        "author": "Kallenberg",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "674",
+        "DOI": "10.1016/j.procs.2025.01.027",
+        "article-title": "Multi-agent digital twin of broccoli: development and test evaluation",
+        "volume": "252",
+        "author": "Skobelev",
+        "year": "2025",
+        "journal-title": "Procedia Comput. Sci."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0076",
+        "article-title": "Simulink-driven digital twin implementation for smart greenhouse environmental control",
+        "volume": "30",
+        "author": "Arshad",
+        "year": "2025",
+        "journal-title": "Egypt. Inf. J."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.atech.2026.102283_bib0077",
+        "doi-asserted-by": "crossref",
+        "first-page": "22",
+        "DOI": "10.1093/insilicoplants/diaf022",
+        "article-title": "Development of a tomato functional-structural plant model for digital twin applications",
+        "volume": "7",
+        "author": "Smole\u0148ov\u00e1",
+        "year": "2025",
+        "journal-title": "Silico Plants"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.atech.2026.102283_bib0078",
+        "doi-asserted-by": "crossref",
+        "first-page": "347",
+        "DOI": "10.3390/fi17080347",
+        "article-title": "DigiHortiRobot: an AI-driven digital twin architecture for hydroponic greenhouse horticulture with dual-arm robotic automation",
+        "volume": "17",
+        "author": "Fern\u00e1ndez",
+        "year": "2025",
+        "journal-title": "Future Internet"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.atech.2026.102283_bib0079",
+        "doi-asserted-by": "crossref",
+        "first-page": "9263",
+        "DOI": "10.1007/s10098-025-03293-8",
+        "article-title": "Digital twin modelling of lettuce growth under extreme earth conditions on earth: a very first step to plant growth in outer space",
+        "volume": "27",
+        "author": "Liang",
+        "year": "2025",
+        "journal-title": "Clean Technol. Environ. Policy"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0080",
+        "series-title": "2025 7th International Conference on Pattern Analysis and Intelligent Systems (PAIS)",
+        "first-page": "1",
+        "article-title": "Digital twin-based smart irrigation for sustainable water management in arid areas",
+        "author": "Merizig",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0081",
+        "series-title": "2025 5th International Conference on Artificial Intelligence and Industrial Technology Applications (AIITA)",
+        "first-page": "950",
+        "article-title": "Digital twin-driven research on beef cattle growth prediction",
+        "author": "Lv",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0082",
+        "series-title": "2025 5th International Conference on Consumer Electronics and Computer Engineering (ICCECE)",
+        "first-page": "346",
+        "article-title": "Dynamic optimization system for dendrobium officinale cultivation based on IoT edge computing and hybrid digital twin",
+        "author": "Li",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0083",
+        "series-title": "2025 20th Annual System of Systems Engineering Conference (SoSE)",
+        "first-page": "1",
+        "article-title": "Integrating digital twin technology for sustainable smart greenhouse management: a case study for liguria region in italy",
+        "author": "Soussi",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0084",
+        "series-title": "2025 5th International Conference on Innovative Research in Applied Science, Engineering and Technology (IRASET)",
+        "first-page": "1",
+        "article-title": "Interactive IoT-driven virtual reality framework for advancing digital twin applications in agriculture 5.0",
+        "author": "Slimani",
+        "year": "2025"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.atech.2026.102283_bib0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "1217",
+        "DOI": "10.3390/agriculture15111217",
+        "article-title": "Research on intelligent control technology for a rail-based high-throughput crop phenotypic platform based on digital twins",
+        "volume": "15",
+        "author": "Liu",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0086",
+        "article-title": "Smart farm digital twin model based on edge-cloud architecture for tomato monitoring and detection",
+        "volume": "12",
+        "author": "Du",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0087",
+        "article-title": "Towards collective intelligence in agriculture: deep reinforcement learning and digital twins for efficient management of collective irrigation water distribution systems",
+        "volume": "20",
+        "author": "El achimi",
+        "year": "2025",
+        "journal-title": "Energy Nexus"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0088",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.111405",
+        "article-title": "A method for detecting the operational quality of tobacco harvesters based on digital twin and an improved YOLO v10",
+        "volume": "243",
+        "author": "You",
+        "year": "2026",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0089",
+        "article-title": "Digital twins as decision-support tools for automation in agriculture: a case study on robotic vaccination",
+        "volume": "13",
+        "author": "Hurtado",
+        "year": "2026",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0090",
+        "series-title": "Asset Administration Shell Specification - Part 1: Metamodel",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0091",
+        "series-title": "Automation Systems and Integration - Digital Twin Framework for Manufacturing - Part 1: Overview and General Principles",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102283_bib0092",
+        "series-title": "Reference Architecture Model Industrie 4.0 (RAMI 4.0) - An Introduction",
+        "year": "2018"
+      }
+    ],
+    "container-title": [
+      "Smart Agricultural Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2772375526005083?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2772375526005083?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          2
+        ]
+      ],
+      "date-time": "2026-09-02T16:46:08Z",
+      "timestamp": 1788367568000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375526005083"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "references-count": 92,
+    "alternative-id": [
+      "S2772375526005083"
+    ],
+    "URL": "https://doi.org/10.1016/j.atech.2026.102283",
+    "relation": {},
+    "ISSN": [
+      "2772-3755"
+    ],
+    "issn-type": [
+      {
+        "value": "2772-3755",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Digital twins in agriculture: A systematic literature review on modeling, semantics, and interoperability",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Smart Agricultural Technology",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.atech.2026.102283",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "102283"
+  }
+}

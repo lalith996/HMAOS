@@ -1,0 +1,768 @@
+{
+  "doi": "10.1016/j.agwat.2016.08.009",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.agwat.2016.08.009",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ],
+        "date-time": "2026-09-29T15:34:05Z",
+        "timestamp": 1790696045792,
+        "version": "4.1.0"
+      },
+      "reference-count": 43,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2016-11-01T00:00:00Z",
+            "timestamp": 1477958400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2016-11-01T00:00:00Z",
+            "timestamp": 1477958400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                8,
+                10
+              ]
+            ],
+            "date-time": "2017-08-10T00:00:00Z",
+            "timestamp": 1502323200000
+          },
+          "content-version": "am",
+          "delay-in-days": 282,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100007917",
+          "name": "USDA-Agricultural Research Service",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100007917",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100007829",
+          "name": "Kansas State University",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100007829",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100004913",
+          "name": "Texas A&M AgriLife Research",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100004913",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "name": "Texas A&M AgriLife Extension Service"
+        },
+        {
+          "DOI": "10.13039/100007131",
+          "name": "Texas Tech University",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100007131",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100007904",
+          "name": "West Texas A&M University",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100007904",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Agricultural Water Management"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            11
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.agwat.2016.08.009",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2016,
+            8,
+            10
+          ]
+        ],
+        "date-time": "2016-08-10T17:00:13Z",
+        "timestamp": 1470848413000
+      },
+      "page": "274-283",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 78,
+      "special_numbering": "C",
+      "title": [
+        "Simulation of crop evapotranspiration and crop coefficients with data in weighing lysimeters"
+      ],
+      "prefix": "10.1016",
+      "volume": "177",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5238-1894",
+          "authenticated-orcid": false,
+          "given": "Saseendran S.",
+          "family": "Anapalli",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lajpat R.",
+          "family": "Ahuja",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Prasanna H.",
+          "family": "Gowda",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Liwang",
+          "family": "Ma",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gary",
+          "family": "Marek",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Steven R.",
+          "family": "Evett",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Terry A.",
+          "family": "Howell",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0005",
+          "unstructured": "ASCE-EWRI., 2005. The ASCE standardized reference evapotranspiration equation, in: Allen, R.G., Walter, I.A., Elliot, R.L., Howell, T.A., Itenfisu, D., Jensen, M.E., Snyder, R.L. (Eds.), Standardization of Reference Evapotranspiration Task Committee Final Report, ASCE-EWRI, pp. 1\u201311."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0010",
+          "series-title": "Root Zone Water Quality Model. Modeling Management Effects on Water Quality and Crop Production",
+          "author": "Ahuja",
+          "year": "2000"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0015",
+          "first-page": "337",
+          "article-title": "Computer modeling: applications to environment and food security",
+          "volume": "vol. 2",
+          "author": "Ahuja",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0020",
+          "series-title": "Crop Evapotranspiration: Guidelines for Computing Crop Water Requirement",
+          "author": "Allen",
+          "year": "1998"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0025",
+          "doi-asserted-by": "crossref",
+          "first-page": "899",
+          "DOI": "10.1016/j.agwat.2010.12.015",
+          "article-title": "Evapotranspiration information reporting: 1. Factors governing measurement accuracy",
+          "volume": "98",
+          "author": "Allen",
+          "year": "2011",
+          "journal-title": "Agric. Water Manag."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0030",
+          "doi-asserted-by": "crossref",
+          "first-page": "2301",
+          "DOI": "10.1111/gcb.12520",
+          "article-title": "How do various maize crop models vary in their responses to climate change factors?",
+          "volume": "20",
+          "author": "Bassu",
+          "year": "2014",
+          "journal-title": "Glob. Change Biol."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0035",
+          "series-title": "Hydrology Paper 3",
+          "article-title": "Hydraulic properties of porous media",
+          "author": "Brooks",
+          "year": "1964"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0040",
+          "series-title": "Irrigation and Drainage Paper No. 24 (revised)",
+          "article-title": "Crop water requirements",
+          "author": "Doorenbos",
+          "year": "1977"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.agwat.2016.08.009_bib0045",
+          "doi-asserted-by": "crossref",
+          "first-page": "642",
+          "DOI": "10.2136/vzj2003.6420",
+          "article-title": "A depth control stand for improved accuracy with the neutron probe",
+          "volume": "2",
+          "author": "Evett",
+          "year": "2003",
+          "journal-title": "Vadose Zone J."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0050",
+          "doi-asserted-by": "crossref",
+          "first-page": "79",
+          "DOI": "10.1016/j.advwatres.2012.07.023",
+          "article-title": "Can weighing lysimeter ET represent surrounding field ET well enough to test flux station measurements of daily and sub-daily ET?",
+          "volume": "50",
+          "author": "Evett",
+          "year": "2012",
+          "journal-title": "Adv. Water Resour."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0055",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Evett, S.R., Howell, T. A., Schneider, A.D., Copeland, K.S., Dusek, D.A., Brauer, D.K., Tolk, J.A., Marek, G.W., Marek, T.M., Gowda, P.H., 2015. The Bushland weighing lysimeters: A quarter century of crop ET investigations to advance sustainable irrigation, ASABE/IA Symposium: Emerging Technologies for Sustainable Irrigation, Paper No. 152141554, pages 1\u201312 (10.13031/irrig.20152141554). St. Joseph, Michigan.",
+          "DOI": "10.13031/irrig.20152141554"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0060",
+          "doi-asserted-by": "crossref",
+          "first-page": "2051",
+          "DOI": "10.13031/2013.27708",
+          "article-title": "Evapotranspiration modeling of partial canopy/residue covered fields",
+          "volume": "39",
+          "author": "Farahani",
+          "year": "1996",
+          "journal-title": "Trans. ASAE"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0065",
+          "series-title": "Climate Change 2014: Impacts, Adaptation, and Vulnerability. Contribution of Working Group II to the Fifth Assessment Report of the Intergovernmental Panel on Climate Change",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0070",
+          "doi-asserted-by": "crossref",
+          "first-page": "1019",
+          "DOI": "10.13031/2013.27918",
+          "article-title": "Calibration and scale performance of Bushland weighing lysimeters",
+          "volume": "38",
+          "author": "Howell",
+          "year": "1995",
+          "journal-title": "Trans. ASAE"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0075",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Howell, T.A., Evett, S.R., Tolk, J.A., Copeland, K.S., Dusek, D.A., Colaizzi, P.D., 2006. Crop coefficients developed at Bushland, Texas for corn, wheat, sorghum, soybean, cotton, and alfalfa, in: Graham, R., (Ed.), Proc. ASCE-EWRI World Environmental and Water Resources Congress, Omaha, Nebraska, pp. 1\u20139.",
+          "DOI": "10.1061/40856(200)260"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0080",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Howell, T.A., Evett, S.R., Tolk, J.A., Copeland, K.S., Colaizzi, P.D., Gowda, P.H., 2008. Evapotranspiration of corn and forage sorghum for silage, in: Babcock, R.W. (Ed.), World Environmental and Water Resources Congress 2008: Ahupua\u2019s, Am. Soc. Civil Engineers., Reston, VA, pp. 1\u201314.",
+          "DOI": "10.1061/40976(316)88"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0085",
+          "doi-asserted-by": "crossref",
+          "first-page": "209",
+          "DOI": "10.1007/s00271-007-0063-2",
+          "article-title": "A systematic and quantitative approach to improve water use efficiency in agriculture",
+          "volume": "25",
+          "author": "Hsiao",
+          "year": "2007",
+          "journal-title": "Irrig. Sci."
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.agwat.2016.08.009_bib0090",
+          "doi-asserted-by": "crossref",
+          "first-page": "2135",
+          "DOI": "10.13031/2013.42505",
+          "article-title": "Modeling the effect of elevated CO2 and climate change on reference evapotranspiration in the semi-arid great plains",
+          "volume": "55",
+          "author": "Islam",
+          "year": "2012",
+          "journal-title": "Trans. ASABE"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0095",
+          "doi-asserted-by": "crossref",
+          "first-page": "235",
+          "DOI": "10.1016/S1161-0301(02)00107-7",
+          "article-title": "The DSSAT cropping system model",
+          "volume": "18",
+          "author": "Jones",
+          "year": "2003",
+          "journal-title": "Eur. J. Agron."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0100",
+          "doi-asserted-by": "crossref",
+          "first-page": "95",
+          "DOI": "10.1016/j.jhydrol.2014.12.042",
+          "article-title": "Modeling water scarcity and droughts for policy adaptation to climate change in arid and semiarid regions",
+          "volume": "522",
+          "author": "Kahil",
+          "year": "2014",
+          "journal-title": "J. Hydrol."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0105",
+          "doi-asserted-by": "crossref",
+          "first-page": "1146",
+          "DOI": "10.2134/agronj2005.0303",
+          "article-title": "Evaluating various water stress calculations in RZWQM and RZ-SHAW for corn and soybean production",
+          "volume": "98",
+          "author": "Kozak",
+          "year": "2006",
+          "journal-title": "Agron. J."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0110",
+          "series-title": "Symposium 2.1.1 of 19th World Congress of Soil Science, Soil Solutions for a Changing World",
+          "first-page": "20",
+          "article-title": "Calculation of canopy resistance with a recursive evapotranspiration model",
+          "author": "Lascano",
+          "year": "2010"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.agwat.2016.08.009_bib0115",
+          "doi-asserted-by": "crossref",
+          "first-page": "1117",
+          "DOI": "10.13031/2013.32601",
+          "article-title": "A field test of recursive calculation of crop evapotranspiration",
+          "volume": "53",
+          "author": "Lascano",
+          "year": "2010",
+          "journal-title": "Trans. ASABE"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0120",
+          "series-title": "Methods of Introducing System Models into Agricultural Research",
+          "first-page": "1",
+          "article-title": "A protocol for parameterization and calibration of RZWQM2 in field research",
+          "author": "Ma",
+          "year": "2011"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0125",
+          "doi-asserted-by": "crossref",
+          "first-page": "140",
+          "DOI": "10.1016/j.agwat.2011.11.005",
+          "article-title": "Calibrating RZWQM2 model for maize responses to deficit irrigation",
+          "volume": "103",
+          "author": "Ma",
+          "year": "2012",
+          "journal-title": "Agric. Water Manag."
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.agwat.2016.08.009_bib0130",
+          "first-page": "499",
+          "article-title": "Post-processing techniques for reducing errors in weighing lysimeter evapotranspiration (ET) datasets",
+          "volume": "57",
+          "author": "Marek",
+          "year": "2014",
+          "journal-title": "Trans. ASABE"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0135",
+          "doi-asserted-by": "crossref",
+          "first-page": "341",
+          "DOI": "10.1016/j.envsoft.2014.10.009",
+          "article-title": "An integrated crop and hydrologic modeling system to estimate hydrologic impacts of crop irrigation demands",
+          "volume": "72",
+          "author": "McNider",
+          "year": "2015",
+          "journal-title": "Environ. Modell. Softw."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0140",
+          "unstructured": "Monteith, J.L., 1965. Evaporation and the environment. Proc. XIXth Symposium: The state of movement of water in living organisms. Cambridge, U.K. Cambridge Univ. Press."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0145",
+          "doi-asserted-by": "crossref",
+          "first-page": "1182",
+          "DOI": "10.2134/agronj2012.0048",
+          "article-title": "Simulating the production potential of dryland spring canola in the central great plains",
+          "volume": "104",
+          "author": "Nielsen",
+          "year": "2012",
+          "journal-title": "Agron. J."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0150",
+          "doi-asserted-by": "crossref",
+          "first-page": "522",
+          "DOI": "10.2136/sssaj1973.03615995003700040018x",
+          "article-title": "Model for estimating soil water, plant and atmospheric interrelations: I. description and sensitivity",
+          "volume": "37",
+          "author": "Nimah",
+          "year": "1973",
+          "journal-title": "Proc. Soil Sci. Soc. Am."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0155",
+          "doi-asserted-by": "crossref",
+          "first-page": "309",
+          "DOI": "10.1016/S1161-0301(00)00063-0",
+          "article-title": "Using the CERES-maize model in a semi-arid Mediterranean environment: evaluation of model performance",
+          "volume": "13",
+          "author": "Nouna",
+          "year": "2000",
+          "journal-title": "Eur. J. Agron."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0160",
+          "doi-asserted-by": "crossref",
+          "first-page": "1409",
+          "DOI": "10.1002/2014MS000402",
+          "article-title": "Modeling irrigation-based climate change adaptation in agriculture: model development and evaluation in Northeast China",
+          "volume": "7",
+          "author": "Okada",
+          "year": "2015",
+          "journal-title": "J. Adv. Model. Earth Syst."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0165",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Rosenzweig, C., Jones, J.W., Hatfield, J.L., Ruane, A.C., oote, K.J., Thorburn, P., Antle, A.M., Nelson, G.C., Porter, C., Janssen, S., Asseng, S., Basso, B., Ewert, F., Wallach, D., Baigorria, G., Winter, J.M., 2013. The Agricultural Model Intercomparison and Improvement Project (AgMIP). Protocols and pilot studies Agricultural and Forest Meteorology 170, 166\u2013182.",
+          "DOI": "10.1016/j.agrformet.2012.09.011"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0170",
+          "doi-asserted-by": "crossref",
+          "first-page": "341",
+          "DOI": "10.1111/j.1469-8137.2004.00974.x",
+          "article-title": "The evolution of C4 photosynthesis",
+          "volume": "161",
+          "author": "Sage",
+          "year": "2004",
+          "journal-title": "New Physiol."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0175",
+          "doi-asserted-by": "crossref",
+          "first-page": "58",
+          "DOI": "10.2134/agronj2005.0058",
+          "article-title": "Simulating planting date effects on crop production using RZWQM and CERES-maize models",
+          "volume": "97",
+          "author": "Saseendran",
+          "year": "2005",
+          "journal-title": "Agron. J."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0180",
+          "doi-asserted-by": "crossref",
+          "first-page": "1521",
+          "DOI": "10.2134/agronj2010.0141",
+          "article-title": "Simulating alternative dryland rotational cropping systems in the Central Great Plains with RZWQM2",
+          "volume": "102",
+          "author": "Saseendran",
+          "year": "2010",
+          "journal-title": "Agron. J."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0185",
+          "doi-asserted-by": "crossref",
+          "first-page": "81",
+          "DOI": "10.2134/agronj2013.0300",
+          "article-title": "Enhancing the water stress factors for simulation of corn (Zea mays L.) in RZWQM2",
+          "volume": "106",
+          "author": "Saseendran",
+          "year": "2014",
+          "journal-title": "Agron. J."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0190",
+          "first-page": "25",
+          "article-title": "Modeling the effects of irrigation frequencies, initial water, and nitrogen on corn yield responses for best management. Practical Applications of agricultural system models to optimize the use of limited water",
+          "volume": "5",
+          "author": "Saseendran",
+          "year": "2014",
+          "journal-title": "Adv. Agric. Syst. Model."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0195",
+          "doi-asserted-by": "crossref",
+          "first-page": "191",
+          "DOI": "10.1016/j.agsy.2014.11.005",
+          "article-title": "Quantification of crop water stress factors from soil water measurements in limited irrigation experiments",
+          "volume": "137",
+          "author": "Saseendran",
+          "year": "2015",
+          "journal-title": "Agric. Syst."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0200",
+          "doi-asserted-by": "crossref",
+          "first-page": "839",
+          "DOI": "10.1002/qj.49711146910",
+          "article-title": "Evaporation from sparse crops-an energy combination theory",
+          "volume": "111",
+          "author": "Shuttleworth",
+          "year": "1985",
+          "journal-title": "Quart. J. R. Meteorol. Soc."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0205",
+          "series-title": "Climate Change 2007: The Physical Science Basis. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change",
+          "year": "2007"
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0210",
+          "unstructured": "Unger, P.W., Pringle, F.B., 1981. Pullman Soils: Distribution, Importance, Variability, and Management. The Texas Agricultural Experiment Station, Neville, P., Clarke, Director, College Station, Texas in cooperation with United States Department of Agriculture, Agricultural Research Service, and Soil Conservation Service."
+        },
+        {
+          "key": "10.1016/j.agwat.2016.08.009_bib0215",
+          "doi-asserted-by": "crossref",
+          "first-page": "131",
+          "DOI": "10.1016/j.fcr.2003.10.003",
+          "article-title": "Hybrid-maize\u2014a maize simulation model that combines two crop modeling approaches",
+          "volume": "87",
+          "author": "Yang",
+          "year": "2004",
+          "journal-title": "Field Crops Res."
+        }
+      ],
+      "container-title": [
+        "Agricultural Water Management"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0378377416302931?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0378377416302931?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            8
+          ]
+        ],
+        "date-time": "2025-10-08T00:56:11Z",
+        "timestamp": 1759884971000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378377416302931"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            11
+          ]
+        ]
+      },
+      "references-count": 43,
+      "alternative-id": [
+        "S0378377416302931"
+      ],
+      "URL": "https://doi.org/10.1016/j.agwat.2016.08.009",
+      "relation": {},
+      "ISSN": [
+        "0378-3774"
+      ],
+      "issn-type": [
+        {
+          "value": "0378-3774",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            11
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Simulation of crop evapotranspiration and crop coefficients with data in weighing lysimeters",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Agricultural Water Management",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.agwat.2016.08.009",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "Published by Elsevier B.V.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  }
+}

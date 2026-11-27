@@ -1,0 +1,366 @@
+{
+  "doi": "10.48804/M6WKTN",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.48804%2FM6WKTN",
+  "record": {
+    "data": {
+      "id": "10.48804/m6wktn",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.48804/m6wktn",
+        "prefix": "10.48804",
+        "suffix": "m6wktn",
+        "identifiers": [],
+        "alternateIdentifiers": [],
+        "creators": [
+          {
+            "name": "Hendrickx, Marit",
+            "nameType": "Personal",
+            "givenName": "Marit",
+            "familyName": "Hendrickx",
+            "affiliation": [
+              "Associatie KU Leuven"
+            ],
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0003-0410-9903",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          },
+          {
+            "name": "Diels, Jan",
+            "nameType": "Personal",
+            "givenName": "Jan",
+            "familyName": "Diels",
+            "affiliation": [
+              "Associatie KU Leuven"
+            ],
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-0317-8280",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          },
+          {
+            "name": "Vanderborght, Jan",
+            "nameType": "Personal",
+            "givenName": "Jan",
+            "familyName": "Vanderborght",
+            "affiliation": [
+              "Associatie KU Leuven"
+            ],
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0001-7381-3211",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          },
+          {
+            "name": "Janssens, Pieter",
+            "nameType": "Personal",
+            "givenName": "Pieter",
+            "familyName": "Janssens",
+            "affiliation": [
+              "Associatie KU Leuven"
+            ],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Bombeke, Sander",
+            "nameType": "Personal",
+            "givenName": "Sander",
+            "familyName": "Bombeke",
+            "affiliation": [
+              "Proefstation voor de Groenteteelt"
+            ],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Matthyssen, Evi",
+            "nameType": "Personal",
+            "givenName": "Evi",
+            "familyName": "Matthyssen",
+            "affiliation": [
+              "Praktijkpunt Landbouw Vlaams-Brabant"
+            ],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Waverijn, Anne",
+            "nameType": "Personal",
+            "givenName": "Anne",
+            "familyName": "Waverijn",
+            "affiliation": [
+              "Provinciaal Proefcentrum voor de Groenteteelt Oost-Vlaanderen vzw"
+            ],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "In situ soil moisture measurement data for sensor calibration and pooled measurement error modeling"
+          }
+        ],
+        "publisher": "KU Leuven RDR",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [
+          {
+            "subject": "Agricultural, veterinary and food sciences"
+          },
+          {
+            "subject": "Agriculture, forestry, fisheries and allied sciences"
+          },
+          {
+            "subject": "Biotechnology, bio-engineering and biosystems engineering"
+          },
+          {
+            "subject": "Earth sciences"
+          },
+          {
+            "subject": "Engineering and technology"
+          },
+          {
+            "subject": "FOS: Engineering and technology",
+            "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+            "subjectScheme": "Fields of Science and Technology (FOS)"
+          },
+          {
+            "subject": "Environmental sciences"
+          },
+          {
+            "subject": "soil moisture sensor data"
+          },
+          {
+            "subject": "pooled error model"
+          },
+          {
+            "subject": "measurement errors"
+          },
+          {
+            "subject": "sensor calibration"
+          },
+          {
+            "subject": "soil moisture sample data"
+          },
+          {
+            "subject": "bulk density"
+          }
+        ],
+        "contributors": [
+          {
+            "name": "Hendrickx, Marit",
+            "nameType": "Personal",
+            "givenName": "Marit",
+            "familyName": "Hendrickx",
+            "affiliation": [
+              "Associatie KU Leuven"
+            ],
+            "contributorType": "ContactPerson",
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Bodemkundige Dienst Van Belgi\u00eb",
+            "nameType": "Personal",
+            "affiliation": [],
+            "contributorType": "DataCollector",
+            "nameIdentifiers": []
+          },
+          {
+            "name": "efstation voor de Groenteteelt vzw, de",
+            "nameType": "Personal",
+            "givenName": "de",
+            "familyName": "efstation voor de Groenteteelt vzw",
+            "contributorType": "DataCollector",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "vinciaal Proefcentrum voor de Groenteteelt Oost-Vlaanderen vzw, de",
+            "nameType": "Personal",
+            "givenName": "de",
+            "familyName": "vinciaal Proefcentrum voor de Groenteteelt Oost-Vlaanderen vzw",
+            "contributorType": "DataCollector",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Praktijkpunt Landbouw Vlaams-Brabant Vzw",
+            "nameType": "Personal",
+            "affiliation": [],
+            "contributorType": "DataCollector",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2025-03-04",
+            "dateType": "Available"
+          },
+          {
+            "date": "2025-03-04",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2021-03-01/2023-11-01",
+            "dateType": "Collected"
+          },
+          {
+            "date": "2021-03-01/2023-11-01",
+            "dateType": "Other",
+            "dateInformation": "Time period covered by the data"
+          },
+          {
+            "date": "2025",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "aggregate data;experimental data;observation data/ratings",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.5194/egusphere-2024-2943",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "38546",
+          "9642"
+        ],
+        "formats": [
+          "text/comma-separated-values",
+          "text/plain"
+        ],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "descriptions": [
+          {
+            "description": "This measurement dataset contains mean in situ measurement data from dielectric soil moisture sensors (TEROS 10) and manual soil moisture samples.\nIt is used to calibrate TEROS 10 sensors at 15 cm depth with soil moisture samples to represent the top 30 cm soil layer.\nIt is also used to quantify pooled systematic and random errors of the mean sensor measurements, using the soil moisture samples as reference measurement.",
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [
+          {
+            "geoLocationPlace": "Belgium"
+          },
+          {
+            "geoLocationPlace": "Flanders, Belgium"
+          }
+        ],
+        "fundingReferences": [
+          {
+            "funderName": "Flanders innovation &amp; entrepreneurship VLAIO",
+            "awardNumber": "HBC.2018.2201"
+          },
+          {
+            "funderName": "Research Foundation Flanders FWO",
+            "awardNumber": "1S20822N"
+          }
+        ],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjUvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODgwNC9NNldLVE48L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkhlbmRyaWNreCwgTWFyaXQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1hcml0PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkhlbmRyaWNreDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAzLTA0MTAtOTkwMzwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Bc3NvY2lhdGllIEtVIExldXZlbjwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RGllbHMsIEphbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SmFuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkRpZWxzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItMDMxNy04MjgwPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPkFzc29jaWF0aWUgS1UgTGV1dmVuPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5WYW5kZXJib3JnaHQsIEphbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SmFuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlZhbmRlcmJvcmdodDwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAxLTczODEtMzIxMTwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5Bc3NvY2lhdGllIEtVIExldXZlbjwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+SmFuc3NlbnMsIFBpZXRlcjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+UGlldGVyPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkphbnNzZW5zPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+QXNzb2NpYXRpZSBLVSBMZXV2ZW48L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkJvbWJla2UsIFNhbmRlcjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+U2FuZGVyPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkJvbWJla2U8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5Qcm9lZnN0YXRpb24gdm9vciBkZSBHcm9lbnRldGVlbHQ8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk1hdHRoeXNzZW4sIEV2aTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RXZpPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hdHRoeXNzZW48L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbj5QcmFrdGlqa3B1bnQgTGFuZGJvdXcgVmxhYW1zLUJyYWJhbnQ8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPldhdmVyaWpuLCBBbm5lPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Bbm5lPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPldhdmVyaWpuPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24+UHJvdmluY2lhYWwgUHJvZWZjZW50cnVtIHZvb3IgZGUgR3JvZW50ZXRlZWx0IE9vc3QtVmxhYW5kZXJlbiB2enc8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5JbiBzaXR1IHNvaWwgbW9pc3R1cmUgbWVhc3VyZW1lbnQgZGF0YSBmb3Igc2Vuc29yIGNhbGlicmF0aW9uIGFuZCBwb29sZWQgbWVhc3VyZW1lbnQgZXJyb3IgbW9kZWxpbmc8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+S1UgTGV1dmVuIFJEUjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNTwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0PkFncmljdWx0dXJhbCwgdmV0ZXJpbmFyeSBhbmQgZm9vZCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkFncmljdWx0dXJlLCBmb3Jlc3RyeSwgZmlzaGVyaWVzIGFuZCBhbGxpZWQgc2NpZW5jZXM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5CaW90ZWNobm9sb2d5LCBiaW8tZW5naW5lZXJpbmcgYW5kIGJpb3N5c3RlbXMgZW5naW5lZXJpbmc8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5FYXJ0aCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkVuZ2luZWVyaW5nIGFuZCB0ZWNobm9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+RW52aXJvbm1lbnRhbCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnNvaWwgbW9pc3R1cmUgc2Vuc29yIGRhdGE8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5wb29sZWQgZXJyb3IgbW9kZWw8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5tZWFzdXJlbWVudCBlcnJvcnM8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5zZW5zb3IgY2FsaWJyYXRpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdD5zb2lsIG1vaXN0dXJlIHNhbXBsZSBkYXRhPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+YnVsayBkZW5zaXR5PC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IkNvbnRhY3RQZXJzb24iPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+SGVuZHJpY2t4LCBNYXJpdDwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1hcml0PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkhlbmRyaWNreDwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uPkFzc29jaWF0aWUgS1UgTGV1dmVuPC9hZmZpbGlhdGlvbj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJEYXRhQ29sbGVjdG9yIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkJvZGVta3VuZGlnZSBEaWVuc3QgdmFuIEJlbGdpw6s8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJEYXRhQ29sbGVjdG9yIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlByb2Vmc3RhdGlvbiB2b29yIGRlIEdyb2VudGV0ZWVsdCB2enc8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5kZTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5lZnN0YXRpb24gdm9vciBkZSBHcm9lbnRldGVlbHQgdnp3PC9mYW1pbHlOYW1lPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IkRhdGFDb2xsZWN0b3IiPgogICAgICA8Y29udHJpYnV0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+UHJvdmluY2lhYWwgUHJvZWZjZW50cnVtIHZvb3IgZGUgR3JvZW50ZXRlZWx0IE9vc3QtVmxhYW5kZXJlbiB2enc8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5kZTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT52aW5jaWFhbCBQcm9lZmNlbnRydW0gdm9vciBkZSBHcm9lbnRldGVlbHQgT29zdC1WbGFhbmRlcmVuIHZ6dzwvZmFtaWx5TmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJEYXRhQ29sbGVjdG9yIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlByYWt0aWprcHVudCBMYW5kYm91dyBWbGFhbXMtQnJhYmFudCB2enc8L2NvbnRyaWJ1dG9yTmFtZT4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSI+MjAyNS0wMy0wNDwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI1LTAzLTA0PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNvbGxlY3RlZCI+MjAyMS0wMy0wMS8yMDIzLTExLTAxPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9Ik90aGVyIiBkYXRlSW5mb3JtYXRpb249IlRpbWUgcGVyaW9kIGNvdmVyZWQgYnkgdGhlIGRhdGEiPjIwMjEtMDMtMDEvMjAyMy0xMS0wMTwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+YWdncmVnYXRlIGRhdGE7ZXhwZXJpbWVudGFsIGRhdGE7b2JzZXJ2YXRpb24gZGF0YS9yYXRpbmdzPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGlvblR5cGU9IklzU3VwcGxlbWVudFRvIiByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTE5NC9FR1VTUEhFUkUtMjAyNC0yOTQzPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXM+CiAgICA8c2l6ZT4zODU0Njwvc2l6ZT4KICAgIDxzaXplPjk2NDI8L3NpemU+CiAgPC9zaXplcz4KICA8Zm9ybWF0cz4KICAgIDxmb3JtYXQ+dGV4dC9jb21tYS1zZXBhcmF0ZWQtdmFsdWVzPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PnRleHQvcGxhaW48L2Zvcm1hdD4KICA8L2Zvcm1hdHM+CiAgPHZlcnNpb24+MS4wPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9ImluZm86ZXUtcmVwby9zZW1hbnRpY3Mvb3BlbkFjY2VzcyIvPgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIj5DQy1CWS00LjA8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGlzIG1lYXN1cmVtZW50IGRhdGFzZXQgY29udGFpbnMgbWVhbiBpbiBzaXR1IG1lYXN1cmVtZW50IGRhdGEgZnJvbSBkaWVsZWN0cmljIHNvaWwgbW9pc3R1cmUgc2Vuc29ycyAoVEVST1MgMTApIGFuZCBtYW51YWwgc29pbCBtb2lzdHVyZSBzYW1wbGVzLgpJdCBpcyB1c2VkIHRvIGNhbGlicmF0ZSBURVJPUyAxMCBzZW5zb3JzIGF0IDE1IGNtIGRlcHRoIHdpdGggc29pbCBtb2lzdHVyZSBzYW1wbGVzIHRvIHJlcHJlc2VudCB0aGUgdG9wIDMwIGNtIHNvaWwgbGF5ZXIuCkl0IGlzIGFsc28gdXNlZCB0byBxdWFudGlmeSBwb29sZWQgc3lzdGVtYXRpYyBhbmQgcmFuZG9tIGVycm9ycyBvZiB0aGUgbWVhbiBzZW5zb3IgbWVhc3VyZW1lbnRzLCB1c2luZyB0aGUgc29pbCBtb2lzdHVyZSBzYW1wbGVzIGFzIHJlZmVyZW5jZSBtZWFzdXJlbWVudC48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgogIDxnZW9Mb2NhdGlvbnM+CiAgICA8Z2VvTG9jYXRpb24+CiAgICAgIDxnZW9Mb2NhdGlvblBsYWNlPkJlbGdpdW08L2dlb0xvY2F0aW9uUGxhY2U+CiAgICA8L2dlb0xvY2F0aW9uPgogICAgPGdlb0xvY2F0aW9uPgogICAgICA8Z2VvTG9jYXRpb25QbGFjZT5GbGFuZGVycywgQmVsZ2l1bTwvZ2VvTG9jYXRpb25QbGFjZT4KICAgIDwvZ2VvTG9jYXRpb24+CiAgPC9nZW9Mb2NhdGlvbnM+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkZsYW5kZXJzIGlubm92YXRpb24gJmFtcDthbXA7IGVudHJlcHJlbmV1cnNoaXAgVkxBSU88L2Z1bmRlck5hbWU+CiAgICAgIDxhd2FyZE51bWJlcj5IQkMuMjAxOC4yMjAxPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICAgIDxmdW5kaW5nUmVmZXJlbmNlPgogICAgICA8ZnVuZGVyTmFtZT5SZXNlYXJjaCBGb3VuZGF0aW9uIEZsYW5kZXJzIEZXTzwvZnVuZGVyTmFtZT4KICAgICAgPGF3YXJkTnVtYmVyPjFTMjA4MjJOPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICA8L2Z1bmRpbmdSZWZlcmVuY2VzPgo8L3Jlc291cmNlPg==",
+        "url": "https://rdr.kuleuven.be/citation?persistentId=doi:10.48804/M6WKTN",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "viewsOverTime": [],
+        "downloadCount": 0,
+        "downloadsOverTime": [],
+        "referenceCount": 0,
+        "citationCount": 1,
+        "citationsOverTime": [
+          {
+            "year": "2025",
+            "total": 1
+          }
+        ],
+        "partCount": 1,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2024-05-16T13:11:07.000Z",
+        "registered": "2025-03-04T09:38:28.000Z",
+        "published": "2025",
+        "updated": "2025-03-25T10:07:53.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "brvz.rdr",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "brvz",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.48804/m6wktn",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": [
+            {
+              "id": "10.5194/egusphere-2024-2943",
+              "type": "dois"
+            }
+          ]
+        },
+        "parts": {
+          "data": [
+            {
+              "id": "10.5194/soil-11-435-2025",
+              "type": "dois"
+            }
+          ]
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

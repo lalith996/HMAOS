@@ -1,0 +1,10 @@
+{
+  "packages": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "remotezip": "0.12.6",
+    "requests": "2.34.2"
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.7"
+}

@@ -1,0 +1,1116 @@
+{
+  "doi": "10.1016/j.inpa.2019.02.001",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.inpa.2019.02.001",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ],
+        "date-time": "2026-09-29T10:11:10Z",
+        "timestamp": 1790676670476,
+        "version": "4.1.0"
+      },
+      "reference-count": 103,
+      "publisher": "Elsevier BV",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2019-12-01T00:00:00Z",
+            "timestamp": 1575158400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2019-12-01T00:00:00Z",
+            "timestamp": 1575158400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                2,
+                27
+              ]
+            ],
+            "date-time": "2019-02-27T00:00:00Z",
+            "timestamp": 1551225600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100001807",
+          "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Pesquisa do Estado de S\u00e3o Paulo",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "16/15524-3"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "16/15524-3"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001807",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100001807",
+          "name": "Funda\u00e7\u00e3o de Amparo \u00e0 Pesquisa do Estado de S\u00e3o Paulo",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "15/14228-9"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "15/14228-9"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100001807",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100003593",
+          "name": "Conselho Nacional de Desenvolvimento Cient\u00edfico e Tecnol\u00f3gico",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "302645/2015-2"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "302645/2015-2"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100003593",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Information Processing in Agriculture"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            12
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.inpa.2019.02.001",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2019-03-01T23:28:00Z",
+        "timestamp": 1551482880000
+      },
+      "page": "487-501",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 49,
+      "title": [
+        "A survey of semantic web technology for agriculture"
+      ],
+      "prefix": "10.1016",
+      "volume": "6",
+      "author": [
+        {
+          "given": "Brett",
+          "family": "Drury",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7671-9527",
+          "authenticated-orcid": false,
+          "given": "Robson",
+          "family": "Fernandes",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Maria-Fernanda",
+          "family": "Moura",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Alneu",
+          "family": "de Andrade Lopes",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0005",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1007/s12145-018-0344-8",
+          "article-title": "Lustre: a framework of linked environmental thesauri for metadata management",
+          "author": "Albertoni",
+          "year": "2018",
+          "journal-title": "Earth Sci Inform"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0010",
+          "series-title": "Research conference on metadata and semantics research",
+          "first-page": "314",
+          "article-title": "Skos sources transformations for ontology engineering: agronomical taxonomy use case",
+          "author": "Amarger",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0015",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Auer S\u00f6ren, Bizer Christian, Kobilarov Georgi, Lehmann Jens, Cyganiak Richard, Ives Zachary. Dbpedia: A nucleus for a web of open data. The semantic web; 2007. p. 722\u201335.",
+          "DOI": "10.1007/978-3-540-76298-0_52"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0020",
+          "unstructured": "Baker Thomas, Suominen O. Global agricultural concept scheme (gacs): A multilingual thesaurus hub for linked data; 2014. Website: http://aims.fao.org/sites/default/files/GACS_Integration_Proposal_1%200.pdf [accessed May 22nd 2018]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0025",
+          "doi-asserted-by": "crossref",
+          "first-page": "34",
+          "DOI": "10.1038/scientificamerican0501-34",
+          "article-title": "The semantic web",
+          "volume": "284",
+          "author": "Berners-Lee",
+          "year": "2001",
+          "journal-title": "Sci Am"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0030",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Bizer Christian, Heath Tom, Berners-Lee Tim. Linked data-the story so far, Semantic services, interoperability and web applications: emerging concepts; 2009. p. 205\u201327.",
+          "DOI": "10.4018/978-1-60960-593-3.ch008"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0035",
+          "doi-asserted-by": "crossref",
+          "first-page": "423",
+          "DOI": "10.1016/j.future.2015.04.010",
+          "article-title": "Ontology models of the impacts of agriculture and climate changes on water resources: Scenarios on interoperability and information recovery",
+          "volume": "54",
+          "author": "Bonacin",
+          "year": "2016",
+          "journal-title": "Future Gener Comput Syst"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0040",
+          "unstructured": "Commonwealth Agricultural Bureau, CAB thesaurus, CAB International; 1988."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0045",
+          "doi-asserted-by": "crossref",
+          "first-page": "668",
+          "DOI": "10.1016/j.landusepol.2014.12.017",
+          "article-title": "A skos vocabulary for linked land administration: Cadastre and land administration thesaurus",
+          "volume": "49",
+          "author": "Cagdas",
+          "year": "2015",
+          "journal-title": "Land Use Policy"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0050",
+          "series-title": "Wireless communications, networking and mobile computing, 2008. WiCOM\u201908. 4th International Conference on",
+          "first-page": "1",
+          "article-title": "Domain ontology-based construction of agriculture literature retrieval system",
+          "author": "Cao",
+          "year": "2008"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0055",
+          "series-title": "International conference on computer and computing technologies in agriculture",
+          "first-page": "263",
+          "article-title": "Maize disease diagnosis model based on ontology and multi-agent",
+          "author": "Cao",
+          "year": "2012"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.inpa.2019.02.001_b0060",
+          "first-page": "341",
+          "article-title": "The agrovoc linked dataset",
+          "volume": "4",
+          "author": "Caracciolo",
+          "year": "2013",
+          "journal-title": "Semantic Web"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0065",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Celli Fabrizio, Malapela Thembani, Wegner Karna, Subirats Imma, Kokoliou Elena, Keizer Johannes. Agris: providing access to agricultural research data exploiting open data on the web, F1000Research 4, 2015.",
+          "DOI": "10.12688/f1000research.6354.1"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0070",
+          "series-title": "International conference on knowledge, information, and creativity support systems",
+          "first-page": "126",
+          "article-title": "An expert system using ontology as knowledge base for personalized rice cultivation suggestion",
+          "author": "Chariyamakarn",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0075",
+          "unstructured": "Chariyamakarn Wichuphon, Boonbrahm Wichuphon, Boonbrahm Salin, Ruangrajitpakorn Taneth. Framework of ontology based recommendation for farmer centered rice production. In Proceedings of the conference the tenth international conference on knowledge, information and creativity support systems (KICSS 2015); 2015."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0080",
+          "unstructured": "Chaudhary Sanjay, Bhise Minal. Restful services for agricultural recommendation system. In: Proceedings of NSDI-2013, llTB, Mumbai; 2013. p. 46\u201352."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0085",
+          "series-title": "2015 7th international conference on communication systems and networks (COMSNETS)",
+          "first-page": "1",
+          "article-title": "Agro advisory system for cotton crop",
+          "author": "Chaudhary",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0090",
+          "series-title": "Proceedings of the international conference on data engineering and communication technology",
+          "first-page": "665",
+          "article-title": "Adaptive ontology construction method for crop pest management",
+          "author": "Chougule",
+          "year": "2017"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0095",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Compton Michael, Barnaghi Payam, Bermudez Luis, Garcia-Castro Raul, Corcho Oscar, Cox Simon, et al. The ssn ontology of the w3c semantic sensor network incubator group. Web semantics: science services and agents on the World Wide Web,17:2012;25\u201332.",
+          "DOI": "10.1016/j.websem.2012.05.003"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0100",
+          "unstructured": "Compton Michael, Henson Cory, Lefort Laurent, Neuhaus Holger, Sheth Amit. A survey of the semantic specification of sensors. In: Proceedings of the 2Nd international conference on semantic sensor networks - Volume 522, SSN\u201909, Aachen, Germany, Germany; 2009. p. 17\u201332, CEUR-WS.org."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0105",
+          "unstructured": "Compton Michael, Henson Cory, Lefort Laurent, Neuhaus Holger, Sheth Amit. A survey of the semantic specification of sensors. In: Proceedings of the 2nd international conference on semantic sensor networks-volume 522, CEUR-WS. org; 2009. p. 17\u201332."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0110",
+          "unstructured": "CTA, Agrovoc multilingual agricultural thesaurus, ICT Update; 2005."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.inpa.2019.02.001_b0115",
+          "doi-asserted-by": "crossref",
+          "first-page": "0",
+          "DOI": "10.1007/s13593-015-0319-9",
+          "article-title": "Modular structure of web-based decision support systems for integrated pest management. a review",
+          "volume": "35",
+          "author": "Damos",
+          "year": "2015",
+          "journal-title": "Agron Sustain Dev"
+        },
+        {
+          "issue": "3\u20134",
+          "key": "10.1016/j.inpa.2019.02.001_b0120",
+          "doi-asserted-by": "crossref",
+          "first-page": "219",
+          "DOI": "10.1504/IJMSO.2011.048028",
+          "article-title": "Construction and maintenance of a fuzzy temporal ontology from news stories",
+          "volume": "6",
+          "author": "Drury",
+          "year": "2011",
+          "journal-title": "Int J Metadata Semant Ontol"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0125",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Ekuobase Godspower O, Ebietomere Esingbemi P. Ontology for alleviating poverty among farmers in nigeria. In: Proceedings of the 10th international conference on informatics and systems, ACM; 2016. p. 28\u201334.",
+          "DOI": "10.1145/2908446.2908465"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.inpa.2019.02.001_b0130",
+          "doi-asserted-by": "crossref",
+          "first-page": "75",
+          "DOI": "10.1016/S1474-6670(17)38693-7",
+          "article-title": "An approach for building generic diagnosis model in agricultural domain",
+          "volume": "37",
+          "author": "El-Korany",
+          "year": "2004",
+          "journal-title": "IFAC Proc Volumes"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0135",
+          "unstructured": "FAO, Agricultural metadata element set (agmes); 2018. Website:http://aims.fao.org/standards/agmes [accessed May 22nd 2018]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0140",
+          "unstructured": "FAO, Agris application profile; 2018. Website:http://www.fao.org/docrep/008/ae909e/ae909e04.htm [accessed May 22nd 2018]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0145",
+          "unstructured": "FAO, Agroxml/agrordf; 2018. https://vest.agrisemantics.org/content/agroxml-agrordf [Online; accessed 21st May 2018]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0150",
+          "unstructured": "Farrell Joel, Lausen Holger. Semantic annotations for wsdl and xml schema, W3C recommendation 28; 2007."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0155",
+          "unstructured": "Gaire Raj, Lefort Laurent, Compton Michael, Falzon Gregory, Lamb David, Taylor Kerry. Semantic web enabled smart farm with gsn. In: International semantic web conference (Posters & Demos); 2013. p. 41\u20134."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0160",
+          "unstructured": "Library GILW and Documentation Systems Division, The agris application profile for the international information system on agricultural sciences and technology guidelines on best practices for information object description, Technical report, FAO; 2005."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0165",
+          "series-title": "2016 IEEE international conference on data science and advanced analytics (DSAA)",
+          "first-page": "602",
+          "article-title": "Digital knowledge ecosystem for achieving sustainable agriculture production: a case study from sri lanka",
+          "author": "Ginige",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0170",
+          "series-title": "Pacific Rim Knowledge Acquisition Workshop",
+          "first-page": "180",
+          "article-title": "Cultivation planning application to enhance decision making among sri lankan farmers",
+          "author": "Ginige",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0175",
+          "unstructured": "Aastrand Grimnes Gunnar, Kiesel Malte, Abufouda Mohammed, Schr\u00f6der Armin. Semantic integration through linked data in the igreen project. In: GIL Jahrestagung; 2012. p. 107\u201310."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0180",
+          "series-title": "Handbook on ontologies",
+          "first-page": "1",
+          "article-title": "What is an ontology?",
+          "author": "Guarino",
+          "year": "2009"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.inpa.2019.02.001_b0185",
+          "doi-asserted-by": "crossref",
+          "first-page": "119",
+          "DOI": "10.1007/s11540-010-9184-8",
+          "article-title": "The potato ontology: delimitation of the domain, modelling concepts, and prospects of performance",
+          "volume": "54",
+          "author": "Haverkort",
+          "year": "2011",
+          "journal-title": "Potato Res"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.inpa.2019.02.001_b0190",
+          "doi-asserted-by": "crossref",
+          "first-page": "177",
+          "DOI": "10.1007/s11540-006-9016-z",
+          "article-title": "Organizing data in arable farming: towards an ontology of processing potato",
+          "volume": "49",
+          "author": "Haverkort",
+          "year": "2006",
+          "journal-title": "Potato Res"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.inpa.2019.02.001_b0195",
+          "article-title": "The delphi technique: making sense of the consensus",
+          "volume": "12",
+          "author": "Hsu",
+          "year": "2007",
+          "journal-title": "Practical assessment research and evaluation"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0200",
+          "series-title": "International conference on computer and computing technologies in agriculture",
+          "first-page": "131",
+          "article-title": "Agont: ontology for agriculture internet of things",
+          "author": "Hu",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0205",
+          "series-title": "Sensor technologies and applications, 2008. SENSORCOMM\u201908. Second International Conference on",
+          "first-page": "456",
+          "article-title": "Semantic sensor information description and processing",
+          "author": "Huang",
+          "year": "2008"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0210",
+          "unstructured": "International Food Policy Research Institute, Linked open data - agricultural technology ontology; 2017. Website: http://data.ifpri.org/lod/at Online [accessed 29 October 2017]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0215",
+          "unstructured": "S. Iti, Integrated taxonomic information system, Website; 2001. http://www.itis.gov/ [accessed 1st January 2018]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0220",
+          "doi-asserted-by": "crossref",
+          "first-page": "64",
+          "DOI": "10.7763/IJKE.2015.V1.11",
+          "article-title": "Agricultural knowledge-based systems at the age of semantic technologies",
+          "volume": "1",
+          "author": "Jahanshiri",
+          "year": "2015",
+          "journal-title": "Int J Knowl Eng-IACSIT"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0225",
+          "unstructured": "Jonquet Clement. Agroportal: an ontology repository for agronomy. In: European conference dedicated to the future use of ICT in the agri-food sector, bioresource and biomass sector, EFITA\u201917, demonstration session; 2017."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0230",
+          "unstructured": "Joo Sungmin, Koide Seiji, Takeda Hideaki, Horyu Daisuke, Takezaki Akane, Yoshida Tomokazu. Agriculture activity ontology: an ontology for core vocabulary of agriculture activity. In: International semantic web conference (Posters & Demos); 2016."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0235",
+          "series-title": "Internet of Things (WF-IoT), 2016 IEEE 3rd World Forum on",
+          "first-page": "442",
+          "article-title": "Agri-iot: a semantic framework for internet of things-enabled smart farming applications",
+          "author": "Kamilaris",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0240",
+          "unstructured": "Kobilarov Georgi, Bizer, S\u00f6ren Auer Christian, Lehmann Jens. Dbpedia-a linked data hub and data source for web and enterprise applications. In: Proceedings of WWW2009; 2009, p. 4."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0245",
+          "unstructured": "Kunze John A, Lagoze Carl, Weibel Stuart L. Dublin core metadata for resource discovery, Resource; 1998."
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.inpa.2019.02.001_b0250",
+          "first-page": "208",
+          "article-title": "Exposing vocabularies for soil as linked open data",
+          "volume": "2",
+          "author": "LAbatea",
+          "year": "2015",
+          "journal-title": "Inform Process Agric"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0255",
+          "unstructured": "Lawan Abba, Rakib Abdur, Alechina Natasha, Karunaratne Asha. Advancing underutilized crops knowledge using swrl-enabled ontologies-a survey and early experiment. In: JIST (Workshops & Posters); 2014. p. 69\u201384."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0260",
+          "series-title": "Beyond databases, architectures and structures. advanced technologies for data mining and knowledge discovery",
+          "first-page": "384",
+          "article-title": "The onto-cropbase\u2013a semantic web application for querying crops linked-data",
+          "author": "Lawan",
+          "year": "2015"
+        },
+        {
+          "issue": "3\u20134",
+          "key": "10.1016/j.inpa.2019.02.001_b0265",
+          "doi-asserted-by": "crossref",
+          "first-page": "466",
+          "DOI": "10.1016/j.mcm.2011.11.004",
+          "article-title": "An ontology-based knowledge representation and implement method for crop cultivation standard",
+          "volume": "58",
+          "author": "Li",
+          "year": "2013",
+          "journal-title": "Math Comput Modell"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.inpa.2019.02.001_b0270",
+          "doi-asserted-by": "crossref",
+          "first-page": "51",
+          "DOI": "10.1080/13614560600774396",
+          "article-title": "Mapping agrovoc and the chinese agricultural thesaurus: definitions, tools, procedures",
+          "volume": "12",
+          "author": "Liang",
+          "year": "2006",
+          "journal-title": "New Rev Hypermedia Multimedia"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0275",
+          "unstructured": "National Agricultural Library, The national agricultural library\u2019s agricultural thesaurus; 2018. Website: https://agclass.nal.usda.gov/agt/, Online [accessed 21st May 2018]."
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.inpa.2019.02.001_b0280",
+          "first-page": "71",
+          "article-title": "Semantic web oriented framework for knowledge management in agriculture domain",
+          "volume": "8",
+          "author": "Malik",
+          "year": "2016",
+          "journal-title": "IJWA"
+        },
+        {
+          "issue": "1\u20132",
+          "key": "10.1016/j.inpa.2019.02.001_b0285",
+          "doi-asserted-by": "crossref",
+          "first-page": "42",
+          "DOI": "10.1504/IJMSO.2009.026253",
+          "article-title": "Modelling and simulating work practices in agriculture",
+          "volume": "4",
+          "author": "Martin-Clouaire",
+          "year": "2009",
+          "journal-title": "Int J Metadata Semant Ontol"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0290",
+          "unstructured": "Martini Daniel, Schmitz Mario, Mietzsch Esther. agrordf as a semantic overlay to agroxml: a general model for enhancing interoperability in agrifood data standards. In: CIGR conference on sustainable agriculture through ICT Innovation; 2013."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0295",
+          "series-title": "The first international workshop on semantics for biodiversity",
+          "article-title": "Crop ontology: vocabulary for crop-related concepts",
+          "author": "Matteis",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0300",
+          "unstructured": "Mordiya Chetankumar. Onthology department and query execution for an agro-advisory system, PhD thesis, Dhirubhai Ambani Institute of Information and Communication Technology; 2014."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0305",
+          "doi-asserted-by": "crossref",
+          "first-page": "433",
+          "DOI": "10.1016/j.compag.2017.06.020",
+          "article-title": "A generic ontological network for agri-food experiment integration\u2013application to viticulture and winemaking",
+          "volume": "140",
+          "author": "Muljarto",
+          "year": "2017",
+          "journal-title": "Comput Electron Agric"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0310",
+          "doi-asserted-by": "crossref",
+          "first-page": "66",
+          "DOI": "10.1016/j.compag.2015.08.011",
+          "article-title": "Wireless sensor networks for agriculture: the state-of-the-art in practice and future challenges",
+          "volume": "118",
+          "author": "Ojha",
+          "year": "2015",
+          "journal-title": "Comput Electron Agric"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0315",
+          "series-title": "Intelligent systems design and applications (ISDA), 2010 10th international conference on",
+          "first-page": "557",
+          "article-title": "Intelligent decision support system for the egyptian food security",
+          "author": "Omran",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0320",
+          "doi-asserted-by": "crossref",
+          "first-page": "103",
+          "DOI": "10.1016/j.aasri.2014.05.015",
+          "article-title": "An intelligent recommender system for long view of egypt\u2019s livestock production",
+          "volume": "6",
+          "author": "Omran",
+          "year": "2014",
+          "journal-title": "AASRI Proc"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0325",
+          "series-title": "Research conference on metadata and semantics research",
+          "first-page": "357",
+          "article-title": "Setting up a global linked data catalog of datasets for agriculture",
+          "author": "Pesce",
+          "year": "2015"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.inpa.2019.02.001_b0330",
+          "first-page": "48",
+          "article-title": "an infrastructure for interoperability of agricultural research information services [article and abstract]",
+          "volume": "4",
+          "author": "Pesce",
+          "year": "2011",
+          "journal-title": "Agric Inform Worldwide"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0335",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Pokharel Suresh, Ahmed Sherif Mohamed, Lehmann Jens. Ontology based data access and integration for improving the effectiveness of farming in Nepal. in: Proceedings of the 2014 IEEE/WIC/ACM international joint conferences on web intelligence (WI) and intelligent agent technologies (IAT)-Volume 02, IEEE Computer Society; 2014. p. 319\u201326.",
+          "DOI": "10.1109/WI-IAT.2014.114"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0340",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Pokharel Suresh, Ahmed Sherif Mohamed, Lehmann Jens. Ontology based data access and integration for improving the effectiveness of farming in Nepal. In: Proceedings of the 2014 IEEE/WIC/ACM international joint conferences on web intelligence (WI) and intelligent agent technologies (IAT) - Volume 02, WI-IAT \u201914, IEEE Computer Society, Washington, DC, USA; 2014. p. 319\u201326.",
+          "DOI": "10.1109/WI-IAT.2014.114"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0345",
+          "series-title": "International conference on knowledge engineering and knowledge management",
+          "first-page": "267",
+          "article-title": "Validating ontologies with oops!",
+          "author": "Poveda-Villal\u00f3n",
+          "year": "2012"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0350",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Presutti Valentina, Blomqvist Eva, Daga Enrico, Gangemi Aldo. Pattern-Based Ontology Design, Springer Berlin Heidelberg; 2012. p. 35\u201364.",
+          "DOI": "10.1007/978-3-642-24794-1_3"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.inpa.2019.02.001_b0355",
+          "doi-asserted-by": "crossref",
+          "first-page": "1383",
+          "DOI": "10.1080/00288230709510426",
+          "article-title": "Approach to ontology construction based on text mining",
+          "volume": "50",
+          "author": "Qian",
+          "year": "2007",
+          "journal-title": "New Zealand J Agric Res"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0360",
+          "series-title": "Pattern analysis, intelligent security and the internet of things",
+          "first-page": "35",
+          "article-title": "An ontological approach for knowledge modeling and reasoning over heterogeneous crop data sources",
+          "author": "Rakib",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0365",
+          "first-page": "225",
+          "article-title": "Construction and validation of food webs using logic-based machine learning and text mining",
+          "volume": "49",
+          "author": "Raybould",
+          "year": "2013",
+          "journal-title": "Ecol Networks Agric World"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0370",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Roussey Catherine, Chanet Jean-Pierre, Cellier Vincent, Amarger Fabien. Agronomic taxon. In: Proceedings of the 2nd international workshop on open data, page 5. ACM, 2013.",
+          "DOI": "10.1145/2500410.2500415"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0375",
+          "unstructured": "Sahni Sonali. Ontology based agro advisory system, Master\u2019s thesis, lIT Mumbai, Mumbai, India; 2012."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0380",
+          "first-page": "070",
+          "article-title": "Application of ontology in agriculture information retrieval",
+          "volume": "10",
+          "author": "Shanhui",
+          "year": "2009",
+          "journal-title": "J Agric Mechan Res"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0385",
+          "unstructured": "Shrestha Rosemary, Davenport Guy F, Bruskiewich Richard, Arnaud E. Development of crop ontology for sharing crop phenotypic information, Drought phenotyping in crops: from theory to practice; 2011. p. 167\u201376."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0390",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Shrestha Rosemary, Senger M, Ramil M, Davenport G, Arnaud E. Development of gcp ontology for sharing crop information. Nat Prec; 2010.",
+          "DOI": "10.1038/npre.2009.3087.1"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0395",
+          "unstructured": "SIDALC, Thesagro; thesaurus agricola nacional; 1999."
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.inpa.2019.02.001_b0400",
+          "first-page": "29",
+          "article-title": "Representing situational knowledge for disease outbreaks in agriculture",
+          "volume": "7",
+          "author": "Stocker",
+          "year": "2016",
+          "journal-title": "Agrarinform J Agric Inform"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0405",
+          "series-title": "Ontology engineering in a networked world",
+          "first-page": "9",
+          "article-title": "The neon methodology for ontology engineering",
+          "author": "Su\u00e1rez-Figueroa",
+          "year": "2012"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0410",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Suktarachan Mukda, Saint-Dizier Patrick. An application of lexical semantics annotation to question-answering in e-farming. In: Proceedings of the eighth international conference on computational semantics, IWCS-8 \u201909; 2009. p. 338\u201342.",
+          "DOI": "10.3115/1693756.1693799"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0415",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Sun Jing, Li Shaowen, Zhang Li, Liu Chao, Zhao Huiyuan, Yang Jingui. Ontology construction in tea pest domain. In: CSWS; 2013. p. 228\u201334.",
+          "DOI": "10.1007/978-3-642-54025-7_20"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0420",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Sure York, Erdmann York, Angele Juergen, Staab Steffen, Studer Rudi, Wenke Dirk. Ontoedit: Collaborative ontology development for the semantic web. In: Ian Horrocks and James Hendler, editors, The Semantic Web \u2014 ISWC 2002, Springer Berlin Heidelberg, Berlin, Heidelberg; 2002. p. 221\u201335.",
+          "DOI": "10.1007/3-540-48005-6_18"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0425",
+          "first-page": "005",
+          "article-title": "About basic conception of digital agriculture",
+          "volume": "3",
+          "author": "Tang",
+          "year": "2002",
+          "journal-title": "Res Agric Modern"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0430",
+          "series-title": "Theory and applications of ontology: computer applications",
+          "first-page": "115",
+          "article-title": "Ontological evaluation and validation",
+          "author": "Tartir",
+          "year": "2010"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0435",
+          "unstructured": "Thunkijjanukij A. Study and development of agricultural knowledge base and ontology for decision support and question-answering system: a case study of thai rice. Technical report, Kasetsart University Research and Development Institute, Kasetsart University, Bangkok; 2008."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.inpa.2019.02.001_b0440",
+          "first-page": "115",
+          "article-title": "Experiences with creating a precision dairy farming ontology (dfo) and a knowledge graph for the data integration platform in agriopenlink",
+          "volume": "6",
+          "author": "Tomic",
+          "year": "2015",
+          "journal-title": "Agr\u00e1rinform/J Agric Inform"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0445",
+          "series-title": "Research conference on metadata and semantic research",
+          "first-page": "408",
+          "article-title": "agriopenlink: towards adaptive agricultural processes enabled by open interfaces, linked data and services",
+          "author": "Tomic",
+          "year": "2013"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0450",
+          "unstructured": "TopQuadrant, Controlled vocabularies, taxonomies, and thesauruses (and ontologies), Technical report, TopQuadrant; 2013. http://www.topquadrant.com/docs/whitepapers/cvtaxthes.pdf."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0455",
+          "series-title": "Research conference on metadata and semantic research",
+          "first-page": "245",
+          "article-title": "Developing an ontology for improving question answering in the agricultural domain",
+          "author": "Vila",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0460",
+          "unstructured": "W3C, SEMANTIC WEB, Website:https://www.w3.org/standards/semanticweb/; 2018, Online [accessed 19 May 2018]."
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0465",
+          "series-title": "International conference on computational science and its applications",
+          "first-page": "791",
+          "article-title": "Conceptualizing crop life cycle events to create a user centered ontology for farmers",
+          "author": "Walisadeera",
+          "year": "2014"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0470",
+          "doi-asserted-by": "crossref",
+          "first-page": "140",
+          "DOI": "10.1016/j.ecoinf.2014.07.008",
+          "article-title": "User centered ontology for sri lankan farmers",
+          "volume": "26",
+          "author": "Walisadeera",
+          "year": "2015",
+          "journal-title": "Ecol Inform"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0475",
+          "series-title": "International conference on computational science and its applications",
+          "first-page": "318",
+          "article-title": "Ontology evaluation approaches: a case study from agriculture domain",
+          "author": "Walisadeera",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0480",
+          "series-title": "International conference on computational science and its applications",
+          "first-page": "743",
+          "article-title": "Design approaches emerging in developing an agricultural ontology for sri lankan farmers",
+          "author": "Walisadeera",
+          "year": "2017"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0485",
+          "series-title": "Ninth ACIS international conference on software engineering, artificial intelligence, networking, and parallel/distributed computing, 2008. SNPD\u201908.",
+          "first-page": "955",
+          "article-title": "Research on mechanism of agricultural faq retrieval based on ontology",
+          "author": "Wang",
+          "year": "2008"
+        },
+        {
+          "issue": "16",
+          "key": "10.1016/j.inpa.2019.02.001_b0490",
+          "first-page": "174",
+          "article-title": "Change prediction approach and application effect for citrus fertilization and irrigation intelligent decision support system",
+          "volume": "33",
+          "author": "Wang",
+          "year": "2017",
+          "journal-title": "Trans Chin Soc Agric Eng"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0495",
+          "doi-asserted-by": "crossref",
+          "first-page": "24",
+          "DOI": "10.1016/j.compag.2015.01.009",
+          "article-title": "An ontology-based approach to integration of hilly citrus production knowledge",
+          "volume": "113",
+          "author": "Wang",
+          "year": "2015",
+          "journal-title": "Comput Electron Agric"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0500",
+          "series-title": "Introduction to the semantic web and semantic web services",
+          "author": "Yu",
+          "year": "2007"
+        },
+        {
+          "issue": "5",
+          "key": "10.1016/j.inpa.2019.02.001_b0505",
+          "doi-asserted-by": "crossref",
+          "first-page": "775",
+          "DOI": "10.1016/S2095-3119(12)60067-7",
+          "article-title": "From web resources to agricultural ontology: a method for semi-automatic construction",
+          "volume": "11",
+          "author": "Wei",
+          "year": "2012",
+          "journal-title": "J Integrative Agric"
+        },
+        {
+          "issue": "2-3",
+          "key": "10.1016/j.inpa.2019.02.001_b0510",
+          "doi-asserted-by": "crossref",
+          "first-page": "113",
+          "DOI": "10.1016/S0168-1699(02)00096-0",
+          "article-title": "Precision agriculturea worldwide overview",
+          "volume": "36",
+          "author": "Zhang",
+          "year": "2002",
+          "journal-title": "Comput Electron Agric"
+        },
+        {
+          "key": "10.1016/j.inpa.2019.02.001_b0515",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Zhitomirsky-Geffet Maayan, Mograbi Chaim Z. A new framework for collaborative ontology construction for an agricultural domain from heterogeneous information resources. J Agric Food Inform; 2017. p. 1\u201325.",
+          "DOI": "10.1080/10496505.2017.1378105"
+        }
+      ],
+      "container-title": [
+        "Information Processing in Agriculture"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S2214317318302580?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S2214317318302580?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            11,
+            1
+          ]
+        ],
+        "date-time": "2025-11-01T12:17:20Z",
+        "timestamp": 1761999440000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2214317318302580"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            12
+          ]
+        ]
+      },
+      "references-count": 103,
+      "journal-issue": {
+        "issue": "4",
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              12
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "S2214317318302580"
+      ],
+      "URL": "https://doi.org/10.1016/j.inpa.2019.02.001",
+      "relation": {},
+      "ISSN": [
+        "2214-3173"
+      ],
+      "issn-type": [
+        {
+          "value": "2214-3173",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            12
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "A survey of semantic web technology for agriculture",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Information Processing in Agriculture",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.inpa.2019.02.001",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "\u00a9 2019 China Agricultural University. Production and hosting by Elsevier B.V. on behalf of KeAi.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="236.16pt" viewBox="0 0 516.6 236.16" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-14T12:03:13.642067</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 236.16 
+L 516.6 236.16 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 17.244 98.1216 
+L 122.706 98.1216 
+Q 127.728 98.1216 127.728 95.904 
+L 127.728 44.8992 
+Q 127.728 42.6816 122.706 42.6816 
+L 17.244 42.6816 
+Q 12.222 42.6816 12.222 44.8992 
+L 12.222 95.904 
+Q 12.222 98.1216 17.244 98.1216 
+z
+" clip-path="url(#p01c1fe84b8)" style="fill: #eef3f7; stroke: #7d8793; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 140.283 98.1216 
+L 245.745 98.1216 
+Q 250.767 98.1216 250.767 95.904 
+L 250.767 44.8992 
+Q 250.767 42.6816 245.745 42.6816 
+L 140.283 42.6816 
+Q 135.261 42.6816 135.261 44.8992 
+L 135.261 95.904 
+Q 135.261 98.1216 140.283 98.1216 
+z
+" clip-path="url(#p01c1fe84b8)" style="fill: #eef3f7; stroke: #7d8793; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 263.322 98.1216 
+L 368.784 98.1216 
+Q 373.806 98.1216 373.806 95.904 
+L 373.806 44.8992 
+Q 373.806 42.6816 368.784 42.6816 
+L 263.322 42.6816 
+Q 258.3 42.6816 258.3 44.8992 
+L 258.3 95.904 
+Q 258.3 98.1216 263.322 98.1216 
+z
+" clip-path="url(#p01c1fe84b8)" style="fill: #eef3f7; stroke: #7d8793; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 386.361 98.1216 
+L 491.823 98.1216 
+Q 496.845 98.1216 496.845 95.904 
+L 496.845 44.8992 
+Q 496.845 42.6816 491.823 42.6816 
+L 386.361 42.6816 
+Q 381.339 42.6816 381.339 44.8992 
+L 381.339 95.904 
+Q 381.339 98.1216 386.361 98.1216 
+z
+" clip-path="url(#p01c1fe84b8)" style="fill: #eef3f7; stroke: #7d8793; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(25.974141 61.937733)">Dated observations</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(36.431719 72.740194)">source identity</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(19.873828 83.541952)">measurement support</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(155.415797 61.937381)">Shared predictor</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(166.971656 72.739842)">persistence</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(161.97525 83.542303)">ridge or trend</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(288.632531 61.937381)">Shared gate</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(273.069563 72.739842)">freshness or radius</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(278.172141 83.542303)">decision stability</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(387.207703 61.937381)">Issue advice or abstain</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(408.224109 72.739842)">log prediction</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(399.878016 83.542303)">and source cutoff</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 124.710018 71.5104 
+Q 131.494683 71.5104 137.161313 71.5104 
+" style="fill: none; stroke: #7d8793; stroke-linecap: round"/>
+    <path d="M 133.161313 69.5104 
+L 137.161313 71.5104 
+L 133.161313 73.5104 
+" style="fill: none; stroke: #7d8793; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 247.749018 71.5104 
+Q 254.533683 71.5104 260.200313 71.5104 
+" style="fill: none; stroke: #7d8793; stroke-linecap: round"/>
+    <path d="M 256.200313 69.5104 
+L 260.200313 71.5104 
+L 256.200313 73.5104 
+" style="fill: none; stroke: #7d8793; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 370.788018 71.5104 
+Q 377.572683 71.5104 383.239313 71.5104 
+" style="fill: none; stroke: #7d8793; stroke-linecap: round"/>
+    <path d="M 379.239313 69.5104 
+L 383.239313 71.5104 
+L 379.239313 73.5104 
+" style="fill: none; stroke: #7d8793; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="258.3" y="149.1264" transform="rotate(-0 258.3 149.1264)">Controlled branch after abstention: recover one pending past record → re-evaluate → fallback</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #b9534c" x="258.3" y="195.696" transform="rotate(-0 258.3 195.696)">15-cm sensor agreement does not establish root-zone irrigation or crop outcomes</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p01c1fe84b8">
+   <rect x="7.2" y="7.2" width="502.2" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

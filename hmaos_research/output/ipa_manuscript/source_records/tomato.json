@@ -1,0 +1,216 @@
+{
+  "doi": "10.5281/zenodo.17598316",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.5281%2Fzenodo.17598316",
+  "record": {
+    "data": {
+      "id": "10.5281/zenodo.17598316",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.17598316",
+        "prefix": "10.5281",
+        "suffix": "zenodo.17598316",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:17598316",
+            "identifierType": "oai"
+          }
+        ],
+        "alternateIdentifiers": [
+          {
+            "alternateIdentifierType": "oai",
+            "alternateIdentifier": "oai:zenodo.org:17598316"
+          }
+        ],
+        "creators": [
+          {
+            "name": "Campillo Torres, Carlos",
+            "nameType": "Personal",
+            "givenName": "Carlos",
+            "familyName": "Campillo Torres",
+            "affiliation": [
+              "Centro de Investigaciones Cient\u00edficas y Tecnol\u00f3gicas de Extremadura (CICYTEX)"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0002-2606-8770",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          },
+          {
+            "name": "Mill\u00e1n Arias, Sandra",
+            "nameType": "Personal",
+            "givenName": "Sandra",
+            "familyName": "Mill\u00e1n Arias",
+            "affiliation": [
+              "Centro de Investigaciones Cient\u00edficas y Tecnol\u00f3gicas de Extremadura (CICYTEX)"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0002-7209-0338",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          },
+          {
+            "name": "MONTESINOS BARRIOS, CRISTINA",
+            "nameType": "Personal",
+            "givenName": "CRISTINA",
+            "familyName": "MONTESINOS BARRIOS",
+            "affiliation": [
+              "(Centro de Investigaciones Cient\u00edficas y Tecnol\u00f3gicas de Extremadura (CICYTEX))"
+            ],
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "0000-0002-7002-0838",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from \"Use of a digital twin for water efficient management in a processing tomato commercial farm\" from ET4DROUGHT (PID2021- 127345OR-C33) and DigiSPAC (TED2021-131237B-C22) Projects"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025-11-13",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.17583690",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "2073-4395",
+            "resourceTypeGeneral": "Collection",
+            "relatedIdentifierType": "ISSN"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ],
+        "descriptions": [
+          {
+            "description": "Data from \u201cUse of a digital twin for water efficient management in a processing tomato commercial farm\"\n\nCAMPILLO TORRES, CARLOS (Project leader) \u00b9\u00a0 \n\nMill\u00e1n Arias, Sandra (Project member) \u00b2; Montesinos Barrios, Cristina (Project member) \u00b2;Vadillo Hurtado, Jose Maria (Project member) \u00b2 ;Casadesus,Jaume(Project member) \u00b2 \n\n\u00a0\n\n1.T\u00edtulo del conjunto de datos:\n\nDatos experimentales relativos al estudio del uso de un gemelo digital para la gesti\u00f3n eficiente del agua en una explotaci\u00f3n comercial dedicada a tomate de industria.\n\n\u00a0\n\n2.Autor\u00eda:\n\n\u00a0\n\nNombre: Sandra Mill\u00e1n Arias\n\nInstituci\u00f3n: CICYTEX\n\nCorreo electr\u00f3nico: sandra.millan@juntaex.es\n\nORCID:https://orcid.org/0000-0002-7209-0338\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Contribuciones: redacci\u00f3n del borrador original, an\u00e1lisis formal, revisi\u00f3n y edici\u00f3n.\n\nNombre: Cristina Montesinos Barrios\n\nInstituci\u00f3n: CICYTEX\n\nCorreo electr\u00f3nico: cristina.montesinos@juntaex.es\n\nORCID: https://orcid.org/0000-0002-7002-0838\n\nContribuciones: metodolog\u00eda, procesado de datos, an\u00e1lisis formal\n\n\u00a0\n\nNombre: Jose Maria Vadillo Hurtado\n\nInstituci\u00f3n: CICYTEX\n\nCorreo electr\u00f3nico: josemaria.vadillo@juntaex.es\n\nORCID: https://orcid.org/0000-0001-6468-4948\n\nContribuciones: metodolog\u00eda, procesado de datos, an\u00e1lisis formal\n\n\u00a0\n\nNombre: Jaume Casadesus\n\nInstituci\u00f3n: IRTA\n\nCorreo electr\u00f3nico: jaume.casadesus@irta.cat\n\nORCID: https://orcid.org/0000-0001-7036-8212\n\nContribuciones: metodolog\u00eda, an\u00e1lisis formal, revisi\u00f3n\n\n\u00a0\n\nNombre: Carlos Campillo Torres\n\nInstituci\u00f3n: CICYTEX\n\nCorreo electr\u00f3nico: carlos.campillo@juntaex.es\n\nORCID: https://orcid.org/0000-0002-2606-8770\n\nContribuciones: Administrador del proyecto, metodolog\u00eda, redacci\u00f3n del borrador original, an\u00e1lisis formal, revisi\u00f3n y edici\u00f3n.\n\n\u00a0\n\n3. Contacto:\n\nNombre: Carlos Campillo Torres\n\nInstituci\u00f3n: CICYTEX\n\nCorreo electr\u00f3nico: carlos.campillo@juntaex.es\n\nORCID: https://orcid.org/0000-0002-2606-8770\n\n\u00a0\n\n\u00a0\n\n\u00a0\n\nDESCRIPCION\n\n--------------------------\n\n1.Idioma del conjunto de datos:\n\nEspa\u00f1ol\n\n\u00a0\n\n2. Resumen:\n\n\u00a0El resultado del estudio se basa en los datos obtenidos en el marco del proyecto ET4DROUGHT (PID2021- 127345OR-C33) y DigiSPAC (TED2021-131237B-C22). El estudio evalu\u00f3 el uso del gemelo digital (DT) IrriDesk en una parcela de tomate de industria en Extremadura. Se compararon tres estrategias de riego: la gesti\u00f3n convencional del agricultor, la gesti\u00f3n basada en una plataforma de teledetecci\u00f3n (Smart4Crops) y la programaci\u00f3n automatizada mediante sensores de humedad del suelo integrados en el DT Irri_DesK, datos clim\u00e1ticos y modelos de simulaci\u00f3n para ajustar las dosis de riego diariamente. Los datos resultantes se estructuran en hojas de c\u00e1lculo repartidas en tres \u00e1reas: datos de suelo (Conductividad el\u00e9ctrica aparente, textura, materia org\u00e1nica, pH, HYPRO y WP4) datos de riego(dosis aportadas , sensores de humedad) y datos de \u00a0cultivo (NDVI, producci\u00f3n y calidad).\n\n\u00a0\n\n3. Palabras clave: Riego de precisi\u00f3n; conductividad el\u00e9ctrica aparente; eficiencia en el uso del agua; riego por d\u00e9ficit regulado; sensores de humedad del suelo\n\n\u00a0\n\n4. Tipo de datos:\n\nDatos experimentales\n\n\u00a0\n\n5. Fecha de recogida de datos:\n\n1/04/2023-10/08/2024\n\n\u00a0\n\n6. Fecha de publicaci\u00f3n de los datos:\n\n5/09/2025\n\n\u00a0\n\n7. Financiaci\u00f3n recibida:\n\nOrganismo financiador: royectos financiados por el Ministerio de Ciencia, Innovaci\u00f3n y Universidades/Agencia Estatal de Investigaci\u00f3n/10.13039/ 501100011033 cofinanciados por el FEDER, una forma de construir Europa, y por el Plan Next Generation/Plan de Recuperaci\u00f3n, Transformaci\u00f3n y Resiliencia de Espa\u00f1a.\n\nC\u00f3digo del proyecto: TED2021-131237B-C22 (DigisPAC) y ET4DROUGHT (PID2021-127345OR-C33)\u00a0\n\n\u00a0\n\n8. Localizaci\u00f3n geogr\u00e1fica de los datos.\n\nTalavera la Real ( Badajoz), Extremadura, Espa\u00f1a\n\n\u00a0\n\nINFORMACION PARA EL ACCESO\n\n--------------------------\n\n\u00a0\n\n1. Creative Commons license for the dataset:\n\nCC-BY 4.0 International\n\n\u00a0\n\n2. DOI del conjunto de datos:\n\nZENODO\n\n\u00a0\n\nVERSION Y ORIGEN\n\n---------------------------------\n\n1.\u00a0\u00a0\u00a0\u00a0 Fecha \u00faltima modificaci\u00f3n\n\n31/08/2025\n\n\u00a0\n\n2. \u00bfSon datos derivados de otra fuente?\n\nNo\n\n\u00a0\n\n3.Datos adicionales relacionados no incluidos en este conjunto de datos\n\nNo aplicable\n\n\u00a0\n\nINFORMACION METODOLOGICA\n\n--------------------\n\n1.Descripci\u00f3n de los m\u00e9todos usados para recoger y generar los datos:\n\nLos datos fueron recogidos en una parcela comercial de tomate de industria durante las campa\u00f1as 2023 y 2024, en la que se establecieron diferentes estrategias de riego. Se midieron par\u00e1metros relativos a :\n\n\u00a0\n\nSUELO:\n\na) Conductividad el\u00e9ctrica aparente a dos profundidades: mediante el uso del sensor Dualem 1S antes de inicio de campa\u00f1a 2023, b) realizaci\u00f3n de muestreo de tierras en 63 puntos georreferenciados de la parcela mediante barrena, a 20cm de profundidad obteniendo valores de: textura, materia org\u00e1nica y pH, c) mediante el uso del dispositivo HYPRO y el WP4C, se determinaron la capacidad de campo(CC) y el punto de marchitez permanente del suelo(PMP).\n\n\u00a0RIEGO:\n\na) Control diario del funcionamiento de sensores de humedad instalados en puntos de control en parcela b) control del volumen aplicado de riego mediante caudal\u00edmetro en cada punto semanalmente.\n\nCULTIVO:\n\na)Uso de im\u00e1genes de sat\u00e9lite multiespectrales (Sentinel-2) para estimar el vigor de los cultivos (NDVI), b) producci\u00f3n y calidad.\n\n\u00a0\n\n2.M\u00e9todos de procesamiento de los datos:\n\nLos datos se tabularon en hojas Excel seg\u00fan tipo de an\u00e1lisis (textura, materia org\u00e1nica, pH, CC, PMP, dosis de riego) as\u00ed como archivos geotiff para su posterior an\u00e1lisis estad\u00edstico y explotaci\u00f3n en publicaciones cient\u00edficas.\n\n\u00a0\n\n3.Software o instrumentos necesarios para interpretar los datos:Microsoft Excel u hojas de c\u00e1lculo compatibles (LibreOffice, Google Sheets). An\u00e1lisis estad\u00edstico con SPSS o R. Programa ArcGIS para el procesado, an\u00e1lisis y gesti\u00f3n de los datos espaciales.\n\n\u00a0\n\n4.Informacion sobre instrumentos, calibraje y est\u00e1ndares:\n\nEstaci\u00f3n meteorol\u00f3gica, situada a 6,5 km de la parcela de estudio, gestionada por el Centro de Investigaciones Cient\u00edficas y Tecnol\u00f3gicas de Extremadura(CICYTEX). Software para procesado de im\u00e1genes, Dispositivos HYPRO y WP4C, sondas de humedad Teros 10 y \u00a0Sensor Dualem 1S.\n\n\u00a0\u00a0\n\n5.Condiciones ambientales o experimentales:\n\nPlantaci\u00f3n comercial de tomate de industria de 15 ha de regad\u00edo, con riego por goteo. Tres zonas de manejo con estrategias de riego diferenciadas. 7 puntos de control en parcela, con tres sensores de humedad de suelo (teros10) y caudal\u00edmetro en cada uno.\n\n\u00a0\n\n6.Procedimiento seguidos para asegurar la calidad de los datos:\n\nControl diario, del funcionamiento del sistema de riego autom\u00e1tico establecido (Irri_DesK) y del resto de puntos de control en las de zona de manejo, en oficina y semanal en parcela. Descarga de datos y procesado semanal de los mismos.\n\n\u00a0\n\nESTRUCTURA DE LOS ARCHIVOS\n\n------------------------------------\n\n1. Convenciones de nombres:Cada hoja representa un tipo de an\u00e1lisis asociado al experimento\n\n2. Lista de archivos:\n\n\u00a0\n\n3. Relaci\u00f3n entre los archivos:Un solo archivo con varias hojas de an\u00e1lisis relacionados.\n\n4. Formato de los archivos:Excel (.xlsx) , csv y tiff.\n\n5. Estructura del dep\u00f3sito de datos:\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0\n\nse han generado 15 archivos CSV independientes, uno por cada tipo de an\u00e1lisis, as\u00ed como sus respectivos diccionarios de datos en formato tambi\u00e9n CSV y 1 archivo tiff relativos a los mapas de CEa y ubicaci\u00f3n puntos de control usado en el ensayo y 6 archivos GIS\n\nArchivos de datos (.csv):- DTPT_Figure_3a.csv- DTPT_Figure_3b.csv- DTPT_Figure_3c.csv- DTPT_Figure_6.csv- DTPT_Figure_7.csv- DTPT_Figure_8.csv - DTPT_Figure_9a.csv- DTPT_Figure_9b.csv- DTPT_Figure_10a.csv - DTPT_Figure_10b.csv- DTPT_Table_1.csv- DTPT_Table_2.csv\n\n- DTPT_Table_3.csv- DTPT_Table_4.csv- DTPT_Table_5.csv\n\nDiccionarios de datos (.csv):-diccionario_DTPT_Figure_3a.csv-diccionario_DTPT_Figure_3b.csv-diccionario_DTPT_Figure_3c.csv-diccionario_DTPT_Figure_6.csv-diccionario_DTPT_Figure_7.csv-diccionario_DTPT_Figure_8.csv -diccionario_DTPT_Figure_9a.csv-diccionario_DTPT_Figure_9b.csv-diccionario_DTPT_Figure_10a.csv -diccionario_DTPT_Figure_10b.csv-diccionario_DTPT_Table_1.csv-diccionario_DTPT_Table_2.csv-diccionario_DTPT_Table_3.csv-diccionario_DTPT_Table_4.csv\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 \n\n\u00a0-diccionario_DTPT_Table_5.csv\n\nTodos los archivos est\u00e1n en formato abierto\u00a0 y son legibles por software libre y comercial. Los diccionarios describen cada variable, su unidad y ejemplos representativos.",
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "awardTitle": "Projects funded by the Ministry of Science, Innovation and Universities/State Research Agency/10.13039/ 501100011033 co-financed by ERDF a way of making Europe and by EU Next Generation/Spanish Recovery, Transformation and Resilience Plan",
+            "funderName": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "awardNumber": "DigiSPAC (TED2021-131237B-C22)",
+            "funderIdentifier": "10.13039/501100004837",
+            "funderIdentifierType": "Crossref Funder ID"
+          },
+          {
+            "awardTitle": "projects funded by the Ministry of Science, Innovation and Universities/State Research Agency/10.13039/ 501100011033 co-financed by ERDF a way of making Europe and by EU Next Generation/Spanish Recovery, Transformation and Resilience Plan",
+            "funderName": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "awardNumber": "ET4DROUGHT (PID2021-127345OR-C33)",
+            "funderIdentifier": "10.13039/501100004837",
+            "funderIdentifierType": "Crossref Funder ID"
+          }
+        ],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTI4MS9aRU5PRE8uMTc1OTgzMTY8L2lkZW50aWZpZXI+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkNhbXBpbGxvIFRvcnJlcywgQ2FybG9zPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5DYXJsb3M8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q2FtcGlsbG8gVG9ycmVzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTI2MDYtODc3MDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5DZW50cm8gZGUgSW52ZXN0aWdhY2lvbmVzIENpZW50w61maWNhcyB5IFRlY25vbMOzZ2ljYXMgZGUgRXh0cmVtYWR1cmEgKENJQ1lURVgpPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5NaWxsw6FuIEFyaWFzLCBTYW5kcmE8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlNhbmRyYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5NaWxsw6FuIEFyaWFzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+MDAwMC0wMDAyLTcyMDktMDMzODwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbj5DZW50cm8gZGUgSW52ZXN0aWdhY2lvbmVzIENpZW50w61maWNhcyB5IFRlY25vbMOzZ2ljYXMgZGUgRXh0cmVtYWR1cmEgKENJQ1lURVgpPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5NT05URVNJTk9TIEJBUlJJT1MsIENSSVNUSU5BPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5DUklTVElOQTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5NT05URVNJTk9TIEJBUlJJT1M8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj4wMDAwLTAwMDItNzAwMi0wODM4PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uPihDZW50cm8gZGUgSW52ZXN0aWdhY2lvbmVzIENpZW50w61maWNhcyB5IFRlY25vbMOzZ2ljYXMgZGUgRXh0cmVtYWR1cmEgKENJQ1lURVgpKTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkRhdGEgZnJvbSAiVXNlIG9mIGEgZGlnaXRhbCB0d2luIGZvciB3YXRlciBlZmZpY2llbnQgbWFuYWdlbWVudCBpbiBhIHByb2Nlc3NpbmcgdG9tYXRvIGNvbW1lcmNpYWwgZmFybSIgZnJvbSBFVDREUk9VR0hUIChQSUQyMDIxLSAxMjczNDVPUi1DMzMpIGFuZCBEaWdpU1BBQyAoVEVEMjAyMS0xMzEyMzdCLUMyMikgUHJvamVjdHM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+WmVub2RvPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI1PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ii8+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNS0xMS0xMzwvZGF0ZT4KICA8L2RhdGVzPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJvYWkiPm9haTp6ZW5vZG8ub3JnOjE3NTk4MzE2PC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuNTI4MS96ZW5vZG8uMTc1ODM2OTA8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iSVNTTiIgcmVsYXRpb25UeXBlPSJJc1BhcnRPZiIgcmVzb3VyY2VUeXBlR2VuZXJhbD0iQ29sbGVjdGlvbiI+MjA3My00Mzk1PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzLz4KICA8dmVyc2lvbi8+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC9sZWdhbGNvZGUiIHJpZ2h0c0lkZW50aWZpZXI9ImNjLWJ5LTQuMCIgcmlnaHRzSWRlbnRpZmllclNjaGVtZT0ic3BkeCI+Q3JlYXRpdmUgQ29tbW9ucyBBdHRyaWJ1dGlvbiA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPkRhdGEgZnJvbSDigJxVc2Ugb2YgYSBkaWdpdGFsIHR3aW4gZm9yIHdhdGVyIGVmZmljaWVudCBtYW5hZ2VtZW50IGluIGEgcHJvY2Vzc2luZyB0b21hdG8gY29tbWVyY2lhbCBmYXJtIgoKQ0FNUElMTE8gVE9SUkVTLCBDQVJMT1MgKFByb2plY3QgbGVhZGVyKSDCucKgIAoKTWlsbMOhbiBBcmlhcywgU2FuZHJhIChQcm9qZWN0IG1lbWJlcikgwrI7IE1vbnRlc2lub3MgQmFycmlvcywgQ3Jpc3RpbmEgKFByb2plY3QgbWVtYmVyKSDCsjtWYWRpbGxvIEh1cnRhZG8sIEpvc2UgTWFyaWEgKFByb2plY3QgbWVtYmVyKSDCsiA7Q2FzYWRlc3VzLEphdW1lKFByb2plY3QgbWVtYmVyKSDCsiAKCsKgCgoxLlTDrXR1bG8gZGVsIGNvbmp1bnRvIGRlIGRhdG9zOgoKRGF0b3MgZXhwZXJpbWVudGFsZXMgcmVsYXRpdm9zIGFsIGVzdHVkaW8gZGVsIHVzbyBkZSB1biBnZW1lbG8gZGlnaXRhbCBwYXJhIGxhIGdlc3Rpw7NuIGVmaWNpZW50ZSBkZWwgYWd1YSBlbiB1bmEgZXhwbG90YWNpw7NuIGNvbWVyY2lhbCBkZWRpY2FkYSBhIHRvbWF0ZSBkZSBpbmR1c3RyaWEuCgrCoAoKMi5BdXRvcsOtYToKCsKgCgpOb21icmU6IFNhbmRyYSBNaWxsw6FuIEFyaWFzCgpJbnN0aXR1Y2nDs246IENJQ1lURVgKCkNvcnJlbyBlbGVjdHLDs25pY286IHNhbmRyYS5taWxsYW5AanVudGFleC5lcwoKT1JDSUQ6aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTcyMDktMDMzOMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoCBDb250cmlidWNpb25lczogcmVkYWNjacOzbiBkZWwgYm9ycmFkb3Igb3JpZ2luYWwsIGFuw6FsaXNpcyBmb3JtYWwsIHJldmlzacOzbiB5IGVkaWNpw7NuLgoKTm9tYnJlOiBDcmlzdGluYSBNb250ZXNpbm9zIEJhcnJpb3MKCkluc3RpdHVjacOzbjogQ0lDWVRFWAoKQ29ycmVvIGVsZWN0csOzbmljbzogY3Jpc3RpbmEubW9udGVzaW5vc0BqdW50YWV4LmVzCgpPUkNJRDogaHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTcwMDItMDgzOAoKQ29udHJpYnVjaW9uZXM6IG1ldG9kb2xvZ8OtYSwgcHJvY2VzYWRvIGRlIGRhdG9zLCBhbsOhbGlzaXMgZm9ybWFsCgrCoAoKTm9tYnJlOiBKb3NlIE1hcmlhIFZhZGlsbG8gSHVydGFkbwoKSW5zdGl0dWNpw7NuOiBDSUNZVEVYCgpDb3JyZW8gZWxlY3Ryw7NuaWNvOiBqb3NlbWFyaWEudmFkaWxsb0BqdW50YWV4LmVzCgpPUkNJRDogaHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAxLTY0NjgtNDk0OAoKQ29udHJpYnVjaW9uZXM6IG1ldG9kb2xvZ8OtYSwgcHJvY2VzYWRvIGRlIGRhdG9zLCBhbsOhbGlzaXMgZm9ybWFsCgrCoAoKTm9tYnJlOiBKYXVtZSBDYXNhZGVzdXMKCkluc3RpdHVjacOzbjogSVJUQQoKQ29ycmVvIGVsZWN0csOzbmljbzogamF1bWUuY2FzYWRlc3VzQGlydGEuY2F0CgpPUkNJRDogaHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAxLTcwMzYtODIxMgoKQ29udHJpYnVjaW9uZXM6IG1ldG9kb2xvZ8OtYSwgYW7DoWxpc2lzIGZvcm1hbCwgcmV2aXNpw7NuCgrCoAoKTm9tYnJlOiBDYXJsb3MgQ2FtcGlsbG8gVG9ycmVzCgpJbnN0aXR1Y2nDs246IENJQ1lURVgKCkNvcnJlbyBlbGVjdHLDs25pY286IGNhcmxvcy5jYW1waWxsb0BqdW50YWV4LmVzCgpPUkNJRDogaHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTI2MDYtODc3MAoKQ29udHJpYnVjaW9uZXM6IEFkbWluaXN0cmFkb3IgZGVsIHByb3llY3RvLCBtZXRvZG9sb2fDrWEsIHJlZGFjY2nDs24gZGVsIGJvcnJhZG9yIG9yaWdpbmFsLCBhbsOhbGlzaXMgZm9ybWFsLCByZXZpc2nDs24geSBlZGljacOzbi4KCsKgCgozLiBDb250YWN0bzoKCk5vbWJyZTogQ2FybG9zIENhbXBpbGxvIFRvcnJlcwoKSW5zdGl0dWNpw7NuOiBDSUNZVEVYCgpDb3JyZW8gZWxlY3Ryw7NuaWNvOiBjYXJsb3MuY2FtcGlsbG9AanVudGFleC5lcwoKT1JDSUQ6IGh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMi0yNjA2LTg3NzAKCsKgCgrCoAoKwqAKCkRFU0NSSVBDSU9OCgotLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKMS5JZGlvbWEgZGVsIGNvbmp1bnRvIGRlIGRhdG9zOgoKRXNwYcOxb2wKCsKgCgoyLiBSZXN1bWVuOgoKwqBFbCByZXN1bHRhZG8gZGVsIGVzdHVkaW8gc2UgYmFzYSBlbiBsb3MgZGF0b3Mgb2J0ZW5pZG9zIGVuIGVsIG1hcmNvIGRlbCBwcm95ZWN0byBFVDREUk9VR0hUIChQSUQyMDIxLSAxMjczNDVPUi1DMzMpIHkgRGlnaVNQQUMgKFRFRDIwMjEtMTMxMjM3Qi1DMjIpLiBFbCBlc3R1ZGlvIGV2YWx1w7MgZWwgdXNvIGRlbCBnZW1lbG8gZGlnaXRhbCAoRFQpIElycmlEZXNrIGVuIHVuYSBwYXJjZWxhIGRlIHRvbWF0ZSBkZSBpbmR1c3RyaWEgZW4gRXh0cmVtYWR1cmEuIFNlIGNvbXBhcmFyb24gdHJlcyBlc3RyYXRlZ2lhcyBkZSByaWVnbzogbGEgZ2VzdGnDs24gY29udmVuY2lvbmFsIGRlbCBhZ3JpY3VsdG9yLCBsYSBnZXN0acOzbiBiYXNhZGEgZW4gdW5hIHBsYXRhZm9ybWEgZGUgdGVsZWRldGVjY2nDs24gKFNtYXJ0NENyb3BzKSB5IGxhIHByb2dyYW1hY2nDs24gYXV0b21hdGl6YWRhIG1lZGlhbnRlIHNlbnNvcmVzIGRlIGh1bWVkYWQgZGVsIHN1ZWxvIGludGVncmFkb3MgZW4gZWwgRFQgSXJyaV9EZXNLLCBkYXRvcyBjbGltw6F0aWNvcyB5IG1vZGVsb3MgZGUgc2ltdWxhY2nDs24gcGFyYSBhanVzdGFyIGxhcyBkb3NpcyBkZSByaWVnbyBkaWFyaWFtZW50ZS4gTG9zIGRhdG9zIHJlc3VsdGFudGVzIHNlIGVzdHJ1Y3R1cmFuIGVuIGhvamFzIGRlIGPDoWxjdWxvIHJlcGFydGlkYXMgZW4gdHJlcyDDoXJlYXM6IGRhdG9zIGRlIHN1ZWxvIChDb25kdWN0aXZpZGFkIGVsw6ljdHJpY2EgYXBhcmVudGUsIHRleHR1cmEsIG1hdGVyaWEgb3Jnw6FuaWNhLCBwSCwgSFlQUk8geSBXUDQpIGRhdG9zIGRlIHJpZWdvKGRvc2lzIGFwb3J0YWRhcyAsIHNlbnNvcmVzIGRlIGh1bWVkYWQpIHkgZGF0b3MgZGUgwqBjdWx0aXZvIChORFZJLCBwcm9kdWNjacOzbiB5IGNhbGlkYWQpLgoKwqAKCjMuIFBhbGFicmFzIGNsYXZlOiBSaWVnbyBkZSBwcmVjaXNpw7NuOyBjb25kdWN0aXZpZGFkIGVsw6ljdHJpY2EgYXBhcmVudGU7IGVmaWNpZW5jaWEgZW4gZWwgdXNvIGRlbCBhZ3VhOyByaWVnbyBwb3IgZMOpZmljaXQgcmVndWxhZG87IHNlbnNvcmVzIGRlIGh1bWVkYWQgZGVsIHN1ZWxvCgrCoAoKNC4gVGlwbyBkZSBkYXRvczoKCkRhdG9zIGV4cGVyaW1lbnRhbGVzCgrCoAoKNS4gRmVjaGEgZGUgcmVjb2dpZGEgZGUgZGF0b3M6CgoxLzA0LzIwMjMtMTAvMDgvMjAyNAoKwqAKCjYuIEZlY2hhIGRlIHB1YmxpY2FjacOzbiBkZSBsb3MgZGF0b3M6Cgo1LzA5LzIwMjUKCsKgCgo3LiBGaW5hbmNpYWNpw7NuIHJlY2liaWRhOgoKT3JnYW5pc21vIGZpbmFuY2lhZG9yOiByb3llY3RvcyBmaW5hbmNpYWRvcyBwb3IgZWwgTWluaXN0ZXJpbyBkZSBDaWVuY2lhLCBJbm5vdmFjacOzbiB5IFVuaXZlcnNpZGFkZXMvQWdlbmNpYSBFc3RhdGFsIGRlIEludmVzdGlnYWNpw7NuLzEwLjEzMDM5LyA1MDExMDAwMTEwMzMgY29maW5hbmNpYWRvcyBwb3IgZWwgRkVERVIsIHVuYSBmb3JtYSBkZSBjb25zdHJ1aXIgRXVyb3BhLCB5IHBvciBlbCBQbGFuIE5leHQgR2VuZXJhdGlvbi9QbGFuIGRlIFJlY3VwZXJhY2nDs24sIFRyYW5zZm9ybWFjacOzbiB5IFJlc2lsaWVuY2lhIGRlIEVzcGHDsWEuCgpDw7NkaWdvIGRlbCBwcm95ZWN0bzogVEVEMjAyMS0xMzEyMzdCLUMyMiAoRGlnaXNQQUMpIHkgRVQ0RFJPVUdIVCAoUElEMjAyMS0xMjczNDVPUi1DMzMpwqAKCsKgCgo4LiBMb2NhbGl6YWNpw7NuIGdlb2dyw6FmaWNhIGRlIGxvcyBkYXRvcy4KClRhbGF2ZXJhIGxhIFJlYWwgKCBCYWRham96KSwgRXh0cmVtYWR1cmEsIEVzcGHDsWEKCsKgCgpJTkZPUk1BQ0lPTiBQQVJBIEVMIEFDQ0VTTwoKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCsKgCgoxLiBDcmVhdGl2ZSBDb21tb25zIGxpY2Vuc2UgZm9yIHRoZSBkYXRhc2V0OgoKQ0MtQlkgNC4wIEludGVybmF0aW9uYWwKCsKgCgoyLiBET0kgZGVsIGNvbmp1bnRvIGRlIGRhdG9zOgoKWkVOT0RPCgrCoAoKVkVSU0lPTiBZIE9SSUdFTgoKLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgoxLsKgwqDCoMKgIEZlY2hhIMO6bHRpbWEgbW9kaWZpY2FjacOzbgoKMzEvMDgvMjAyNQoKwqAKCjIuIMK/U29uIGRhdG9zIGRlcml2YWRvcyBkZSBvdHJhIGZ1ZW50ZT8KCk5vCgrCoAoKMy5EYXRvcyBhZGljaW9uYWxlcyByZWxhY2lvbmFkb3Mgbm8gaW5jbHVpZG9zIGVuIGVzdGUgY29uanVudG8gZGUgZGF0b3MKCk5vIGFwbGljYWJsZQoKwqAKCklORk9STUFDSU9OIE1FVE9ET0xPR0lDQQoKLS0tLS0tLS0tLS0tLS0tLS0tLS0KCjEuRGVzY3JpcGNpw7NuIGRlIGxvcyBtw6l0b2RvcyB1c2Fkb3MgcGFyYSByZWNvZ2VyIHkgZ2VuZXJhciBsb3MgZGF0b3M6CgpMb3MgZGF0b3MgZnVlcm9uIHJlY29naWRvcyBlbiB1bmEgcGFyY2VsYSBjb21lcmNpYWwgZGUgdG9tYXRlIGRlIGluZHVzdHJpYSBkdXJhbnRlIGxhcyBjYW1wYcOxYXMgMjAyMyB5IDIwMjQsIGVuIGxhIHF1ZSBzZSBlc3RhYmxlY2llcm9uIGRpZmVyZW50ZXMgZXN0cmF0ZWdpYXMgZGUgcmllZ28uIFNlIG1pZGllcm9uIHBhcsOhbWV0cm9zIHJlbGF0aXZvcyBhIDoKCsKgCgpTVUVMTzoKCmEpIENvbmR1Y3RpdmlkYWQgZWzDqWN0cmljYSBhcGFyZW50ZSBhIGRvcyBwcm9mdW5kaWRhZGVzOiBtZWRpYW50ZSBlbCB1c28gZGVsIHNlbnNvciBEdWFsZW0gMVMgYW50ZXMgZGUgaW5pY2lvIGRlIGNhbXBhw7FhIDIwMjMsIGIpIHJlYWxpemFjacOzbiBkZSBtdWVzdHJlbyBkZSB0aWVycmFzIGVuIDYzIHB1bnRvcyBnZW9ycmVmZXJlbmNpYWRvcyBkZSBsYSBwYXJjZWxhIG1lZGlhbnRlIGJhcnJlbmEsIGEgMjBjbSBkZSBwcm9mdW5kaWRhZCBvYnRlbmllbmRvIHZhbG9yZXMgZGU6IHRleHR1cmEsIG1hdGVyaWEgb3Jnw6FuaWNhIHkgcEgsIGMpIG1lZGlhbnRlIGVsIHVzbyBkZWwgZGlzcG9zaXRpdm8gSFlQUk8geSBlbCBXUDRDLCBzZSBkZXRlcm1pbmFyb24gbGEgY2FwYWNpZGFkIGRlIGNhbXBvKENDKSB5IGVsIHB1bnRvIGRlIG1hcmNoaXRleiBwZXJtYW5lbnRlIGRlbCBzdWVsbyhQTVApLgoKwqBSSUVHTzoKCmEpIENvbnRyb2wgZGlhcmlvIGRlbCBmdW5jaW9uYW1pZW50byBkZSBzZW5zb3JlcyBkZSBodW1lZGFkIGluc3RhbGFkb3MgZW4gcHVudG9zIGRlIGNvbnRyb2wgZW4gcGFyY2VsYSBiKSBjb250cm9sIGRlbCB2b2x1bWVuIGFwbGljYWRvIGRlIHJpZWdvIG1lZGlhbnRlIGNhdWRhbMOtbWV0cm8gZW4gY2FkYSBwdW50byBzZW1hbmFsbWVudGUuCgpDVUxUSVZPOgoKYSlVc28gZGUgaW3DoWdlbmVzIGRlIHNhdMOpbGl0ZSBtdWx0aWVzcGVjdHJhbGVzIChTZW50aW5lbC0yKSBwYXJhIGVzdGltYXIgZWwgdmlnb3IgZGUgbG9zIGN1bHRpdm9zIChORFZJKSwgYikgcHJvZHVjY2nDs24geSBjYWxpZGFkLgoKwqAKCjIuTcOpdG9kb3MgZGUgcHJvY2VzYW1pZW50byBkZSBsb3MgZGF0b3M6CgpMb3MgZGF0b3Mgc2UgdGFidWxhcm9uIGVuIGhvamFzIEV4Y2VsIHNlZ8O6biB0aXBvIGRlIGFuw6FsaXNpcyAodGV4dHVyYSwgbWF0ZXJpYSBvcmfDoW5pY2EsIHBILCBDQywgUE1QLCBkb3NpcyBkZSByaWVnbykgYXPDrSBjb21vIGFyY2hpdm9zIGdlb3RpZmYgcGFyYSBzdSBwb3N0ZXJpb3IgYW7DoWxpc2lzIGVzdGFkw61zdGljbyB5IGV4cGxvdGFjacOzbiBlbiBwdWJsaWNhY2lvbmVzIGNpZW50w61maWNhcy4KCsKgCgozLlNvZnR3YXJlIG8gaW5zdHJ1bWVudG9zIG5lY2VzYXJpb3MgcGFyYSBpbnRlcnByZXRhciBsb3MgZGF0b3M6TWljcm9zb2Z0IEV4Y2VsIHUgaG9qYXMgZGUgY8OhbGN1bG8gY29tcGF0aWJsZXMgKExpYnJlT2ZmaWNlLCBHb29nbGUgU2hlZXRzKS4gQW7DoWxpc2lzIGVzdGFkw61zdGljbyBjb24gU1BTUyBvIFIuIFByb2dyYW1hIEFyY0dJUyBwYXJhIGVsIHByb2Nlc2FkbywgYW7DoWxpc2lzIHkgZ2VzdGnDs24gZGUgbG9zIGRhdG9zIGVzcGFjaWFsZXMuCgrCoAoKNC5JbmZvcm1hY2lvbiBzb2JyZSBpbnN0cnVtZW50b3MsIGNhbGlicmFqZSB5IGVzdMOhbmRhcmVzOgoKRXN0YWNpw7NuIG1ldGVvcm9sw7NnaWNhLCBzaXR1YWRhIGEgNiw1IGttIGRlIGxhIHBhcmNlbGEgZGUgZXN0dWRpbywgZ2VzdGlvbmFkYSBwb3IgZWwgQ2VudHJvIGRlIEludmVzdGlnYWNpb25lcyBDaWVudMOtZmljYXMgeSBUZWNub2zDs2dpY2FzIGRlIEV4dHJlbWFkdXJhKENJQ1lURVgpLiBTb2Z0d2FyZSBwYXJhIHByb2Nlc2FkbyBkZSBpbcOhZ2VuZXMsIERpc3Bvc2l0aXZvcyBIWVBSTyB5IFdQNEMsIHNvbmRhcyBkZSBodW1lZGFkIFRlcm9zIDEwIHkgwqBTZW5zb3IgRHVhbGVtIDFTLgoKwqDCoAoKNS5Db25kaWNpb25lcyBhbWJpZW50YWxlcyBvIGV4cGVyaW1lbnRhbGVzOgoKUGxhbnRhY2nDs24gY29tZXJjaWFsIGRlIHRvbWF0ZSBkZSBpbmR1c3RyaWEgZGUgMTUgaGEgZGUgcmVnYWTDrW8sIGNvbiByaWVnbyBwb3IgZ290ZW8uIFRyZXMgem9uYXMgZGUgbWFuZWpvIGNvbiBlc3RyYXRlZ2lhcyBkZSByaWVnbyBkaWZlcmVuY2lhZGFzLiA3IHB1bnRvcyBkZSBjb250cm9sIGVuIHBhcmNlbGEsIGNvbiB0cmVzIHNlbnNvcmVzIGRlIGh1bWVkYWQgZGUgc3VlbG8gKHRlcm9zMTApIHkgY2F1ZGFsw61tZXRybyBlbiBjYWRhIHVuby4KCsKgCgo2LlByb2NlZGltaWVudG8gc2VndWlkb3MgcGFyYSBhc2VndXJhciBsYSBjYWxpZGFkIGRlIGxvcyBkYXRvczoKCkNvbnRyb2wgZGlhcmlvLCBkZWwgZnVuY2lvbmFtaWVudG8gZGVsIHNpc3RlbWEgZGUgcmllZ28gYXV0b23DoXRpY28gZXN0YWJsZWNpZG8gKElycmlfRGVzSykgeSBkZWwgcmVzdG8gZGUgcHVudG9zIGRlIGNvbnRyb2wgZW4gbGFzIGRlIHpvbmEgZGUgbWFuZWpvLCBlbiBvZmljaW5hIHkgc2VtYW5hbCBlbiBwYXJjZWxhLiBEZXNjYXJnYSBkZSBkYXRvcyB5IHByb2Nlc2FkbyBzZW1hbmFsIGRlIGxvcyBtaXNtb3MuCgrCoAoKRVNUUlVDVFVSQSBERSBMT1MgQVJDSElWT1MKCi0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKMS4gQ29udmVuY2lvbmVzIGRlIG5vbWJyZXM6Q2FkYSBob2phIHJlcHJlc2VudGEgdW4gdGlwbyBkZSBhbsOhbGlzaXMgYXNvY2lhZG8gYWwgZXhwZXJpbWVudG8KCjIuIExpc3RhIGRlIGFyY2hpdm9zOgoKwqAKCjMuIFJlbGFjacOzbiBlbnRyZSBsb3MgYXJjaGl2b3M6VW4gc29sbyBhcmNoaXZvIGNvbiB2YXJpYXMgaG9qYXMgZGUgYW7DoWxpc2lzIHJlbGFjaW9uYWRvcy4KCjQuIEZvcm1hdG8gZGUgbG9zIGFyY2hpdm9zOkV4Y2VsICgueGxzeCkgLCBjc3YgeSB0aWZmLgoKNS4gRXN0cnVjdHVyYSBkZWwgZGVww7NzaXRvIGRlIGRhdG9zOsKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgIMKgCgpzZSBoYW4gZ2VuZXJhZG8gMTUgYXJjaGl2b3MgQ1NWIGluZGVwZW5kaWVudGVzLCB1bm8gcG9yIGNhZGEgdGlwbyBkZSBhbsOhbGlzaXMsIGFzw60gY29tbyBzdXMgcmVzcGVjdGl2b3MgZGljY2lvbmFyaW9zIGRlIGRhdG9zIGVuIGZvcm1hdG8gdGFtYmnDqW4gQ1NWIHkgMSBhcmNoaXZvIHRpZmYgcmVsYXRpdm9zIGEgbG9zIG1hcGFzIGRlIENFYSB5IHViaWNhY2nDs24gcHVudG9zIGRlIGNvbnRyb2wgdXNhZG8gZW4gZWwgZW5zYXlvIHkgNiBhcmNoaXZvcyBHSVMKCkFyY2hpdm9zIGRlIGRhdG9zICguY3N2KTotIERUUFRfRmlndXJlXzNhLmNzdi0gRFRQVF9GaWd1cmVfM2IuY3N2LSBEVFBUX0ZpZ3VyZV8zYy5jc3YtIERUUFRfRmlndXJlXzYuY3N2LSBEVFBUX0ZpZ3VyZV83LmNzdi0gRFRQVF9GaWd1cmVfOC5jc3YgLSBEVFBUX0ZpZ3VyZV85YS5jc3YtIERUUFRfRmlndXJlXzliLmNzdi0gRFRQVF9GaWd1cmVfMTBhLmNzdiAtIERUUFRfRmlndXJlXzEwYi5jc3YtIERUUFRfVGFibGVfMS5jc3YtIERUUFRfVGFibGVfMi5jc3YKCi0gRFRQVF9UYWJsZV8zLmNzdi0gRFRQVF9UYWJsZV80LmNzdi0gRFRQVF9UYWJsZV81LmNzdgoKRGljY2lvbmFyaW9zIGRlIGRhdG9zICguY3N2KTotZGljY2lvbmFyaW9fRFRQVF9GaWd1cmVfM2EuY3N2LWRpY2Npb25hcmlvX0RUUFRfRmlndXJlXzNiLmNzdi1kaWNjaW9uYXJpb19EVFBUX0ZpZ3VyZV8zYy5jc3YtZGljY2lvbmFyaW9fRFRQVF9GaWd1cmVfNi5jc3YtZGljY2lvbmFyaW9fRFRQVF9GaWd1cmVfNy5jc3YtZGljY2lvbmFyaW9fRFRQVF9GaWd1cmVfOC5jc3YgLWRpY2Npb25hcmlvX0RUUFRfRmlndXJlXzlhLmNzdi1kaWNjaW9uYXJpb19EVFBUX0ZpZ3VyZV85Yi5jc3YtZGljY2lvbmFyaW9fRFRQVF9GaWd1cmVfMTBhLmNzdiAtZGljY2lvbmFyaW9fRFRQVF9GaWd1cmVfMTBiLmNzdi1kaWNjaW9uYXJpb19EVFBUX1RhYmxlXzEuY3N2LWRpY2Npb25hcmlvX0RUUFRfVGFibGVfMi5jc3YtZGljY2lvbmFyaW9fRFRQVF9UYWJsZV8zLmNzdi1kaWNjaW9uYXJpb19EVFBUX1RhYmxlXzQuY3N2wqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoMKgwqDCoCAKCsKgLWRpY2Npb25hcmlvX0RUUFRfVGFibGVfNS5jc3YKClRvZG9zIGxvcyBhcmNoaXZvcyBlc3TDoW4gZW4gZm9ybWF0byBhYmllcnRvwqAgeSBzb24gbGVnaWJsZXMgcG9yIHNvZnR3YXJlIGxpYnJlIHkgY29tZXJjaWFsLiBMb3MgZGljY2lvbmFyaW9zIGRlc2NyaWJlbiBjYWRhIHZhcmlhYmxlLCBzdSB1bmlkYWQgeSBlamVtcGxvcyByZXByZXNlbnRhdGl2b3MuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8ZnVuZGluZ1JlZmVyZW5jZXM+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+TWluaXN0ZXJpbyBkZSBDaWVuY2lhLCBJbm5vdmFjacOzbiB5IFVuaXZlcnNpZGFkZXM8L2Z1bmRlck5hbWU+CiAgICAgIDxmdW5kZXJJZGVudGlmaWVyIGZ1bmRlcklkZW50aWZpZXJUeXBlPSJDcm9zc3JlZiBGdW5kZXIgSUQiPjEwLjEzMDM5LzUwMTEwMDAwNDgzNzwvZnVuZGVySWRlbnRpZmllcj4KICAgICAgPGF3YXJkTnVtYmVyPkRpZ2lTUEFDIChURUQyMDIxLTEzMTIzN0ItQzIyKTwvYXdhcmROdW1iZXI+CiAgICAgIDxhd2FyZFRpdGxlPlByb2plY3RzIGZ1bmRlZCBieSB0aGUgTWluaXN0cnkgb2YgU2NpZW5jZSwgSW5ub3ZhdGlvbiBhbmQgVW5pdmVyc2l0aWVzL1N0YXRlIFJlc2VhcmNoIEFnZW5jeS8xMC4xMzAzOS8gNTAxMTAwMDExMDMzIGNvLWZpbmFuY2VkIGJ5IEVSREYgYSB3YXkgb2YgbWFraW5nIEV1cm9wZSBhbmQgYnkgRVUgTmV4dCBHZW5lcmF0aW9uL1NwYW5pc2ggUmVjb3ZlcnksIFRyYW5zZm9ybWF0aW9uIGFuZCBSZXNpbGllbmNlIFBsYW48L2F3YXJkVGl0bGU+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgICA8ZnVuZGluZ1JlZmVyZW5jZT4KICAgICAgPGZ1bmRlck5hbWU+TWluaXN0ZXJpbyBkZSBDaWVuY2lhLCBJbm5vdmFjacOzbiB5IFVuaXZlcnNpZGFkZXM8L2Z1bmRlck5hbWU+CiAgICAgIDxmdW5kZXJJZGVudGlmaWVyIGZ1bmRlcklkZW50aWZpZXJUeXBlPSJDcm9zc3JlZiBGdW5kZXIgSUQiPjEwLjEzMDM5LzUwMTEwMDAwNDgzNzwvZnVuZGVySWRlbnRpZmllcj4KICAgICAgPGF3YXJkTnVtYmVyPkVUNERST1VHSFQgKFBJRDIwMjEtMTI3MzQ1T1ItQzMzKTwvYXdhcmROdW1iZXI+CiAgICAgIDxhd2FyZFRpdGxlPnByb2plY3RzIGZ1bmRlZCBieSB0aGUgTWluaXN0cnkgb2YgU2NpZW5jZSwgSW5ub3ZhdGlvbiBhbmQgVW5pdmVyc2l0aWVzL1N0YXRlIFJlc2VhcmNoIEFnZW5jeS8xMC4xMzAzOS8gNTAxMTAwMDExMDMzIGNvLWZpbmFuY2VkIGJ5IEVSREYgYSB3YXkgb2YgbWFraW5nIEV1cm9wZSBhbmQgYnkgRVUgTmV4dCBHZW5lcmF0aW9uL1NwYW5pc2ggUmVjb3ZlcnksIFRyYW5zZm9ybWF0aW9uIGFuZCBSZXNpbGllbmNlIFBsYW48L2F3YXJkVGl0bGU+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KPC9yZXNvdXJjZT4K",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.17598316",
+        "contentUrl": null,
+        "metadataVersion": 2,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "viewsOverTime": [],
+        "downloadCount": 0,
+        "downloadsOverTime": [],
+        "referenceCount": 0,
+        "citationCount": 0,
+        "citationsOverTime": [],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2025-11-13T09:28:23.000Z",
+        "registered": "2025-11-13T09:28:23.000Z",
+        "published": "2025",
+        "updated": "2025-11-13T12:54:40.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "cern",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.5281/zenodo.17598316",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": []
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": [
+            {
+              "id": "10.5281/zenodo.17583690",
+              "type": "dois"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

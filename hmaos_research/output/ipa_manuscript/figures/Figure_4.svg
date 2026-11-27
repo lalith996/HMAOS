@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="302.688pt" viewBox="0 0 516.6 302.688" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-03T21:25:36.951264</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.688 
+L 516.6 302.688 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 72.486 77.83056 
+L 444.114 77.83056 
+Q 451.647 77.83056 451.647 73.50624 
+L 451.647 27.38016 
+Q 451.647 23.05584 444.114 23.05584 
+L 72.486 23.05584 
+Q 64.953 23.05584 64.953 27.38016 
+L 64.953 73.50624 
+Q 64.953 77.83056 72.486 77.83056 
+z
+" clip-path="url(#p373473ea24)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 72.486 141.25392 
+L 444.114 141.25392 
+Q 451.647 141.25392 451.647 136.9296 
+L 451.647 90.80352 
+Q 451.647 86.4792 444.114 86.4792 
+L 72.486 86.4792 
+Q 64.953 86.4792 64.953 90.80352 
+L 64.953 136.9296 
+Q 64.953 141.25392 72.486 141.25392 
+z
+" clip-path="url(#p373473ea24)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 72.486 204.67728 
+L 444.114 204.67728 
+Q 451.647 204.67728 451.647 200.35296 
+L 451.647 154.22688 
+Q 451.647 149.90256 444.114 149.90256 
+L 72.486 149.90256 
+Q 64.953 149.90256 64.953 154.22688 
+L 64.953 200.35296 
+Q 64.953 204.67728 72.486 204.67728 
+z
+" clip-path="url(#p373473ea24)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 72.486 268.10064 
+L 444.114 268.10064 
+Q 451.647 268.10064 451.647 263.77632 
+L 451.647 217.65024 
+Q 451.647 213.32592 444.114 213.32592 
+L 72.486 213.32592 
+Q 64.953 213.32592 64.953 217.65024 
+L 64.953 263.77632 
+Q 64.953 268.10064 72.486 268.10064 
+z
+" clip-path="url(#p373473ea24)" style="fill: #fff0e7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(237.714844 41.038512)">Develop</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(179.379687 53.041247)">Inspect development outcomes</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(179.954688 65.043981)">record parameters and support</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 258.3 75.508631 
+Q 258.3 80.713129 258.3 84.01697 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 260.3 80.01697 
+L 258.3 84.01697 
+L 256.3 80.01697 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(241.989062 104.461482)">Freeze</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(169.744531 116.464216)">Save protocol, code, source hashes</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(205.021094 128.466951)">mask reserved labels</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 258.3 138.931991 
+Q 258.3 144.136489 258.3 147.44033 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 260.3 143.44033 
+L 258.3 147.44033 
+L 256.3 143.44033 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(222.896875 167.885233)">Score / review</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(162.407813 179.887967)">Report all comparators and exclusions</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(183.391406 191.890701)">keep failures and equivalence</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 258.3 202.355351 
+Q 258.3 207.559849 258.3 210.86369 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 260.3 206.86369 
+L 258.3 210.86369 
+L 256.3 206.86369 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(237.403125 231.308593)">Revision</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(158.274219 243.311327)">Inspected targets become development</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(170.125781 255.314061)">reserve new independent evidence</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p373473ea24">
+   <rect x="7.2" y="7.2" width="502.2" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

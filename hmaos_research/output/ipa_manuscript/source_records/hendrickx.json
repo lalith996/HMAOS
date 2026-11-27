@@ -1,0 +1,655 @@
+{
+  "doi": "10.5194/soil-11-435-2025",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.5194%2Fsoil-11-435-2025",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            11
+          ]
+        ],
+        "date-time": "2026-09-11T14:10:38Z",
+        "timestamp": 1789135838448,
+        "version": "build-2803163510"
+      },
+      "reference-count": 44,
+      "publisher": "Copernicus GmbH",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                6,
+                13
+              ]
+            ],
+            "date-time": "2025-06-13T00:00:00Z",
+            "timestamp": 1749772800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100003130",
+          "name": "Fonds Wetenschappelijk Onderzoek",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "1S20822N"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "1S20822N"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100003130",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100012331",
+          "name": "Agentschap Innoveren en Ondernemen",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "HBC.2018.2201"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "HBC.2018.2201"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100012331",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "SOIL"
+      ],
+      "abstract": "<jats:p>\n                    Accurately quantifying errors in soil moisture measurements from in situ sensors at fixed locations is essential for reliable state and parameter estimation in probabilistic soil hydrological modeling. This quantification becomes particularly challenging when the number of sensors per field or measurement zone (MZ) is limited. When direct calculation of errors from sensor data in a certain MZ is not feasible, we propose to pool systematic and random errors of soil moisture measurements for a specific measurement setup and derive a pooled error covariance matrix that applies to this setup across different fields and soil types. In this study, a pooled error covariance matrix was derived using soil moisture sensor measurements from three TEROS 10 (Meter Group, Inc., USA) sensors per MZ and soil moisture sampling campaigns conducted over three growing seasons, covering 93 cropping cycles in agricultural fields with diverse soil textures in Belgium. The MZ soil moisture estimated from a composite of nine soil samples with a small standard error (0.0038\u2009m\n                    <jats:sup>3</jats:sup>\n                    \u2009m\n                    <jats:sup>\u22123</jats:sup>\n                    ) was considered the \u201ctrue\u201d MZ soil moisture. Based on these measurement data, we established a pooled linear recalibration of the TEROS 10 manufacturer's sensor calibration function. Then, for each individual sensor as well as for each MZ, we identified systematic offsets and temporally varying residual deviations between the calibrated sensor data and sampling data. Sensor deviations from the \u201ctrue\u201d MZ soil moisture were defined as observational errors and lump both measurement errors and representational errors. Since a systematic offset persists over time, it contributes to the temporal covariance of sensor observational errors. Therefore, we estimated the temporal covariance of observational errors of the individual and the MZ-averaged sensor measurements from the variance of the systematic offsets across all sensors and MZ averages, while the random error variance was derived from the variance of the pooled residual deviations. The total error variance was then obtained as the sum of these two components. Due to spatial soil moisture correlation, the variance and temporal covariance of MZ-averaged sensor observational errors could not be derived accurately from the individual sensor error variances and temporal covariances, assuming that the individual observational errors of the three sensors in a MZ were not correlated with each other. The pooled error covariance matrix of the MZ-averaged soil moisture measurements indicated a significant autocorrelation of sensor observational errors of 0.518, as the systematic error standard deviation (\u03c3\u03b1\u203e=\u20090.033\u2009m\n                    <jats:sup>3</jats:sup>\n                    \u2009m\n                    <jats:sup>\u22123</jats:sup>\n                    ) was similar to the random error standard deviation (\u03c3\u03f5\u203e=\u20090.032\u2009m\n                    <jats:sup>3</jats:sup>\n                    \u2009m\n                    <jats:sup>\u22123</jats:sup>\n                    ). To illustrate the impact of error covariance in probabilistic soil hydrological modeling, a case study was presented incorporating the pooled error covariance matrix in a Bayesian inverse modeling framework. These results demonstrate that the common assumption of uncorrelated random errors to determine parameter and model prediction uncertainty is not valid when measurements from sparse in situ soil moisture sensors are used to parameterize soil hydrological models. Further research is required to assess to what extent the error covariances found in this study can be transferred to other areas and how they impact parameter estimation in soil hydrological modeling.\n                  </jats:p>",
+      "DOI": "10.5194/soil-11-435-2025",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            13
+          ]
+        ],
+        "date-time": "2025-06-13T02:03:26Z",
+        "timestamp": 1749780206000
+      },
+      "page": "435-456",
+      "source": "Crossref",
+      "is-referenced-by-count": 6,
+      "title": [
+        "Pooled error variance and covariance estimation of sparse in situ soil moisture sensor measurements in agricultural fields in Flanders"
+      ],
+      "prefix": "10.5194",
+      "volume": "11",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-0410-9903",
+          "authenticated-orcid": false,
+          "given": "Marit G. A.",
+          "family": "Hendrickx",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05f950310",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "KU Leuven (Leuven, Belgium)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            },
+            {
+              "role": "corresponding-author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-7381-3211",
+          "authenticated-orcid": false,
+          "given": "Jan",
+          "family": "Vanderborght",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/02nv7yv05",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Forschungszentrum J\u00fclich (J\u00fclich, Germany)"
+            },
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/05f950310",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "KU Leuven (Leuven, Belgium)"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Pieter",
+          "family": "Janssens",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sander",
+          "family": "Bombeke",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Evi",
+          "family": "Matthyssen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Anne",
+          "family": "Waverijn",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0317-8280",
+          "authenticated-orcid": false,
+          "given": "Jan",
+          "family": "Diels",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "3145",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            13
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "ref1",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Albertson, J. D. and Montaldo, N.: Temporal dynamics of soil moisture variability: 1. Theoretical basis, Water Resour. Res., 39, 1274, 10.1029/2002WR001616, 2003.",
+          "DOI": "10.1029/2002WR001616"
+        },
+        {
+          "key": "ref2",
+          "unstructured": "Allen, R. G., Pereira, L. S., Raes, D., Smith, M.: Crop Evapotranspiration. Guidelines for Computing Crop Water Requirements, in: Irrigation and Drainage Paper No. 56, FAO, Food & Agriculture Organization of the United Nations (FAO), ISBN 9251042195, 1998."
+        },
+        {
+          "key": "ref3",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Ammann, L., Fenicia, F., and Reichert, P.: A likelihood framework for deterministic hydrological models and the importance of non-stationary autocorrelation, Hydrol. Earth Syst. Sci., 23, 2147\u20132172, 10.5194/hess-23-2147-2019, 2019.",
+          "DOI": "10.5194/hess-23-2147-2019"
+        },
+        {
+          "key": "ref4",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Brocca, L., Melone, F., Moramarco, T., and Morbidelli, R.: Spatial-temporal variability of soil moisture and its estimation across scales, Water Resour. Res., 46, W02516, 10.1029/2009WR008016, 2010.",
+          "DOI": "10.1029/2009WR008016"
+        },
+        {
+          "key": "ref5",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Chaney, N. W., Roundy, J. K., Herrera-Estrada, J. E., and Wood, E. F.: High-resolution modeling of the spatial heterogeneity of soil moisture: Applications in network design, Water Resour. Res., 51, 619\u2013638, 10.1002/2013WR014964, 2015.",
+          "DOI": "10.1002/2013WR014964"
+        },
+        {
+          "key": "ref6",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Crow, W. T. and Van Loon, E.: Impact of Incorrect Model Error Assumptions on the Sequential Assimilation of Remotely Sensed Surface Soil Moisture, J. Hydrometeorol., 7, 421\u2013432, 10.1175/JHM499.1, 2006.",
+          "DOI": "10.1175/JHM499.1"
+        },
+        {
+          "key": "ref7",
+          "doi-asserted-by": "publisher",
+          "unstructured": "De Lannoy, G. J. M., Verhoest, N. E. C., Houser, P. R., Gish, T. J., and Van Meirvenne, M.: Spatial and temporal characteristics of soil moisture in an intensively monitored agricultural field (OPE3), J. Hydrol., 331, 719\u2013730, 10.1016/J.JHYDROL.2006.06.016, 2006.",
+          "DOI": "10.1016/J.JHYDROL.2006.06.016"
+        },
+        {
+          "key": "ref8",
+          "unstructured": "Deming, W. E.: Statistical adjustment of data, Wiley, NY, Dover Publications edition 1985, ISBN 0-486-64685-8, 1943."
+        },
+        {
+          "key": "ref9",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Engeland, K. and Gottschalk, L.: Bayesian estimation of parameters in a regional hydrological model, Hydrol. Earth Syst. Sci., 6, 883\u2013898, 10.5194/hess-6-883-2002, 2002.",
+          "DOI": "10.5194/hess-6-883-2002"
+        },
+        {
+          "key": "ref10",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Evin, G., Kavetski, D., Thyer, M., and Kuczera, G.: Pitfalls and improvements in the joint inference of heteroscedasticity and autocorrelation in hydrological model calibration, Water Resour. Res., 49, 4518\u20134524, 10.1002/WRCR.20284, 2013.",
+          "DOI": "10.1002/WRCR.20284"
+        },
+        {
+          "key": "ref11",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Famiglietti, J. S., Ryu, D., Berg, A. A., Rodell, M., Jackson, T. J., Famiglietti, C., Ryu, D., Berg, A. A., Rodell, M., and Jackson, T. J.: Field observations of soil moisture variability across scales, Water Resour. Res., 44, W01423, 10.1029/2006WR005804, 2008.",
+          "DOI": "10.1029/2006WR005804"
+        },
+        {
+          "key": "ref12",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Han, F., Hu, Z., Chen, N., Wang, Y., Jiang, J., and Zheng, Y.: Assimilating Low-Cost High-Frequency Sensor Data in Watershed Water Quality Modeling: A Bayesian Approach, Water Resour. Res., 59, e2022WR033673, 10.1029/2022WR033673, 2023.",
+          "DOI": "10.1029/2022WR033673"
+        },
+        {
+          "key": "ref13",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Hawley, M. E., Jackson, T. J., and McCuen, R. H.: Surface soil moisture variation on small agricultural watersheds, J. Hydrol., 62, 179\u2013200, 10.1016/0022-1694(83)90102-6, 1983.",
+          "DOI": "10.1016/0022-1694(83)90102-6"
+        },
+        {
+          "key": "ref14",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Hendrickx, M. G. A., Diels, J., Janssens, P., Schl\u00fcter, S., and Vanderborght, J.: Temporal covariance of spatial soil moisture variations: A mechanistic error modeling approach, Vadose Zone J., e20295, 10.1002/VZJ2.20295, 2023.",
+          "DOI": "10.1002/VZJ2.20295"
+        },
+        {
+          "key": "ref15",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Hendrickx, M., Diels, J., Vanderborght, J., Janssens, P., Bombeke, S., Matthyssen, E., and Waverijn, A.: In situ soil moisture measurement data for sensor calibration and pooled measurement error modeling, KU Leuven RDR [data set], 10.48804/M6WKTN, 2025.",
+          "DOI": "10.48804/M6WKTN",
+          "type": "dataset"
+        },
+        {
+          "key": "ref16",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Jirk\u00f9, V., Kode\u0161ov\u00e1, R., Nikodem, A., M\u00fchlhanselov\u00e1, M., and \u017digov\u00e1, A.: Temporal variability of structure and hydraulic properties of topsoil of three soil types, Geoderma, 204\u2013205, 43\u201358, 10.1016/J.GEODERMA.2013.03.024, 2013.",
+          "DOI": "10.1016/J.GEODERMA.2013.03.024"
+        },
+        {
+          "key": "ref17",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Lawrence, J. E. and Hornberger, G. M.: Soil moisture variability across climate zones, Geophys. Res. Lett., 34, L20402, 10.1029/2007GL031382, 2007.",
+          "DOI": "10.1029/2007GL031382"
+        },
+        {
+          "key": "ref18",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Ludbrook, J.: Linear regression analysis for comparing two measurers or methods of measurement: But which regression?, Clin. Exp. Pharmacol. P., 37, 692\u2013699, 10.1111/j.1440-1681.2010.05376.x, 2010.",
+          "DOI": "10.1111/j.1440-1681.2010.05376.x"
+        },
+        {
+          "key": "ref19",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Mane, S., Das, N., Singh, G., Cosh, M., and Dong, Y.: Advancements in dielectric soil moisture sensor Calibration: A comprehensive review of methods and techniques, Comput. Electron. Agr., 218, 108686, 10.1016/J.COMPAG.2024.108686, 2024.",
+          "DOI": "10.1016/J.COMPAG.2024.108686"
+        },
+        {
+          "key": "ref20",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Manns, H. R., Berg, A. A., Bullock, P. R., and Mcnairn, H.: Impact of soil surface characteristics on soil water content variability in agricultural fields, Hydrol. Process., 28, 4340\u20134351, 10.1002/hyp.10216, 2014.",
+          "DOI": "10.1002/hyp.10216"
+        },
+        {
+          "key": "ref21",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Pan, F. and Peters-Lidard, C. D.: On the Relationship Between Mean and Variance of Soil Moisture Fields1, J. Am. Water Resour. As., 44, 235\u2013242, 10.1111/J.1752-1688.2007.00150.X, 2008.",
+          "DOI": "10.1111/J.1752-1688.2007.00150.X"
+        },
+        {
+          "key": "ref22",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Pauwels, V. R. N. and De Lannoy, G. J. M.: Error covariance calculation for forecast bias estimation in hydrologic data assimilation, Adv. Water Resour., 86, 284\u2013296, 10.1016/J.ADVWATRES.2015.05.013, 2015.",
+          "DOI": "10.1016/J.ADVWATRES.2015.05.013"
+        },
+        {
+          "key": "ref23",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Pauwels, V. R. N., De Lannoy, G. J. M., Hendricks Franssen, H.-J., and Vereecken, H.: Simultaneous estimation of model state variables and observation and forecast biases using a two-stage hybrid Kalman filter, Hydrol. Earth Syst. Sci., 17, 3499\u20133521, 10.5194/hess-17-3499-2013, 2013.",
+          "DOI": "10.5194/hess-17-3499-2013"
+        },
+        {
+          "key": "ref24",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Rahmati, M., Amelung, W., Brogi, C., Dari, J., Flammini, A., Bogena, H., Brocca, L., Chen, H., Groh, J., Koster, R. D., McColl, K. A., Montzka, C., Moradi, S., Rahi, A., Sharghi S., F., and Vereecken, H.: Soil Moisture Memory: State-Of-The-Art and the Way Forward, Rev. Geophys., 62, e2023RG000828, 10.1029/2023RG000828, 2024.",
+          "DOI": "10.1029/2023RG000828"
+        },
+        {
+          "key": "ref25",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Rosenbaum, U., Bogena, H. R., Herbst, M., Huisman, J. A., Peterson, T. J., Weuthen, A., Western, A. W., and Vereecken, H.: Seasonal and event dynamics of spatial soil moisture patterns at the small catchment scale, Water Resour. Res., 48, W10544, 10.1029/2011WR011518, 2012.",
+          "DOI": "10.1029/2011WR011518"
+        },
+        {
+          "key": "ref26",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Rossini, P. R., Ciampitti, I. A., Hefley, T., and Patrignani, A.: A soil moisture-based framework for guiding the number and location of soil moisture sensors in agricultural fields, Vadose Zone J., 20, e20159, 10.1002/VZJ2.20159, 2021.",
+          "DOI": "10.1002/VZJ2.20159"
+        },
+        {
+          "key": "ref27",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Samadi, S., Tufford, D. L., and Carbone, G. J.: Estimating hydrologic model uncertainty in the presence of complex residual error structures, Stoch. Env. Res. Risk A., 32, 1259\u20131281, 10.1007/s00477-017-1489-6, 2018.",
+          "DOI": "10.1007/s00477-017-1489-6"
+        },
+        {
+          "key": "ref28",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Scharnagl, B., Iden, S. C., Durner, W., Vereecken, H., and Herbst, M.: Inverse modelling of in situ soil water dynamics: accounting for heteroscedastic, autocorrelated, and non-Gaussian distributed residuals, Hydrol. Earth Syst. Sci. Discuss., 12, 2155\u20132199, 10.5194/hessd-12-2155-2015, 2015.",
+          "DOI": "10.5194/hessd-12-2155-2015"
+        },
+        {
+          "key": "ref29",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Schelle, H., Durner, W., Schl\u00fcter, S., Vogel, H.-J., and Vanderborght, J.: Virtual Soils: Moisture Measurements and Their Interpretation by Inverse Modeling, Vadose Zone J., 12, vzj2012.0168, 10.2136/vzj2012.0168, 2013.",
+          "DOI": "10.2136/vzj2012.0168"
+        },
+        {
+          "key": "ref30",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Schl\u00fcter, S., Vanderborght, J., and Vogel, H. J.: Hydraulic non-equilibrium during infiltration induced by structural connectivity, Adv. Water Resour., 44, 101\u2013112, 10.1016/J.ADVWATRES.2012.05.002, 2012.",
+          "DOI": "10.1016/J.ADVWATRES.2012.05.002"
+        },
+        {
+          "key": "ref31",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Schl\u00fcter, S., Vogel, H.-J., Ippisch, O., and Vanderborght, J.: Combined Impact of Soil Heterogeneity and Vegetation Type on the Annual Water Balance at the Field Scale, Vadose Zone J., 12, 1\u201317, 10.2136/vzj2013.03.0053, 2013.",
+          "DOI": "10.2136/vzj2013.03.0053"
+        },
+        {
+          "key": "ref32",
+          "doi-asserted-by": "crossref",
+          "unstructured": "\u0160im\u00f9nek, J., Van Genuchten, M. T., and \u0160ejna, M.: HYDRUS: Model Use, Calibration, and Validation, T. ASABE, 55, 1261\u20131274, 2012.",
+          "DOI": "10.13031/2013.42239"
+        },
+        {
+          "key": "ref33",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Steenpass, C., Vanderborght, J., Herbst, M., \u0160im\u00f9nek, J., and Vereecken, H.: Estimating Soil Hydraulic Properties from Infrared Measurements of Soil Surface Temperatures and TDR Data, Vadose Zone J., 9, 910\u2013924, 10.2136/VZJ2009.0176, 2010.",
+          "DOI": "10.2136/VZJ2009.0176"
+        },
+        {
+          "key": "ref34",
+          "unstructured": "TEROS 10: http://publications.metergroup.com/Manuals/20788_TEROS10_Manual_Web.pdf, last access: 21 May 2024.",
+          "type": "web-resource"
+        },
+        {
+          "key": "ref35",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Teuling, A. J. and Troch, P. A.: Improved understanding of soil moisture variability dynamics, Geophys. Res. Lett., 32, 1\u20134, 10.1029/2004GL021935, 2005.",
+          "DOI": "10.1029/2004GL021935"
+        },
+        {
+          "key": "ref36",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Vachaud, G., De Silans, A. P., Balabanis, P., and Vauclin, M.: Temporal Stability of Spatially Measured Soil Water Probability Density Function, Soil Sci. Soc. Am. J., 49, 822\u2013828, 10.2136/SSSAJ1985.03615995004900040006X, 1985.",
+          "DOI": "10.2136/SSSAJ1985.03615995004900040006X"
+        },
+        {
+          "key": "ref37",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Vereecken, H., Kamai, T., Harter, T., Kasteel, R., Hopmans, J., and Vanderborght, J.: Explaining soil moisture variability as a function of mean soil moisture: A stochastic unsaturated flow perspective, Geophys. Res. Lett., 34, L22402, 10.1029/2007GL031813, 2007.",
+          "DOI": "10.1029/2007GL031813"
+        },
+        {
+          "key": "ref38",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Vereecken, H., Huisman, J. A., Pachepsky, Y., Montzka, C., van der Kruk, J., Bogena, H., Weiherm\u00fcller, L., Herbst, M., Martinez, G., and Vanderborght, J.: On the spatio-temporal dynamics of soil moisture at the field scale, J. Hydrol., 516, 76\u201396, 10.1016/J.JHYDROL.2013.11.061, 2014.",
+          "DOI": "10.1016/J.JHYDROL.2013.11.061"
+        },
+        {
+          "key": "ref39",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Vogel, H. J., Weller, U., and Ippisch, O.: Non-equilibrium in soil hydraulic modelling, J. Hydrol., 393, 20\u201328, 10.1016/J.JHYDROL.2010.03.018, 2010.",
+          "DOI": "10.1016/J.JHYDROL.2010.03.018"
+        },
+        {
+          "key": "ref40",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Vrugt, J. A.: Markov chain Monte Carlo simulation using the DREAM software package: Theory, concepts, and MATLAB implementation, Environ. Model. Softw., 75, 273\u2013316, 10.1016/j.envsoft.2015.08.013, 2016.",
+          "DOI": "10.1016/j.envsoft.2015.08.013"
+        },
+        {
+          "key": "ref41",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Wang, C., Zuo, Q., and Zhang, R.: Estimating the necessary sampling size of surface soil moisture at different scales using a random combination method, J. Hydrol., 352, 309\u2013321, 10.1016/J.JHYDROL.2008.01.011, 2008.",
+          "DOI": "10.1016/J.JHYDROL.2008.01.011"
+        },
+        {
+          "key": "ref42",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Western, A. W. and Bl\u00f6schl, G.: On the spatial scaling of soil moisture, J. Hydrol., 217, 203\u2013224, 10.1016/S0022-1694(98)00232-7, 1999.",
+          "DOI": "10.1016/S0022-1694(98)00232-7"
+        },
+        {
+          "key": "ref43",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Wikle, C. K. and Berliner, L. M.: A Bayesian tutorial for data assimilation, Physica D, 230, 1\u201316, 10.1016/J.PHYSD.2006.09.017, 2007.",
+          "DOI": "10.1016/J.PHYSD.2006.09.017"
+        },
+        {
+          "key": "ref44",
+          "doi-asserted-by": "publisher",
+          "unstructured": "Yang, J., Reichert, P., Abbaspour, K. C., and Yang, H.: Hydrological modelling of the Chaohe Basin in China: Statistical model formulation and Bayesian inference, J. Hydrol., 340, 167\u2013182, 10.1016/J.JHYDROL.2007.04.006, 2007.",
+          "DOI": "10.1016/J.JHYDROL.2007.04.006"
+        }
+      ],
+      "container-title": [
+        "SOIL"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://soil.copernicus.org/articles/11/435/2025/soil-11-435-2025.pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            11
+          ]
+        ],
+        "date-time": "2026-09-11T13:40:10Z",
+        "timestamp": 1789134010000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://soil.copernicus.org/articles/11/435/2025/"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            13
+          ]
+        ]
+      },
+      "references-count": 44,
+      "journal-issue": {
+        "issue": "1",
+        "published-online": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.5194/soil-11-435-2025",
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943",
+            "asserted-by": "object"
+          }
+        ],
+        "has-review": [
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-RC1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-AC1",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-RC2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-AC2",
+            "asserted-by": "subject"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-AC1",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-AC2",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-RC2",
+            "asserted-by": "object"
+          },
+          {
+            "id-type": "doi",
+            "id": "10.5194/egusphere-2024-2943-RC1",
+            "asserted-by": "object"
+          }
+        ],
+        "is-part-of": [
+          {
+            "id-type": "doi",
+            "id": "10.48804/M6WKTN",
+            "asserted-by": "subject"
+          }
+        ]
+      },
+      "ISSN": [
+        "2199-398X"
+      ],
+      "issn-type": [
+        {
+          "value": "2199-398X",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            13
+          ]
+        ]
+      }
+    }
+  }
+}

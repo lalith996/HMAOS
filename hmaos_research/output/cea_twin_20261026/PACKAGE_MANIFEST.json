@@ -1,0 +1,337 @@
+[
+  {
+    "path": "data/raw/cea_twin_20261026/iowa/Field_Operations.xlsx",
+    "bytes": 13057,
+    "sha256": "7fb71f6f3f6deb7dfbd9bff5db65d9e5b170825035a4be948dbbe9fe44a4f7f8"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/iowa/Metadata_Nitrate.csv",
+    "bytes": 749,
+    "sha256": "e94d98a3ee172dff4fdb5496e36b24f55b3984cf9cb91b54e618317d45bd6620"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/iowa/Metadata_Yield.csv",
+    "bytes": 520,
+    "sha256": "26c02bcd07dc417e2e646f494ae1880e6cc892ca21ff7211ea97877a27e9583d"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml",
+    "bytes": 7959,
+    "sha256": "8aa1f94f8bf1704ae5f8bb782bf1a4f1f083902cf1c0ec1da822c1c0cdf10719"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/pcse_example/input/crop/YAMLCropDataProvider.pkl",
+    "bytes": 32467,
+    "sha256": "869e349fda71c6ed004dd180be2040ae954bc2420440c0ae6766e0c056d0bede"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/pcse_example/input/crop/crops.yaml",
+    "bytes": 25,
+    "sha256": "de2f7e875820ea806d3e46cf4a1c42576942bdf6fec0a4227dfe9e906765f19a"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml",
+    "bytes": 50273,
+    "sha256": "edf18bab423de8473295b5b1e4a25ce8d550b35e7bfd71a0e7172f6872fa3fd5"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx",
+    "bytes": 84448,
+    "sha256": "d0e0e7fd81f3a2414348ca06b4bfd58a80ca5cdf9d7eb3c27591c240330f7763"
+  },
+  {
+    "path": "data/raw/cea_twin_20261026/pcse_example/vangenuchten.py",
+    "bytes": 1391,
+    "sha256": "d053dac0c0bbe4af328f553d4380720c57c71cf70f1c7e129941bc52210f9883"
+  },
+  {
+    "path": "docs/CEA_TWIN_STAGE_REVIEW_20261027.md",
+    "bytes": 5914,
+    "sha256": "44655a6cbc0a099745ce5bad8b00756f0a4a4c1401f15c658bd1f6e15bbb5382"
+  },
+  {
+    "path": "output/cea_twin_20261026/HMAOS_Farm_and_Crop_Simulation_Report.docx",
+    "bytes": 861786,
+    "sha256": "86ffc840de361698bd3f81e127ac5bc0d911e8743fe6f01adc83912d1b834f21"
+  },
+  {
+    "path": "output/cea_twin_20261026/HMAOS_Farm_and_Crop_Simulation_Report.md",
+    "bytes": 36150,
+    "sha256": "2522867d5580397ba1356072d5795196ada22d26ed5eed427ef032e1d58c7ff7"
+  },
+  {
+    "path": "output/cea_twin_20261026/HMAOS_Farm_and_Crop_Simulation_Report.pdf",
+    "bytes": 1138803,
+    "sha256": "87eaadb2a09ffced28288ef7fd2a59fa8e6e2bd5b56dc256f9c7239c907812fb"
+  },
+  {
+    "path": "output/cea_twin_20261026/PACKAGE_README.md",
+    "bytes": 2257,
+    "sha256": "c9ac66312e39ca2bd66a40cdb93f1fad9f40658c0571a7a2bb7b1cc690901d2a"
+  },
+  {
+    "path": "output/cea_twin_20261026/capped_rule_closed_loop_daily.json",
+    "bytes": 207771,
+    "sha256": "0d412e79a131d6d44e71178fe288b3b64ea2bd6d154c1c92fd0f2150c2f6a952"
+  },
+  {
+    "path": "output/cea_twin_20261026/citation_claim_audit.json",
+    "bytes": 6963,
+    "sha256": "d1d85fbcfab811416fecca04b0d40677ad4514f0aeb2e2e16c1ae3b0d299e7fa"
+  },
+  {
+    "path": "output/cea_twin_20261026/closed_loop_demo.json",
+    "bytes": 71506,
+    "sha256": "f0e274b4ca35bdcf0c2713ea5281cd4e7175e813b164496bd58eb5155940bbcd"
+  },
+  {
+    "path": "output/cea_twin_20261026/closed_loop_guarded_development.json",
+    "bytes": 50210,
+    "sha256": "40b9fffe4ad5b419e2c94f9605e7f6bb5b622a38b181aefae88f8db22aa07f56"
+  },
+  {
+    "path": "output/cea_twin_20261026/closed_loop_results.csv",
+    "bytes": 382,
+    "sha256": "07b51bb8e5031d4f56f3c33ba20ac341b94a82e88069dc0cbb9aaf2c1a1a9624"
+  },
+  {
+    "path": "output/cea_twin_20261026/closed_loop_v1_source.py",
+    "bytes": 6031,
+    "sha256": "46c18aef1deef737d7873a85bf1af8c58f05b9c9416d1ed8f25599f4b51fe475"
+  },
+  {
+    "path": "output/cea_twin_20261026/engine_probe.json",
+    "bytes": 3949,
+    "sha256": "296da9eb1739a1f338a9b479bd8f5abbadf6d664191e75578bdcaf72fcc49274"
+  },
+  {
+    "path": "output/cea_twin_20261026/engine_probe.log",
+    "bytes": 1372,
+    "sha256": "52787eaed2f1d18767761eba0a7023cd27b9fe1da5d06e597d75d05d4b74af54"
+  },
+  {
+    "path": "output/cea_twin_20261026/engine_results.csv",
+    "bytes": 497,
+    "sha256": "4c5a2664e035107e18f61f0713881ae39ff0cbf4039b0986a08c2f7882c53f39"
+  },
+  {
+    "path": "output/cea_twin_20261026/environment.lock.txt",
+    "bytes": 465,
+    "sha256": "f8ad4e48961edc2afe805fdca6fd8902c2581fb22b77e90ec5b064b587a96b3b"
+  },
+  {
+    "path": "output/cea_twin_20261026/figure_manifest.json",
+    "bytes": 367,
+    "sha256": "802d438ccda6f040964fb86c50fa732916f1c9098b7fb85118cecf596d5f2dc5"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/01_architecture.png",
+    "bytes": 169837,
+    "sha256": "7511a0827d8179e482fbecbce05c8638abac91c1ee402a88162aaf0f5ceb9455"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/01_architecture.svg",
+    "bytes": 79168,
+    "sha256": "a4f842cba53d5f4009f6ad0cd8504b9ea5a0facbe25122cf410cbf87b2cc4cd5"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/02_soil_profile.png",
+    "bytes": 85373,
+    "sha256": "f1ba14157c3ae0ce429e57cd79fc2fc8400b3fa29919d4b2c01542d1c3775371"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/02_soil_profile.svg",
+    "bytes": 55677,
+    "sha256": "70581b3d921abf5799e613f20a1075635975d99d1a3a2aa5639f25af0ff7b151"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/03_engine_dynamics.png",
+    "bytes": 166027,
+    "sha256": "909e70ea64d3bcae4e6d38e407b46e632a65d58af31bd2842a22d010efd949a8"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/03_engine_dynamics.svg",
+    "bytes": 84257,
+    "sha256": "843f55995bf981e3855bc407a97ef53a4624a9fb252195115e5ca5749e84184e"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/04_closed_loop.png",
+    "bytes": 189978,
+    "sha256": "8d502f0d7e4fc2b430061abd2bd493847faa4542ef6604de39236e4d94112b82"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/04_closed_loop.svg",
+    "bytes": 73889,
+    "sha256": "b56672279ec74f3d4511312dde8b7edb33bff989bf3ec7b0a94d703b22cd36bb"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/05_input_audit.png",
+    "bytes": 75742,
+    "sha256": "f42c9ca018e837f47d4119a787718d436a3f77133487054fc3d10cd942443689"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/05_input_audit.svg",
+    "bytes": 45317,
+    "sha256": "3de1949cdad1f16d9aa327d67b0dad009a567612feac8c4814fc21305e97e336"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/06_legacy_negative_results.png",
+    "bytes": 74917,
+    "sha256": "bfba8929e7dd94032543809b125b946fc0e73cda879500bd010afe1eaec81c08"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/06_legacy_negative_results.svg",
+    "bytes": 43032,
+    "sha256": "516ca03dd1a1fcc59bec70788e9bf3288207822e6a1cbbd7accb99abf51490e4"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/07_validation_gates.png",
+    "bytes": 109242,
+    "sha256": "531a55815cd30a60edbf5943e72fcea1f6129778dc27042e23a26b18b18df716"
+  },
+  {
+    "path": "output/cea_twin_20261026/figures/07_validation_gates.svg",
+    "bytes": 47670,
+    "sha256": "a89e72eb5e60a40f5b96ffca73346548c13dea9e37a9b03a1918ddafcde5d0a3"
+  },
+  {
+    "path": "output/cea_twin_20261026/input_manifest.json",
+    "bytes": 3071,
+    "sha256": "549a55cd33c13253b8782b2841d08a4fbc2caa878236f5065250b42afacc9b93"
+  },
+  {
+    "path": "output/cea_twin_20261026/iowa_input_audit.json",
+    "bytes": 82917,
+    "sha256": "8a0d0ddd7a7b920e2c774d986cac62cae8945b8d7658ce93e4a6ddc477912097"
+  },
+  {
+    "path": "output/cea_twin_20261026/local_genai_closed_loop_daily.json",
+    "bytes": 206676,
+    "sha256": "281fe2c3d0884f5eb78924b9dab0513988c8b1f0a904c39603d410585b7b3aa0"
+  },
+  {
+    "path": "output/cea_twin_20261026/local_genai_guarded_closed_loop_daily.json",
+    "bytes": 208180,
+    "sha256": "aba805e5aad1fe8681e202b7e548877e3fc7037e9a82c998da3bece980af0908"
+  },
+  {
+    "path": "output/cea_twin_20261026/local_genai_probe.json",
+    "bytes": 7753,
+    "sha256": "8cd97606db7c5e2e5bd9a700d7bc7c2e942281305a762a2b957f2fb01d59702f"
+  },
+  {
+    "path": "output/cea_twin_20261026/no_amendment_daily.json",
+    "bytes": 208682,
+    "sha256": "5f1a726337247e72caa1f6220f704fe5ef55f6429c3adfd15b0f700aa7ddce6a"
+  },
+  {
+    "path": "output/cea_twin_20261026/organic_probe_daily.json",
+    "bytes": 208659,
+    "sha256": "634711cc19b5e8e6a3eafc46d19a6a462a3b2583292d419213aa47cfde419746"
+  },
+  {
+    "path": "output/cea_twin_20261026/reproduction.log",
+    "bytes": 2242,
+    "sha256": "4a6c67881e3ac7ea43775844479d9d3dad138cfcca67688d8c4b222029525e0a"
+  },
+  {
+    "path": "output/cea_twin_20261026/source_metadata/notebooks.json",
+    "bytes": 19735,
+    "sha256": "117de730ac42a73e2ad90f13799557563e733a1d0d8a3750739de50b779e309f"
+  },
+  {
+    "path": "output/cea_twin_20261026/stage_audit.json",
+    "bytes": 4409,
+    "sha256": "0b071cc32bafa2877779404719da8459ac4a8db79d1ab85b8a70e09fa090c283"
+  },
+  {
+    "path": "output/cea_twin_20261026/test_suite.log",
+    "bytes": 16712,
+    "sha256": "1d073148578092c6ea39a0b236c6b452f986f80b4d38f149f70e28aff895cd60"
+  },
+  {
+    "path": "output/cea_twin_20261026/twin_policy_v1_source.py",
+    "bytes": 7017,
+    "sha256": "57f74c9028693b1c54e2f0c03355769794b866f012caaf83696d5542d7b04d7b"
+  },
+  {
+    "path": "output/cea_twin_20261026/upstream_daily.json",
+    "bytes": 208474,
+    "sha256": "1c3080b3c8bbbc62f3173374dc05f4de8c126cc058847a7a8b21e8cc59be27d3"
+  },
+  {
+    "path": "output/cea_twin_20261026/verified_results.json",
+    "bytes": 10975,
+    "sha256": "c918f52ad90fdeefd9327fc6732b257e89d73f845a4600cfbed54a26fc42ce07"
+  },
+  {
+    "path": "output/sat_flux_20261022/tables/reserved_metrics.csv",
+    "bytes": 3024,
+    "sha256": "299b5137502d4c5ab7c091f32acec7f800f445f418e889681a94c19a6c16b0c8"
+  },
+  {
+    "path": "scripts/reproduce_cea_twin_stage.sh",
+    "bytes": 506,
+    "sha256": "345891308c1cfb5815aac9e0816949c16d66da0a86852d673eddd3db980ba4d9"
+  },
+  {
+    "path": "src/hmaos/__init__.py",
+    "bytes": 103,
+    "sha256": "89e42a62e4aa6b81ae41a15e3c4490f15d36885f46092fa26c08a9fda6a3ac77"
+  },
+  {
+    "path": "src/hmaos/twin_policy.py",
+    "bytes": 7641,
+    "sha256": "b358bf5f10a6b03b2186b1093e00269c8999f8e7ff3e9b1701bdff785ba4666d"
+  },
+  {
+    "path": "tests/test_twin_policy.py",
+    "bytes": 3460,
+    "sha256": "fc3f7e6e1af155e5e54765272a510dadc1f95310000def091c7d0f7d5027ef80"
+  },
+  {
+    "path": "tools/acquire_cea_twin_inputs.py",
+    "bytes": 1585,
+    "sha256": "795e9c9d3a31ccd8e8e3223abc2c0f04ed8d7e85e7ea3da8032d725daf4334b5"
+  },
+  {
+    "path": "tools/audit_cea_twin_inputs.py",
+    "bytes": 3237,
+    "sha256": "5a87c647cdb41e8889614f2290e98b49eb2649892eaf515bf3b840cb27b5bc08"
+  },
+  {
+    "path": "tools/audit_cea_twin_stage.py",
+    "bytes": 2780,
+    "sha256": "be8fc47f432bf15cac9e2857adbee64b5e94d828985bc61ffd54d852d52e3e69"
+  },
+  {
+    "path": "tools/build_cea_twin_evidence.py",
+    "bytes": 11689,
+    "sha256": "b2ac39c752eff06b1f310cfbd7a2f04e58eb1989aeb861c3488a7f5b0daffdce"
+  },
+  {
+    "path": "tools/build_cea_twin_report.py",
+    "bytes": 40608,
+    "sha256": "d836dd1ca50985142e18d2c4ad2421a469e653bfe95b3100bcdadd98c31fbe94"
+  },
+  {
+    "path": "tools/package_cea_twin_stage.py",
+    "bytes": 4275,
+    "sha256": "a6f78680ffa218cfc061e9bf8ce01406e0059d97ab57cfa4f4a337aba0603744"
+  },
+  {
+    "path": "tools/run_cea_closed_loop_demo.py",
+    "bytes": 6429,
+    "sha256": "9b9677cf6231c06f0902bfcb11a93603f4f614970a92576fd434fd6654c2e891"
+  },
+  {
+    "path": "tools/run_cea_engine_probe.py",
+    "bytes": 4440,
+    "sha256": "93d5c98744ff14a8f9b81aa037cb29d9f563462fecc776cb080670b997fd828e"
+  },
+  {
+    "path": "tools/run_cea_local_genai_probe.py",
+    "bytes": 3361,
+    "sha256": "a96e6b0a2b6e0a830688d556042f42e3c7894ad4df17d699a906ecb960918bab"
+  }
+]

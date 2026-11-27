@@ -1,0 +1,1935 @@
+<?xml version="1.0" encoding="UTF-8"?><gmd:MD_Metadata xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:csw="http://www.opengis.net/cat/csw/2.0.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.isotc211.org/2005/gmd https://web.bonares.de/md_schema/apiso/apiso.xsd">
+	<gmd:fileIdentifier xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:srv="http://www.isotc211.org/2005/srv" xmlns:bnr="http://www.bonares.de/gmd">
+		<gco:CharacterString>23fc5638-f569-403d-9e8e-fbca87ae7792</gco:CharacterString>
+	</gmd:fileIdentifier>
+	<gmd:language>
+		<LanguageCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://www.loc.gov/standards/iso639-2/php/code_list.php" codeListValue="eng" codeSpace="ISO639-2"/>
+	</gmd:language>
+	<gmd:characterSet>
+		<MD_CharacterSetCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8" codeSpace="ISOTC211/19115"/>
+	</gmd:characterSet>
+	<gmd:parentIdentifier>
+		<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">5e0ffb95-6283-45f4-b1da-806d44d916bf</gco:CharacterString>
+	</gmd:parentIdentifier>
+	<gmd:hierarchyLevel>
+		<MD_ScopeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset" codeSpace="ISOTC211/19115"/>
+	</gmd:hierarchyLevel>
+	<gmd:hierarchyLevelName><gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">LTFE</gco:CharacterString></gmd:hierarchyLevelName>
+	<gmd:hierarchyLevelName><gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">LTFE Rauischholzehausen, (Germany)</gco:CharacterString></gmd:hierarchyLevelName>
+	<gmd:contact>
+		<gmd:CI_ResponsibleParty>
+			<gmd:individualName>
+				<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Bernd Honermeier</gco:CharacterString>
+			</gmd:individualName>
+			<gmd:organisationName>
+				<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Justus Liebig University Giessen</gco:CharacterString>
+			</gmd:organisationName>
+			<gmd:positionName>
+				<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Department of Agronomy</gco:CharacterString>
+			</gmd:positionName>
+			<gmd:contactInfo>
+				<gmd:CI_Contact>
+					<gmd:phone>
+						<gmd:CI_Telephone>
+							<gmd:voice>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">+49 (0) 641-99 37431</gco:CharacterString>
+							</gmd:voice>
+							<gmd:facsimile>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">+49 (0) 641-99 37429</gco:CharacterString>
+							</gmd:facsimile>
+						</gmd:CI_Telephone>
+					</gmd:phone>
+					<gmd:address>
+						<gmd:CI_Address>
+							<gmd:deliveryPoint>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Heinrich-Buff-Ring 26</gco:CharacterString>
+							</gmd:deliveryPoint>
+							<gmd:city>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Giessen</gco:CharacterString>
+							</gmd:city>
+							<gmd:postalCode>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">D-35392</gco:CharacterString>
+							</gmd:postalCode>
+							<gmd:country>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Germany</gco:CharacterString>
+							</gmd:country>
+							<gmd:electronicMailAddress>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Bernd.Honermeier@agrar.uni-giessen.de</gco:CharacterString>
+							</gmd:electronicMailAddress>
+						</gmd:CI_Address>
+					</gmd:address>
+				</gmd:CI_Contact>
+			</gmd:contactInfo>
+			<gmd:role>
+				<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode>
+			</gmd:role>
+		</gmd:CI_ResponsibleParty>
+	</gmd:contact>
+	<gmd:dateStamp>
+		<gco:Date xmlns:gco="http://www.isotc211.org/2005/gco">2022-03-10</gco:Date>
+	</gmd:dateStamp>
+	<gmd:metadataStandardName>
+		<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">BonaRes Metadata Schema(https://doi.org/10.20387/BonaRes-5PGG-8YRP)</gco:CharacterString>
+	</gmd:metadataStandardName>
+	<gmd:metadataStandardVersion>
+		<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">1.0</gco:CharacterString>
+	</gmd:metadataStandardVersion>
+	<gmd:referenceSystemInfo>
+		<gmd:MD_ReferenceSystem>
+			<gmd:referenceSystemIdentifier>
+				<gmd:RS_Identifier>
+					<gmd:code>
+						<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">4326</gco:CharacterString>
+					</gmd:code>
+					<gmd:codeSpace>
+						<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">urn:ogc:def:crs:EPSG</gco:CharacterString>
+					</gmd:codeSpace>
+					<gmd:version>
+						<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">6.11.2</gco:CharacterString>
+					</gmd:version>
+				</gmd:RS_Identifier>
+			</gmd:referenceSystemIdentifier>
+		</gmd:MD_ReferenceSystem>
+	</gmd:referenceSystemInfo>
+	<gmd:identificationInfo xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:srv="http://www.isotc211.org/2005/srv" xmlns:bnr="http://www.bonares.de/gmd" xmlns:gml="http://www.opengis.net/gml" xmlns:gts="http://www.isotc211.org/2005/gts" xmlns:xlink="http://www.w3.org/1999/xlink">
+		<bnr:MD_DataIdentification>
+			<gmd:citation>
+				<gmd:CI_Citation>
+					<gmd:title xsi:type="gmd:PT_FreeText_PropertyType">
+						<gco:CharacterString>International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'ERTRAG'</gco:CharacterString>
+						<gmd:PT_FreeText>
+							<gmd:textGroup>
+								<gmd:LocalisedCharacterString locale="ger">Internationaler Organischer Stickstoff-Dauerdüngungs-Versuch (IOSDV) - Tabelle 'ERTRAG'</gmd:LocalisedCharacterString>
+							</gmd:textGroup>
+						</gmd:PT_FreeText>
+					</gmd:title>
+					<gmd:alternateTitle>
+						<bnr:TypedCharacterString type="AlternativeTitle">LTE „Organic and Mineral N Fertilization"</bnr:TypedCharacterString>
+					</gmd:alternateTitle>
+					<gmd:alternateTitle>
+						<bnr:TypedCharacterString type="TranslatedTitle">Dauerversuch „Organische und mineralische N-Düngung (IOSDV)"</bnr:TypedCharacterString>
+					</gmd:alternateTitle>
+					<gmd:date>
+						<gmd:CI_Date>
+							<gmd:date>
+								<gco:Date>2021-01-14</gco:Date>
+							</gmd:date>
+							<gmd:dateType>
+								<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication"/>
+							</gmd:dateType>
+						</gmd:CI_Date>
+					</gmd:date>
+					<gmd:date>
+						<gmd:CI_Date>
+							<gmd:date>
+								<gco:Date>2021-01-14</gco:Date>
+							</gmd:date>
+							<gmd:dateType>
+								<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="issued"/>
+							</gmd:dateType>
+						</gmd:CI_Date>
+					</gmd:date>
+					<gmd:date>
+						<gmd:CI_Date>
+							<gmd:date>
+								<gco:Date>2021-01-14</gco:Date>
+							</gmd:date>
+							<gmd:dateType>
+								<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="revision"/>
+							</gmd:dateType>
+						</gmd:CI_Date>
+					</gmd:date>
+					<gmd:date>
+						<gmd:CI_Date>
+							<gmd:date>
+								<gco:Date>2021-01-14</gco:Date>
+							</gmd:date>
+							<gmd:dateType>
+								<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation"/>
+							</gmd:dateType>
+						</gmd:CI_Date>
+					</gmd:date>
+					<gmd:identifier>
+						<gmd:MD_Identifier>
+							<gmd:code>
+								<gco:CharacterString>Child table of dataset https://doi.org/10.20387/bonares-9vjf-7h07</gco:CharacterString>
+							</gmd:code>
+						</gmd:MD_Identifier>
+					</gmd:identifier>
+					<gmd:presentationForm>
+						<gmd:CI_PresentationFormCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_PresentationFormCode" codeListValue="tableDigital" codeSpace="ISOTC211/19115"/>
+					</gmd:presentationForm>
+				</gmd:CI_Citation>
+			</gmd:citation>
+			<gmd:abstract xsi:type="gmd:PT_FreeText_PropertyType">
+				<bnr:TypedCharacterString type="Abstract">Child table of long-term field experiment 'Organic and Mineral Nitrogen Fertilization Experiment (IOSDV)'. This data set contains information about yield. General description about the IOSDV experiment can be found in the table 'Plots'.
+Related datasets are listed in the metadata element 'Related Identifier'.
+
+Dataset version 1.0</bnr:TypedCharacterString>
+				<gmd:PT_FreeText>
+					<gmd:textGroup>
+						<bnr:TypedLocalisedCharacterString locale="ger" type="Abstract">Tochter-Tabelle des Langzeit-Feldversuchs 'Internationaler Organischer Stickstoff-Dauerdüngungs-Versuch (IOSDV)'. Dieser Datensatz enthält Informationen zum Ertrag. Generelle Beschreibungen des IOSDV Experiments finden sich in der Muttertabelle 'Internationaler Organischer Stickstoff-Dauerdüngungs-Versuch (IOSDV) - Tabelle Parzelle'. 
+Zugehörige Datensätze sind unter Related Identifier gelistet.
+
+Datensatz Version 1.0</bnr:TypedLocalisedCharacterString>
+					</gmd:textGroup>
+				</gmd:PT_FreeText>
+			</gmd:abstract>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>BonaRes Data Centre</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Leibniz Centre for Agricultural Landscape Research (ZALF)</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 33432 82 300</gco:CharacterString>
+									</gmd:voice>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Eberswalder Strasse 84</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Müncheberg</gco:CharacterString>
+									</gmd:city>
+									<gmd:administrativeArea>
+										<gco:CharacterString>Brandenburg</gco:CharacterString>
+									</gmd:administrativeArea>
+									<gmd:postalCode>
+										<gco:CharacterString>15374</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>bonares-datenzentrum@zalf.de</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="publisher">publisher</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Bernd Honermeier</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Justus Liebig University Giessen</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:positionName>
+						<gco:CharacterString>Department of Agronomy</gco:CharacterString>
+					</gmd:positionName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 (0) 641-99 37431</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>+49 (0) 641-99 37429</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Heinrich-Buff-Ring 26</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Giessen</gco:CharacterString>
+									</gmd:city>
+									<gmd:postalCode>
+										<gco:CharacterString>D-35392</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>Bernd.Honermeier@agrar.uni-giessen.de</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="projectLeader">projectLeader</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Bernd Honermeier</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Justus Liebig University Giessen</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:positionName>
+						<gco:CharacterString>Department of Agronomy</gco:CharacterString>
+					</gmd:positionName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 (0) 641-99 37431</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>+49 (0) 641-99 37429</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Heinrich-Buff-Ring 26</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Giessen</gco:CharacterString>
+									</gmd:city>
+									<gmd:postalCode>
+										<gco:CharacterString>D-35392</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>Bernd.Honermeier@agrar.uni-giessen.de</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="author">author</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Beate Stumpf</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Justus Liebig University Giessen</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:positionName>
+						<gco:CharacterString>Department of Agronomy</gco:CharacterString>
+					</gmd:positionName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 (0) 641-99 37431</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>+49 (0) 641-99 37429</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Heinrich-Buff-Ring 26</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Giessen</gco:CharacterString>
+									</gmd:city>
+									<gmd:postalCode>
+										<gco:CharacterString>D-35392</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>|</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="author">author</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Bettina Leschhorn</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Justus Liebig University Giessen</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:positionName>
+						<gco:CharacterString>Department of Agronomy</gco:CharacterString>
+					</gmd:positionName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 (0) 641-99 37431</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>+49 (0) 641-99 37429</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Heinrich-Buff-Ring 26</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Giessen</gco:CharacterString>
+									</gmd:city>
+									<gmd:postalCode>
+										<gco:CharacterString>D-35392</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>bettina.leschhorn@rpgi.hessen.de</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="author">author</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Karl-Heinz Balser</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Justus Liebig University Giessen</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:positionName>
+						<gco:CharacterString>Department of Agronomy</gco:CharacterString>
+					</gmd:positionName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 (0) 641-99 37431</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>+49 (0) 641-99 37429</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Heinrich-Buff-Ring 26</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Giessen</gco:CharacterString>
+									</gmd:city>
+									<gmd:postalCode>
+										<gco:CharacterString>D-35392</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>karlheinz.balzer@agrar.uni-giessen.de</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="author">author</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:pointOfContact>
+				<gmd:CI_ResponsibleParty>
+					<gmd:individualName>
+						<gco:CharacterString>Lothar Behle-Schalk</gco:CharacterString>
+					</gmd:individualName>
+					<gmd:organisationName>
+						<gco:CharacterString>Justus Liebig University Giessen</gco:CharacterString>
+					</gmd:organisationName>
+					<gmd:positionName>
+						<gco:CharacterString>Department of Agronomy</gco:CharacterString>
+					</gmd:positionName>
+					<gmd:contactInfo>
+						<gmd:CI_Contact>
+							<gmd:phone>
+								<gmd:CI_Telephone>
+									<gmd:voice>
+										<gco:CharacterString>+49 (0) 641-99 37431</gco:CharacterString>
+									</gmd:voice>
+									<gmd:facsimile>
+										<gco:CharacterString>+49 (0) 641-99 37429</gco:CharacterString>
+									</gmd:facsimile>
+								</gmd:CI_Telephone>
+							</gmd:phone>
+							<gmd:address>
+								<gmd:CI_Address>
+									<gmd:deliveryPoint>
+										<gco:CharacterString>Heinrich-Buff-Ring 26</gco:CharacterString>
+									</gmd:deliveryPoint>
+									<gmd:city>
+										<gco:CharacterString>Giessen</gco:CharacterString>
+									</gmd:city>
+									<gmd:postalCode>
+										<gco:CharacterString>D-35392</gco:CharacterString>
+									</gmd:postalCode>
+									<gmd:country>
+										<gco:CharacterString>Germany</gco:CharacterString>
+									</gmd:country>
+									<gmd:electronicMailAddress>
+										<gco:CharacterString>|</gco:CharacterString>
+									</gmd:electronicMailAddress>
+								</gmd:CI_Address>
+							</gmd:address>
+						</gmd:CI_Contact>
+					</gmd:contactInfo>
+					<gmd:role>
+						<gmd:CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="author">author</gmd:CI_RoleCode>
+					</gmd:role>
+				</gmd:CI_ResponsibleParty>
+			</gmd:pointOfContact>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gco:CharacterString>Boden</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Langzeitversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Landwirtschaft</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="discipline"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>GEMET - Concepts, version 2.4</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2018-04-06</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication"/>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gco:CharacterString>Versuchsanlage</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>GEMET - Concepts, version 2.4</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2018-04-06</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication"/>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">agriculture</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">Field experimentation</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">Agricultural research</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">Research methods</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="discipline"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>AGROVOC Multilingual agricultural thesaurus</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2018-04-06</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication"/>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">Field size</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">Field shape</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">plot design</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_33990">Geodesy</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>AGROVOC Multilingual agricultural thesaurus</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2018-04-06</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication"/>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gco:CharacterString>Dauerfeldversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Dauerversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Langzeitfeldversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Langzeitversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Dauerdüngungversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Langzeitdüngungsversuch</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>DFV</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>DDV</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>DV</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Long-Term Field Experiment</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Long-Term Experiment</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Long-Term Trial</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Long-Term Field Trial</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Long-Term Fertilizer Experiment</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>Long-Term Soil Experiment</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>LTFE</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>LTE</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>LTSE</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>opendata</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="discipline"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>individual</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2018-04-17</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation"/>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gco:CharacterString>Boden</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gco:CharacterString>inspireidentifiziert</gco:CharacterString>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>GEMET - INSPIRE themes, version 1.0</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2008-06-01</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/Codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication">publication</CI_DateTypeCode>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:descriptiveKeywords>
+				<gmd:MD_Keywords>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_4f8733aa">long-term experiments</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_5195">nitrogen fertilizers</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_4592">organic fertilizers</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_2810">farmyard manure</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_12332">maize</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_8412">winter wheat</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_5b8bcf68">winter barley</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:keyword>
+						<gmx:Anchor xmlns:gmx="http://www.isotc211.org/2005/gmx" xlink:href="http://aims.fao.org/aos/agrovoc/c_331583">carbon sequestration</gmx:Anchor>
+					</gmd:keyword>
+					<gmd:type>
+						<MD_KeywordTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme"/>
+					</gmd:type>
+					<gmd:thesaurusName>
+						<gmd:CI_Citation>
+							<gmd:title>
+								<gco:CharacterString>AGROVOC Multilingual agricultural thesaurus</gco:CharacterString>
+							</gmd:title>
+							<gmd:date>
+								<gmd:CI_Date>
+									<gmd:date>
+										<gco:Date>2021-11-29</gco:Date>
+									</gmd:date>
+									<gmd:dateType>
+										<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="revision"/>
+									</gmd:dateType>
+								</gmd:CI_Date>
+							</gmd:date>
+						</gmd:CI_Citation>
+					</gmd:thesaurusName>
+				</gmd:MD_Keywords>
+			</gmd:descriptiveKeywords>
+			<gmd:resourceConstraints>
+				<gmd:MD_LegalConstraints>
+					<gmd:useLimitation>
+						<gco:CharacterString>Restrictions applied to assure the protection of privacy or intellectual property, and any special restrictions or limitations or warnings on using the resource or metadata. Reports, articles, papers, scientific and non - scientific works of any form, including tables, maps, or any other kind of output, in printed or electronic form, based in whole or in part on the data supplied, must contain an acknowledgement of the form: "Data reused from the BonaRes Data Centre www.bonares.de. This data were created as part of the LTFE Rauischholzhausen's research activities." Although every care has been taken in preparing and testing the data, the LTFE Rauischholzhausen and the BonaRes Data Centre cannot guarantee that the data are correct; neither does the LTFE Rauischholzhausen and the BonaRes Data Centre accept any liability whatsoever for any error, missing data or omission in the data, or for any loss or damage arising from its use. The LTFE Rauischholzhausen and BonaRes Data Centre will not be responsible for any direct or indirect use which might be made of the data.</gco:CharacterString>
+					</gmd:useLimitation>
+				</gmd:MD_LegalConstraints>
+			</gmd:resourceConstraints>
+			<gmd:resourceConstraints>
+				<gmd:MD_LegalConstraints>
+					<gmd:accessConstraints>
+						<MD_RestrictionCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode" codeListValue="copyright"/>
+					</gmd:accessConstraints>
+				</gmd:MD_LegalConstraints>
+			</gmd:resourceConstraints>
+			<gmd:resourceConstraints>
+				<gmd:MD_LegalConstraints>
+					<gmd:accessConstraints>
+						<MD_RestrictionCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode" codeListValue="intellectualPropertyRights"/>
+					</gmd:accessConstraints>
+				</gmd:MD_LegalConstraints>
+			</gmd:resourceConstraints>
+			<gmd:resourceConstraints>
+				<gmd:MD_LegalConstraints>
+					<gmd:accessConstraints>
+						<MD_RestrictionCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode" codeListValue="restricted"/>
+					</gmd:accessConstraints>
+				</gmd:MD_LegalConstraints>
+			</gmd:resourceConstraints>
+			<gmd:resourceConstraints>
+				<gmd:MD_LegalConstraints>
+					<gmd:useConstraints>
+						<MD_RestrictionCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_RestrictionCode" codeListValue="license"/>
+					</gmd:useConstraints>
+				</gmd:MD_LegalConstraints>
+			</gmd:resourceConstraints>
+			<gmd:resourceConstraints>
+				<gmd:MD_LegalConstraints>
+					<gmd:otherConstraints>
+						<gco:CharacterString>CC BY</gco:CharacterString>
+					</gmd:otherConstraints>
+				</gmd:MD_LegalConstraints>
+			</gmd:resourceConstraints>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=88233c11-a269-48a5-bb87-e4fcc78b626a</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=5e0ffb95-6283-45f4-b1da-806d44d916bf</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="HasPart"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=51902559-e79e-4a31-aace-64abd85a9e5e</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=f31376f2-54ca-45d2-a063-b054a6df9386</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=f371b76f-c0da-4bd1-b430-935b0dd86a0f</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=05abfa4d-110f-45cc-aabb-b1074b9c4809</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=7b9c9ed5-c15c-4c46-bdea-f5d157213e82</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=cf2d204e-4e32-4209-8cf2-03053947d913</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=b3734a61-39d9-4f88-8b86-d4afb46f1566</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=6b534803-ce1d-48b3-b330-a8b68cf68234</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=85280548-b79d-4ad5-8546-9b03aedc3943</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=17516ce1-6df0-4297-891d-572a42e221c3</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=23c58fdc-0d3c-4e44-a79a-3e98c01767f5</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=b3dde24b-7b05-4109-ab36-d0b84558ba03</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=fd6c0880-37a0-415e-abed-f0c02774c425</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=10c2694a-69f2-4039-b33c-d15155b43e60</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=575e4b95-5eeb-4351-a79f-f67a23260dfb</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=a1151b7e-ce8d-4e01-a8d7-721900509fb2</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=a29cd923-9b90-4b7e-b283-8f62fbea08c8</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=b19f1f32-b607-48af-b4d0-745c1954285c</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=6fc63955-5258-4b7f-ab68-618cb73df03a</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=88233c11-a269-48a5-bb87-e4fcc78b626a</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsPartOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:aggregationInfo>
+				<gmd:MD_AggregateInformation>
+					<gmd:aggregateDataSetIdentifier>
+						<gmd:RS_Identifier>
+							<gmd:code>
+								<gco:CharacterString>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=f053050e-faeb-42a5-b6ed-4605d005b4b4</gco:CharacterString>
+							</gmd:code>
+							<gmd:codeSpace>
+								<gco:CharacterString>URL</gco:CharacterString>
+							</gmd:codeSpace>
+						</gmd:RS_Identifier>
+					</gmd:aggregateDataSetIdentifier>
+					<gmd:associationType>
+						<DS_AssociationTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#DS_AssociationTypeCode" codeListValue="IsVariantFormOf"/>
+					</gmd:associationType>
+				</gmd:MD_AggregateInformation>
+			</gmd:aggregationInfo>
+			<gmd:language>
+				<LanguageCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://www.loc.gov/standards/iso639-2/php/code_list.php" codeListValue="eng" codeSpace="ISO639-2"/>
+			</gmd:language>
+			<gmd:topicCategory>
+				<gmd:MD_TopicCategoryCode>farming</gmd:MD_TopicCategoryCode>
+			</gmd:topicCategory>
+			<gmd:environmentDescription>
+				<gco:CharacterString/>
+			</gmd:environmentDescription>
+			<gmd:extent>
+				<gmd:EX_Extent>
+					<gmd:geographicElement>
+						<gmd:EX_GeographicBoundingBox>
+							<gmd:extentTypeCode>
+								<gco:Boolean>true</gco:Boolean>
+							</gmd:extentTypeCode>
+							<gmd:westBoundLongitude>
+								<gco:Decimal>8.86</gco:Decimal>
+							</gmd:westBoundLongitude>
+							<gmd:eastBoundLongitude>
+								<gco:Decimal>8.88</gco:Decimal>
+							</gmd:eastBoundLongitude>
+							<gmd:southBoundLatitude>
+								<gco:Decimal>50.76</gco:Decimal>
+							</gmd:southBoundLatitude>
+							<gmd:northBoundLatitude>
+								<gco:Decimal>50.77</gco:Decimal>
+							</gmd:northBoundLatitude>
+						</gmd:EX_GeographicBoundingBox>
+					</gmd:geographicElement>
+				</gmd:EX_Extent>
+			</gmd:extent>
+			<gmd:extent>
+				<gmd:EX_Extent>
+					<gmd:temporalElement>
+						<gmd:EX_TemporalExtent>
+							<gmd:extent>
+								<gml:TimePeriod gml:id="w1301aaa">
+									<gml:beginPosition>1984-01-01</gml:beginPosition>
+									<gml:endPosition>2020-12-31</gml:endPosition>
+								</gml:TimePeriod>
+							</gmd:extent>
+						</gmd:EX_TemporalExtent>
+					</gmd:temporalElement>
+				</gmd:EX_Extent>
+			</gmd:extent>
+			<bnr:fundingReference>
+				<bnr:MD_FundingReference>
+					<bnr:funderName>
+						<gco:CharacterString>Justus Liebig University Giessen, Faculty 09 – Agricultural Sciences, Nutritional Sciences, and Environmental Management</gco:CharacterString>
+					</bnr:funderName>
+					<bnr:identifier>
+						<bnr:MD_ReferenceIdentifier>
+							<bnr:identifier>
+								<gco:CharacterString/>
+							</bnr:identifier>
+							<bnr:identifierType>
+								<MD_ReferenceIdentifierTypeCode xmlns="http://www.bonares.de/gmd" codeList="http://www.bonares.de/gmd#MD_ReferenceIdentifierTypeCode" codeListValue="Other"/>
+							</bnr:identifierType>
+						</bnr:MD_ReferenceIdentifier>
+					</bnr:identifier>
+					<bnr:awardNumber>
+						<gco:CharacterString>Public fund by the university, faculty 09, since 1987</gco:CharacterString>
+					</bnr:awardNumber>
+					<bnr:awardTitle>
+						<gco:CharacterString>Research station Rauischholzhausen</gco:CharacterString>
+					</bnr:awardTitle>
+				</bnr:MD_FundingReference>
+			</bnr:fundingReference>
+			<bnr:fundingReference>
+				<bnr:MD_FundingReference>
+					<bnr:funderName>
+						<gco:CharacterString>Federal Ministry of Education and Research (BMBF)</gco:CharacterString>
+					</bnr:funderName>
+					<bnr:identifier>
+						<bnr:MD_ReferenceIdentifier>
+							<bnr:identifier>
+								<gco:CharacterString>https://doi.org/10.13039/501100002347</gco:CharacterString>
+							</bnr:identifier>
+							<bnr:identifierType>
+								<MD_ReferenceIdentifierTypeCode xmlns="http://www.bonares.de/gmd" codeList="http://www.bonares.de/gmd#MD_ReferenceIdentifierTypeCode" codeListValue="Crossref"/>
+							</bnr:identifierType>
+						</bnr:MD_ReferenceIdentifier>
+					</bnr:identifier>
+					<bnr:awardNumber>
+						<gco:CharacterString>031B0511F</gco:CharacterString>
+					</bnr:awardNumber>
+					<bnr:awardTitle>
+						<gco:CharacterString>BonaRes (Modul B, Phase 2) BonaRes-Zentrum für Bodenforschung, Teilprojekt F</gco:CharacterString>
+					</bnr:awardTitle>
+				</bnr:MD_FundingReference>
+			</bnr:fundingReference>
+			<bnr:dataSchema>
+				<bnr:MD_DataSchema>
+					<bnr:thumbnail>
+						<gco:CharacterString>https://metadata.bonares.de/smartEditor/rest/upload/Datenbankschema_ltfe_rauischholzhausen_V1_0.png</gco:CharacterString>
+					</bnr:thumbnail>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Ertrag_ID</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>ID of referenced table within this table schema</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Integer</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+							<bnr:foreignKey>
+								<bnr:MD_ForeignKey>
+									<bnr:identifier>
+										<gmd:MD_Identifier>
+											<gmd:code>
+												<gco:CharacterString>5e0ffb95-6283-45f4-b1da-806d44d916bf</gco:CharacterString>
+											</gmd:code>
+										</gmd:MD_Identifier>
+									</bnr:identifier>
+									<bnr:table>
+										<gco:CharacterString>ltfe_rauischholzhausen.ID_L0213_V1_0_PARZELLE</gco:CharacterString>
+									</bnr:table>
+									<bnr:column>
+										<gco:CharacterString>Parzelle_ID</gco:CharacterString>
+									</bnr:column>
+								</bnr:MD_ForeignKey>
+							</bnr:foreignKey>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Versuchsjahr</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Harvest year</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>Year</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Integer</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Parzelle_ID</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>ID of referenced table within this table schema</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Integer</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+							<bnr:foreignKey>
+								<bnr:MD_ForeignKey>
+									<bnr:identifier>
+										<gmd:MD_Identifier>
+											<gmd:code>
+												<gco:CharacterString>5e0ffb95-6283-45f4-b1da-806d44d916bf</gco:CharacterString>
+											</gmd:code>
+										</gmd:MD_Identifier>
+									</bnr:identifier>
+									<bnr:table>
+										<gco:CharacterString>ltfe_rauischholzhausen.ID_L0213_V1_0_PARZELLE</gco:CharacterString>
+									</bnr:table>
+									<bnr:column>
+										<gco:CharacterString>Parzelle_ID</gco:CharacterString>
+									</bnr:column>
+								</bnr:MD_ForeignKey>
+							</bnr:foreignKey>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Ernte_ID</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>ID of referenced table within this table schema</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Integer</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+							<bnr:foreignKey>
+								<bnr:MD_ForeignKey>
+									<bnr:identifier>
+										<gmd:MD_Identifier>
+											<gmd:code>
+												<gco:CharacterString>7b9c9ed5-c15c-4c46-bdea-f5d157213e82</gco:CharacterString>
+											</gmd:code>
+										</gmd:MD_Identifier>
+									</bnr:identifier>
+									<bnr:table>
+										<gco:CharacterString>ltfe_rauischholzhausen.ID_L0206_V1_0_ERNTE</gco:CharacterString>
+									</bnr:table>
+									<bnr:column>
+										<gco:CharacterString>Ernte_ID</gco:CharacterString>
+									</bnr:column>
+								</bnr:MD_ForeignKey>
+							</bnr:foreignKey>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Hp_Parzelle</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Yield per plot</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>kg</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>plot harvester</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Hp_Frischmasse</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Fresh weight yield per ha</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>dt / ha  (dt = deci ton)</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>plot harvester</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Hp_Trockenmasse</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Dry matter yield per ha</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>dt / ha  (dt = deci ton)</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>plot harvester</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Hp_TM_Gehalt_Mittel</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Dry matter content</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>%</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>105 deg C, drying cabinet</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Np_Parzelle</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Yield per parcel</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>kg / parcel</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>plot harvester</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Np_Frischmasse</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Freshmass yield per ha</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>dt FM / ha (dt = deci ton)</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>plot harvester</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Np_Trockenmasse</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Dry mass yield per ha</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>dt DM / ha  (dt = deci ton)</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>105 deg C, drying cabinet</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Np_TM_Gehalt_Mittel</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Dry matter content</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>%</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>105 deg C, drying cabinet</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>Parzellengroeße</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString/>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString> </gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+					<bnr:column>
+						<bnr:MD_Column>
+							<bnr:tableName>
+								<gco:CharacterString>ltfe_rauischholzhausen.ID_L0205_V1_0_ERTRAG</gco:CharacterString>
+							</bnr:tableName>
+							<bnr:name>
+								<gco:CharacterString>TKG</gco:CharacterString>
+							</bnr:name>
+							<bnr:description>
+								<gco:CharacterString>Thousand grain mass of the grains</gco:CharacterString>
+							</bnr:description>
+							<bnr:unit>
+								<gco:CharacterString>g</gco:CharacterString>
+							</bnr:unit>
+							<bnr:methods>
+								<gco:CharacterString>determined with a counter and scales</gco:CharacterString>
+							</bnr:methods>
+							<bnr:dataType>
+								<gco:CharacterString>Numeric</gco:CharacterString>
+							</bnr:dataType>
+							<bnr:missingValue>
+								<gco:CharacterString>Blank</gco:CharacterString>
+							</bnr:missingValue>
+						</bnr:MD_Column>
+					</bnr:column>
+				</bnr:MD_DataSchema>
+			</bnr:dataSchema>
+		</bnr:MD_DataIdentification>
+	</gmd:identificationInfo>
+	<gmd:distributionInfo>
+		<MD_Distribution xmlns="http://www.isotc211.org/2005/gmd" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:srv="http://www.isotc211.org/2005/srv" xmlns:gml="http://www.opengis.net/gml" xmlns:gts="http://www.isotc211.org/2005/gts" xmlns:xlink="http://www.w3.org/1999/xlink">
+			<distributionFormat>
+				<MD_Format>
+					<name>
+						<gco:CharacterString>CSV</gco:CharacterString>
+					</name>
+					<version>
+						<gco:CharacterString/>
+					</version>
+				</MD_Format>
+			</distributionFormat>
+			<distributionFormat>
+				<MD_Format>
+					<name>
+						<gco:CharacterString>Microsoft Excel (xlsx)</gco:CharacterString>
+					</name>
+					<version>
+						<gco:CharacterString/>
+					</version>
+				</MD_Format>
+			</distributionFormat>
+			<distributionFormat>
+				<MD_Format>
+					<name>
+						<gco:CharacterString>File-Geodatabase</gco:CharacterString>
+					</name>
+					<version>
+						<gco:CharacterString/>
+					</version>
+				</MD_Format>
+			</distributionFormat>
+			<distributionFormat>
+				<MD_Format>
+					<name>
+						<gco:CharacterString>TXT</gco:CharacterString>
+					</name>
+					<version>
+						<gco:CharacterString/>
+					</version>
+				</MD_Format>
+			</distributionFormat>
+			<distributor>
+				<MD_Distributor>
+					<distributorContact>
+						<CI_ResponsibleParty>
+							<individualName>
+								<gco:CharacterString>BonaRes Data Centre</gco:CharacterString>
+							</individualName>
+							<organisationName>
+								<gco:CharacterString>Leibniz Centre for Agricultural Landscape Research (ZALF)</gco:CharacterString>
+							</organisationName>
+							<contactInfo>
+								<CI_Contact>
+									<phone>
+										<CI_Telephone>
+											<voice>
+												<gco:CharacterString>+49 33432 82 300</gco:CharacterString>
+											</voice>
+										</CI_Telephone>
+									</phone>
+									<address>
+										<CI_Address>
+											<deliveryPoint>
+												<gco:CharacterString>Eberswalder Strasse 84</gco:CharacterString>
+											</deliveryPoint>
+											<city>
+												<gco:CharacterString>Müncheberg</gco:CharacterString>
+											</city>
+											<administrativeArea>
+												<gco:CharacterString>Brandenburg</gco:CharacterString>
+											</administrativeArea>
+											<postalCode>
+												<gco:CharacterString>15374</gco:CharacterString>
+											</postalCode>
+											<country>
+												<gco:CharacterString>Germany</gco:CharacterString>
+											</country>
+											<electronicMailAddress>
+												<gco:CharacterString>bonares-datenzentrum@zalf.de</gco:CharacterString>
+											</electronicMailAddress>
+										</CI_Address>
+									</address>
+								</CI_Contact>
+							</contactInfo>
+							<role>
+								<CI_RoleCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_RoleCode" codeListValue="distributor">distributor</CI_RoleCode>
+							</role>
+						</CI_ResponsibleParty>
+					</distributorContact>
+				</MD_Distributor>
+			</distributor>
+			<transferOptions>
+				<MD_DigitalTransferOptions>
+					<onLine>
+						<CI_OnlineResource>
+							<linkage>
+								<URL>https://maps.bonares.de/mapapps/resources/apps/bonares/index.html?lang=en&amp;mid=23fc5638-f569-403d-9e8e-fbca87ae7792</URL>
+							</linkage>
+							<function>
+								<CI_OnLineFunctionCode codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_OnLineFunctionCode" codeListValue="download"/>
+							</function>
+						</CI_OnlineResource>
+					</onLine>
+				</MD_DigitalTransferOptions>
+			</transferOptions>
+		</MD_Distribution>
+	</gmd:distributionInfo>
+	<gmd:dataQualityInfo>
+		<gmd:DQ_DataQuality>
+			<gmd:scope>
+				<gmd:DQ_Scope>
+					<gmd:level>
+						<MD_ScopeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset"/>
+					</gmd:level>
+					<gmd:levelDescription xmlns:gco="http://www.isotc211.org/2005/gco" gco:nilReason="inapplicable"/>
+				</gmd:DQ_Scope>
+			</gmd:scope>
+			<gmd:report>
+				<gmd:DQ_DomainConsistency>
+					<gmd:result>
+						<gmd:DQ_ConformanceResult>
+							<gmd:specification>
+								<gmd:CI_Citation>
+									<gmd:title>
+										<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Individual</gco:CharacterString>
+									</gmd:title>
+									<gmd:date>
+										<gmd:CI_Date>
+											<gmd:date>
+												<gco:Date xmlns:gco="http://www.isotc211.org/2005/gco">2021-11-29</gco:Date>
+											</gmd:date>
+											<gmd:dateType>
+												<CI_DateTypeCode xmlns="http://www.isotc211.org/2005/gmd" codeList="http://standards.iso.org/ittf/PubliclyAvailableStandards/ISO_19139_Schemas/resources/codelist/ML_gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation"/>
+											</gmd:dateType>
+										</gmd:CI_Date>
+									</gmd:date>
+								</gmd:CI_Citation>
+							</gmd:specification>
+							<gmd:explanation>
+								<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">Unkown</gco:CharacterString>
+							</gmd:explanation>
+							<gmd:pass xmlns:gco="http://www.isotc211.org/2005/gco" gco:nilReason="unknown"/>
+						</gmd:DQ_ConformanceResult>
+					</gmd:result>
+				</gmd:DQ_DomainConsistency>
+			</gmd:report>
+			<gmd:lineage>
+				<gmd:LI_Lineage>
+					<gmd:statement>
+						<gco:CharacterString xmlns:gco="http://www.isotc211.org/2005/gco">2020-02-13 Data submitted to the BonaRes Data Centre 2021-03-31 Data imported to database 2021-11-29 Metadata xml for dataset created. Version 1.0 published in 2021-11-29 (1984-2009)
+Version 1.0 published in 2022-03-10 (1984-2009)</gco:CharacterString>
+					</gmd:statement>
+				</gmd:LI_Lineage>
+			</gmd:lineage>
+		</gmd:DQ_DataQuality>
+	</gmd:dataQualityInfo>
+</gmd:MD_Metadata>

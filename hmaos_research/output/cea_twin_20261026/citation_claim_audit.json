@@ -1,0 +1,106 @@
+{
+  "references": {
+    "1": {
+      "reference": "Elsevier. Computers and Electronics in Agriculture. Aims and scope. Accessed 26 October 2026.",
+      "url": "https://shop.elsevier.com/journals/computers-and-electronics-in-agriculture/0168-1699"
+    },
+    "2": {
+      "reference": "Chen D, Huang Y. Integrating reinforcement learning and large language models for crop production process management optimization and control through a new knowledge-based deep learning paradigm. Computers and Electronics in Agriculture. 2025;232:110028.",
+      "url": "https://doi.org/10.1016/j.compag.2025.110028"
+    },
+    "3": {
+      "reference": "Qiu J, Liu Y, Gao X, Huang Y, Zhang H, Tian F, Li W, Feng Z. AgriAgent: End-to-End Large Model Agent System Architecture for Agricultural Environment Control. Smart Agriculture. 2026;8(2):220\u2013236.",
+      "url": "https://doi.org/10.12133/j.smartag.SA202507042"
+    },
+    "4": {
+      "reference": "Berghuijs HNC, Silva JV, Reidsma P, de Wit AJW. Expanding the WOFOST crop model to explore options for sustainable nitrogen management: A study for winter wheat in the Netherlands. European Journal of Agronomy. 2024;154:127099.",
+      "url": "https://doi.org/10.1016/j.eja.2024.127099"
+    },
+    "5": {
+      "reference": "Wageningen University and Research. WOFOST World Food Studies. Model description and limitations. Accessed 26 October 2026.",
+      "url": "https://www.wur.nl/en/research/products-services/wofost-world-food-studies"
+    },
+    "6": {
+      "reference": "de Wit AJW. PCSE example notebooks. WOFOST 8.1 SNOMIN example and associated inputs. Pinned repository revision 0956456e154e78d977dbb2c87f6b7e59ccf18f04.",
+      "url": "https://github.com/ajwdewit/pcse_notebooks/tree/0956456e154e78d977dbb2c87f6b7e59ccf18f04"
+    },
+    "7": {
+      "reference": "USDA Agricultural Research Service. Data from Organic production reduces subsurface nitrate leaching and maintains crop yields in US Mollisol. Dataset version 1. Management workbook and metadata inspected; raw yield and nitrate targets not acquired in this stage.",
+      "url": "https://doi.org/10.15482/USDA.ADC/31370134.v1"
+    },
+    "8": {
+      "reference": "Rogovska N, Ruis SJ, Carney DB, Delate K, Wacha KM, Kovar JL, O\u2019Brien PL, Cambardella CA. Organic production reduces subsurface nitrate leaching and maintains crop yields in a US Mollisol. Journal of Environmental Quality. 2025;54:1875\u20131887.",
+      "url": "https://doi.org/10.1002/jeq2.70085"
+    },
+    "9": {
+      "reference": "PCSE documentation. Models available in PCSE. Development documentation viewed 26 October 2026; installed implementation separately verified as PCSE 6.0.13.",
+      "url": "https://pcse.readthedocs.io/en/develop/available_models.html"
+    }
+  },
+  "claims": [
+    {
+      "claim": "The immediate decision is to continue research, not submit this stage report as a completed superiority study. CEA explicitly emphasizes computational innovation and cautions that public-dataset prototyping can be preliminary. Its scope also includes simulation modelling; therefore a simulation study is not categorically excluded, but its novelty and validation must carry the argument.",
+      "references": [
+        1
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "Combining LLMs with crop-management simulators is already an established research direction. Chen and Huang discuss RL and LLM integration for crop management, including simulators and deployment challenges.",
+      "references": [
+        2
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "AgriAgent already combines a retriever, memory, an LLM and a constrained tool executor with DSSAT. Its reported comparison uses an unmanaged simulator baseline. HMAOS therefore cannot claim that an agent plus a crop model, retrieval or structured action validation is itself new.",
+      "references": [
+        3
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "SNOMIN extends WOFOST with soil and crop nitrogen processes. Its authors calibrated and evaluated their implementation using measured wheat data. Those published results support selecting a process model; they do not validate the new potato configuration or an organic-production transfer.",
+      "references": [
+        4
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "The screened Iowa archive contains management records, annual crop yields and monthly tile-drainage outcomes for an organic-production study. The associated paper concerns measured crop-system effects, not HMAOS interventions.",
+      "references": [
+        7,
+        8
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "WOFOST represents crop growth responses to soil, weather and management. The selected PCSE class combines water- and nitrogen-limited crop production, a multilayer water balance and SNOMIN. The installed package is PCSE 6.0.13; the online model table is supporting documentation rather than the version record.",
+      "references": [
+        5,
+        9
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "The crop and management inputs come from a pinned author-maintained example. Amendment properties in the software probe are constructed assumptions, not measurements or a certification decision. The subsoil conductivity-table convention is preserved from that example and flagged for independent review.",
+      "references": [
+        6
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    },
+    {
+      "claim": "A laptop simulation has no continuously synchronized physical farm counterpart in this work. \u201cFarm and crop simulator\u201d is currently the precise term; a validated digital-twin claim would need a defined physical counterpart, measured state synchronization and demonstrated fidelity. Organic management additionally depends on weeds, pests, disease, rotation and material eligibility. WOFOST\u2019s documented omissions make a comprehensive organic-farming efficacy claim particularly difficult.",
+      "references": [
+        5
+      ],
+      "verification": "primary source statement checked; scope limited to the sentence"
+    }
+  ],
+  "notes": [
+    "Scope and model claims checked against primary publisher or maintainer sources.",
+    "Primary scientific papers are distinguished from documentation and dataset records.",
+    "Uncited numerical findings derive from saved project artifacts, not literature.",
+    "This is a focused source check, not an exhaustive novelty review."
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {"source_id":"10.15482/USDA.ADC/1439968", "profile_depth_mm":1050.0,
+   "soil_variable":"SWD_105", "soil_unit":"mm", "demand_variable":"ETr (mm)",
+   "demand_interpretation":"previous-day calculated alfalfa-reference ET; not future demand",
+   "citation":"https://doi.org/10.15482/USDA.ADC/1439968"},
+  {"source_id":"10.15482/USDA.ADC/28586066.v2", "profile_depth_mm":1350.0,
+   "soil_variable":"Measured SWD to 1350 mm depth", "soil_unit":"mm",
+   "demand_variable":"Alfalfa Reference ETr",
+   "demand_interpretation":"previous-day calculated alfalfa-reference ET; not future demand",
+   "citation":"https://doi.org/10.15482/USDA.ADC/28586066.v2"},
+  {"source_id":"10.15482/USDA.ADC/1526332", "profile_depth_mm":1500.0,
+   "soil_variable":"495 mm field-capacity reference minus neutron-probe storage", "soil_unit":"mm",
+   "demand_variable":"ET in mm from 10.15482/USDA.ADC/1528081",
+   "demand_interpretation":"previous-day lysimeter ET; historical proxy, not reference ET or future demand",
+   "citation":"https://doi.org/10.15482/USDA.ADC/1526332",
+   "weather_citation":"https://doi.org/10.15482/USDA.ADC/1528081"}
+]

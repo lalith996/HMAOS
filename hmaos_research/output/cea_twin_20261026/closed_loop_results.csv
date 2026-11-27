@@ -1,0 +1,4 @@
+arm,decisions,storage_dry_matter_kg_ha,irrigation_mm,rejected_proposals,threshold_contract_disagreements,above_threshold_irrigations,ledger_reconciles,seconds
+capped_rule,17,15164.91265253126,160.0,0,0,0,True,0.13124308300029952
+local_genai,17,16251.355645445576,240.0,0,12,12,True,20.41538854200917
+local_genai_guarded,17,13538.229047786423,100.0,0,6,0,True,19.048220958007732

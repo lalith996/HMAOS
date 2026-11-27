@@ -1,0 +1,49 @@
+{
+  "candidate": "flux_online_10_45",
+  "development": [
+    "2002_F105_CO_FISE",
+    "2003_F105_CO_FISE",
+    "2009_F033_CO_RSIS",
+    "2014_F013B4_CO_ISOS",
+    "2016_F013B4_CO_ITR",
+    "2019_F013B4_CO_PIT",
+    "2021_F013B4_CO_ISSWC",
+    "2022_F013B4_CO_IRATE"
+  ],
+  "frozen_utc": "2026-10-22T06:56:46.159410+00:00",
+  "local_freeze_not_external_preregistration": true,
+  "reserved": [
+    "2023_F013B4_CO_IRATE",
+    "2023_F013B4_CO_TILL"
+  ],
+  "sha256": {
+    "data/raw/sat_next_candidate/maricopa/geojson/2002_F105_CO_FISE/2002_F105_CO_FISE_Plot.geojson": "f5facb5c1067c123e508c0e11499ee711f3da2f3ea562618a868196dd8a59490",
+    "data/raw/sat_next_candidate/maricopa/geojson/2002_F105_CO_FISE/2002_F105_CO_FISE_SoilWaterContent.geojson": "b2386a4aedd56cf6f5bc3235d1e273442d04c9a3194742cd7a09b4996cbb9de2",
+    "data/raw/sat_next_candidate/maricopa/geojson/2003_F105_CO_FISE/2003_F105_CO_FISE_Plot.geojson": "a0235739e0ed38183cc5c6416b2a60961c46bc2e4fd239d079c741ac13c857a5",
+    "data/raw/sat_next_candidate/maricopa/geojson/2003_F105_CO_FISE/2003_F105_CO_FISE_SoilWaterContent.geojson": "1bf2e8ee31e4ad49fd763aa2e19c0829204b24bc0674be03efe710192847a72e",
+    "data/raw/sat_next_candidate/maricopa/geojson/2009_F033_CO_RSIS/2009_F033_CO_RSIS_Plot.geojson": "b57e4943c109fbf007d9138c0df3ecd02b71084955cb74ab477bec2bbc12beb9",
+    "data/raw/sat_next_candidate/maricopa/geojson/2009_F033_CO_RSIS/2009_F033_CO_RSIS_SoilWaterContent.geojson": "7570a8266b6ed1cb97534b6351e4a5387b7d9c3de012cd4b841a46fe5c4fee5c",
+    "data/raw/sat_next_candidate/maricopa/geojson/2014_F013B4_CO_ISOS/2014_F013B4_CO_ISOS_Plot.geojson": "c6272b5d39142bcb5f5fb9d810a9adeb49665acf7f82e3f72a202c6acec000d3",
+    "data/raw/sat_next_candidate/maricopa/geojson/2014_F013B4_CO_ISOS/2014_F013B4_CO_ISOS_SoilWaterContent.geojson": "df554124a8bb33a7fb943a10fe37113a0c906833975549b2bb1dcd2d8da251d0",
+    "data/raw/sat_next_candidate/maricopa/geojson/2016_F013B4_CO_ITR/2016_F013B4_CO_ITR_Plot.geojson": "ad0097c4ac5382a982610dec7116ee7bb0c57e9d846d12688b12d65db7576f23",
+    "data/raw/sat_next_candidate/maricopa/geojson/2016_F013B4_CO_ITR/2016_F013B4_CO_ITR_SoilWaterContent.geojson": "d40c8ef3a2e4a2229254e91a8c206cb02c36a9852a70fb45815218e7fc3e424e",
+    "data/raw/sat_next_candidate/maricopa/geojson/2019_F013B4_CO_PIT/2019_F013B4_CO_PIT_Plot.geojson": "496bb137d43c5f353edf72c65a406cc807a07a93299a711590e100a53a42969d",
+    "data/raw/sat_next_candidate/maricopa/geojson/2019_F013B4_CO_PIT/2019_F013B4_CO_PIT_SoilWaterContent.geojson": "8bd7a3e9d1898747b71dd39857cd40c60398324873b648efa036574577f94089",
+    "data/raw/sat_next_candidate/maricopa/geojson/2021_F013B4_CO_ISSWC/2021_F013B4_CO_ISSWC_Plot.geojson": "b9e469b326b9b4c380d8f577a6e4644eae685353f24f0228cd1a1f9aa3e606c1",
+    "data/raw/sat_next_candidate/maricopa/geojson/2021_F013B4_CO_ISSWC/2021_F013B4_CO_ISSWC_SoilWaterContent.geojson": "dfb7df31f88f4fe7ec16bf60446c2baac9f2464deb8e6b56beed01f61bbd95d0",
+    "data/raw/sat_next_candidate/maricopa/geojson/2022_F013B4_CO_IRATE/2022_F013B4_CO_IRATE_Plot.geojson": "c92001094bd980edac7ef11683e245c828421c87024c26a47ec457e473a733a3",
+    "data/raw/sat_next_candidate/maricopa/geojson/2022_F013B4_CO_IRATE/2022_F013B4_CO_IRATE_SoilWaterContent.geojson": "ceb08f6e99049ea05cad5afa04133501eb114a52fef3ad8bbe0b47be0bfe1016",
+    "data/raw/sat_next_candidate/maricopa/geojson/Weather/AZMET_Maricopa_station.geojson": "4290bd94e46b54966726d2a3159e7387bb1786d32e49d70dd72f1a248a9e2e2f",
+    "docs/SAT_FLUX_PROTOCOL_20261022.md": "fa3631571398a78754f5785d362c17eb7da73e6aad8e059f7b6e4983e3d88530",
+    "output/sat_flux_20261022/development.json": "f14c8858a94cb16b0c85fcd00d438f2889729788b806cdb7ee343db4e7e3f519",
+    "output/sat_flux_20261022/fitted_model.json": "42da361bbaaf95540320b9e6fc81c8e51fa5c88891ece6448528680e7f6dfdac",
+    "src/hmaos/cotton_archive.py": "f826ae34e44c076d4f83741891be84cb7654d9551f54d6d4a4428c1f1b445281",
+    "src/hmaos/cotton_decision.py": "044a66236cd36fcaed100d0bdc4ab0466795a3a6b3e3c57b485d27f482290892",
+    "src/hmaos/cotton_flux_evaluation.py": "a0d3c0d82a445850c1c9ac360c707e71b76371e817361587e6497085196592e9",
+    "src/hmaos/cotton_flux_model.py": "ee2d14dd28df6a051a1619063d6adae25c8a18afe8b8ea550de3f647200a7a32",
+    "src/hmaos/cotton_online_value.py": "03e8822d6a9672120522723d83d0268b2109891f3ffb41d9e7dabe7f78a12e1c",
+    "tests/test_cotton_flux_model.py": "64ab76c7e09fc7cab0e3df51fa31b3e6ddc1d84451ce441d4a469d4a0edcb73d",
+    "tools/acquire_sat_flux.py": "0e6f20d14cbdd3929fe00e2c7ebf61cb87ac70e4fa102ed3da2fee08f3cdbb85",
+    "tools/run_sat_flux.py": "4d587ba385176c76c0a340efc7d8c15a68b9c9c2e746c1cf8a8d9761ce0873fb"
+  }
+}

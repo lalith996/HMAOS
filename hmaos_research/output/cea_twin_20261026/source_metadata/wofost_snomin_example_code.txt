@@ -1,0 +1,175 @@
+%matplotlib inline
+import sys
+from pathlib import Path
+
+from IPython.display import Code
+import yaml
+import pandas as pd
+import matplotlib
+matplotlib.style.use("ggplot")
+import matplotlib.pyplot as plt
+
+import pcse
+from pcse.input import YAMLCropDataProvider
+
+print("This notebook was built with:")
+print(f"python version: {sys.version}")
+print(f"PCSE version: {pcse.__version__}")
+
+data_dir = Path.cwd() / "data" / "wofost81"
+input_dir = data_dir / "input"
+crop_dir = input_dir / "crop"
+output_dir = data_dir / "output"
+output_dir.mkdir(parents=True, exist_ok=True)
+sys.path.append(str(data_dir))
+
+crop_dict = YAMLCropDataProvider(fpath=crop_dir)
+
+PFFieldCapacity = 2.0
+PFWiltingPoint = 4.2
+SurfaceConductivity = 75.
+
+Thickness = [25., 15., 20., 60]
+nlayers = len(Thickness)
+CNRatioSOMI = [17., 25., 25., 25.]
+CRAIRC = [0.09, 0.09, 0.09, 0.09]
+FSOMI = [0.05, 0.02, 0.01, 0.]
+RHOD = [1.375, 1.576, 1.633, 1.672]
+Soil_pH = [4.8, 4.5, 4.5, 4.7]
+
+from w81_plotting import plot_SNOMIN_parameters
+fig = plot_SNOMIN_parameters(Thickness, CNRatioSOMI, CRAIRC, FSOMI, RHOD, Soil_pH)
+
+alpha = [0.02164487, 0.01608317, 0.01608317, 0.01598691]
+k_sat = [83.24163508, 22.76175599, 22.76175599, 22.32215442]
+labda = [7.20207718, 2.43966226, 2.43966226, 2.8679672]
+n = [1.34877009, 1.52441823, 1.52441823, 2.16275113]
+theta_r = [0.02, 0.02, 0.02, 0.01]
+theta_s = [0.43387803, 0.3870639, 0.3870639, 0.36584689]
+
+pFs = [-1.0, 1.0, 1.3, 1.7, 2.0, 2.3, 2.4, 2.7, 3.0, 3.3, 3.7, 4.0, 4.2, 6.0]
+
+from vangenuchten import calculate_water_potential_form_pf, calculate_soil_moisture_content, calculate_log10_hydraulic_conductivity
+
+CONDfromPF_perlayer = []
+SMfromPF_perlayer = []
+
+for i in range(nlayers):
+    CONDfromPF = []
+    SMfromPF = []
+    for j, pF in enumerate(pFs):
+        r = calculate_soil_moisture_content(pF, alpha[i], n[i], theta_r[i], theta_s[i])
+        SMfromPF.extend([pF, r])
+        r = calculate_log10_hydraulic_conductivity(pF, alpha[i], labda[i],k_sat[i], n[i])
+        CONDfromPF.extend([pF, r])
+    CONDfromPF_perlayer.append(CONDfromPF)
+    SMfromPF_perlayer.append(SMfromPF)
+
+from w81_plotting import plot_pF_vs_soilmoisture
+fig = plot_pF_vs_soilmoisture(SMfromPF_perlayer, Thickness, pFs)
+
+from w81_plotting import plot_pF_vs_conductivity
+fig = plot_pF_vs_conductivity(CONDfromPF_perlayer, Thickness, pFs)
+
+from vangenuchten import make_string_table
+
+# below we generate the header of the soil input file as YAML input structure
+soil_input_yaml = f"""
+RDMSOL: {sum(Thickness)}
+SoilProfileDescription:
+    PFWiltingPoint: {PFWiltingPoint}
+    PFFieldCapacity: {PFFieldCapacity}
+    SurfaceConductivity: {SurfaceConductivity}
+    GroundWater: false
+    SoilLayers:
+"""
+
+# Here we generate the properties for each soil layer including layer thickness, hydraulic properties, 
+# organic matter content, etc.
+for i in range(nlayers):
+    s = f"""    - Thickness: {Thickness[i]}
+      CNRatioSOMI: {CNRatioSOMI[i]}
+      CRAIRC: {CRAIRC[i]}
+      FSOMI: {FSOMI[i]}
+      RHOD: {RHOD[i]}
+      Soil_pH: {Soil_pH[i]}
+      SMfromPF: {make_string_table(SMfromPF_perlayer[i])}
+      CONDfromPF: {make_string_table(CONDfromPF_perlayer[i])}
+"""
+    soil_input_yaml += s
+
+# A SubSoilType needs to be defined. In this case we make the subsoil equal to the properties
+# of the deepest soil layer.
+soil_input_yaml += \
+f"""    SubSoilType:
+      CNRatioSOMI: {CNRatioSOMI[-1]}
+      CRAIRC: {CRAIRC[-1]}
+      FSOMI: {FSOMI[-1]}
+      RHOD: {RHOD[-1]}
+      Soil_pH: {Soil_pH[-1]}
+      Thickness: {Thickness[-1]}
+      SMfromPF: {make_string_table(SMfromPF_perlayer[-1])}
+      CONDfromPF: {make_string_table(CONDfromPF_perlayer[i-1])}
+"""
+
+# Parse YAML into a valid soil dict first
+soil_dict = yaml.safe_load(soil_input_yaml)
+
+# Print the soil input data structure
+Code(soil_input_yaml, language="python")
+
+from pcse.input import WOFOST81SiteDataProvider_SNOMIN
+site_dict = WOFOST81SiteDataProvider_SNOMIN(A0SOM=24.0,
+                                            CNRatioBio=9.0,
+                                            CO2=400.,
+                                            FASDIS=0.5,
+                                            IFUNRN=0,
+                                            KDENIT_REF=0.06,
+                                            KNIT_REF=1.0,
+                                            KSORP=0.0005,
+                                            MRCDIS=0.001,
+                                            NH4ConcR=1.0,
+                                            NH4I=[5., 0., 0., 0.],
+                                            NO3ConcR=4.0,
+                                            NO3I=[30., 0., 0., 0.],
+                                            NOTINF=1.0,
+                                            WFPS_CRIT=0.8,
+                                            SMLIM=0.31,
+                                            SSI=0.,
+                                            SSMAX=0.,
+                                            WAV=30.)
+
+from pcse.input import YAMLAgroManagementReader
+agro_dir = input_dir / "agro"
+agro_fname = agro_dir / "example_agro.yaml"
+agro_dict = YAMLAgroManagementReader(agro_fname)
+
+from pcse.input import ExcelWeatherDataProvider
+weather_dir = input_dir / "weather"
+weather_fname = weather_dir / "example_weather.xlsx"
+wdp = ExcelWeatherDataProvider(weather_fname)
+
+from pcse.base import ParameterProvider
+parameters = ParameterProvider(sitedata=site_dict, soildata = soil_dict, cropdata=crop_dict)
+
+from pcse.models import Wofost81_NWLP_MLWB_SNOMIN
+
+wofost = Wofost81_NWLP_MLWB_SNOMIN(parameters, wdp, agro_dict)
+wofost.run_till_terminate()
+df_output = pd.DataFrame(wofost.get_output())
+
+output_fp = output_dir / "example_output.xlsx"
+df_output.to_excel(output_fp)
+
+from w81_plotting import plot_w72_variables
+fig = plot_w72_variables(df_output)
+
+from w81_plotting import plot_w81_soil_variables
+fig = plot_w81_soil_variables(df_output, Thickness)
+
+from w81_plotting import plot_w81_crop_variables
+fig = plot_w81_crop_variables(df_output)
+
+from w81_plotting import plot_w81_soil_totals
+fig = plot_w81_soil_totals(df_output, Thickness, nlayers)
+

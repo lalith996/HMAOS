@@ -1,0 +1,18 @@
+[
+  {
+    "file": "data/raw/cea_inputs_20261027/cirad/management.xlsx",
+    "url": "https://dataverse.cirad.fr/api/access/datafile/29458",
+    "status": 200,
+    "sha256": "b29d1c8838b76b47043c3e39c5871df9dce93332a9d6813ee510f94805e9f59c",
+    "bytes": 15325,
+    "scope": "management or fertilizer inputs; no crop outcome files requested"
+  },
+  {
+    "file": "data/raw/cea_inputs_20261027/cirad/fertilization.xlsx",
+    "url": "https://dataverse.cirad.fr/api/access/datafile/29460",
+    "status": 200,
+    "sha256": "92470c9101f713cf10e2501c486297d6da8fc994ebf162fff5d54fd6f322eef1",
+    "bytes": 31808,
+    "scope": "management or fertilizer inputs; no crop outcome files requested"
+  }
+]

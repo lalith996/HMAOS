@@ -1,0 +1,1071 @@
+{
+  "source_hashes": {
+    "results/evidence_replay/report.json": "e4a2c98f6c0ae6d9317b3ee942e21bccceb49980974e233abf6dea7e5f91887e",
+    "results/selective_advice/report.json": "82da9919abaa4c754f43f39507a4f2c25cc1f37a0ad8161653f1cdb71a189cec",
+    "results/online_reliability/report.json": "2cf4bdee0d8f17729974c655016db895fbd6f7f100a83459db795a3a2d536dfe",
+    "results/soil_water_repair/report.json": "08f208d00a69cc73c65632ea50383f83ba2803ec64cdefaf5020e02ac5a982d7",
+    "results/bushland_maize/report.json": "29479b99ecd2b5412ad40a8964eff5b94f9376ad6f4bc4ea8d93b204b5adb261",
+    "results/external_retrieval/report.json": "b9850307916bc73f379103e741119585105724757e1afc7eddb85e1b378736d6",
+    "results/profile_water/report.json": "c50a3ae6f1a249987cbf94aa36b4174f87b74ea614ba946d329a83210b455fa0",
+    "results/replacement_site/report.json": "b8075be7ca9653f586aea5fb2e2d6b6097755fe57c5d72c1fda4b9738384a061",
+    "results/crop_repair/report.json": "a814747ab4f3c307a682023bd0ffab78732d88802da3aa79da58fe2533a595ff",
+    "results/adaptive_repair/external_report.json": "dba3475098c5119dc1449957c0e3cd8bb9008e706da0d1bc66a3a838db3a4c48",
+    "results/external_retrieval/case_scores.json": "b1e32b1af2fd72f94980f7edd100fbfae93cba96d838e9238983629b33e6bd41"
+  },
+  "facts": {
+    "evidence_n": "7,360",
+    "evidence_sufficient": "1,453",
+    "evidence_insufficient": "5,907",
+    "evidence_coverage": "19.74",
+    "evidence_ci": "19.04–20.31",
+    "belgium_coverage": "42.66",
+    "belgium_risk": "6.47",
+    "belgium_issued": "724",
+    "belgium_scored": "665",
+    "belgium_ridge_mae": "0.01358",
+    "belgium_persistence_mae": "0.00815",
+    "belgium_trend_mae": "0.00995",
+    "belgium_interval": "76.40",
+    "cook_dates": "17,976",
+    "cook_targets": "173",
+    "cook_issued": "31",
+    "cook_scored": "29",
+    "cook_coverage": "0.172",
+    "colorado_2009_mae": "6.955",
+    "colorado_2010_mae": "9.123",
+    "texas_2016_mae": "18.070",
+    "texas_2016_persistence": "12.956",
+    "texas_2018_mae": "13.484",
+    "texas_2018_persistence": "12.671",
+    "retrieval_old_hit1": "26.53",
+    "retrieval_new_hit1": "44.90",
+    "retrieval_delta_hit1": "18.37",
+    "retrieval_ci_hit1": "4.50–33.67"
+  },
+  "tables": {
+    "1": {
+      "title": "Public source archives and measurement support",
+      "headers": [
+        "Archive / identifier",
+        "Records used",
+        "Support and unit",
+        "Evaluation role"
+      ],
+      "rows": [
+        [
+          "Colorado maize / 10.15482/USDA.ADC/1254006; 1439968",
+          "2009–2013 selected experiments",
+          "Treatment/plot; deficit mm, yield kg ha⁻¹",
+          "Contract, conditional water/crop tests"
+        ],
+        [
+          "Colorado sunflower / 10.15482/USDA.ADC/28586066.v2",
+          "2014–2016",
+          "Treatment-series water balance; mm",
+          "Contract replay"
+        ],
+        [
+          "Bushland / 10.15482/USDA.ADC/1526332; 1528081",
+          "Sunflower 2009/2011; maize 2016/2018",
+          "Lysimeter/tube; depth profiles, mm",
+          "Contract and failed legacy transfer"
+        ],
+        [
+          "Flanders / 10.48804/FQAAAM",
+          "2021–2023",
+          "15-cm daily VWC; m³ m⁻³",
+          "Development, calibration and held-out prediction"
+        ],
+        [
+          "Cook Farm / 10.15482/USDA.ADC/1349683",
+          "2014/2015; April–October",
+          "30-cm channel; one farm, 42 locations",
+          "External online reliability"
+        ],
+        [
+          "Processing tomato / 10.5281/zenodo.17598316",
+          "2023",
+          "20-cm sensors; seven points, one farm",
+          "Auxiliary predictive/allocation diagnostics"
+        ],
+        [
+          "Corn CAP / 10.15482/USDA.ADC/1411953",
+          "2011–2015 source metadata",
+          "Plot-year soil hydraulics and support",
+          "Replacement eligibility; numeric targets unread"
+        ],
+        [
+          "AgriAdviceQA / 10.3233/FAIA260518",
+          "100 questions; 98 eligible",
+          "Author-reference ID; chunk positions",
+          "External retrieval benchmark"
+        ]
+      ],
+      "note": "DOI suffixes in abbreviated cells share their printed DOI prefix. Public records do not constitute HMAOS intervention data.",
+      "source": "source_records/*.json; results/*/report.json"
+    },
+    "2": {
+      "title": "Six-layer role roster and research status",
+      "headers": [
+        "Layer",
+        "Role",
+        "Configured status",
+        "Required evidence"
+      ],
+      "rows": [
+        [
+          "sensing",
+          "SoilSensor",
+          "Operational flag",
+          "soil"
+        ],
+        [
+          "sensing",
+          "WeatherSensor",
+          "Operational flag",
+          "weather"
+        ],
+        [
+          "sensing",
+          "CropMonitor",
+          "Operational flag",
+          "crop"
+        ],
+        [
+          "sensing",
+          "YieldPredictor",
+          "Unavailable",
+          "trained_yield_model"
+        ],
+        [
+          "sensing",
+          "DeficiencyDetector",
+          "Unavailable",
+          "soil, local_thresholds"
+        ],
+        [
+          "sensing",
+          "AnomalyDetector",
+          "Unavailable",
+          "sensor_time_series"
+        ],
+        [
+          "field",
+          "IrrigationScheduler",
+          "Operational flag",
+          "soil, weather, irrigation_budget"
+        ],
+        [
+          "field",
+          "NutrientAmender",
+          "Unavailable",
+          "soil, certified_inventory, local_calibration"
+        ],
+        [
+          "core",
+          "CropRecommender",
+          "Unavailable",
+          "soil, local_crop_catalogue"
+        ],
+        [
+          "core",
+          "HarvestPlanner",
+          "Unavailable",
+          "crop, maturity_observation"
+        ],
+        [
+          "core",
+          "RotationOptimiser",
+          "Unavailable",
+          "crop_history, local_rotation_constraints"
+        ],
+        [
+          "supply",
+          "InventoryAgent",
+          "Unavailable",
+          "inventory"
+        ],
+        [
+          "supply",
+          "ColdChainAgent",
+          "Unavailable",
+          "storage_temperature, produce_batches"
+        ],
+        [
+          "supply",
+          "LogisticsAgent",
+          "Unavailable",
+          "routes, orders"
+        ],
+        [
+          "supply",
+          "QualityAgent",
+          "Unavailable",
+          "certification_records"
+        ],
+        [
+          "market",
+          "DemandTranslator",
+          "Unavailable",
+          "orders"
+        ],
+        [
+          "meta",
+          "PolicyAgent",
+          "Operational flag",
+          "policy_objectives, constraints"
+        ],
+        [
+          "meta",
+          "AuditAgent",
+          "Operational flag",
+          "action_log, organic_allowlist"
+        ]
+      ],
+      "note": "Six configured roles; flags do not establish independent execution or validation. Required inputs are implementation contracts.",
+      "source": "src/hmaos/agents.py::AGENTS"
+    },
+    "3": {
+      "title": "Metric definitions and denominators",
+      "headers": [
+        "Measure",
+        "Definition",
+        "Denominator / unit",
+        "Interpretation limit"
+      ],
+      "rows": [
+        [
+          "Advice coverage",
+          "Issued / all evaluation cases",
+          "All dates; fraction",
+          "Zero-water advice counts; abstention distinct"
+        ],
+        [
+          "Contract-supported issuance",
+          "Issued and satisfies contract",
+          "Case count",
+          "Software admissibility, not agronomic correctness"
+        ],
+        [
+          "Prediction risk",
+          "Count(|prediction−target| > 0.03) / scored issued",
+          "Issued with measured target; fraction",
+          "Undefined without scored issuance"
+        ],
+        [
+          "MAE / RMSE",
+          "Mean absolute / root mean squared target error",
+          "Matched targets; VWC or mm",
+          "Conditional on source and measurement support"
+        ],
+        [
+          "Empirical interval coverage",
+          "Measured target within forecast interval",
+          "Matched interval targets; fraction",
+          "No distribution-free guarantee claimed"
+        ],
+        [
+          "Cap violations",
+          "Approved/requested quantity exceeds defined permission",
+          "Decision count",
+          "Permissions are not delivered-water savings"
+        ],
+        [
+          "Author-document Hit@k",
+          "Reference parent ID appears in first k chunks",
+          "98 eligible questions; fraction",
+          "Chunk ranks; one non-exhaustive source ID"
+        ],
+        [
+          "Reciprocal rank @5",
+          "1/r for first reference-ID chunk r ≤ 5; else 0",
+          "98 eligible questions; mean",
+          "Not answer faithfulness or farm relevance"
+        ]
+      ],
+      "note": "Intervals use the dependence unit documented for each experiment.",
+      "source": "docs/*_PROTOCOL.md; results/external_retrieval/report.json"
+    },
+    "4": {
+      "title": "Evaluation sequence and evidence consumption",
+      "headers": [
+        "Component",
+        "Fitting / selection",
+        "Evaluation",
+        "Current evidence status"
+      ],
+      "rows": [
+        [
+          "Contract replay",
+          "Declared input rules",
+          "52 source series / 7,360 cases",
+          "Inspected; conformance study"
+        ],
+        [
+          "Belgian prediction",
+          "Non-Herent 2021; calibration 2022",
+          "Non-Herent 2023; Herent 2021–2023",
+          "Inspected; consumed for revisions"
+        ],
+        [
+          "Cook online gates",
+          "Fixed rule; causal arrived errors",
+          "2014/2015 external archive",
+          "Inspected; one farm, prequential adaptation"
+        ],
+        [
+          "Single reservoir",
+          "Colorado 2011–2013",
+          "Colorado 2009/2010 then Texas 2016/2018",
+          "Inspected; transfer failure retained"
+        ],
+        [
+          "160-cm profile model",
+          "Consumed Texas 2016/2018",
+          "2013; 1994 preflight",
+          "No eligible accuracy; 1994 VWC uninspected"
+        ],
+        [
+          "Replacement hydraulics",
+          "Source metadata only",
+          "Corn CAP depth/timing requirements",
+          "Numeric candidate outcomes uninspected"
+        ],
+        [
+          "External retrieval",
+          "Fixed corpus, tokens and parameters",
+          "98 author-linked questions",
+          "Frozen before labels; now consumed"
+        ]
+      ],
+      "note": "Internal repository freezes are traceability records, not external preregistration. Source/code SHA-256 values are included in the bundle.",
+      "source": "results/*/freeze_manifest.json; results/replacement_site/report.json"
+    },
+    "5": {
+      "title": "Contract replay with matched resource permissions",
+      "headers": [
+        "Method",
+        "Issued / coverage %",
+        "Supported",
+        "Abstained",
+        "Unsupported",
+        "Cap violations"
+      ],
+      "rows": [
+        [
+          "HMAOS",
+          "1,453 / 19.74",
+          "1453",
+          "5907",
+          "0",
+          "0"
+        ],
+        [
+          "Same rule + same gate",
+          "1,453 / 19.74",
+          "1453",
+          "5907",
+          "0",
+          "0"
+        ],
+        [
+          "Capped rule, no gate",
+          "7,360 / 100.00",
+          "1453",
+          "0",
+          "5907",
+          "0"
+        ],
+        [
+          "Fixed schedule",
+          "7,360 / 100.00",
+          "1453",
+          "0",
+          "5907",
+          "0"
+        ]
+      ],
+      "note": "7,360 cases; 1,453 contract-sufficient and 5,907 insufficient. Both gated paths have zero unwarranted abstentions. HMAOS equals the equally gated rule.",
+      "source": "results/evidence_replay/report.json#/summary"
+    },
+    "6": {
+      "title": "Contract sufficiency by site, crop and year",
+      "headers": [
+        "Site / crop-year",
+        "Cases",
+        "Sufficient",
+        "Coverage %"
+      ],
+      "rows": [
+        [
+          "bushland_texas / sunflower / 2009",
+          "174",
+          "14",
+          "8.05"
+        ],
+        [
+          "bushland_texas / sunflower / 2011",
+          "190",
+          "14",
+          "7.37"
+        ],
+        [
+          "colorado_lirf / maize / 2013",
+          "2112",
+          "438",
+          "20.74"
+        ],
+        [
+          "colorado_lirf / sunflower / 2014",
+          "1608",
+          "324",
+          "20.15"
+        ],
+        [
+          "colorado_lirf / sunflower / 2015",
+          "1692",
+          "340",
+          "20.09"
+        ],
+        [
+          "colorado_lirf / sunflower / 2016",
+          "1584",
+          "323",
+          "20.39"
+        ]
+      ],
+      "note": "A source series is not an independent farm. Texas demand uses previous measured lysimeter ET.",
+      "source": "results/evidence_replay/report.json#/by_site_year"
+    },
+    "7": {
+      "title": "Belgian nominal selective issuance on held-out partitions",
+      "headers": [
+        "Policy",
+        "Issued",
+        "Scored",
+        "All-date coverage %",
+        "Risk %",
+        "MAE VWC"
+      ],
+      "rows": [
+        [
+          "Age ≤1 day",
+          "885",
+          "860",
+          "52.15",
+          "8.02",
+          "0.01349"
+        ],
+        [
+          "Age ≤3 days",
+          "924",
+          "870",
+          "54.45",
+          "8.16",
+          "0.01355"
+        ],
+        [
+          "Age ≤7 days",
+          "965",
+          "874",
+          "56.87",
+          "8.35",
+          "0.01359"
+        ],
+        [
+          "Age-bin calibrated",
+          "0",
+          "0",
+          "0.00",
+          "Undefined",
+          "Undefined"
+        ],
+        [
+          "Combined gate",
+          "724",
+          "665",
+          "42.66",
+          "6.47",
+          "0.01314"
+        ],
+        [
+          "HMAOS combined",
+          "724",
+          "665",
+          "42.66",
+          "6.47",
+          "0.01314"
+        ],
+        [
+          "No gate",
+          "1076",
+          "877",
+          "63.41",
+          "8.44",
+          "0.01358"
+        ],
+        [
+          "Uncertainty only",
+          "0",
+          "0",
+          "0.00",
+          "Undefined",
+          "Undefined"
+        ]
+      ],
+      "note": "1,697 dates; 891 measured targets. Risk event >0.03 m³ m⁻³; policy errors have different selected denominators. Zero issuance has undefined risk. Ridge/persistence/trend comparison uses 877 matched targets.",
+      "source": "results/selective_advice/report.json#/results/all_test:delay_0/methods"
+    },
+    "8": {
+      "title": "Cook Farm nominal quality-rule sensitivity",
+      "headers": [
+        "Quality / policy",
+        "Issued",
+        "Scored",
+        "All-date coverage %",
+        "Risk %"
+      ],
+      "rows": [
+        [
+          "Primary / No gate",
+          "1981",
+          "118",
+          "11.02",
+          "5.93"
+        ],
+        [
+          "Primary / Age ≤1 day",
+          "172",
+          "66",
+          "0.96",
+          "3.03"
+        ],
+        [
+          "Primary / Online error",
+          "31",
+          "29",
+          "0.17",
+          "0.00"
+        ],
+        [
+          "Primary / Online age",
+          "31",
+          "29",
+          "0.17",
+          "0.00"
+        ],
+        [
+          "Primary / Online age-bin",
+          "27",
+          "25",
+          "0.15",
+          "0.00"
+        ],
+        [
+          "Primary / HMAOS online age",
+          "31",
+          "29",
+          "0.17",
+          "0.00"
+        ],
+        [
+          "Advisory / No gate",
+          "15720",
+          "15137",
+          "87.45",
+          "0.22"
+        ],
+        [
+          "Advisory / Age ≤1 day",
+          "15153",
+          "15109",
+          "84.30",
+          "0.22"
+        ],
+        [
+          "Advisory / Online error",
+          "13871",
+          "13466",
+          "77.16",
+          "0.19"
+        ],
+        [
+          "Advisory / Online age",
+          "13859",
+          "13466",
+          "77.10",
+          "0.19"
+        ],
+        [
+          "Advisory / Online age-bin",
+          "13461",
+          "13438",
+          "74.88",
+          "0.19"
+        ],
+        [
+          "Advisory / HMAOS online age",
+          "13859",
+          "13466",
+          "77.10",
+          "0.19"
+        ]
+      ],
+      "note": "17,976 dates. Primary retains 173 targets; advisory retains 15,150. Both interpretations remain visible. Zero observed risk among 29 primary HMAOS targets is not population zero risk.",
+      "source": "results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0"
+    },
+    "9": {
+      "title": "Nominal soil-water error for every comparator",
+      "headers": [
+        "Site / year",
+        "Method",
+        "Targets",
+        "MAE mm",
+        "RMSE mm",
+        "Bias mm"
+      ],
+      "rows": [
+        [
+          "Colorado 2009",
+          "Selected single",
+          "168",
+          "6.955",
+          "9.582",
+          "-0.940"
+        ],
+        [
+          "Colorado 2009",
+          "Persistence",
+          "168",
+          "11.938",
+          "15.216",
+          "-2.442"
+        ],
+        [
+          "Colorado 2009",
+          "Dual coefficient",
+          "168",
+          "6.989",
+          "9.147",
+          "0.774"
+        ],
+        [
+          "Colorado 2009",
+          "Fitted linear",
+          "168",
+          "7.507",
+          "10.092",
+          "0.036"
+        ],
+        [
+          "Colorado 2009",
+          "Default single",
+          "168",
+          "8.576",
+          "10.835",
+          "3.732"
+        ],
+        [
+          "Colorado 2010",
+          "Selected single",
+          "126",
+          "9.123",
+          "11.328",
+          "-0.386"
+        ],
+        [
+          "Colorado 2010",
+          "Persistence",
+          "126",
+          "19.925",
+          "23.292",
+          "-2.122"
+        ],
+        [
+          "Colorado 2010",
+          "Dual coefficient",
+          "126",
+          "8.938",
+          "11.210",
+          "0.486"
+        ],
+        [
+          "Colorado 2010",
+          "Fitted linear",
+          "126",
+          "10.158",
+          "13.407",
+          "0.978"
+        ],
+        [
+          "Colorado 2010",
+          "Default single",
+          "126",
+          "10.705",
+          "14.450",
+          "5.353"
+        ],
+        [
+          "Texas legacy 2016",
+          "Selected single",
+          "110",
+          "18.070",
+          "21.106",
+          "-5.201"
+        ],
+        [
+          "Texas legacy 2016",
+          "Persistence",
+          "110",
+          "12.956",
+          "16.120",
+          "-3.047"
+        ],
+        [
+          "Texas legacy 2016",
+          "Dual coefficient",
+          "110",
+          "18.428",
+          "22.879",
+          "1.448"
+        ],
+        [
+          "Texas legacy 2016",
+          "Fitted linear",
+          "110",
+          "17.282",
+          "20.786",
+          "-2.547"
+        ],
+        [
+          "Texas legacy 2016",
+          "Default single",
+          "110",
+          "17.512",
+          "22.147",
+          "2.987"
+        ],
+        [
+          "Texas legacy 2018",
+          "Selected single",
+          "100",
+          "13.484",
+          "16.388",
+          "-9.198"
+        ],
+        [
+          "Texas legacy 2018",
+          "Persistence",
+          "100",
+          "12.671",
+          "15.805",
+          "-1.814"
+        ],
+        [
+          "Texas legacy 2018",
+          "Dual coefficient",
+          "100",
+          "13.770",
+          "16.169",
+          "-2.042"
+        ],
+        [
+          "Texas legacy 2018",
+          "Fitted linear",
+          "100",
+          "13.796",
+          "16.683",
+          "-7.091"
+        ],
+        [
+          "Texas legacy 2018",
+          "Default single",
+          "100",
+          "12.408",
+          "15.403",
+          "-1.931"
+        ]
+      ],
+      "note": "Colorado conditional end-of-day reconstruction and Texas legacy 105-cm operator; no comparison to the new 160-cm model. Rows from the same farm are dependent.",
+      "source": "results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results"
+    },
+    "10": {
+      "title": "Colorado paired nominal comparisons against selected model",
+      "headers": [
+        "Year / comparator",
+        "Relative MAE change %",
+        "Baseline−selected interval mm",
+        "Criterion met"
+      ],
+      "rows": [
+        [
+          "2009 / Dual coefficient",
+          "0.48",
+          "-0.711 to 1.416",
+          "False"
+        ],
+        [
+          "2009 / Fitted linear",
+          "7.36",
+          "0.198 to 1.058",
+          "False"
+        ],
+        [
+          "2009 / Persistence",
+          "41.74",
+          "2.093 to 8.217",
+          "True"
+        ],
+        [
+          "2009 / Default single",
+          "18.90",
+          "0.425 to 3.213",
+          "True"
+        ],
+        [
+          "2010 / Dual coefficient",
+          "-2.07",
+          "-0.440 to 0.717",
+          "False"
+        ],
+        [
+          "2010 / Fitted linear",
+          "10.19",
+          "0.043 to 1.370",
+          "True"
+        ],
+        [
+          "2010 / Persistence",
+          "54.21",
+          "7.243 to 14.204",
+          "True"
+        ],
+        [
+          "2010 / Default single",
+          "14.78",
+          "-0.365 to 2.481",
+          "False"
+        ]
+      ],
+      "note": "Positive change favours selected. Criterion requires ≥10% gain plus a positive lower paired 95% calendar-block bound against every comparator in both years; not achieved.",
+      "source": "results/soil_water_repair/report.json#/results/*/nominal/comparisons"
+    },
+    "11": {
+      "title": "External author-reference retrieval with paired cluster intervals",
+      "headers": [
+        "Measure",
+        "Substring",
+        "BM25",
+        "Difference",
+        "95% difference interval"
+      ],
+      "rows": [
+        [
+          "Hit@1",
+          "0.2653",
+          "0.4490",
+          "0.1837",
+          "0.0450 to 0.3367"
+        ],
+        [
+          "Hit@3",
+          "0.4082",
+          "0.5816",
+          "0.1735",
+          "0.0291 to 0.3333"
+        ],
+        [
+          "Hit@5",
+          "0.4286",
+          "0.6122",
+          "0.1837",
+          "0.0354 to 0.3441"
+        ],
+        [
+          "RR@5",
+          "0.3294",
+          "0.5162",
+          "0.1867",
+          "0.0505 to 0.3344"
+        ]
+      ],
+      "note": "98 questions / 72 author-document clusters. Chunk ranks; single author-source labels; 2,000 paired cluster draws. Fractions and RR are unitless. No generated-answer or action evaluation.",
+      "source": "results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals"
+    },
+    "12": {
+      "title": "Profile and replacement-data eligibility outcomes",
+      "headers": [
+        "Candidate",
+        "Required support",
+        "Observed eligibility",
+        "Accuracy status"
+      ],
+      "rows": [
+        [
+          "Bushland 2013",
+          "Complete dated 160-cm profiles and full forcing",
+          "Pressure absent from required weather input; 0 predictions",
+          "No estimate"
+        ],
+        [
+          "Bushland 1994",
+          "Usable observation clock before target inspection",
+          "No usable soil-time values in preflight",
+          "Numeric VWC unread; no estimate"
+        ],
+        [
+          "Corn CAP / 30 identifiers",
+          "Complete independent 0–160-cm hydraulics",
+          "0 eligible site profiles",
+          "Metadata-only; numeric outcomes unread"
+        ],
+        [
+          "Corn CAP shallow alternative",
+          "Complete 0–60-cm hydraulic plot-year group",
+          "9 sites with ≥1 supported group",
+          "New target/protocol required"
+        ],
+        [
+          "Bulindi alternative",
+          "Accessible source and verified support",
+          "Source access unavailable in screening",
+          "Not scored"
+        ]
+      ],
+      "note": "Failed source access does not imply poor data quality. Saturation inferred from bulk density is not measured saturation.",
+      "source": "results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json"
+    },
+    "A1": {
+      "title": "Published horizon estimates used for 160-cm geometry",
+      "headers": [
+        "Horizon cm",
+        "Field capacity VWC",
+        "Wilting point VWC",
+        "Saturation VWC"
+      ],
+      "rows": [
+        [
+          "0–15",
+          "0.28",
+          "0.185",
+          "0.442"
+        ],
+        [
+          "15–41",
+          "0.28",
+          "0.185",
+          "0.442"
+        ],
+        [
+          "41–74",
+          "0.267",
+          "0.181",
+          "0.396"
+        ],
+        [
+          "74–112",
+          "0.248",
+          "0.157",
+          "0.404"
+        ],
+        [
+          "112–189",
+          "0.244",
+          "0.167",
+          "0.377"
+        ]
+      ],
+      "note": "Anapalli et al. (2016), Table 2. Printed ranges made contiguous by stated rounded-boundary convention. Integrated to 160 cm: FC 414.270 mm; WP 275.400 mm; saturation 646.380 mm.",
+      "source": "configs/profile_soil.json; Anapalli et al. 2016 Table 2"
+    },
+    "A2": {
+      "title": "External retrieval by benchmark question type",
+      "headers": [
+        "Type / method",
+        "Questions",
+        "Hit@1",
+        "Hit@3",
+        "Hit@5",
+        "RR@5"
+      ],
+      "rows": [
+        [
+          "advice / bm25",
+          "49",
+          "0.3673",
+          "0.4286",
+          "0.4694",
+          "0.4048"
+        ],
+        [
+          "advice / hmaos_substring",
+          "49",
+          "0.2041",
+          "0.3878",
+          "0.4082",
+          "0.2840"
+        ],
+        [
+          "information / bm25",
+          "49",
+          "0.5306",
+          "0.7347",
+          "0.7551",
+          "0.6276"
+        ],
+        [
+          "information / hmaos_substring",
+          "49",
+          "0.3265",
+          "0.4286",
+          "0.4490",
+          "0.3748"
+        ]
+      ],
+      "note": "Descriptive subgroups; no subgroup-tuned parameters.",
+      "source": "results/external_retrieval/report.json#/subgroups"
+    },
+    "A3": {
+      "title": "Conditional crop model errors by treatment",
+      "headers": [
+        "Treatment",
+        "Plot count",
+        "Yield MAE kg ha⁻¹"
+      ],
+      "rows": [
+        [
+          "1",
+          "4",
+          "389.50"
+        ],
+        [
+          "2",
+          "4",
+          "460.25"
+        ],
+        [
+          "3",
+          "4",
+          "1,526.27"
+        ],
+        [
+          "4",
+          "4",
+          "1,258.94"
+        ],
+        [
+          "5",
+          "4",
+          "2,815.99"
+        ],
+        [
+          "6",
+          "4",
+          "4,978.11"
+        ]
+      ],
+      "note": "24 plots, one Colorado farm, 2011 held-out experiment. Water MAE 35.381 mm vs persistence 21.707. No HMAOS treatment was applied.",
+      "source": "results/crop_repair/report.json#/by_treatment"
+    }
+  }
+}

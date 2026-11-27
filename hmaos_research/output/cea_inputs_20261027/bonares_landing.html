@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"/>
+        <!--disable IE compat mode -->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+        <meta name="author" content="con terra GmbH, Muenster, Germany" />
+        <meta name="keywords" content="con terra, GIS, map, maps, karte, social, map.apps, android, rwd, responsive ,iPad, iPhone, smartphone, mobile, rest, json,tablet, RIA, application, osgi, esri "/>
+        <meta name="description" content="map.apps - innovative apps for web & mobile"/>
+        <meta name="robots" content="nofollow"/>
+        <meta name="copyright" content="con terra GmbH"/>
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+        <title>BonaRes Repository</title>
+        <link type="text/css" rel="stylesheet" href="https://maps.bonares.de/mapapps/init.css" />
+        <style>html,body {height: 100%;margin: 0;padding: 0;overflow: hidden;}</style>
+        <link rel="apple-touch-icon" href="https://maps.bonares.de/mapapps/home-icon.png">
+        <link rel="shortcut icon" href="https://maps.bonares.de/mapapps/home-icon.png" />
+        <link rel="icon" type="image/x-icon" href="https://maps.bonares.de/mapapps/favicon.ico"/>
+        <script src="//maps.bonares.de/mapapps/resources/jsregistry/root/apprt-boot/latest/boot.js" charset="utf-8"></script>
+        <script>
+            $apprt.changeConfig({
+                ct: {
+                    amdPackages: "apprt@^3.10.0",
+                    enableStatistics: "@@appEnableStatistics@@",
+                    mainLayerFiles: "@@appMainLayerFiles@@",
+                    oauthEnabled: "@@appOauthEnabled@@",
+                    oauthAppId: "@@appOauthAppId@@",
+                    oauthUsePopup: "@@appOauthUsePopup@@",
+                    oauthNamespace: "@@appOauthNamespace@@",
+                    oauthExpiration: "@@appOauthExpiration@@",
+                    oauthForceLogin: "@@appOauthForceLogin@@",
+                    arcgisPortalUrl: "@@appArcgisPortalUrl@@"
+                }});
+            $apprt.startApp({configLocation: "builderapps", app:"bonares"});
+        </script>
+    </head>
+    <body class="start">
+        <div class="startLogo"></div>
+        <div class="startLogo"></div>
+        <div id="splashScreen" class="splashScreen">
+            <div class="launch__animation">
+                <div class="dot-outer">
+                    <div class="dot dot-1"></div>
+                </div>
+                <div class="dot-outer">
+                    <div class="dot dot-2"></div>
+                </div>
+                <div class="dot-outer">
+                    <div class="dot dot-3"></div>
+                </div>
+                <div class="dot-outer">
+                    <div class="dot dot-4"></div>
+                </div>
+                <div class="dot-outer">
+                    <div class="dot dot-5"></div>
+                </div>
+                <div class="dot-outer">
+                    <div class="dot dot-6"></div>
+                </div>
+            </div>
+            <div class="launch__title">
+                <h4 class="splashHeader">
+                    <span class="launchLog"></span>
+                </h4>
+            </div>
+            <div class="launch__bundles">
+                <p class="splashBundle">&nbsp;</p>
+            </div>
+        </div>
+    </body>
+</html>

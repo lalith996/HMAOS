@@ -1,0 +1,269 @@
+{
+  "doi": "10.15482/USDA.ADC/28586066.v2",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.15482%2FUSDA.ADC%2F28586066.v2",
+  "record": {
+    "data": {
+      "id": "10.15482/usda.adc/28586066.v2",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.15482/usda.adc/28586066.v2",
+        "prefix": "10.15482",
+        "suffix": "usda.adc/28586066.v2",
+        "identifiers": [],
+        "alternateIdentifiers": [],
+        "creators": [
+          {
+            "name": "Thomas Trout",
+            "givenName": "Thomas",
+            "familyName": "Trout",
+            "affiliation": [
+              "National Agricultural Library"
+            ],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Louise Comas",
+            "givenName": "Louise",
+            "familyName": "Comas",
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-1674-4595",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "name": "Kendall DeJonge",
+            "givenName": "Kendall",
+            "familyName": "DeJonge",
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0003-3683-4149",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "name": "HuiHui Zhang",
+            "givenName": "HuiHui",
+            "familyName": "Zhang",
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-9781-6086",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "USDA-ARS Colorado Sunflower Water Use and Productivity Dataset"
+          }
+        ],
+        "publisher": "Ag Data Commons",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [
+          {
+            "subject": "Agriculture, land and farm management",
+            "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+            "subjectScheme": "ANZSRC Fields of Research",
+            "classificationCode": "3002"
+          },
+          {
+            "subject": "Plant biology",
+            "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+            "subjectScheme": "ANZSRC Fields of Research",
+            "classificationCode": "3108"
+          },
+          {
+            "subject": "Other engineering",
+            "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+            "subjectScheme": "ANZSRC Fields of Research",
+            "classificationCode": "4099"
+          },
+          {
+            "subject": "Crop and pasture production",
+            "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+            "subjectScheme": "ANZSRC Fields of Research",
+            "classificationCode": "3004"
+          },
+          {
+            "subject": "Hydrology",
+            "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+            "subjectScheme": "ANZSRC Fields of Research",
+            "classificationCode": "3707"
+          },
+          {
+            "subject": "Soil sciences",
+            "schemeUri": "http://www.abs.gov.au/ausstats/abs@.nsf/0/6BB427AB9696C225CA2574180004463E",
+            "subjectScheme": "ANZSRC Fields of Research",
+            "classificationCode": "4106"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025-07-24",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-08-24",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2025-05-19",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsIdenticalTo",
+            "relatedIdentifier": "10.15482/usda.adc/28586066",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1016/j.dib.2025.111959",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1016/j.agwat.2025.109583",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1016/j.agwat.2020.106672",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1016/j.agwat.2014.06.003",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "44501051 Bytes"
+        ],
+        "formats": [],
+        "version": "2",
+        "rightsList": [
+          {
+            "rights": "U.S. Public Domain",
+            "rightsUri": "https://www.usa.gov/publicdomain/label/1.0/"
+          }
+        ],
+        "descriptions": [
+          {
+            "description": "The USDA-Agricultural Research Service conducted a deficit irrigation and water productivity field trial for irrigated sunflower (<i>Helianthus annuus</i>) in northeastern Colorado in 2008 through 2016. Oil-type sunflower was irrigated at a wide range of amounts in a replicated field trial. This dataset from that field trial is composed of 5 Excel workbooks. The dataset includes measurements of irrigation amount, precipitation, soil water storage, and plant responses; daily estimates of crop evapotranspiration; and seasonal crop water use and crop yield data. Soil parameters, hourly and daily weather data and photo images are also provided. The dataset can be useful to develop and evaluate sunflower crop models under varying conditions and levels of water stress.",
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjQvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNTQ4Mi9VU0RBLkFEQy8yODU4NjA2Ni5WMjwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlRob21hcyBUcm91dDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+VGhvbWFzPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlRyb3V0PC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDB6NmIxNTA4IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmcvIj5OYXRpb25hbCBBZ3JpY3VsdHVyYWwgTGlicmFyeTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPkxvdWlzZSBDb21hczwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TG91aXNlPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkNvbWFzPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj4wMDAwLTAwMDItMTY3NC00NTk1PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+S2VuZGFsbCBEZUpvbmdlPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5LZW5kYWxsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkRlSm9uZ2U8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPjAwMDAtMDAwMy0zNjgzLTQxNDk8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5IdWlIdWkgWmhhbmc8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkh1aUh1aTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5aaGFuZzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+MDAwMC0wMDAyLTk3ODEtNjA4NjwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPlVTREEtQVJTIENvbG9yYWRvIFN1bmZsb3dlciBXYXRlciBVc2UgYW5kIFByb2R1Y3Rpdml0eSBEYXRhc2V0PC90aXRsZT4KICA8L3RpdGxlcz4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPiZsdDtwIGRpcj0ibHRyIiZndDtUaGUgVVNEQS1BZ3JpY3VsdHVyYWwgUmVzZWFyY2ggU2VydmljZSBjb25kdWN0ZWQgYSBkZWZpY2l0IGlycmlnYXRpb24gYW5kIHdhdGVyIHByb2R1Y3Rpdml0eSBmaWVsZCB0cmlhbCBmb3IgaXJyaWdhdGVkIHN1bmZsb3dlciAoJmx0O2kmZ3Q7SGVsaWFudGh1cyBhbm51dXMmbHQ7L2kmZ3Q7KSBpbiBub3J0aGVhc3Rlcm4gQ29sb3JhZG8gaW4gMjAwOCB0aHJvdWdoIDIwMTYuIE9pbC10eXBlIHN1bmZsb3dlciB3YXMgaXJyaWdhdGVkIGF0IGEgd2lkZSByYW5nZSBvZiBhbW91bnRzIGluIGEgcmVwbGljYXRlZCBmaWVsZCB0cmlhbC4gIFRoaXMgZGF0YXNldCBmcm9tIHRoYXQgZmllbGQgdHJpYWwgaXMgY29tcG9zZWQgb2YgNSBFeGNlbCB3b3JrYm9va3MuIFRoZSBkYXRhc2V0IGluY2x1ZGVzIG1lYXN1cmVtZW50cyBvZiBpcnJpZ2F0aW9uIGFtb3VudCwgcHJlY2lwaXRhdGlvbiwgc29pbCB3YXRlciBzdG9yYWdlLCBhbmQgcGxhbnQgcmVzcG9uc2VzOyBkYWlseSBlc3RpbWF0ZXMgb2YgY3JvcCBldmFwb3RyYW5zcGlyYXRpb247IGFuZCBzZWFzb25hbCBjcm9wIHdhdGVyIHVzZSBhbmQgY3JvcCB5aWVsZCBkYXRhLiBTb2lsIHBhcmFtZXRlcnMsIGhvdXJseSBhbmQgZGFpbHkgd2VhdGhlciBkYXRhIGFuZCBwaG90byBpbWFnZXMgYXJlIGFsc28gcHJvdmlkZWQuIFRoZSBkYXRhc2V0IGNhbiBiZSB1c2VmdWwgdG8gZGV2ZWxvcCBhbmQgZXZhbHVhdGUgc3VuZmxvd2VyIGNyb3AgbW9kZWxzIHVuZGVyIHZhcnlpbmcgY29uZGl0aW9ucyBhbmQgbGV2ZWxzIG9mIHdhdGVyIHN0cmVzcy4mbHQ7L3AmZ3Q7PC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJBTlpTUkMgRmllbGRzIG9mIFJlc2VhcmNoIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjMwMDIiPkFncmljdWx0dXJlLCBsYW5kIGFuZCBmYXJtIG1hbmFnZW1lbnQ8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJBTlpTUkMgRmllbGRzIG9mIFJlc2VhcmNoIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjMxMDgiPlBsYW50IGJpb2xvZ3k8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJBTlpTUkMgRmllbGRzIG9mIFJlc2VhcmNoIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjQwOTkiPk90aGVyIGVuZ2luZWVyaW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc2NoZW1lVVJJPSJodHRwOi8vd3d3LmFicy5nb3YuYXUvYXVzc3RhdHMvYWJzQC5uc2YvMC82QkI0MjdBQjk2OTZDMjI1Q0EyNTc0MTgwMDA0NDYzRSIgc3ViamVjdFNjaGVtZT0iQU5aU1JDIEZpZWxkcyBvZiBSZXNlYXJjaCIgY2xhc3NpZmljYXRpb25Db2RlPSIzMDA0Ij5Dcm9wIGFuZCBwYXN0dXJlIHByb2R1Y3Rpb248L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzY2hlbWVVUkk9Imh0dHA6Ly93d3cuYWJzLmdvdi5hdS9hdXNzdGF0cy9hYnNALm5zZi8wLzZCQjQyN0FCOTY5NkMyMjVDQTI1NzQxODAwMDQ0NjNFIiBzdWJqZWN0U2NoZW1lPSJBTlpTUkMgRmllbGRzIG9mIFJlc2VhcmNoIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjM3MDciPkh5ZHJvbG9neTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHNjaGVtZVVSST0iaHR0cDovL3d3dy5hYnMuZ292LmF1L2F1c3N0YXRzL2Fic0AubnNmLzAvNkJCNDI3QUI5Njk2QzIyNUNBMjU3NDE4MDAwNDQ2M0UiIHN1YmplY3RTY2hlbWU9IkFOWlNSQyBGaWVsZHMgb2YgUmVzZWFyY2giIGNsYXNzaWZpY2F0aW9uQ29kZT0iNDEwNiI+U29pbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxwdWJsaXNoZXI+QWcgRGF0YSBDb21tb25zPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI1PC9wdWJsaWNhdGlvblllYXI+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNyZWF0ZWQiPjIwMjUtMDctMjQ8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCI+MjAyNi0wOC0yNDwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJJc3N1ZWQiPjIwMjUtMDUtMTk8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c2l6ZXM+CiAgICA8c2l6ZT40NDUwMTA1MSBCeXRlczwvc2l6ZT4KICA8L3NpemVzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNJZGVudGljYWxUbyI+MTAuMTU0ODIvVVNEQS5BREMvMjg1ODYwNjY8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzU3VwcGxlbWVudFRvIj4xMC4xMDE2L2ouZGliLjIwMjUuMTExOTU5PC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1N1cHBsZW1lbnRUbyI+MTAuMTAxNi9qLmFnd2F0LjIwMjUuMTA5NTgzPC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1N1cHBsZW1lbnRUbyI+MTAuMTAxNi9qLmFnd2F0LjIwMjAuMTA2NjcyPC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1N1cHBsZW1lbnRUbyI+MTAuMTAxNi9qLmFnd2F0LjIwMTQuMDYuMDAzPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4yPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vd3d3LnVzYS5nb3YvcHVibGljZG9tYWluL2xhYmVsLzEuMC8iPlUuUy4gUHVibGljIERvbWFpbjwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZnVuZGluZ1JlZmVyZW5jZXMvPgo8L3Jlc291cmNlPg==",
+        "url": "https://agdatacommons.nal.usda.gov/articles/dataset/USDA-ARS_Colorado_Sunflower_Water_Use_and_Productivity_Dataset/28586066/2",
+        "contentUrl": null,
+        "metadataVersion": 4,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "viewsOverTime": [],
+        "downloadCount": 0,
+        "downloadsOverTime": [],
+        "referenceCount": 0,
+        "citationCount": 4,
+        "citationsOverTime": [
+          {
+            "year": "2026",
+            "total": 4
+          }
+        ],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2025-07-24T21:11:39.000Z",
+        "registered": "2025-07-24T21:11:40.000Z",
+        "published": "2025",
+        "updated": "2026-08-24T22:49:24.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "usda.usda",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "usdag",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.15482/usda.adc/28586066.v2",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": [
+            {
+              "id": "10.1016/j.dib.2025.111959",
+              "type": "dois"
+            },
+            {
+              "id": "10.1016/j.agwat.2014.06.003",
+              "type": "dois"
+            },
+            {
+              "id": "10.1016/j.agwat.2025.109583",
+              "type": "dois"
+            },
+            {
+              "id": "10.1016/j.agwat.2020.106672",
+              "type": "dois"
+            }
+          ]
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

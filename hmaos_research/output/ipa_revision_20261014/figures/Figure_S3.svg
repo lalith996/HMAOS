@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="274.968pt" viewBox="0 0 516.6 274.968" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-03T21:25:37.191591</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 274.968 
+L 516.6 274.968 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.755 94.49028 
+L 155.349 94.49028 
+Q 162.882 94.49028 162.882 90.58176 
+L 162.882 33.2568 
+Q 162.882 29.34828 155.349 29.34828 
+L 19.755 29.34828 
+Q 12.222 29.34828 12.222 33.2568 
+L 12.222 90.58176 
+Q 12.222 94.49028 19.755 94.49028 
+z
+" clip-path="url(#p2b8129eb3d)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 187.992 94.49028 
+L 323.586 94.49028 
+Q 331.119 94.49028 331.119 90.58176 
+L 331.119 33.2568 
+Q 331.119 29.34828 323.586 29.34828 
+L 187.992 29.34828 
+Q 180.459 29.34828 180.459 33.2568 
+L 180.459 90.58176 
+Q 180.459 94.49028 187.992 94.49028 
+z
+" clip-path="url(#p2b8129eb3d)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 358.74 94.49028 
+L 494.334 94.49028 
+Q 501.867 94.49028 501.867 90.58176 
+L 501.867 33.2568 
+Q 501.867 29.34828 494.334 29.34828 
+L 358.74 29.34828 
+Q 351.207 29.34828 351.207 33.2568 
+L 351.207 90.58176 
+Q 351.207 94.49028 358.74 94.49028 
+z
+" clip-path="url(#p2b8129eb3d)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 358.74 219.56292 
+L 494.334 219.56292 
+Q 501.867 219.56292 501.867 215.6544 
+L 501.867 158.32944 
+Q 501.867 154.42092 494.334 154.42092 
+L 358.74 154.42092 
+Q 351.207 154.42092 351.207 158.32944 
+L 351.207 215.6544 
+Q 351.207 219.56292 358.74 219.56292 
+z
+" clip-path="url(#p2b8129eb3d)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 187.992 219.56292 
+L 323.586 219.56292 
+Q 331.119 219.56292 331.119 215.6544 
+L 331.119 158.32944 
+Q 331.119 154.42092 323.586 154.42092 
+L 187.992 154.42092 
+Q 180.459 154.42092 180.459 158.32944 
+L 180.459 215.6544 
+Q 180.459 219.56292 187.992 219.56292 
+z
+" clip-path="url(#p2b8129eb3d)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 19.755 219.56292 
+L 155.349 219.56292 
+Q 162.882 219.56292 162.882 215.6544 
+L 162.882 158.32944 
+Q 162.882 154.42092 155.349 154.42092 
+L 19.755 154.42092 
+Q 12.222 154.42092 12.222 158.32944 
+L 12.222 215.6544 
+Q 12.222 219.56292 19.755 219.56292 
+z
+" clip-path="url(#p2b8129eb3d)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(52.269188 52.514592)">Pinned corpus</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(43.816844 64.517327)">3,385 documents</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(50.712156 76.520061)">32,565 chunks</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(202.189781 52.514983)">Masked question text</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(203.940563 64.517717)">100 total; 98 eligible</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(196.323375 76.519671)">no answers / source IDs</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(379.336219 52.514592)">Two fixed pipelines</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(380.387781 64.517327)">substring vs BM25</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(380.097156 76.520061)">same indexed text</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 157.345355 61.91928 
+Q 171.667948 61.91928 184.089883 61.91928 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 180.089883 59.91928 
+L 184.089883 61.91928 
+L 180.089883 63.91928 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 325.590018 61.91928 
+Q 341.163469 61.91928 354.836261 61.91928 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 350.836261 59.91928 
+L 354.836261 61.91928 
+L 350.836261 63.91928 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 426.537 92.57896 
+Q 426.537 124.452934 426.537 154.42625 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 428.537 150.42625 
+L 426.537 154.42625 
+L 424.537 150.42625 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(365.211219 177.587233)">Write ranked predictions</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(391.701063 189.589967)">freeze hashes</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(366.090125 201.592701)">then unmask source IDs</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(200.658531 183.5886)">Chunk-position scores</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(206.00775 195.591334)">Hit@1 / 3 / 5; RR@5</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(35.991844 178.527701)">Paired cluster intervals</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(34.579969 189.330162)">72 reference-document</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(30.309891 200.132623)">groups · 2,000 resamples</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 356.735982 186.99192 
+Q 341.162531 186.99192 327.489739 186.99192 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 331.489739 188.99192 
+L 327.489739 186.99192 
+L 331.489739 184.99192 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 185.995645 186.99192 
+Q 171.673052 186.99192 159.251117 186.99192 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 163.251117 188.99192 
+L 159.251117 186.99192 
+L 163.251117 184.99192 
+" style="fill: none; stroke: #7d8793; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2b8129eb3d">
+   <rect x="7.2" y="7.2" width="502.2" height="260.568"/>
+  </clipPath>
+ </defs>
+</svg>

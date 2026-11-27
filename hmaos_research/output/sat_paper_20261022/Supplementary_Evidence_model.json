@@ -1,0 +1,574 @@
+{
+  "tables": {
+    "S1": {
+      "title": "Probability quality with explicit denominators",
+      "headers": [
+        "Experiment / method",
+        "Available",
+        "Brier",
+        "ECE",
+        "Mean p",
+        "Event rate"
+      ],
+      "rows": [
+        [
+          "IRATE / cost",
+          351,
+          "0.03741",
+          "0.07765",
+          "0.23613",
+          "0.19943"
+        ],
+        [
+          "IRATE / online selective",
+          351,
+          "0.05443",
+          "0.06492",
+          "0.25212",
+          "0.19943"
+        ],
+        [
+          "IRATE / query abstain",
+          351,
+          "0.03659",
+          "0.08000",
+          "0.23678",
+          "0.19943"
+        ],
+        [
+          "IRATE / uncorrected selective",
+          351,
+          "0.05055",
+          "0.05745",
+          "0.24476",
+          "0.19943"
+        ],
+        [
+          "TILL / cost",
+          276,
+          "0.02383",
+          "0.11808",
+          "0.11808",
+          "0.00000"
+        ],
+        [
+          "TILL / online selective",
+          276,
+          "0.04740",
+          "0.11330",
+          "0.11330",
+          "0.00000"
+        ],
+        [
+          "TILL / query abstain",
+          276,
+          "0.02307",
+          "0.11532",
+          "0.11532",
+          "0.00000"
+        ],
+        [
+          "TILL / uncorrected selective",
+          276,
+          "0.04483",
+          "0.10986",
+          "0.10986",
+          "0.00000"
+        ]
+      ],
+      "note": "ECE uses ten fixed equal-width bins and is descriptive. Missing probabilities are omitted from probability metrics, but their decisions remain in primary loss. Calibration does not follow from ECE alone."
+    },
+    "S2": {
+      "title": "Post hoc receipt-delay results",
+      "headers": [
+        "Experiment",
+        "Days",
+        "Method",
+        "Loss",
+        "Coverage %",
+        "Positive abstentions"
+      ],
+      "rows": [
+        [
+          "IRATE",
+          "1",
+          "cost",
+          "0.11906",
+          "82.77",
+          "15"
+        ],
+        [
+          "IRATE",
+          "1",
+          "online selective",
+          "0.12689",
+          "84.07",
+          "13"
+        ],
+        [
+          "IRATE",
+          "1",
+          "persistence",
+          "0.11384",
+          "95.82",
+          "4"
+        ],
+        [
+          "IRATE",
+          "1",
+          "query abstain",
+          "0.11906",
+          "82.77",
+          "15"
+        ],
+        [
+          "IRATE",
+          "3",
+          "cost",
+          "0.11906",
+          "82.77",
+          "15"
+        ],
+        [
+          "IRATE",
+          "3",
+          "online selective",
+          "0.12689",
+          "84.07",
+          "13"
+        ],
+        [
+          "IRATE",
+          "3",
+          "persistence",
+          "0.11384",
+          "95.82",
+          "4"
+        ],
+        [
+          "IRATE",
+          "3",
+          "query abstain",
+          "0.11906",
+          "82.77",
+          "15"
+        ],
+        [
+          "IRATE",
+          "7",
+          "cost",
+          "0.12533",
+          "81.72",
+          "15"
+        ],
+        [
+          "IRATE",
+          "7",
+          "online selective",
+          "0.13159",
+          "83.29",
+          "14"
+        ],
+        [
+          "IRATE",
+          "7",
+          "persistence",
+          "0.12428",
+          "95.82",
+          "4"
+        ],
+        [
+          "IRATE",
+          "7",
+          "query abstain",
+          "0.12407",
+          "81.98",
+          "15"
+        ],
+        [
+          "IRATE",
+          "10",
+          "cost",
+          "0.18172",
+          "72.32",
+          "21"
+        ],
+        [
+          "IRATE",
+          "10",
+          "online selective",
+          "0.20052",
+          "74.41",
+          "22"
+        ],
+        [
+          "IRATE",
+          "10",
+          "persistence",
+          "0.19112",
+          "91.64",
+          "5"
+        ],
+        [
+          "IRATE",
+          "10",
+          "query abstain",
+          "0.17452",
+          "74.15",
+          "19"
+        ],
+        [
+          "IRATE",
+          "14",
+          "cost",
+          "0.19269",
+          "70.50",
+          "22"
+        ],
+        [
+          "IRATE",
+          "14",
+          "online selective",
+          "0.23499",
+          "73.89",
+          "22"
+        ],
+        [
+          "IRATE",
+          "14",
+          "persistence",
+          "0.20157",
+          "91.64",
+          "5"
+        ],
+        [
+          "IRATE",
+          "14",
+          "query abstain",
+          "0.18329",
+          "72.85",
+          "20"
+        ],
+        [
+          "TILL",
+          "1",
+          "cost",
+          "0.10400",
+          "82.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "1",
+          "online selective",
+          "0.13200",
+          "84.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "1",
+          "persistence",
+          "0.02400",
+          "96.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "1",
+          "query abstain",
+          "0.10400",
+          "82.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "3",
+          "cost",
+          "0.10400",
+          "82.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "3",
+          "online selective",
+          "0.13200",
+          "84.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "3",
+          "persistence",
+          "0.02400",
+          "96.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "3",
+          "query abstain",
+          "0.10400",
+          "82.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "7",
+          "cost",
+          "0.12400",
+          "79.33",
+          "0"
+        ],
+        [
+          "TILL",
+          "7",
+          "online selective",
+          "0.15000",
+          "81.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "7",
+          "persistence",
+          "0.04800",
+          "92.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "7",
+          "query abstain",
+          "0.12080",
+          "80.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "10",
+          "cost",
+          "0.17800",
+          "70.33",
+          "0"
+        ],
+        [
+          "TILL",
+          "10",
+          "online selective",
+          "0.20267",
+          "74.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "10",
+          "persistence",
+          "0.04800",
+          "92.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "10",
+          "query abstain",
+          "0.16560",
+          "73.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "14",
+          "cost",
+          "0.19200",
+          "68.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "14",
+          "online selective",
+          "0.28467",
+          "73.67",
+          "0"
+        ],
+        [
+          "TILL",
+          "14",
+          "persistence",
+          "0.07200",
+          "88.00",
+          "0"
+        ],
+        [
+          "TILL",
+          "14",
+          "query abstain",
+          "0.18240",
+          "71.00",
+          "0"
+        ]
+      ],
+      "note": "Four focal methods shown; all nine diagnostic arms and exact values are in delay_sensitivity.csv. No model retuning."
+    },
+    "S3": {
+      "title": "Retrospective observed-risk envelope",
+      "headers": [
+        "Experiment",
+        "Method",
+        "Risk limit",
+        "Issued",
+        "Errors",
+        "Coverage %"
+      ],
+      "rows": [
+        [
+          "IRATE",
+          "cost",
+          "0.01",
+          "316",
+          "3",
+          "82.51"
+        ],
+        [
+          "IRATE",
+          "cost",
+          "0.03",
+          "336",
+          "10",
+          "87.73"
+        ],
+        [
+          "IRATE",
+          "cost",
+          "0.05",
+          "350",
+          "17",
+          "91.38"
+        ],
+        [
+          "IRATE",
+          "cost",
+          "0.1",
+          "351",
+          "18",
+          "91.64"
+        ],
+        [
+          "IRATE",
+          "online selective",
+          "0.01",
+          "256",
+          "2",
+          "66.84"
+        ],
+        [
+          "IRATE",
+          "online selective",
+          "0.03",
+          "282",
+          "8",
+          "73.63"
+        ],
+        [
+          "IRATE",
+          "online selective",
+          "0.05",
+          "296",
+          "14",
+          "77.28"
+        ],
+        [
+          "IRATE",
+          "online selective",
+          "0.1",
+          "350",
+          "35",
+          "91.38"
+        ],
+        [
+          "TILL",
+          "cost",
+          "0.01",
+          "250",
+          "2",
+          "83.33"
+        ],
+        [
+          "TILL",
+          "cost",
+          "0.03",
+          "262",
+          "7",
+          "87.33"
+        ],
+        [
+          "TILL",
+          "cost",
+          "0.05",
+          "272",
+          "13",
+          "90.67"
+        ],
+        [
+          "TILL",
+          "cost",
+          "0.1",
+          "276",
+          "17",
+          "92.00"
+        ],
+        [
+          "TILL",
+          "online selective",
+          "0.01",
+          "205",
+          "2",
+          "68.33"
+        ],
+        [
+          "TILL",
+          "online selective",
+          "0.03",
+          "216",
+          "6",
+          "72.00"
+        ],
+        [
+          "TILL",
+          "online selective",
+          "0.05",
+          "233",
+          "11",
+          "77.67"
+        ],
+        [
+          "TILL",
+          "online selective",
+          "0.1",
+          "257",
+          "25",
+          "85.67"
+        ]
+      ],
+      "note": "Two focal methods shown; all arms are in retrospective_risk_envelope.csv. Selection uses target labels. These are not guaranteed operating points."
+    }
+  },
+  "figures": {
+    "S1": {
+      "path": "/Users/lalithmachavarapu/Downloads/hmaos/hmaos_research/output/sat_paper_20261022/figures/02_development.png",
+      "caption": "Development loss on already inspected experiments. All 19 configurations remain in the source JSON; this panel shows a readable subset."
+    },
+    "S2": {
+      "path": "/Users/lalithmachavarapu/Downloads/hmaos/hmaos_research/output/sat_paper_20261022/figures/04_matched_coverage.png",
+      "caption": "Frozen secondary matched-coverage analysis on common probability-available cases. Advice subsets can differ at equal counts; this is a batch diagnostic, not a live error guarantee."
+    },
+    "S3": {
+      "path": "/Users/lalithmachavarapu/Downloads/hmaos/hmaos_research/output/sat_paper_20261022/figures/05_cost_sensitivity.png",
+      "caption": "Frozen secondary cost sensitivity. Advice is reissued from fixed probabilities under nine utility settings. Positive differences favour the selected model. These utilities are not financial measurements."
+    }
+  },
+  "algorithms": {},
+  "text": "# Supplementary evidence for selective cotton soil water alerts\n\nCompanion to the anonymous benchmark manuscript • 22 October 2026\n\n## S1 Analysis status and reproducibility\n\nThe primary protocol and results are in output/sat_flux_20261022. The additional diagnostics are in output/sat_paper_20261022 and carry status post_hoc_diagnostics_on_consumed_2023_targets. Neither the selected method nor the primary results were overwritten. The earlier failed cotton comparison remains in output/sat_cotton_reserved. Historical Belgian, Cook Farm, Texas and retrieval evaluations concern different targets and are not pooled into the cotton results.\n\nThe focused package includes a local freeze, source hashes, raw input files, fitted model, individual decisions, arithmetic audit, replication output and a service-equivalence check. The current project suite passes 107 tests, including four additional checks for diagnostic delay equivalence, probability-bin boundaries, confidence ties and current-target isolation. Tests verify implementation behaviour; the scientific comparison remains negative.\n\nTo reproduce the frozen stage, use scripts/reproduce_sat_flux.sh from the included project root. To reproduce the labelled additions in an existing project environment, run tools/run_sat_diagnostics.py followed by tools/plot_sat_diagnostics.py. Build manuscript content with tools/build_sat_paper.py. Document rendering is a separate authoring step and is not required to reproduce numerical results. The dependency lock information and Python version supplied with the focused evidence package should be retained. A replication of the consumed test is not a new reserved experiment.\n\n## S2 Development and frozen secondary analyses\n\n[[FIG:S1]]\n\nThe development folds use equal experiment weighting. Their mean selected-candidate loss is 0.31318; fixed flux is 0.31277. Selection was restricted to the four named candidate configurations, and does not establish dominance over all comparators. Prior exploratory request corrections and blend weights remain visible in development.json.\n\n[[FIG:S2]]\n\nThe common probability-available subsets contain 351 IRATE and 276 TILL cases. Equal coverage means equal issued counts on these subsets; it does not mean the same records are issued by different methods. Query fees are absent from this classification diagnostic but included in primary loss. Neither these curves nor selecting a favourable point on them provides a prospective error bound.\n\n[[FIG:S3]]\n\nThe nine combinations vary missed-alert cost over 2, 4 and 8 and abstention cost over 0.3, 0.6 and 1; false-alert cost remains 2. No coefficient is retuned. The primary conclusion uses the original declared costs and is not replaced by whichever secondary panel looks best.\n\n## S3 Probability calibration diagnostics\n\nFor equal-width bin b, let n_b be its count, p_b its mean probability and y_b its positive-target frequency. The descriptive expected calibration error is sum_b (n_b/N_available) abs(p_b − y_b). Brier score is the mean squared difference between probability and binary target. Missing probabilities have no Brier value. Fixed-bin ECE is sensitive to bin occupancy and cannot certify a risk guarantee.\n\n[[TABLE:S1]]\n\nIndividual bin boundaries, counts, mean probabilities and observed frequencies are in calibration_bins.csv. The smaller ECE of one method does not imply that all aspects of its prediction improve: the selected model has worse Brier scores than the cost rule. TILL has no positive examples, so its diagram cannot evaluate performance in the positive class.\n\n## S4 Receipt-delay scenarios\n\nOnly the assumed delay changes. Coefficients, residuals, costs, threshold and correction-window settings remain fixed. No scenario is an independently collected communications experiment. The selected method loses to the cost rule in both experiments at every evaluated delay.\n\n[[TABLE:S2]]\n\n## S5 Retrospective risk envelopes\n\nThe diagnostic sorts available probabilities by the smaller expected false-alert or missed-alert cost, retains confidence ties as complete groups and identifies the largest accepted prefix satisfying each observed error limit. Because the final prefix uses target labels, it is an observed upper envelope. It cannot be installed as an online policy or cited as evidence of guaranteed future risk. Error here is the unweighted fraction of incorrect issued classifications; it differs from the primary utility-weighted loss.\n\n[[TABLE:S3]]\n\n## S6 Review disposition and unresolved claims\n\nThe correction/abstention confounding has been addressed by a full factorial post hoc comparison. Probability calibration and delay sensitivity now have explicit diagnostics. Positive-target abstention, probability denominators and same-centre replication limits are prominent in the manuscript. These changes improve completeness without changing the negative primary result.\n\nHierarchy benefit, useful retrieval-driven decisions, whole-root-zone or crop-stress validation, geographic physical transfer, measured acquisition latency and intervention benefits remain unestablished. They are excluded from the paper's claims. A fallback or acquisition contribution is not attributed to the selected no-request predictor. Earlier interval and transfer failures are not described as repaired by a different task.\n\n## S7 Author and release requirements\n\nThe author team has stated that the authors are not yet fixed. The manuscript therefore remains anonymous. Author order, affiliations, corresponding author, contributions, funding, competing interests and approval of the final text remain pending. No no-funding or no-conflict statement has been invented. The authors must review any proposed disclosure of AI assistance and verify all scientific claims before submission.\n\nBefore submission, deposit the permitted code and evidence files in a publicly accessible versioned repository, choose an appropriate code licence, record its permanent identifier, and check current journal instructions. Source data retain their original CC0 provenance. The local package is a preparation artifact and has not been publicly deposited. This manuscript is a benchmark submission draft, not a certification of journal acceptance or operational superiority.\n"
+}

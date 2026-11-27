@@ -1,0 +1,614 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          2
+        ]
+      ],
+      "date-time": "2026-09-02T17:16:26Z",
+      "timestamp": 1788369386188,
+      "version": "build-2803163510"
+    },
+    "reference-count": 32,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              11
+            ]
+          ],
+          "date-time": "2026-05-11T00:00:00Z",
+          "timestamp": 1778457600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key Research and Development Program of China",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100012165",
+        "name": "Key Technologies Research and Development Program",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2024YFD2000801-3"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2024YFD2000801-3"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012165",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Smart Agricultural Technology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.atech.2026.102209",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          14
+        ]
+      ],
+      "date-time": "2026-05-14T14:08:13Z",
+      "timestamp": 1778767693000
+    },
+    "page": "102209",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "special_numbering": "C",
+    "title": [
+      "Hybrid Large Language Model-quantitative model fusion framework for consistency tuning of open-field white radish planting-to-harvesting"
+    ],
+    "prefix": "10.1016",
+    "volume": "14",
+    "author": [
+      {
+        "given": "Yang",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huaxing",
+        "family": "Chu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tianhua",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huarui",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huaji",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "11",
+        "key": "10.1016/j.atech.2026.102209_bib0001",
+        "article-title": "Research progress on mechanization technology and equipment for Cassava field production",
+        "volume": "14",
+        "author": "Li",
+        "year": "2024",
+        "journal-title": "Agric.-Basel"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.atech.2026.102209_bib0002",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-022-25797-9",
+        "article-title": "Corn planting and harvest scheduling under storage capacity and growing degree units uncertainty",
+        "volume": "12",
+        "author": "Khalilzadeh",
+        "year": "2022",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0003",
+        "first-page": "230",
+        "article-title": "Weakly supervised dual-mask marginal segmentation and variable path planning method for bean weed based on UAV remote sensing",
+        "author": "Zhang",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0006",
+        "first-page": "25",
+        "article-title": "Heuristic approaches for coordinating collaborative heterogeneous robotic systems in harvesting automation with size constraints",
+        "author": "Lee",
+        "year": "2025",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0007",
+        "first-page": "221",
+        "article-title": "AI for crop production - where can Large Language Models (LLMs) provide substantial value?",
+        "author": "Kuska",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0008",
+        "article-title": "Implementation of Large Language Models and agricultural knowledge graphs for efficient plant disease detection",
+        "volume": "14",
+        "author": "Zhao",
+        "year": "2024",
+        "journal-title": "Agric.-Basel"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0009",
+        "first-page": "16",
+        "article-title": "From text to traits: exploring the role of Large Language Models in plant breeding",
+        "author": "Yoosefzadeh-Najafabadi",
+        "year": "2025",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0010",
+        "article-title": "Base on ChatGLM extraction of medication events in aquaculture with few samples",
+        "volume": "33",
+        "author": "Li",
+        "year": "2025",
+        "journal-title": "Aquacult. Int."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0004",
+        "unstructured": "Achiam, O.J.; Adler, S.; Agarwal, S.; Ahmad, L.; Akkaya, I.; Aleman, F.L.; Almeida, D.; Altenschmidt, J.; Altman, S.; Anadkat, S.; et al. GPT-4 Technical Report. 2023."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "367",
+        "DOI": "10.1007/s40593-024-00403-3",
+        "article-title": "GPT-4 in Education: evaluating aptness, reliability, and loss of coherence in solving calculus problems and grading submissions",
+        "volume": "35",
+        "author": "Gandolfi",
+        "year": "2025",
+        "journal-title": "Int. J. Artif. Intell. Educ."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0011",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/s10699-026-10030-x",
+        "article-title": "Epistemic limits of hallucination mitigation in Large Language Models",
+        "author": "Zhang",
+        "year": "2026",
+        "journal-title": "Found. Sci."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.atech.2026.102209_bib0012",
+        "article-title": "Empowering Large Language Models to leverage domain-specific knowledge in E-learning",
+        "volume": "14",
+        "author": "Lu",
+        "year": "2024",
+        "journal-title": "Appl. Sci.-Basel"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0013",
+        "doi-asserted-by": "crossref",
+        "first-page": "49186",
+        "DOI": "10.1109/JIOT.2025.3617099",
+        "article-title": "Agri-LLM: prompt-based large language model for emission data analytics in smart agriculture",
+        "volume": "12",
+        "author": "Fang",
+        "year": "2025",
+        "journal-title": "IEEe Internet. Things. J."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0014",
+        "first-page": "65",
+        "article-title": "Large language model assisted fine-grained knowledge graph construction for robotic fault diagnosis",
+        "author": "Liao",
+        "year": "2025",
+        "journal-title": "Adv. Eng. Informat."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0015",
+        "first-page": "15",
+        "article-title": "A novel hydraulic interconnection design and sliding mode synchronization control of leveling system for crawler work machine",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "Agric.-Basel"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0016",
+        "doi-asserted-by": "crossref",
+        "first-page": "91263",
+        "DOI": "10.1109/ACCESS.2025.3572001",
+        "article-title": "Development of OCR service for page-level recognition for camera-captured document images",
+        "volume": "13",
+        "author": "Park",
+        "year": "2025",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "1321",
+        "DOI": "10.1109/TSC.2025.3552337",
+        "article-title": "Collaborative edge server placement for maximizing QoS with distributed data cleaning",
+        "volume": "18",
+        "author": "Liang",
+        "year": "2025",
+        "journal-title": "IEEE Trans. Serv. Comput."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0018",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1093/gigascience/giae082",
+        "article-title": "Knowledge graph-based thought: a knowledge graph-enhanced LLM framework for pan-cancer question answering",
+        "volume": "14",
+        "author": "Feng",
+        "year": "2025",
+        "journal-title": "Giga Sci."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0019",
+        "doi-asserted-by": "crossref",
+        "first-page": "2298",
+        "DOI": "10.1631/FITEE.2500180",
+        "article-title": "Multi-perspective consistency checking for Large Language Model hallucination detection: a black-box zero-resource approach",
+        "volume": "26",
+        "author": "Kong",
+        "year": "2025",
+        "journal-title": "Front. Inf. Technol. Electron. Eng."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "13428",
+        "DOI": "10.1109/JIOT.2024.3521425",
+        "article-title": "Hybrid RAG-empowered multimodal LLM for secure data management in internet of medical things: a diffusion-based contract approach",
+        "volume": "12",
+        "author": "Su",
+        "year": "2025",
+        "journal-title": "IEEE Internet. Things. J."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0021",
+        "first-page": "15",
+        "article-title": "Extracting accurate materials data from research papers with conversational language models and prompt engineering",
+        "author": "Polak",
+        "year": "2024",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0022",
+        "first-page": "15",
+        "article-title": "A quantitative model using multi-parameters in dual-energy CT to preoperatively predict serosal invasion in locally advanced gastric cancer",
+        "author": "Liu",
+        "year": "2024",
+        "journal-title": "Insights. Imaging"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0023",
+        "doi-asserted-by": "crossref",
+        "first-page": "425",
+        "DOI": "10.1016/j.jmsy.2025.03.012",
+        "article-title": "Human-LLM collaboration in generative design for customization",
+        "volume": "80",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "J. Manuf. Syst."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0024",
+        "doi-asserted-by": "crossref",
+        "first-page": "9067",
+        "DOI": "10.1007/s13042-025-02742-6",
+        "article-title": "Zeus: zero-shot LLM instruction for union segmentation in multimodal medical imaging",
+        "volume": "16",
+        "author": "Dai",
+        "year": "2025",
+        "journal-title": "Int. J. Mach. Learn. Cybern."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "1856",
+        "DOI": "10.1109/TMI.2019.2959609",
+        "article-title": "UNet plus plus: redesigning skip connections to exploit multiscale features in image segmentation",
+        "volume": "39",
+        "author": "Zhou",
+        "year": "2020",
+        "journal-title": "IEEe Trans. Med. ImAging"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0026",
+        "doi-asserted-by": "crossref",
+        "first-page": "25749",
+        "DOI": "10.1364/OE.27.025749",
+        "article-title": "An extended quantitative model for super-resolution optical fluctuation imaging (SOFI)",
+        "volume": "27",
+        "author": "Vandenberg",
+        "year": "2019",
+        "journal-title": "Opt. Express."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0027",
+        "first-page": "286",
+        "article-title": "Effects of expanding cassava planting and harvesting windows on root yield, starch content and revenue in southwestern Nigeria",
+        "author": "Oiza",
+        "year": "2022",
+        "journal-title": "Field. Crops. Res."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0028",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/fes3.70083",
+        "article-title": "Characteristics of plant type and lodging resistance in unmanned aerial seeding rice with optimal basal seedlings",
+        "volume": "14",
+        "author": "Zhu",
+        "year": "2025",
+        "journal-title": "Food Energy Secur."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0029",
+        "first-page": "45",
+        "article-title": "Approximation algorithms for some extensions of the maximum profit routing problem",
+        "author": "Armaselu",
+        "year": "2023",
+        "journal-title": "J. Comb. Optim."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102209_bib0031",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.csi.2025.104005",
+        "article-title": "Fields of the future: digital transformation in smart agriculture with large language models and generative AI",
+        "volume": "94",
+        "author": "Shaikh",
+        "year": "2025",
+        "journal-title": "Comput. Stand. Interfaces."
+      },
+      {
+        "issue": "15",
+        "key": "10.1016/j.atech.2026.102209_bib0032",
+        "article-title": "Cotton leaf disease detection using LLM-synthetic data and DEMM-YOLO model",
+        "volume": "15",
+        "author": "Gao",
+        "year": "2025",
+        "journal-title": "Agric.-Basel"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.atech.2026.102209_bib0033",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-026-35003-9",
+        "article-title": "The development and evaluation of agricultural question-answering systems based on large language models",
+        "volume": "16",
+        "author": "Eldem",
+        "year": "2026",
+        "journal-title": "Sci. Rep."
+      }
+    ],
+    "container-title": [
+      "Smart Agricultural Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2772375526004296?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2772375526004296?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          2
+        ]
+      ],
+      "date-time": "2026-09-02T16:48:53Z",
+      "timestamp": 1788367733000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375526004296"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "references-count": 32,
+    "alternative-id": [
+      "S2772375526004296"
+    ],
+    "URL": "https://doi.org/10.1016/j.atech.2026.102209",
+    "relation": {},
+    "ISSN": [
+      "2772-3755"
+    ],
+    "issn-type": [
+      {
+        "value": "2772-3755",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Hybrid Large Language Model-quantitative model fusion framework for consistency tuning of open-field white radish planting-to-harvesting",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Smart Agricultural Technology",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.atech.2026.102209",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "102209"
+  }
+}

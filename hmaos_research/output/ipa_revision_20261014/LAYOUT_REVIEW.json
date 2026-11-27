@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-14",
+  "rendering": "Bundled document renderer",
+  "documents": {
+    "HMAOS_Revised_Manuscript": {
+      "pages": 16,
+      "visually_reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "final_changes_checked_pages": [
+        4,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "finding": "Readable text and tables; workflow labels clear; no clipping observed"
+    },
+    "HMAOS_Supplementary_Evidence": {
+      "pages": 15,
+      "visually_reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "final_changes_checked_pages": [
+        8
+      ],
+      "finding": "Readable tables and figures; corrected figure pointer; no clipping observed"
+    },
+    "HMAOS_Response_to_Review": {
+      "pages": 3,
+      "visually_reviewed_pages": [
+        1,
+        2,
+        3
+      ],
+      "finding": "Readable complete review matrix; no clipping observed"
+    }
+  },
+  "note": "Page images used only for local visual quality review; they are excluded from the deliverable ZIP."
+}

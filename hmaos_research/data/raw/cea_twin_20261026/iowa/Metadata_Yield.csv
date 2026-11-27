@@ -1,0 +1,8 @@
+Column_Name,Value/Unit,Data_Type,Description
+Year,,Numeric,Year of data collection: 2014 to 2020
+Plot,,Numeric,Plot number: 1 - 30
+System,,Character,A descriptor variable specifying farming system: O-organic; C-conventional
+Crop,,Character,A descriptor variable specifying crop grown: A - alfalfa; C-corn; O - oats ; S-soybean
+Block,,Numeric,Block number: 1-5
+GrainYield,Mg/ha,Numeric,Grain yield corrected to a standard moisture content
+StrawYield,Mg/ha,Numeric,Dry mass of above-ground biomass excluding grain

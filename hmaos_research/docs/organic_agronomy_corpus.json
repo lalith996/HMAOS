@@ -1,0 +1,112 @@
+[
+  {
+    "id": "snomin-janssen-cn-threshold",
+    "title": "SNOMIN Janssen-MINIP organic amendment C:N dissimilation and immobilization threshold",
+    "summary": "In WOFOST-SNOMIN (Berghuijs et al., 2024; Janssen, 1984), microbial assimilation fraction FASDIS=0.50 and microbial biomass C:N ratio CNRatioBio=9.0 govern net nitrogen mineralization. Amendments with low C:N ratio (such as poultry litter, C:N 8.5-10.6) yield rapid positive net NH4-N mineralization within 7-21 days, whereas high C:N amendments (C:N > 18, such as raw digestate or straw-rich compost) induce transient microbial N immobilization when soil NH4-N is below 8 kg N/ha.",
+    "crop": "potato",
+    "topic": "organic_mineralization",
+    "recommended_action_tags": ["org_poultry_split", "org_compost_split"],
+    "dvs_min": 0.0,
+    "dvs_max": 1.4,
+    "url": "https://doi.org/10.1016/j.eja.2024.127099"
+  },
+  {
+    "id": "cirad-soere-poultry-litter-lab",
+    "title": "IRD-IESOL SOERE-PRO Senegal measured poultry litter laboratory characterization",
+    "summary": "Across 15 laboratory assays in the CIRAD SOERE-PRO Senegal archive (DOI: 10.18167/DVN1/CHZ81W), poultry litter exhibits mean C:N ratio 10.63 +/- 2.18 (Q15=8.45, Q50=10.30, Q85=12.81), organic matter fraction f_OM=0.433 +/- 0.121, and total nitrogen 26.3 g N/kg DM. Its rapid mineralization supports peak canopy and tuber initiation demand (DVS 0.35-1.25) when paired with moderate moisture (pF 2.0-2.6).",
+    "crop": "potato",
+    "topic": "amendment_chemistry",
+    "recommended_action_tags": ["org_poultry_split", "org_poultry_irr10"],
+    "dvs_min": 0.3,
+    "dvs_max": 1.3,
+    "url": "https://doi.org/10.18167/DVN1/CHZ81W"
+  },
+  {
+    "id": "cirad-soere-digestate-compost-lab",
+    "title": "IRD-IESOL SOERE-PRO Senegal measured composted digestate characterization",
+    "summary": "Across 9 laboratory assays in the CIRAD SOERE-PRO Senegal archive (DOI: 10.18167/DVN1/CHZ81W), organic digestate exhibits mean C:N ratio 18.25 +/- 1.91 (Q15=16.10, Q50=18.20, Q85=20.15) and total N 14.1 g N/kg DM. Because apparent age progression dA = f_pH * f_T * f_SM * dt slows dissimilation, high-C:N composted amendments should be applied during early vegetative growth (DVS < 0.75) rather than late tuber bulking.",
+    "crop": "potato",
+    "topic": "amendment_chemistry",
+    "recommended_action_tags": ["org_compost_split", "org_compost_irr10"],
+    "dvs_min": 0.0,
+    "dvs_max": 0.85,
+    "url": "https://doi.org/10.18167/DVN1/CHZ81W"
+  },
+  {
+    "id": "snomin-leaching-coarse-soil-guard",
+    "title": "Subsurface nitrate leaching prevention on coarse sandy-loam zones under SNOMIN",
+    "summary": "On coarse-textured upslope soils (Clay < 10%, Ksat > 60 cm/d, field capacity VWC < 0.24), applying >= 20 mm irrigation simultaneously with fast-mineralizing poultry litter or when 7-day cumulative rainfall exceeds 18 mm accelerates downward water flux and flushes NO3-N below the 60 cm root zone (RNO3LEACHCUM). Restrict co-irrigation with poultry litter to <= 10 mm and defer heavy irrigation when profile VWC >= 0.21.",
+    "crop": "potato",
+    "topic": "leaching_control",
+    "recommended_action_tags": ["org_poultry_split", "irr_12mm", "no_action"],
+    "dvs_min": 0.0,
+    "dvs_max": 2.0,
+    "url": "https://doi.org/10.1016/j.eja.2024.127099"
+  },
+  {
+    "id": "fao56-potato-tuber-bulking-water",
+    "title": "FAO-56 potato critical root-zone moisture depletion during stolonization and tuber bulking",
+    "summary": "Potato (Solanum tuberosum L.) is highly sensitive to root-zone water stress during tuber initiation and bulking (DVS 0.75 to 1.55), with readily available water fraction p=0.35-0.45. When 0-60 cm volumetric water content drops below 88% of field capacity, transpiration reduction factor RFTRA < 1.0 curtails photosynthesis (GASS) and storage organ growth (GRSO). Prioritize 12-22 mm irrigation according to soil water deficit.",
+    "crop": "potato",
+    "topic": "irrigation_scheduling",
+    "recommended_action_tags": ["irr_12mm", "irr_22mm", "org_poultry_irr10"],
+    "dvs_min": 0.65,
+    "dvs_max": 1.65,
+    "url": "https://www.fao.org/4/x0490e/x0490e0b.htm"
+  },
+  {
+    "id": "wofost-late-senescence-cutoff",
+    "title": "Late canopy senescence (DVS > 1.55) nitrogen and irrigation termination rule",
+    "summary": "Once crop development stage DVS exceeds 1.55, leaf senescence (DRLV) dominates and crop N demand (Ndemand) approaches zero while internal N translocation (RNtranslocation) supplies tubers. Applying organic nitrogen amendments after DVS 1.35 leaves unassimilated mineral NO3 in the profile at harvest, increasing post-harvest leaching without increasing storage dry matter TWSO.",
+    "crop": "potato",
+    "topic": "phenology_cutoff",
+    "recommended_action_tags": ["no_action", "irr_12mm"],
+    "dvs_min": 1.35,
+    "dvs_max": 2.0,
+    "url": "https://www.wur.nl/en/research/products-services/wofost-world-food-studies"
+  },
+  {
+    "id": "snomin-ph-moisture-dissimilation",
+    "title": "Soil pH and matric potential (pF) modulation of organic matter dissimilation",
+    "summary": "In Janssen's dissimilation equations, relative organic matter breakdown scales with f_pH = 1 / (1 + exp(-1.5*(pH - 4.0))) and moisture response f_SM = 1.0 for pF < 2.7, declining linearly to 0 at wilting point pF = 4.2. On acidic loams (pH 5.2-5.6) under dry topsoil (pF > 3.0), organic amendment mineralization stalls unless paired with a light 10-12 mm wetting pulse to restore pF < 2.7.",
+    "crop": "potato",
+    "topic": "organic_mineralization",
+    "recommended_action_tags": ["org_poultry_irr10", "org_compost_irr10"],
+    "dvs_min": 0.2,
+    "dvs_max": 1.3,
+    "url": "https://doi.org/10.1016/j.eja.2024.127099"
+  },
+  {
+    "id": "organic-compliance-allowlist",
+    "title": "Organic certification input allowlist and biosolid exclusion rule",
+    "summary": "Certified organic production permits source-verified composted plant/animal manures (Composted_Digestate) and untreated poultry litter from extensive systems (Poultry_Litter) subject to total nitrogen caps, but strictly prohibits municipal sewage sludge (Sewage_Sludge) and synthetic urea (SF_Urea). Any candidate proposal referencing uncertified materials must be rejected prior to simulator rollout.",
+    "crop": "potato",
+    "topic": "organic_compliance",
+    "recommended_action_tags": ["no_action", "org_poultry_split", "org_compost_split"],
+    "dvs_min": 0.0,
+    "dvs_max": 2.0,
+    "url": "https://doi.org/10.18167/DVN1/CHZ81W"
+  },
+  {
+    "id": "catena-toposequence-allocation",
+    "title": "Toposequence lateral moisture and nitrate redistribution across hillslope zones",
+    "summary": "In hydrologically coupled hillslope zones (Z1 upslope sandy loam to Z4 toe-slope clay loam), excess water above field capacity in upslope zones drains laterally into downslope zones alongside dissolved nitrate. Consequently, toe-slope Zone Z4 requires 25-40% less supplemental irrigation and nitrogen than upslope Zone Z1 and mid-slope acidic Zone Z3.",
+    "crop": "potato",
+    "topic": "spatial_allocation",
+    "recommended_action_tags": ["no_action", "irr_12mm", "org_poultry_split"],
+    "dvs_min": 0.0,
+    "dvs_max": 2.0,
+    "url": "https://doi.org/10.1002/jeq2.70085"
+  },
+  {
+    "id": "denitrification-waterlogging-guard",
+    "title": "Denitrification threshold under high water-filled pore space (WFPS > 0.80)",
+    "summary": "In SNOMIN, denitrification rate RNO3DENITR activates sharply when water-filled pore space exceeds WFPS_CRIT = 0.80 on fine-textured toe-slope soils (Zone Z4). Avoid irrigation when 0-60 cm VWC exceeds 0.88 of field capacity or when 3-day trailing rainfall exceeds 15 mm.",
+    "crop": "potato",
+    "topic": "denitrification_control",
+    "recommended_action_tags": ["no_action"],
+    "dvs_min": 0.0,
+    "dvs_max": 2.0,
+    "url": "https://doi.org/10.1016/j.eja.2024.127099"
+  }
+]

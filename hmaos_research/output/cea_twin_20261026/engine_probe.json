@@ -1,0 +1,126 @@
+{
+  "status": "engineering_demonstration_only",
+  "engine": "Wofost81_NWLP_MLWB_SNOMIN",
+  "pcse_version": "6.0.13",
+  "field_validated": false,
+  "organic_certification": false,
+  "scenarios": {
+    "upstream": {
+      "days": 169,
+      "summary": [
+        {
+          "DVS": 1.8463809523809533,
+          "LAIMAX": 4.591853870133377,
+          "TAGP": 15411.745595284512,
+          "TWSO": 11532.585629548394,
+          "TWLV": 2511.11364668323,
+          "TWST": 1368.0463190528878,
+          "TWRT": 1532.8804172875361,
+          "CTRAT": 26.71541851027825,
+          "RD": 60.0,
+          "DOS": "2020-04-21",
+          "DOE": "2020-05-21",
+          "DOA": "2020-06-07",
+          "DOM": null,
+          "DOH": "2020-09-24",
+          "DOV": null,
+          "CEVST": 8.398321620741728,
+          "NuptakeTotal": 330.48753238049807,
+          "NamountSO": 157.99642312481305
+        }
+      ],
+      "terminal": {
+        "WTRAT": 26.71541851027825,
+        "EVST": 10.276478114987606,
+        "EVWT": 0.0,
+        "TSR": 21.430000000000003,
+        "RAINT": 21.430000000000003,
+        "TOTINF": 30.32999999999999,
+        "TOTIRR": 30.32999999999999,
+        "PERCT": null,
+        "LOSST": null
+      },
+      "seconds": 0.17301529199176002
+    },
+    "no_amendment": {
+      "days": 169,
+      "summary": [
+        {
+          "DVS": 1.8463809523809533,
+          "LAIMAX": 4.493599825410687,
+          "TAGP": 13159.3097521539,
+          "TWSO": 9475.00251400589,
+          "TWLV": 2387.6721450298414,
+          "TWST": 1296.635093118169,
+          "TWRT": 1463.118082157714,
+          "CTRAT": 26.08769034545888,
+          "RD": 60.0,
+          "DOS": "2020-04-21",
+          "DOE": "2020-05-21",
+          "DOA": "2020-06-07",
+          "DOM": null,
+          "DOH": "2020-09-24",
+          "DOV": null,
+          "CEVST": 9.011448392289745,
+          "NuptakeTotal": 73.85962572168104,
+          "NamountSO": 24.838496160877
+        }
+      ],
+      "terminal": {
+        "WTRAT": 26.08769034545888,
+        "EVST": 10.88960488653563,
+        "EVWT": 0.0,
+        "TSR": 21.430000000000003,
+        "RAINT": 21.430000000000003,
+        "TOTINF": 30.32999999999999,
+        "TOTIRR": 30.32999999999999,
+        "PERCT": null,
+        "LOSST": null
+      },
+      "seconds": 0.16290470800595358
+    },
+    "organic_probe": {
+      "days": 169,
+      "summary": [
+        {
+          "DVS": 1.8463809523809533,
+          "LAIMAX": 4.539195692351575,
+          "TAGP": 14133.899528517526,
+          "TWSO": 10360.24665521912,
+          "TWLV": 2444.7979408487677,
+          "TWST": 1328.8549324496385,
+          "TWRT": 1495.123687834322,
+          "CTRAT": 26.347377690659727,
+          "RD": 60.0,
+          "DOS": "2020-04-21",
+          "DOE": "2020-05-21",
+          "DOA": "2020-06-07",
+          "DOM": null,
+          "DOH": "2020-09-24",
+          "DOV": null,
+          "CEVST": 8.763236341604443,
+          "NuptakeTotal": 96.98482542961679,
+          "NamountSO": 34.526377003530165
+        }
+      ],
+      "terminal": {
+        "WTRAT": 26.347377690659727,
+        "EVST": 10.641392835850326,
+        "EVWT": 0.0,
+        "TSR": 21.430000000000003,
+        "RAINT": 21.430000000000003,
+        "TOTINF": 30.32999999999999,
+        "TOTIRR": 30.32999999999999,
+        "PERCT": null,
+        "LOSST": null
+      },
+      "seconds": 0.16590262499812525
+    }
+  },
+  "source_sha256": {
+    "tools/run_cea_engine_probe.py": "93d5c98744ff14a8f9b81aa037cb29d9f563462fecc776cb080670b997fd828e",
+    "data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml": "8aa1f94f8bf1704ae5f8bb782bf1a4f1f083902cf1c0ec1da822c1c0cdf10719",
+    "data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml": "edf18bab423de8473295b5b1e4a25ce8d550b35e7bfd71a0e7172f6872fa3fd5",
+    "data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx": "d0e0e7fd81f3a2414348ca06b4bfd58a80ca5cdf9d7eb3c27591c240330f7763"
+  }
+}

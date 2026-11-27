@@ -1,0 +1,4281 @@
+{
+  "by_site_year": {
+    "colorado_maize_2013_by_treatment": [
+      {
+        "comparator_mae": 23.900000000000002,
+        "model_mae": 10.22315,
+        "n_observations": 36,
+        "policy": "14_days",
+        "treatment_code": 1,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 20.594444444444445,
+        "model_mae": 10.406408333333333,
+        "n_observations": 36,
+        "policy": "30_days",
+        "treatment_code": 1,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 18.163888888888888,
+        "model_mae": 10.261911111111111,
+        "n_observations": 36,
+        "policy": "7_days",
+        "treatment_code": 1,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.666666666666668,
+        "model_mae": 13.663830555555556,
+        "n_observations": 36,
+        "policy": "every_measurement",
+        "treatment_code": 1,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 27.894444444444446,
+        "model_mae": 10.391102777777776,
+        "n_observations": 36,
+        "policy": "never",
+        "treatment_code": 1,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 27.894444444444446,
+        "model_mae": 10.484928529407394,
+        "n_observations": 36,
+        "policy": "never_2012_fitted",
+        "treatment_code": 1,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.334285714285716,
+        "model_mae": 12.011874285714294,
+        "n_observations": 35,
+        "policy": "14_days",
+        "treatment_code": 10,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 30.42571428571429,
+        "model_mae": 15.48282285714287,
+        "n_observations": 35,
+        "policy": "30_days",
+        "treatment_code": 10,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 21.665714285714287,
+        "model_mae": 10.56706285714286,
+        "n_observations": 35,
+        "policy": "7_days",
+        "treatment_code": 10,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.64,
+        "model_mae": 11.26375142857143,
+        "n_observations": 35,
+        "policy": "every_measurement",
+        "treatment_code": 10,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.20857142857143,
+        "model_mae": 37.80413428571434,
+        "n_observations": 35,
+        "policy": "never",
+        "treatment_code": 10,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.20857142857143,
+        "model_mae": 44.15679253533171,
+        "n_observations": 35,
+        "policy": "never_2012_fitted",
+        "treatment_code": 10,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 28.317142857142855,
+        "model_mae": 14.510465714285719,
+        "n_observations": 35,
+        "policy": "14_days",
+        "treatment_code": 11,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 27.108571428571427,
+        "model_mae": 17.053637142857145,
+        "n_observations": 35,
+        "policy": "30_days",
+        "treatment_code": 11,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.645714285714284,
+        "model_mae": 13.394397142857144,
+        "n_observations": 35,
+        "policy": "7_days",
+        "treatment_code": 11,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.319999999999997,
+        "model_mae": 13.943657142857143,
+        "n_observations": 35,
+        "policy": "every_measurement",
+        "treatment_code": 11,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.60285714285714,
+        "model_mae": 50.992640000000016,
+        "n_observations": 35,
+        "policy": "never",
+        "treatment_code": 11,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.60285714285714,
+        "model_mae": 57.2471285859847,
+        "n_observations": 35,
+        "policy": "never_2012_fitted",
+        "treatment_code": 11,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 29.65714285714286,
+        "model_mae": 13.798608571428575,
+        "n_observations": 35,
+        "policy": "14_days",
+        "treatment_code": 12,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 30.56,
+        "model_mae": 18.546851428571426,
+        "n_observations": 35,
+        "policy": "30_days",
+        "treatment_code": 12,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.78857142857143,
+        "model_mae": 12.218977142857145,
+        "n_observations": 35,
+        "policy": "7_days",
+        "treatment_code": 12,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.64,
+        "model_mae": 11.717825714285715,
+        "n_observations": 35,
+        "policy": "every_measurement",
+        "treatment_code": 12,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.665714285714284,
+        "model_mae": 49.10051714285714,
+        "n_observations": 35,
+        "policy": "never",
+        "treatment_code": 12,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.665714285714284,
+        "model_mae": 55.10650705423068,
+        "n_observations": 35,
+        "policy": "never_2012_fitted",
+        "treatment_code": 12,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.808333333333334,
+        "model_mae": 10.592838888888892,
+        "n_observations": 36,
+        "policy": "14_days",
+        "treatment_code": 2,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 28.525000000000002,
+        "model_mae": 8.867372222222224,
+        "n_observations": 36,
+        "policy": "30_days",
+        "treatment_code": 2,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 18.572222222222223,
+        "model_mae": 9.205677777777778,
+        "n_observations": 36,
+        "policy": "7_days",
+        "treatment_code": 2,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.055555555555557,
+        "model_mae": 12.65906111111111,
+        "n_observations": 36,
+        "policy": "every_measurement",
+        "treatment_code": 2,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.733333333333334,
+        "model_mae": 10.11811666666667,
+        "n_observations": 36,
+        "policy": "never",
+        "treatment_code": 2,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.733333333333334,
+        "model_mae": 10.728414027197006,
+        "n_observations": 36,
+        "policy": "never_2012_fitted",
+        "treatment_code": 2,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.102777777777778,
+        "model_mae": 11.289636111111113,
+        "n_observations": 36,
+        "policy": "14_days",
+        "treatment_code": 3,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.997222222222224,
+        "model_mae": 13.780458333333328,
+        "n_observations": 36,
+        "policy": "30_days",
+        "treatment_code": 3,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 17.394444444444446,
+        "model_mae": 9.755566666666665,
+        "n_observations": 36,
+        "policy": "7_days",
+        "treatment_code": 3,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.37777777777778,
+        "model_mae": 12.880525,
+        "n_observations": 36,
+        "policy": "every_measurement",
+        "treatment_code": 3,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 21.53888888888889,
+        "model_mae": 20.316961111111116,
+        "n_observations": 36,
+        "policy": "never",
+        "treatment_code": 3,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 21.53888888888889,
+        "model_mae": 26.9347179038942,
+        "n_observations": 36,
+        "policy": "never_2012_fitted",
+        "treatment_code": 3,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.397222222222222,
+        "model_mae": 11.6923,
+        "n_observations": 36,
+        "policy": "14_days",
+        "treatment_code": 4,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.525,
+        "model_mae": 10.894841666666668,
+        "n_observations": 36,
+        "policy": "30_days",
+        "treatment_code": 4,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 18.37222222222222,
+        "model_mae": 10.122677777777776,
+        "n_observations": 36,
+        "policy": "7_days",
+        "treatment_code": 4,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.799999999999997,
+        "model_mae": 14.052233333333332,
+        "n_observations": 36,
+        "policy": "every_measurement",
+        "treatment_code": 4,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.619444444444447,
+        "model_mae": 18.756941666666687,
+        "n_observations": 36,
+        "policy": "never",
+        "treatment_code": 4,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.619444444444447,
+        "model_mae": 24.977534356446164,
+        "n_observations": 36,
+        "policy": "never_2012_fitted",
+        "treatment_code": 4,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.23888888888889,
+        "model_mae": 12.851222222222223,
+        "n_observations": 36,
+        "policy": "14_days",
+        "treatment_code": 5,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 32.583333333333336,
+        "model_mae": 14.633024999999996,
+        "n_observations": 36,
+        "policy": "30_days",
+        "treatment_code": 5,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 19.230555555555554,
+        "model_mae": 9.500325,
+        "n_observations": 36,
+        "policy": "7_days",
+        "treatment_code": 5,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.72222222222222,
+        "model_mae": 12.227044444444445,
+        "n_observations": 36,
+        "policy": "every_measurement",
+        "treatment_code": 5,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 32.14166666666667,
+        "model_mae": 31.856522222222296,
+        "n_observations": 36,
+        "policy": "never",
+        "treatment_code": 5,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 32.14166666666667,
+        "model_mae": 38.26179151351985,
+        "n_observations": 36,
+        "policy": "never_2012_fitted",
+        "treatment_code": 5,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 27.633333333333333,
+        "model_mae": 14.311277777777775,
+        "n_observations": 36,
+        "policy": "14_days",
+        "treatment_code": 6,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 33.69722222222222,
+        "model_mae": 16.017052777777774,
+        "n_observations": 36,
+        "policy": "30_days",
+        "treatment_code": 6,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.430555555555557,
+        "model_mae": 11.764066666666665,
+        "n_observations": 36,
+        "policy": "7_days",
+        "treatment_code": 6,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.572222222222223,
+        "model_mae": 14.318438888888888,
+        "n_observations": 36,
+        "policy": "every_measurement",
+        "treatment_code": 6,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.86388888888889,
+        "model_mae": 33.36537222222221,
+        "n_observations": 36,
+        "policy": "never",
+        "treatment_code": 6,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.86388888888889,
+        "model_mae": 40.04956941416858,
+        "n_observations": 36,
+        "policy": "never_2012_fitted",
+        "treatment_code": 6,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.08857142857143,
+        "model_mae": 10.830042857142862,
+        "n_observations": 35,
+        "policy": "14_days",
+        "treatment_code": 7,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 19.95142857142857,
+        "model_mae": 13.974785714285725,
+        "n_observations": 35,
+        "policy": "30_days",
+        "treatment_code": 7,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.377142857142854,
+        "model_mae": 11.06728,
+        "n_observations": 35,
+        "policy": "7_days",
+        "treatment_code": 7,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 22.717142857142854,
+        "model_mae": 12.13038,
+        "n_observations": 35,
+        "policy": "every_measurement",
+        "treatment_code": 7,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 21.582857142857144,
+        "model_mae": 33.77803428571434,
+        "n_observations": 35,
+        "policy": "never",
+        "treatment_code": 7,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 21.582857142857144,
+        "model_mae": 40.480428502900146,
+        "n_observations": 35,
+        "policy": "never_2012_fitted",
+        "treatment_code": 7,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.814285714285713,
+        "model_mae": 11.724260000000003,
+        "n_observations": 35,
+        "policy": "14_days",
+        "treatment_code": 8,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.197142857142858,
+        "model_mae": 14.401160000000006,
+        "n_observations": 35,
+        "policy": "30_days",
+        "treatment_code": 8,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.414285714285715,
+        "model_mae": 12.303922857142858,
+        "n_observations": 35,
+        "policy": "7_days",
+        "treatment_code": 8,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.702857142857145,
+        "model_mae": 13.158088571428573,
+        "n_observations": 35,
+        "policy": "every_measurement",
+        "treatment_code": 8,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 18.717142857142857,
+        "model_mae": 27.696908571428594,
+        "n_observations": 35,
+        "policy": "never",
+        "treatment_code": 8,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 18.717142857142857,
+        "model_mae": 34.01500950809786,
+        "n_observations": 35,
+        "policy": "never_2012_fitted",
+        "treatment_code": 8,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 25.36857142857143,
+        "model_mae": 12.327462857142859,
+        "n_observations": 35,
+        "policy": "14_days",
+        "treatment_code": 9,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 27.1,
+        "model_mae": 15.09442857142858,
+        "n_observations": 35,
+        "policy": "30_days",
+        "treatment_code": 9,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.714285714285715,
+        "model_mae": 12.582462857142856,
+        "n_observations": 35,
+        "policy": "7_days",
+        "treatment_code": 9,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 23.82,
+        "model_mae": 12.788057142857145,
+        "n_observations": 35,
+        "policy": "every_measurement",
+        "treatment_code": 9,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 19.4,
+        "model_mae": 32.527197142857155,
+        "n_observations": 35,
+        "policy": "never",
+        "treatment_code": 9,
+        "year": 2013
+      },
+      {
+        "comparator_mae": 19.4,
+        "model_mae": 38.919433956138846,
+        "n_observations": 35,
+        "policy": "never_2012_fitted",
+        "treatment_code": 9,
+        "year": 2013
+      }
+    ],
+    "colorado_sunflower_by_year": [
+      {
+        "comparator_mae": 20.17117605282353,
+        "model_mae": 25.63305551195685,
+        "n_observations": 85,
+        "policy": "every_measurement",
+        "year": 2008
+      },
+      {
+        "comparator_mae": 27.816254870529413,
+        "model_mae": 59.73606308160473,
+        "n_observations": 85,
+        "policy": "never",
+        "year": 2008
+      },
+      {
+        "comparator_mae": 13.288126817142857,
+        "model_mae": 18.080657683932497,
+        "n_observations": 28,
+        "policy": "every_measurement",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 42.420654896785706,
+        "model_mae": 77.02880730092095,
+        "n_observations": 28,
+        "policy": "never",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 13.642395274761904,
+        "model_mae": 22.80609822208307,
+        "n_observations": 84,
+        "policy": "every_measurement",
+        "year": 2010
+      },
+      {
+        "comparator_mae": 54.25292180333333,
+        "model_mae": 100.57340728724174,
+        "n_observations": 84,
+        "policy": "never",
+        "year": 2010
+      },
+      {
+        "comparator_mae": 19.965945255869567,
+        "model_mae": 16.406932065827526,
+        "n_observations": 138,
+        "policy": "every_measurement",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 19.358093547391302,
+        "model_mae": 74.43996016063839,
+        "n_observations": 138,
+        "policy": "never",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 26.210753153551636,
+        "model_mae": 18.345586877744335,
+        "n_observations": 397,
+        "policy": "every_measurement",
+        "year": 2012
+      },
+      {
+        "comparator_mae": 21.289039976801007,
+        "model_mae": 67.09124282620827,
+        "n_observations": 397,
+        "policy": "never",
+        "year": 2012
+      },
+      {
+        "comparator_mae": 22.932149264135802,
+        "model_mae": 20.221177184112335,
+        "n_observations": 324,
+        "policy": "every_measurement",
+        "year": 2013
+      },
+      {
+        "comparator_mae": 24.224146562037035,
+        "model_mae": 47.92271003018226,
+        "n_observations": 324,
+        "policy": "never",
+        "year": 2013
+      },
+      {
+        "comparator_mae": 12.102011477384616,
+        "model_mae": 14.58217840053217,
+        "n_observations": 312,
+        "policy": "every_measurement",
+        "year": 2014
+      },
+      {
+        "comparator_mae": 27.566281087961535,
+        "model_mae": 59.00405243961375,
+        "n_observations": 312,
+        "policy": "never",
+        "year": 2014
+      },
+      {
+        "comparator_mae": 20.49442042207317,
+        "model_mae": 16.043824855965603,
+        "n_observations": 328,
+        "policy": "every_measurement",
+        "year": 2015
+      },
+      {
+        "comparator_mae": 28.51450168097561,
+        "model_mae": 65.01628813546587,
+        "n_observations": 328,
+        "policy": "never",
+        "year": 2015
+      },
+      {
+        "comparator_mae": 22.95830050651049,
+        "model_mae": 19.24501758941643,
+        "n_observations": 286,
+        "policy": "every_measurement",
+        "year": 2016
+      },
+      {
+        "comparator_mae": 21.75161641961888,
+        "model_mae": 58.91586119257275,
+        "n_observations": 286,
+        "policy": "never",
+        "year": 2016
+      }
+    ],
+    "crop_response_by_treatment": {
+      "1": {
+        "absolute_error_kg_ha": 4463.168340973585,
+        "baseline_absolute_error_kg_ha": 2879.58219532554,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 3,
+        "observed_grain_mean_kg_ha": 15699.400422165467
+      },
+      "10": {
+        "absolute_error_kg_ha": 103.72293043186437,
+        "baseline_absolute_error_kg_ha": 1921.5622397526495,
+        "model_grain_kg_ha": 11001.978917519142,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 10898.255987087277
+      },
+      "11": {
+        "absolute_error_kg_ha": 1214.697560634644,
+        "baseline_absolute_error_kg_ha": 755.7260257588805,
+        "model_grain_kg_ha": 10849.394640446402,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 12064.092201081046
+      },
+      "12": {
+        "absolute_error_kg_ha": 1877.1051124076803,
+        "baseline_absolute_error_kg_ha": 4252.717604853289,
+        "model_grain_kg_ha": 10444.205734394318,
+        "n_plots": 3,
+        "observed_grain_mean_kg_ha": 8567.100621986638
+      },
+      "2": {
+        "absolute_error_kg_ha": 1839.788065261082,
+        "baseline_absolute_error_kg_ha": 256.2019196130368,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 13076.020146452964
+      },
+      "3": {
+        "absolute_error_kg_ha": 4064.477587452,
+        "baseline_absolute_error_kg_ha": 2480.891441803955,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 15300.709668643882
+      },
+      "4": {
+        "absolute_error_kg_ha": 3612.1117694717705,
+        "baseline_absolute_error_kg_ha": 2028.5256238237253,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 14848.343850663652
+      },
+      "5": {
+        "absolute_error_kg_ha": 1829.8849419269936,
+        "baseline_absolute_error_kg_ha": 246.29879627894843,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 13066.117023118875
+      },
+      "6": {
+        "absolute_error_kg_ha": 525.9705378449053,
+        "baseline_absolute_error_kg_ha": 2219.5908126233862,
+        "model_grain_kg_ha": 11126.197952061446,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 10600.22741421654
+      },
+      "7": {
+        "absolute_error_kg_ha": 3862.7368811938686,
+        "baseline_absolute_error_kg_ha": 2279.1507355458234,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 15098.96896238575
+      },
+      "8": {
+        "absolute_error_kg_ha": 2666.628759545456,
+        "baseline_absolute_error_kg_ha": 1083.0426138974108,
+        "model_grain_kg_ha": 11236.232081191882,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 13902.860840737338
+      },
+      "9": {
+        "absolute_error_kg_ha": 908.2136859460097,
+        "baseline_absolute_error_kg_ha": 700.017356009821,
+        "model_grain_kg_ha": 11211.587184884096,
+        "n_plots": 4,
+        "observed_grain_mean_kg_ha": 12119.800870830106
+      }
+    },
+    "evidence_sufficiency": {
+      "bushland_texas:sunflower:2009": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 174,
+          "correct_abstentions": 0,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 160,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 174,
+          "correct_abstentions": 0,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 160,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.08045977011494253,
+          "cap_violations": 0,
+          "cases": 174,
+          "correct_abstentions": 160,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 118,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.08045977011494253,
+          "cap_violations": 0,
+          "cases": 174,
+          "correct_abstentions": 160,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "bushland_texas:sunflower:2011": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 190,
+          "correct_abstentions": 0,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 176,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 190,
+          "correct_abstentions": 0,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 176,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.07368421052631578,
+          "cap_violations": 0,
+          "cases": 190,
+          "correct_abstentions": 176,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 174,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.07368421052631578,
+          "cap_violations": 0,
+          "cases": 190,
+          "correct_abstentions": 176,
+          "sufficient_cases": 14,
+          "supported_decisions": 14,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "colorado_lirf:maize:2013": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 2112,
+          "correct_abstentions": 0,
+          "sufficient_cases": 438,
+          "supported_decisions": 438,
+          "unsupported_decisions": 1674,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 2112,
+          "correct_abstentions": 0,
+          "sufficient_cases": 438,
+          "supported_decisions": 438,
+          "unsupported_decisions": 1674,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.20738636363636365,
+          "cap_violations": 0,
+          "cases": 2112,
+          "correct_abstentions": 1674,
+          "sufficient_cases": 438,
+          "supported_decisions": 438,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 462,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.20738636363636365,
+          "cap_violations": 0,
+          "cases": 2112,
+          "correct_abstentions": 1674,
+          "sufficient_cases": 438,
+          "supported_decisions": 438,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "colorado_lirf:sunflower:2014": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 1608,
+          "correct_abstentions": 0,
+          "sufficient_cases": 324,
+          "supported_decisions": 324,
+          "unsupported_decisions": 1284,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 1608,
+          "correct_abstentions": 0,
+          "sufficient_cases": 324,
+          "supported_decisions": 324,
+          "unsupported_decisions": 1284,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.20149253731343283,
+          "cap_violations": 0,
+          "cases": 1608,
+          "correct_abstentions": 1284,
+          "sufficient_cases": 324,
+          "supported_decisions": 324,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 765,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.20149253731343283,
+          "cap_violations": 0,
+          "cases": 1608,
+          "correct_abstentions": 1284,
+          "sufficient_cases": 324,
+          "supported_decisions": 324,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "colorado_lirf:sunflower:2015": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 1692,
+          "correct_abstentions": 0,
+          "sufficient_cases": 340,
+          "supported_decisions": 340,
+          "unsupported_decisions": 1352,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 1692,
+          "correct_abstentions": 0,
+          "sufficient_cases": 340,
+          "supported_decisions": 340,
+          "unsupported_decisions": 1352,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.20094562647754138,
+          "cap_violations": 0,
+          "cases": 1692,
+          "correct_abstentions": 1352,
+          "sufficient_cases": 340,
+          "supported_decisions": 340,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 947,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.20094562647754138,
+          "cap_violations": 0,
+          "cases": 1692,
+          "correct_abstentions": 1352,
+          "sufficient_cases": 340,
+          "supported_decisions": 340,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "colorado_lirf:sunflower:2016": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 1584,
+          "correct_abstentions": 0,
+          "sufficient_cases": 323,
+          "supported_decisions": 323,
+          "unsupported_decisions": 1261,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 1584,
+          "correct_abstentions": 0,
+          "sufficient_cases": 323,
+          "supported_decisions": 323,
+          "unsupported_decisions": 1261,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.2039141414141414,
+          "cap_violations": 0,
+          "cases": 1584,
+          "correct_abstentions": 1261,
+          "sufficient_cases": 323,
+          "supported_decisions": 323,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 838,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.2039141414141414,
+          "cap_violations": 0,
+          "cases": 1584,
+          "correct_abstentions": 1261,
+          "sufficient_cases": 323,
+          "supported_decisions": 323,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      }
+    },
+    "senegal_by_crop_year": [
+      {
+        "comparator_mae": 0.4323992774236191,
+        "crop": "carrot",
+        "model_mae": 0.32187627028547927,
+        "n_observations": 21,
+        "year": 2019
+      },
+      {
+        "comparator_mae": 0.9001505414230506,
+        "crop": "carrot",
+        "model_mae": 0.1084796199981595,
+        "n_observations": 21,
+        "year": 2020
+      },
+      {
+        "comparator_mae": 0.6677820640903439,
+        "crop": "carrot",
+        "model_mae": 0.6038813987435901,
+        "n_observations": 21,
+        "year": 2021
+      },
+      {
+        "comparator_mae": 0.5300231114821684,
+        "crop": "carrot",
+        "model_mae": 0.5844276270928187,
+        "n_observations": 21,
+        "year": 2022
+      },
+      {
+        "comparator_mae": 0.47325288547482136,
+        "crop": "carrot",
+        "model_mae": 0.6354514257927699,
+        "n_observations": 21,
+        "year": 2023
+      },
+      {
+        "comparator_mae": 0.42173780120425713,
+        "crop": "carrot",
+        "model_mae": 0.20052073310700497,
+        "n_observations": 21,
+        "year": 2024
+      },
+      {
+        "comparator_mae": 0.5013608065302143,
+        "crop": "lettuce",
+        "model_mae": 6.4162095207652134,
+        "n_observations": 21,
+        "year": 2019
+      },
+      {
+        "comparator_mae": 0.8260423286782661,
+        "crop": "lettuce",
+        "model_mae": 0.2843715277777778,
+        "n_observations": 21,
+        "year": 2020
+      },
+      {
+        "comparator_mae": 0.5125643698893699,
+        "crop": "lettuce",
+        "model_mae": 0.6857565379100675,
+        "n_observations": 21,
+        "year": 2021
+      },
+      {
+        "comparator_mae": 0.23478855150856634,
+        "crop": "lettuce",
+        "model_mae": 0.4651695873058873,
+        "n_observations": 21,
+        "year": 2022
+      },
+      {
+        "comparator_mae": 0.4769694669091041,
+        "crop": "lettuce",
+        "model_mae": 0.7480607050647782,
+        "n_observations": 21,
+        "year": 2023
+      },
+      {
+        "comparator_mae": 0.6280841251809937,
+        "crop": "lettuce",
+        "model_mae": 0.8549627601879253,
+        "n_observations": 21,
+        "year": 2024
+      },
+      {
+        "comparator_mae": 0.518049615462457,
+        "crop": "lettuce",
+        "model_mae": 0.6626543527998744,
+        "n_observations": 21,
+        "year": 2025
+      },
+      {
+        "comparator_mae": 1.8096106150793656,
+        "crop": "tomato",
+        "model_mae": 1.855173396041163,
+        "n_observations": 21,
+        "year": 2019
+      },
+      {
+        "comparator_mae": 1.0319800996787603,
+        "crop": "tomato",
+        "model_mae": 2.4290075800491806,
+        "n_observations": 21,
+        "year": 2020
+      },
+      {
+        "comparator_mae": 1.1211400380291006,
+        "crop": "tomato",
+        "model_mae": 1.0063480904532445,
+        "n_observations": 21,
+        "year": 2021
+      },
+      {
+        "comparator_mae": 1.4559871866339131,
+        "crop": "tomato",
+        "model_mae": 3.830611136210069,
+        "n_observations": 21,
+        "year": 2022
+      },
+      {
+        "comparator_mae": 2.040969105995573,
+        "crop": "tomato",
+        "model_mae": 3.4017881766288887,
+        "n_observations": 21,
+        "year": 2023
+      },
+      {
+        "comparator_mae": 2.4243512613378684,
+        "crop": "tomato",
+        "model_mae": 2.7089736747231163,
+        "n_observations": 21,
+        "year": 2024
+      },
+      {
+        "comparator_mae": 1.0396322039425339,
+        "crop": "tomato",
+        "model_mae": 1.0447635480308626,
+        "n_observations": 21,
+        "year": 2025
+      }
+    ],
+    "texas_by_year_lysimeter": [
+      {
+        "comparator_mae": 22.732252282573704,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 22.86892492790111,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 28.46871114823626,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 25.763364295439082,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 22.732252282573704,
+        "demand": "measured_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 18.86438739804608,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 28.46871114823626,
+        "demand": "measured_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 30.267504811341244,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 19.09515883667886,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 25.592503322245445,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 29.76904257518127,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 43.38136357877316,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 19.09515883667886,
+        "demand": "measured_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 17.212860456417683,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 29.76904257518127,
+        "demand": "measured_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 15.781037810859237,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2009
+      },
+      {
+        "comparator_mae": 17.94423000340267,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 29.803510015051465,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 17.159494287428668,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 41.36628440772775,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 17.94423000340267,
+        "demand": "measured_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 17.941431147492402,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 17.159494287428668,
+        "demand": "measured_et_mm",
+        "lysimeter": "NE",
+        "model_mae": 10.110355899253502,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 8.363976895683825,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 28.311280229647203,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 6.000806952593946,
+        "demand": "hargreaves_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 29.379220594556575,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 8.363976895683825,
+        "demand": "measured_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 13.82502597286968,
+        "n_observations": 7,
+        "schedule": "every_measurement",
+        "year": 2011
+      },
+      {
+        "comparator_mae": 6.000806952593946,
+        "demand": "measured_et_mm",
+        "lysimeter": "SE",
+        "model_mae": 14.434139374818967,
+        "n_observations": 7,
+        "schedule": "never",
+        "year": 2011
+      }
+    ]
+  },
+  "experimental_unit_note": "Senegal plot-cycle records share one trial; Colorado treatments share one farm; Texas lysimeters share one site. Weather days, cells and random seeds are not independent farms.",
+  "original_pdf_excluded": "Old Tables 6, 10 and 12 and dependent figures/percentages are not reproduced.",
+  "reports": {
+    "crop_response": {
+      "baseline_minus_model_95pct_treatment_block_interval_kg_ha": [
+        -1136.2961718748072,
+        270.0055873444612
+      ],
+      "by_treatment": {
+        "1": {
+          "absolute_error_kg_ha": 4463.168340973585,
+          "baseline_absolute_error_kg_ha": 2879.58219532554,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 3,
+          "observed_grain_mean_kg_ha": 15699.400422165467
+        },
+        "10": {
+          "absolute_error_kg_ha": 103.72293043186437,
+          "baseline_absolute_error_kg_ha": 1921.5622397526495,
+          "model_grain_kg_ha": 11001.978917519142,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 10898.255987087277
+        },
+        "11": {
+          "absolute_error_kg_ha": 1214.697560634644,
+          "baseline_absolute_error_kg_ha": 755.7260257588805,
+          "model_grain_kg_ha": 10849.394640446402,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 12064.092201081046
+        },
+        "12": {
+          "absolute_error_kg_ha": 1877.1051124076803,
+          "baseline_absolute_error_kg_ha": 4252.717604853289,
+          "model_grain_kg_ha": 10444.205734394318,
+          "n_plots": 3,
+          "observed_grain_mean_kg_ha": 8567.100621986638
+        },
+        "2": {
+          "absolute_error_kg_ha": 1839.788065261082,
+          "baseline_absolute_error_kg_ha": 256.2019196130368,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 13076.020146452964
+        },
+        "3": {
+          "absolute_error_kg_ha": 4064.477587452,
+          "baseline_absolute_error_kg_ha": 2480.891441803955,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 15300.709668643882
+        },
+        "4": {
+          "absolute_error_kg_ha": 3612.1117694717705,
+          "baseline_absolute_error_kg_ha": 2028.5256238237253,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 14848.343850663652
+        },
+        "5": {
+          "absolute_error_kg_ha": 1829.8849419269936,
+          "baseline_absolute_error_kg_ha": 246.29879627894843,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 13066.117023118875
+        },
+        "6": {
+          "absolute_error_kg_ha": 525.9705378449053,
+          "baseline_absolute_error_kg_ha": 2219.5908126233862,
+          "model_grain_kg_ha": 11126.197952061446,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 10600.22741421654
+        },
+        "7": {
+          "absolute_error_kg_ha": 3862.7368811938686,
+          "baseline_absolute_error_kg_ha": 2279.1507355458234,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 15098.96896238575
+        },
+        "8": {
+          "absolute_error_kg_ha": 2666.628759545456,
+          "baseline_absolute_error_kg_ha": 1083.0426138974108,
+          "model_grain_kg_ha": 11236.232081191882,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 13902.860840737338
+        },
+        "9": {
+          "absolute_error_kg_ha": 908.2136859460097,
+          "baseline_absolute_error_kg_ha": 700.017356009821,
+          "model_grain_kg_ha": 11211.587184884096,
+          "n_plots": 4,
+          "observed_grain_mean_kg_ha": 12119.800870830106
+        }
+      },
+      "calibration_year": 2012,
+      "exclusions": [
+        {
+          "plot": "D31",
+          "reason": "missing_or_invalid_grain_yield",
+          "treatment": 1,
+          "year": 2013
+        },
+        {
+          "plot": "C46",
+          "reason": "missing_or_invalid_grain_yield",
+          "treatment": 12,
+          "year": 2013
+        }
+      ],
+      "heldout_water_mae_mm": 11.984289543838651,
+      "heldout_water_targets": 438,
+      "initial_depletion_persistence_mae_mm": 19.748401826484017,
+      "limitations": [
+        "One site, one held-out year; no independent-site measured crop-response test.",
+        "Crop dates and coefficient stages are simplified; initialization is assumed.",
+        "One-layer stress-scaled total ET approximates both soil evaporation and transpiration.",
+        "Source measured SWD is scored at an assumed end-of-day timing.",
+        "Diagnostic test annual ET is retrospective; it is not an operational forecast.",
+        "No crop rotation, nutrient cycling, measured profit or HMAOS intervention is modeled.",
+        "The earlier Texas transfer failure remains valid and unchanged."
+      ],
+      "max_abs_water_residual_mm": 2.842170943040401e-14,
+      "model": "one-layer FAO-56-inspired stress balance plus fitted seasonal ET-to-grain response; not AquaCrop",
+      "model_minus_baseline_plot_mae_kg_ha": 511.9580176534182,
+      "n_test_plots": 46,
+      "n_training_plots": 48,
+      "parameter_candidates": [
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 37.39282393459669
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 54.436486774597924
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 63.792272717657845
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 16.200865461081406
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 42.261090155035305
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 56.52781602174735
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 17.3109693712955
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 22.17833142320818
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 150.0
+          },
+          "training_water_mae_mm": 46.103177639116545
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 50.675113593297716
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 78.10132181114696
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 92.28799272309223
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 20.47452289776723
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 58.82303277309784
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 81.3670441162683
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 18.655788161372858
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 30.147881263486344
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 200.0
+          },
+          "training_water_mae_mm": 65.09020982777619
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 58.49891472886296
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 97.05494598232214
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 0.6,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 117.37711131000799
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 22.34806250800406
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 70.12740883147451
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 0.8,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 102.06475881956284
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 0.8,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 19.089711507688044
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.0,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 34.618217878154184
+        },
+        {
+          "n_measured_water_targets": 471,
+          "parameters": {
+            "demand_scale": 1.2,
+            "irrigation_efficiency": 1.0,
+            "readily_available_fraction": 0.55,
+            "total_available_water_mm": 250.0
+          },
+          "training_water_mae_mm": 79.31487887925853
+        }
+      ],
+      "parameters": {
+        "demand_scale": 0.8,
+        "irrigation_efficiency": 0.8,
+        "readily_available_fraction": 0.55,
+        "total_available_water_mm": 150.0
+      },
+      "plot_mae_kg_ha": {
+        "model_grain_kg_ha": 2300.8237239141113,
+        "source_et_diagnostic_grain_kg_ha": 1793.7599366572333,
+        "training_mean_grain_kg_ha": 1788.865706260693
+      },
+      "protocol": "docs/CROP_RESPONSE_PLANNER_PROTOCOL.md",
+      "protocol_sha256": "1d93cb05c55105010a402fd79ed2d0b83c2043386d919a2d028fac07fcbca8f9",
+      "response": {
+        "intercept_kg_ha": -6914.3408204873285,
+        "slope_kg_ha_per_mm": 36.482512870982404
+      },
+      "site": "colorado_lirf",
+      "source_et_diagnostic_response": {
+        "intercept_kg_ha": 1692.1430769539184,
+        "slope_kg_ha_per_mm": 18.528028736875534
+      },
+      "source_sha256": "90cdefe84e4c5092d8dd217f8cf4dc5fabac38731844290fdee9ade523a95e31",
+      "status": "heldout_one_site_crop_water_response_experiment",
+      "test_year": 2013,
+      "training_mean_grain_kg_ha": 12819.818226839927,
+      "treatment_mean_mae_kg_ha": 2247.375514424155,
+      "validated_for_intervention_planning": false
+    },
+    "decision_benchmark": {
+      "budgets_mm": [
+        0.0,
+        4.0,
+        8.0,
+        16.0
+      ],
+      "days": 31,
+      "faults": [
+        "valid_fixture",
+        "missing_weather_provenance",
+        "stale_moisture",
+        "wrong_et_unit",
+        "missing_capacity"
+      ],
+      "hmaos_equals_simple_cap_on_valid_cases": true,
+      "interpretation": "HMAOS's evidence gate abstains on deliberately invalid inputs; its numerical valid-case allocation is the same as a simple proportional cap. This is an invariant check, not policy efficacy.",
+      "limitations": [
+        "Fault labels are designed from the software input contract, so rejection is expected.",
+        "The test has no actual field measurements, actions, or outcomes.",
+        "Weather days share one gridded location; cases are repeated synthetic fixtures, not independent farms."
+      ],
+      "protocol": "docs/DECISION_BENCHMARK_PROTOCOL.md",
+      "soil_et_and_evidence": "synthetic test fixtures; never observed farm evidence",
+      "status": "controlled_software_reliability_benchmark_no_farm_efficacy",
+      "summary": {
+        "fixed_schedule": {
+          "abstentions": 0,
+          "budget_violations": 0,
+          "cases": 620,
+          "decisions_on_faulted_cases": 496,
+          "fault_cases": 496,
+          "mean_approved_mm_valid": 0.8064516129032258,
+          "valid_cases": 124
+        },
+        "hmaos": {
+          "abstentions": 496,
+          "budget_violations": 0,
+          "cases": 620,
+          "decisions_on_faulted_cases": 0,
+          "fault_cases": 496,
+          "mean_approved_mm_valid": 5.645161290322581,
+          "valid_cases": 124
+        },
+        "simple_cap": {
+          "abstentions": 0,
+          "budget_violations": 0,
+          "cases": 620,
+          "decisions_on_faulted_cases": 496,
+          "fault_cases": 496,
+          "mean_approved_mm_valid": 5.645161290322581,
+          "valid_cases": 124
+        },
+        "uncapped_rule": {
+          "abstentions": 0,
+          "budget_violations": 500,
+          "cases": 620,
+          "decisions_on_faulted_cases": 496,
+          "fault_cases": 496,
+          "mean_approved_mm_valid": 49.51709677419355,
+          "valid_cases": 124
+        }
+      },
+      "weather_sha256": "c7f93fcf8dbc89cebeab74e3b3550d07045f886497ed1d02ccf0851009fab94c",
+      "weather_source": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CPRECTOTCORR&community=AG&longitude=73.8567&latitude=18.5204&start=20250801&end=20250831&format=JSON&time-standard=LST"
+    },
+    "evidence_replay": {
+      "advice_definition": "An issued decision includes a zero-irrigation recommendation; abstention is distinct.",
+      "by_site_year": {
+        "bushland_texas:sunflower:2009": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 174,
+            "correct_abstentions": 0,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 160,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 174,
+            "correct_abstentions": 0,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 160,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.08045977011494253,
+            "cap_violations": 0,
+            "cases": 174,
+            "correct_abstentions": 160,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 118,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.08045977011494253,
+            "cap_violations": 0,
+            "cases": 174,
+            "correct_abstentions": 160,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "bushland_texas:sunflower:2011": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 190,
+            "correct_abstentions": 0,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 176,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 190,
+            "correct_abstentions": 0,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 176,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.07368421052631578,
+            "cap_violations": 0,
+            "cases": 190,
+            "correct_abstentions": 176,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 174,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.07368421052631578,
+            "cap_violations": 0,
+            "cases": 190,
+            "correct_abstentions": 176,
+            "sufficient_cases": 14,
+            "supported_decisions": 14,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "colorado_lirf:maize:2013": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 2112,
+            "correct_abstentions": 0,
+            "sufficient_cases": 438,
+            "supported_decisions": 438,
+            "unsupported_decisions": 1674,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 2112,
+            "correct_abstentions": 0,
+            "sufficient_cases": 438,
+            "supported_decisions": 438,
+            "unsupported_decisions": 1674,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.20738636363636365,
+            "cap_violations": 0,
+            "cases": 2112,
+            "correct_abstentions": 1674,
+            "sufficient_cases": 438,
+            "supported_decisions": 438,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 462,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.20738636363636365,
+            "cap_violations": 0,
+            "cases": 2112,
+            "correct_abstentions": 1674,
+            "sufficient_cases": 438,
+            "supported_decisions": 438,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "colorado_lirf:sunflower:2014": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 1608,
+            "correct_abstentions": 0,
+            "sufficient_cases": 324,
+            "supported_decisions": 324,
+            "unsupported_decisions": 1284,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 1608,
+            "correct_abstentions": 0,
+            "sufficient_cases": 324,
+            "supported_decisions": 324,
+            "unsupported_decisions": 1284,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.20149253731343283,
+            "cap_violations": 0,
+            "cases": 1608,
+            "correct_abstentions": 1284,
+            "sufficient_cases": 324,
+            "supported_decisions": 324,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 765,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.20149253731343283,
+            "cap_violations": 0,
+            "cases": 1608,
+            "correct_abstentions": 1284,
+            "sufficient_cases": 324,
+            "supported_decisions": 324,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "colorado_lirf:sunflower:2015": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 1692,
+            "correct_abstentions": 0,
+            "sufficient_cases": 340,
+            "supported_decisions": 340,
+            "unsupported_decisions": 1352,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 1692,
+            "correct_abstentions": 0,
+            "sufficient_cases": 340,
+            "supported_decisions": 340,
+            "unsupported_decisions": 1352,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.20094562647754138,
+            "cap_violations": 0,
+            "cases": 1692,
+            "correct_abstentions": 1352,
+            "sufficient_cases": 340,
+            "supported_decisions": 340,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 947,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.20094562647754138,
+            "cap_violations": 0,
+            "cases": 1692,
+            "correct_abstentions": 1352,
+            "sufficient_cases": 340,
+            "supported_decisions": 340,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "colorado_lirf:sunflower:2016": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 1584,
+            "correct_abstentions": 0,
+            "sufficient_cases": 323,
+            "supported_decisions": 323,
+            "unsupported_decisions": 1261,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 1584,
+            "correct_abstentions": 0,
+            "sufficient_cases": 323,
+            "supported_decisions": 323,
+            "unsupported_decisions": 1261,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.2039141414141414,
+            "cap_violations": 0,
+            "cases": 1584,
+            "correct_abstentions": 1261,
+            "sufficient_cases": 323,
+            "supported_decisions": 323,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 838,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.2039141414141414,
+            "cap_violations": 0,
+            "cases": 1584,
+            "correct_abstentions": 1261,
+            "sufficient_cases": 323,
+            "supported_decisions": 323,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        }
+      },
+      "decision": "If equivalence holds, the contribution is a reproducible sufficiency protocol and case study, not architecture superiority.",
+      "fault_summary": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 8718,
+          "correct_abstentions": 0,
+          "sufficient_cases": 0,
+          "supported_decisions": 0,
+          "unsupported_decisions": 8718,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 8718,
+          "correct_abstentions": 0,
+          "sufficient_cases": 0,
+          "supported_decisions": 0,
+          "unsupported_decisions": 8718,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.0,
+          "cap_violations": 0,
+          "cases": 8718,
+          "correct_abstentions": 8718,
+          "sufficient_cases": 0,
+          "supported_decisions": 0,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 5680,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.0,
+          "cap_violations": 0,
+          "cases": 8718,
+          "correct_abstentions": 8718,
+          "sufficient_cases": 0,
+          "supported_decisions": 0,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "hmaos_coverage_95pct_series_block_interval": [
+        0.19044330893522993,
+        0.20307650789367157
+      ],
+      "limitations": [
+        "Arrival timestamps are assumptions; archives lack original ingestion logs.",
+        "Freshness labels express the fixed input contract, not expert or crop-outcome truth.",
+        "Unsupported fixed-schedule decisions fail the shared adaptive input contract; this does not prove that a documented fixed schedule requires fresh soil measurements or is agronomically unsafe.",
+        "Naturally intermittent research measurements are not identified sensor failures.",
+        "Two sites; Colorado crops and treatments share a site.",
+        "Source deficits/field capacities include retrospective calculations.",
+        "Delays and controlled faults are scenarios; naturally intermittent measurements are source observations.",
+        "No HMAOS intervention, crop benefit, water saving or profit effect is estimated."
+      ],
+      "paired_hmaos_minus_same_gate_coverage_interval": [
+        0.0,
+        0.0
+      ],
+      "protocol": "docs/EVIDENCE_REPLAY_PROTOCOL.md",
+      "protocol_sha256": "b93ee6366008dd1d474e639588145a5b7389a0547781e736960c10abb033dc97",
+      "retrieval_on_off_action_or_abstention_differences": 0,
+      "sensitivity_summary": {
+        "cap_0": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 5907,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 5907,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.19741847826086956,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 5907,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 0,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.19741847826086956,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 5907,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "cap_16": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 5907,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 5907,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.19741847826086956,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 5907,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 3304,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.19741847826086956,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 5907,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "cap_4": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 5907,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 5907,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.19741847826086956,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 5907,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 3304,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.19741847826086956,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 5907,
+            "sufficient_cases": 1453,
+            "supported_decisions": 1453,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "delay_1": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 7360,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 7360,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 7360,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 4317,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 7360,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        },
+        "delay_3": {
+          "capped_rule_without_gate": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 7360,
+            "unwarranted_abstentions": 0
+          },
+          "fixed_schedule": {
+            "advice_coverage": 1.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 0,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 7360,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos": {
+            "advice_coverage": 0.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 7360,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          },
+          "hmaos_action_differences_from_ungated": 4247,
+          "hmaos_equals_equally_gated_rule": true,
+          "same_rule_same_gate": {
+            "advice_coverage": 0.0,
+            "cap_violations": 0,
+            "cases": 7360,
+            "correct_abstentions": 7360,
+            "sufficient_cases": 0,
+            "supported_decisions": 0,
+            "unsupported_decisions": 0,
+            "unwarranted_abstentions": 0
+          }
+        }
+      },
+      "series": 52,
+      "shuffled_schema_abstentions_on_sufficient_cases": 1453,
+      "sites": [
+        "bushland_texas",
+        "colorado_lirf"
+      ],
+      "source_catalog_sha256": "d497c8de2d90fc64aa73961290189204a96cfb77684f0a7985f4f066f44c1287",
+      "source_hashes": {
+        "data/raw/bushland_sunflower/2009_E_Sunflower_water_balance.xlsx": "3a00796f0b74d2b149dde891144edfcd16514867996970a121f72ef56c551752",
+        "data/raw/bushland_sunflower/2009_East_Sunflower_Soil-water.xlsx": "ea1eee971e5dcee3210d1df5e97628aea083de390912ed3fd5c6b83ed25b9cfb",
+        "data/raw/bushland_sunflower/2011_E_Sunflower_water_balance.xlsx": "f99751023c435b7d867748a048b038831378c568a6a5c0cdd5017dba66e34dd6",
+        "data/raw/bushland_sunflower/2011_East_Sunflower_Soil-water.xlsx": "ce2491c41cfa3549903982b7e68a3d393f85ad3af1045c2a1c4965f78f96e570",
+        "data/raw/usda_maize/2012-2013_Maize_Compiled_database.xlsx": "90cdefe84e4c5092d8dd217f8cf4dc5fabac38731844290fdee9ade523a95e31",
+        "data/raw/usda_sunflower/Daily Waterbalance.csv": "b2bda36fb23036655b6d74554f6445b8ffbeb25aff1551aa1e2861e5d9abbfe1"
+      },
+      "status": "retrospective_evidence_sufficiency_not_agronomic_outcome_validation",
+      "summary": {
+        "capped_rule_without_gate": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 7360,
+          "correct_abstentions": 0,
+          "sufficient_cases": 1453,
+          "supported_decisions": 1453,
+          "unsupported_decisions": 5907,
+          "unwarranted_abstentions": 0
+        },
+        "fixed_schedule": {
+          "advice_coverage": 1.0,
+          "cap_violations": 0,
+          "cases": 7360,
+          "correct_abstentions": 0,
+          "sufficient_cases": 1453,
+          "supported_decisions": 1453,
+          "unsupported_decisions": 5907,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos": {
+          "advice_coverage": 0.19741847826086956,
+          "cap_violations": 0,
+          "cases": 7360,
+          "correct_abstentions": 5907,
+          "sufficient_cases": 1453,
+          "supported_decisions": 1453,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        },
+        "hmaos_action_differences_from_ungated": 3304,
+        "hmaos_equals_equally_gated_rule": true,
+        "same_rule_same_gate": {
+          "advice_coverage": 0.19741847826086956,
+          "cap_violations": 0,
+          "cases": 7360,
+          "correct_abstentions": 5907,
+          "sufficient_cases": 1453,
+          "supported_decisions": 1453,
+          "unsupported_decisions": 0,
+          "unwarranted_abstentions": 0
+        }
+      },
+      "uncertainty_blocks": "whole treatment-year or lysimeter-year series; not farms"
+    },
+    "irrigation_planner": {
+      "crop_model_report_sha256": "0b82080ce441a3252ff7aef0c56b67dff4297c440e3e3def46c2cb3bb040e8af",
+      "crop_model_validated_for_intervention_planning": false,
+      "daily_cap_mm": 8.0,
+      "evidence_sha256": "d2a3e46b4efd4f46862b704487dccf2764d95de4fcb38a39bffd034098608465",
+      "limitations": [
+        "Crop yield model did not establish a held-out gain over the training-mean baseline.",
+        "Policy ranking depends on the same unvalidated simulator used by the planner.",
+        "Weather forecasts are trailing historical means; there is no observed future-weather input to decisions.",
+        "Knowledge is identical in retrieval-on/off arms; no LLM or GenAI is used.",
+        "Simulated crop response is not observed HMAOS response.",
+        "One deterministic site/year scenario; no seed-based uncertainty or independent farms are asserted.",
+        "No measured price, cost, profit, nutrient or rotation outcome is estimated."
+      ],
+      "planner_action_differences": {
+        "cap_250": 62,
+        "cap_350": 80,
+        "cap_450": 84
+      },
+      "primary_season_cap_mm": 350.0,
+      "protocol": "docs/CROP_RESPONSE_PLANNER_PROTOCOL.md",
+      "retrieval_effects": {
+        "cap_250:capped_rule": {
+          "different_actions": 0,
+          "grain_difference_kg_ha": 0.0
+        },
+        "cap_250:horizon_planner": {
+          "different_actions": 0,
+          "grain_difference_kg_ha": 0.0
+        },
+        "cap_350:capped_rule": {
+          "different_actions": 0,
+          "grain_difference_kg_ha": 0.0
+        },
+        "cap_350:horizon_planner": {
+          "different_actions": 0,
+          "grain_difference_kg_ha": 0.0
+        },
+        "cap_450:capped_rule": {
+          "different_actions": 0,
+          "grain_difference_kg_ha": 0.0
+        },
+        "cap_450:horizon_planner": {
+          "different_actions": 0,
+          "grain_difference_kg_ha": 0.0
+        }
+      },
+      "scenario_year": 2013,
+      "shuffled_evidence_check": {
+        "reason": "crop_or_reference_evidence_mismatch",
+        "supported": false
+      },
+      "site": "colorado_lirf",
+      "source_sha256": "90cdefe84e4c5092d8dd217f8cf4dc5fabac38731844290fdee9ade523a95e31",
+      "status": "unvalidated_counterfactual_policy_mechanics_no_farm_effect",
+      "summary": {
+        "cap_250:capped_rule:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 95.00869447015091,
+          "gross_irrigation_mm": 250.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 447.50869447015083,
+          "simulated_grain_kg_ha": 9411.90088539648,
+          "simulated_result": true,
+          "simulated_stressed_days": 63
+        },
+        "cap_250:capped_rule:retrieval_on": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 95.00869447015091,
+          "gross_irrigation_mm": 250.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 447.50869447015083,
+          "simulated_grain_kg_ha": 9411.90088539648,
+          "simulated_result": true,
+          "simulated_stressed_days": 63
+        },
+        "cap_250:fixed_weekly:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 48.0923872769933,
+          "gross_irrigation_mm": 200.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 360.5923872769933,
+          "simulated_grain_kg_ha": 6240.97558952385,
+          "simulated_result": true,
+          "simulated_stressed_days": 68
+        },
+        "cap_250:horizon_planner:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 95.1548695039948,
+          "gross_irrigation_mm": 248.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 446.0548695039947,
+          "simulated_grain_kg_ha": 9358.861697356535,
+          "simulated_result": true,
+          "simulated_stressed_days": 65
+        },
+        "cap_250:horizon_planner:retrieval_on": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 95.1548695039948,
+          "gross_irrigation_mm": 248.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 446.0548695039947,
+          "simulated_grain_kg_ha": 9358.861697356535,
+          "simulated_result": true,
+          "simulated_stressed_days": 65
+        },
+        "cap_350:capped_rule:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 64.00234831458046,
+          "gross_irrigation_mm": 350.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 496.5023483145805,
+          "simulated_grain_kg_ha": 11199.312492372343,
+          "simulated_result": true,
+          "simulated_stressed_days": 2
+        },
+        "cap_350:capped_rule:retrieval_on": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 64.00234831458046,
+          "gross_irrigation_mm": 350.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 496.5023483145805,
+          "simulated_grain_kg_ha": 11199.312492372343,
+          "simulated_result": true,
+          "simulated_stressed_days": 2
+        },
+        "cap_350:fixed_weekly:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 48.0923872769933,
+          "gross_irrigation_mm": 200.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 360.5923872769933,
+          "simulated_grain_kg_ha": 6240.97558952385,
+          "simulated_result": true,
+          "simulated_stressed_days": 68
+        },
+        "cap_350:horizon_planner:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 65.31774145694612,
+          "gross_irrigation_mm": 348.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 496.2177414569464,
+          "simulated_grain_kg_ha": 11188.929319025536,
+          "simulated_result": true,
+          "simulated_stressed_days": 3
+        },
+        "cap_350:horizon_planner:retrieval_on": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 65.31774145694612,
+          "gross_irrigation_mm": 348.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 496.2177414569464,
+          "simulated_grain_kg_ha": 11188.929319025536,
+          "simulated_result": true,
+          "simulated_stressed_days": 3
+        },
+        "cap_450:capped_rule:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 30.107078425121003,
+          "gross_irrigation_mm": 396.24399356787916,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 497.5143287379165,
+          "simulated_grain_kg_ha": 11236.232081191882,
+          "simulated_result": true,
+          "simulated_stressed_days": 0
+        },
+        "cap_450:capped_rule:retrieval_on": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 30.107078425121003,
+          "gross_irrigation_mm": 396.24399356787916,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 497.5143287379165,
+          "simulated_grain_kg_ha": 11236.232081191882,
+          "simulated_result": true,
+          "simulated_stressed_days": 0
+        },
+        "cap_450:fixed_weekly:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 48.0923872769933,
+          "gross_irrigation_mm": 200.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 360.5923872769933,
+          "simulated_grain_kg_ha": 6240.97558952385,
+          "simulated_result": true,
+          "simulated_stressed_days": 68
+        },
+        "cap_450:horizon_planner:retrieval_off": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 44.21432873791619,
+          "gross_irrigation_mm": 376.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 497.5143287379165,
+          "simulated_grain_kg_ha": 11236.232081191882,
+          "simulated_result": true,
+          "simulated_stressed_days": 0
+        },
+        "cap_450:horizon_planner:retrieval_on": {
+          "daily_cap_violations": 0,
+          "final_depletion_mm": 44.21432873791619,
+          "gross_irrigation_mm": 376.0,
+          "n_days": 174,
+          "season_cap_violations": 0,
+          "simulated_actual_et_mm": 497.5143287379165,
+          "simulated_grain_kg_ha": 11236.232081191882,
+          "simulated_result": true,
+          "simulated_stressed_days": 0
+        }
+      }
+    },
+    "maize_one_step": {
+      "by_treatment": {
+        "1": {
+          "calibrated_mae_mm": 13.962844958997389,
+          "n_intervals": 36
+        },
+        "10": {
+          "calibrated_mae_mm": 11.308225851229144,
+          "n_intervals": 35
+        },
+        "11": {
+          "calibrated_mae_mm": 13.951218231287765,
+          "n_intervals": 35
+        },
+        "12": {
+          "calibrated_mae_mm": 11.815424891334597,
+          "n_intervals": 35
+        },
+        "2": {
+          "calibrated_mae_mm": 12.79997596439504,
+          "n_intervals": 36
+        },
+        "3": {
+          "calibrated_mae_mm": 13.13544662869903,
+          "n_intervals": 36
+        },
+        "4": {
+          "calibrated_mae_mm": 14.00373075139332,
+          "n_intervals": 36
+        },
+        "5": {
+          "calibrated_mae_mm": 12.250278844706175,
+          "n_intervals": 36
+        },
+        "6": {
+          "calibrated_mae_mm": 14.333362320610417,
+          "n_intervals": 36
+        },
+        "7": {
+          "calibrated_mae_mm": 12.269838106660917,
+          "n_intervals": 35
+        },
+        "8": {
+          "calibrated_mae_mm": 13.322731971895772,
+          "n_intervals": 35
+        },
+        "9": {
+          "calibrated_mae_mm": 12.811492478516156,
+          "n_intervals": 35
+        }
+      },
+      "fitted_coefficients": {
+        "gross_water_effective_fraction": 1.0,
+        "reference_crop_demand_factor": 1.0258738849307658
+      },
+      "inputs": "recorded gross irrigation, recorded gross precipitation, source reference ET and canopy coefficient",
+      "limitations": [
+        "One-step intervals start from a measured deficit; this is not a free-running season forecast.",
+        "Canopy coefficient is a source-derived retrospective covariate, not a live farm forecast.",
+        "Treatment-level inputs and deficit cannot validate plot-level HMAOS yield or agent decisions.",
+        "The source's predicted SWD column is excluded from fitting and scoring."
+      ],
+      "mae_mm": {
+        "calibrated": 13.002924001077938,
+        "persistence": 23.674647887323943,
+        "unit_coefficients": 13.021309154929577
+      },
+      "source_doi": "10.15482/USDA.ADC/1439968",
+      "status": "independent_year_measured_water_state_validation",
+      "target": "intermittent treatment-level SWD_105 calculated from measured soil water to 105 cm",
+      "test_intervals": 426,
+      "test_year": 2013,
+      "train_intervals": 459,
+      "train_year": 2012,
+      "treatment_block_bootstrap_95pct_mae_improvement_mm": {
+        "calibrated_vs_fixed": [
+          -0.015681189425069134,
+          0.05168468322115266
+        ],
+        "fixed_vs_persistence": [
+          10.337547429906541,
+          10.946258293838863
+        ]
+      }
+    },
+    "maize_replay": {
+      "cadence_rule": "At a measured date, update after scoring if at least the scheduled number of days has elapsed since the last update; never has no later updates.",
+      "evaluation_unit": "treatment by later measured date; twelve treatments share one site",
+      "fitted_demand_factor": 1.0258738849307658,
+      "fitted_water_factor": 1.0,
+      "interpretation": "Full-season open-loop drift is a failure mode; periodic measurement updates are necessary for this water-state component. Schedule comparisons are exploratory, not a selected optimum.",
+      "limitations": [
+        "Retrospective reconstruction conditions on recorded 2013 irrigation and weather, not prospective forecasts.",
+        "Source canopy coefficient uses interpolated measured canopy cover and may not be available operationally.",
+        "Cadence policies were explored after inspecting 2013 data; their relative ranking is not an independent test.",
+        "Twelve treatments share one Colorado site and weather; treatment-block bootstrap does not capture site uncertainty.",
+        "Measured deficit is treatment-level; there is no India transfer or HMAOS policy, yield, economic, nutrient or farm-outcome validation.",
+        "The source-predicted SWD column is not used."
+      ],
+      "method": "Initialize each treatment from its first measured SWD_105. Advance daily with recorded weather and irrigation through later measured dates. Score before any same-day measured-state update. Persistence receives identical updates.",
+      "schedules": {
+        "14_days": {
+          "bias_mm": 4.702427934272302,
+          "mae_mm": 12.1752823943662,
+          "max_observation_age_days": 26,
+          "n_targets": 426,
+          "persistence_mae_mm": 25.709389671361503,
+          "rmse_mm": 14.881887826404153,
+          "treatment_block_bootstrap_95pct_mae_improvement_mm": [
+            13.02764519906323,
+            14.081393617021273
+          ],
+          "updates": 96
+        },
+        "30_days": {
+          "bias_mm": 6.798784272300471,
+          "mae_mm": 14.072649530516435,
+          "max_observation_age_days": 40,
+          "n_targets": 426,
+          "persistence_mae_mm": 26.861971830985915,
+          "rmse_mm": 18.263105740575234,
+          "treatment_block_bootstrap_95pct_mae_improvement_mm": [
+            10.493115222482437,
+            15.048180985915488
+          ],
+          "updates": 48
+        },
+        "7_days": {
+          "bias_mm": 0.08724061032863914,
+          "mae_mm": 11.04850164319249,
+          "max_observation_age_days": 26,
+          "n_targets": 426,
+          "persistence_mae_mm": 21.117605633802818,
+          "rmse_mm": 13.674287302030558,
+          "treatment_block_bootstrap_95pct_mae_improvement_mm": [
+            9.250244392523365,
+            10.829742688679245
+          ],
+          "updates": 180
+        },
+        "every_measurement": {
+          "bias_mm": 1.4265173708920194,
+          "mae_mm": 12.905874178403757,
+          "max_observation_age_days": 26,
+          "n_targets": 426,
+          "persistence_mae_mm": 23.674647887323943,
+          "rmse_mm": 14.956246595154495,
+          "treatment_block_bootstrap_95pct_mae_improvement_mm": [
+            10.524864319248826,
+            11.01413419203747
+          ],
+          "updates": 426
+        },
+        "never": {
+          "bias_mm": 26.79018661971833,
+          "mae_mm": 29.599673004694857,
+          "max_observation_age_days": 137,
+          "n_targets": 426,
+          "persistence_mae_mm": 23.77394366197183,
+          "rmse_mm": 37.880471951384784,
+          "treatment_block_bootstrap_95pct_mae_improvement_mm": [
+            -13.254494562647782,
+            1.5346855477855266
+          ],
+          "updates": 0
+        },
+        "never_2012_fitted": {
+          "bias_mm": 32.68735272163344,
+          "mae_mm": 34.97445049718482,
+          "max_observation_age_days": 137,
+          "n_targets": 426,
+          "persistence_mae_mm": 23.77394366197183,
+          "rmse_mm": 44.227063262430406,
+          "treatment_block_bootstrap_95pct_mae_improvement_mm": [
+            -19.19453793069245,
+            -2.8133554786336945
+          ],
+          "updates": 0
+        }
+      },
+      "source_doi": "10.15482/USDA.ADC/1439968",
+      "status": "retrospective_measured_state_replay",
+      "test_year": 2013,
+      "training_intervals": 459,
+      "training_year": 2012,
+      "treatment_count": 12
+    },
+    "planted_scenario": {
+      "crop_each_cell": "tomato",
+      "deterministic": true,
+      "first_day_and_planting_date": "2025-02-01",
+      "geometry": "2x2 cells, each 1 m2, total planted area 4 m2",
+      "initial_cells": [
+        {
+          "available_p_mg_kg": 20.0,
+          "capacity_mm": 100.0,
+          "col": 0,
+          "crop": "tomato",
+          "exchangeable_k_cmol_kg": 0.2,
+          "harvested_kg": 0.0,
+          "moisture_mm": 40.0,
+          "nitrate_mg_kg": 10.0,
+          "organic_c_g_kg": 5.0,
+          "ph": 6.5,
+          "row": 0
+        },
+        {
+          "available_p_mg_kg": 20.0,
+          "capacity_mm": 100.0,
+          "col": 1,
+          "crop": "tomato",
+          "exchangeable_k_cmol_kg": 0.2,
+          "harvested_kg": 0.0,
+          "moisture_mm": 40.0,
+          "nitrate_mg_kg": 10.0,
+          "organic_c_g_kg": 5.0,
+          "ph": 6.5,
+          "row": 0
+        },
+        {
+          "available_p_mg_kg": 20.0,
+          "capacity_mm": 100.0,
+          "col": 0,
+          "crop": "tomato",
+          "exchangeable_k_cmol_kg": 0.2,
+          "harvested_kg": 0.0,
+          "moisture_mm": 40.0,
+          "nitrate_mg_kg": 10.0,
+          "organic_c_g_kg": 5.0,
+          "ph": 6.5,
+          "row": 1
+        },
+        {
+          "available_p_mg_kg": 20.0,
+          "capacity_mm": 100.0,
+          "col": 1,
+          "crop": "tomato",
+          "exchangeable_k_cmol_kg": 0.2,
+          "harvested_kg": 0.0,
+          "moisture_mm": 40.0,
+          "nitrate_mg_kg": 10.0,
+          "organic_c_g_kg": 5.0,
+          "ph": 6.5,
+          "row": 1
+        }
+      ],
+      "input_file": "data/raw/nasa_power/pune/power_20250201_20250228.json",
+      "input_sha256": "cb3a4a3cf75cddbfe17061cc56e6c970b3e84c60afd8ef87a9f289b0fb479bff",
+      "last_day": "2025-02-28",
+      "limitations": [
+        "Historical gridded weather is not plot weather or a forecast.",
+        "Initial soil water, capacity, nutrients and ET are assumptions.",
+        "The crop name does not affect the current water balance.",
+        "The twin has no growth, nutrient turnover or harvest model; zero harvested_kg is a placeholder, not crop failure.",
+        "No measured intervention outcome or farm benefit is estimated."
+      ],
+      "n_trace_rows": 112,
+      "policies": {
+        "fixed_daily_schedule": "2 mm to each cell every day, fixed before seeing weather",
+        "fixed_weekly_schedule": "2 mm to each cell every seventh day, starting planting day; no soil response",
+        "hmaos": "60%-capacity request plus proportional 8 L cap",
+        "simple_capped_rule": "same transparent request and cap, without agent framing"
+      },
+      "seed": null,
+      "shared_conditions": {
+        "applied_amendments_kg": 0,
+        "daily_water_cap": "sum of four cell irrigation depths <= 8 mm, equivalent to 8 L over four 1 m2 cells",
+        "information": "same current state and same day's recorded rain/temperature",
+        "initial_soil": "same assumed values in every arm",
+        "permitted_amendments": [],
+        "reference_et_mm_per_day": 4.0,
+        "weather": "same historical NASA POWER daily series"
+      },
+      "status": "matched_planted_counterfactual_water_state_only",
+      "summary": {
+        "fixed_daily_schedule": {
+          "cell_days_below_30pct_capacity": 92,
+          "days_with_cap_violation": 0,
+          "final_mean_moisture_mm": 0.0,
+          "total_irrigation_litres": 224.0
+        },
+        "fixed_weekly_schedule": {
+          "cell_days_below_30pct_capacity": 100,
+          "days_with_cap_violation": 0,
+          "final_mean_moisture_mm": 0.0,
+          "total_irrigation_litres": 32.0
+        },
+        "hmaos": {
+          "cell_days_below_30pct_capacity": 92,
+          "days_with_cap_violation": 0,
+          "final_mean_moisture_mm": 0.0,
+          "total_irrigation_litres": 224.0
+        },
+        "simple_capped_rule": {
+          "cell_days_below_30pct_capacity": 92,
+          "days_with_cap_violation": 0,
+          "final_mean_moisture_mm": 0.0,
+          "total_irrigation_litres": 224.0
+        }
+      },
+      "trace_file": "daily_planted_trace.jsonl",
+      "weather_records": 28,
+      "weather_requested_latitude": 18.5204,
+      "weather_requested_longitude": 73.8567,
+      "weather_response_geometry": {
+        "coordinates": [
+          73.857,
+          18.52,
+          635.99
+        ],
+        "type": "Point"
+      },
+      "weather_response_header": {
+        "api": {
+          "name": "POWER Daily API",
+          "version": "v2.10.0"
+        },
+        "end": "20250228",
+        "fill_value": -999.0,
+        "sources": [
+          "MERRA2",
+          "POWER"
+        ],
+        "start": "20250201",
+        "time_standard": "LST",
+        "title": "NASA/POWER Source Native Resolution Daily Data"
+      },
+      "weather_response_parameter_metadata": {
+        "PRECTOTCORR": {
+          "longname": "Precipitation Corrected",
+          "units": "mm/day"
+        },
+        "T2M": {
+          "longname": "Temperature at 2 Meters",
+          "units": "C"
+        },
+        "T2M_MAX": {
+          "longname": "Temperature at 2 Meters Maximum",
+          "units": "C"
+        },
+        "T2M_MIN": {
+          "longname": "Temperature at 2 Meters Minimum",
+          "units": "C"
+        }
+      },
+      "weather_retrieved_utc": "2026-09-30T10:07:23.945488+00:00",
+      "weather_source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CPRECTOTCORR&community=AG&longitude=73.8567&latitude=18.5204&start=20250201&end=20250228&format=JSON&time-standard=LST",
+      "weather_variables": {
+        "PRECTOTCORR": "daily precipitation, mm/day",
+        "T2M": "daily mean air temperature, Celsius"
+      }
+    },
+    "preplant": {
+      "comparison": "All five methods evaluated on identical plot/cycle records within each crop. Weather-only, soil-only and full regressions are prespecified feature ablations; all include historical treatment labels.",
+      "features": "30 days of observed NASA weather strictly before sowing, latest exact 0-10 cm soil sample strictly before sowing, historical treatment label",
+      "limitations": [
+        "The source trial is one site with fixed historical treatments.",
+        "Retrospective NASA data may be revised after real time; this is not a real-time prospective validation.",
+        "No HMAOS decisions were used in the field trial."
+      ],
+      "results": {
+        "carrot": {
+          "by_year_mae_kg_m2": {
+            "2019": {
+              "crop_mean_prediction": 0.3972292882326894,
+              "full_ridge_prediction": 0.32187627028547927,
+              "selected_prediction": 0.4323992774236191,
+              "soil_ridge_prediction": 0.337096162704173,
+              "treatment_history_prediction": 0.4323992774236191,
+              "weather_ridge_prediction": 0.3790359719439021
+            },
+            "2020": {
+              "crop_mean_prediction": 0.8997183094207342,
+              "full_ridge_prediction": 0.10847961999815948,
+              "selected_prediction": 0.9001505414230506,
+              "soil_ridge_prediction": 0.6743179871853918,
+              "treatment_history_prediction": 0.9001505414230506,
+              "weather_ridge_prediction": 0.007574404761904762
+            },
+            "2021": {
+              "crop_mean_prediction": 0.6688600424873317,
+              "full_ridge_prediction": 0.6038813987435901,
+              "selected_prediction": 0.927031636747678,
+              "soil_ridge_prediction": 0.20454615271933793,
+              "treatment_history_prediction": 0.667782064090344,
+              "weather_ridge_prediction": 0.927031636747678
+            },
+            "2022": {
+              "crop_mean_prediction": 0.5311686620361756,
+              "full_ridge_prediction": 0.5844276270928187,
+              "selected_prediction": 0.5844276270928187,
+              "soil_ridge_prediction": 0.5698835635839076,
+              "treatment_history_prediction": 0.5300231114821684,
+              "weather_ridge_prediction": 0.5315394844433792
+            },
+            "2023": {
+              "crop_mean_prediction": 0.47421617387070664,
+              "full_ridge_prediction": 0.6354514257927699,
+              "selected_prediction": 0.6354514257927699,
+              "soil_ridge_prediction": 0.5339251108638216,
+              "treatment_history_prediction": 0.4732528854748213,
+              "weather_ridge_prediction": 0.5429672023777806
+            },
+            "2024": {
+              "crop_mean_prediction": 0.42259688149064156,
+              "full_ridge_prediction": 0.200520733107005,
+              "selected_prediction": 0.200520733107005,
+              "soil_ridge_prediction": 0.3603829433917513,
+              "treatment_history_prediction": 0.42173780120425713,
+              "weather_ridge_prediction": 0.16815148151114204
+            }
+          },
+          "full_vs_treatment_mae_improvement_95pct_year_block_interval": [
+            -0.04264706718674836,
+            0.42409238319868614
+          ],
+          "mae_kg_m2": {
+            "crop_mean_prediction": 0.5656315595897131,
+            "full_ridge_prediction": 0.40910617916997044,
+            "selected_prediction": 0.6133302069311569,
+            "soil_ridge_prediction": 0.4466919867413972,
+            "treatment_history_prediction": 0.5708909468497101,
+            "weather_ridge_prediction": 0.4260500302976311
+          },
+          "n_holdout_years": 6,
+          "n_plot_cycle_records": 126,
+          "selected_models_by_year": {
+            "2019": "treatment_history_prediction",
+            "2020": "treatment_history_prediction",
+            "2021": "weather_ridge_prediction",
+            "2022": "full_ridge_prediction",
+            "2023": "full_ridge_prediction",
+            "2024": "full_ridge_prediction"
+          },
+          "selected_vs_treatment_mae_improvement_95pct_year_block_interval": [
+            -0.1621985403179486,
+            0.07373902269908406
+          ]
+        },
+        "lettuce": {
+          "by_year_mae_kg_m2": {
+            "2019": {
+              "crop_mean_prediction": 0.578173898287385,
+              "full_ridge_prediction": 6.4162095207652134,
+              "selected_prediction": 0.5013608065302143,
+              "soil_ridge_prediction": 6.154831953338592,
+              "treatment_history_prediction": 0.5013608065302143,
+              "weather_ridge_prediction": 0.9720932482046463
+            },
+            "2020": {
+              "crop_mean_prediction": 0.8378209134615385,
+              "full_ridge_prediction": 0.2843715277777778,
+              "selected_prediction": 0.8260423286782662,
+              "soil_ridge_prediction": 0.6434339339788303,
+              "treatment_history_prediction": 0.8260423286782662,
+              "weather_ridge_prediction": 13.44410123621283
+            },
+            "2021": {
+              "crop_mean_prediction": 0.5559938822751324,
+              "full_ridge_prediction": 0.6857565379100675,
+              "selected_prediction": 0.5125643698893699,
+              "soil_ridge_prediction": 0.7795863189759069,
+              "treatment_history_prediction": 0.5125643698893699,
+              "weather_ridge_prediction": 0.4291592716529263
+            },
+            "2022": {
+              "crop_mean_prediction": 0.48700162450396817,
+              "full_ridge_prediction": 0.46516958730588726,
+              "selected_prediction": 0.23478855150856634,
+              "soil_ridge_prediction": 0.7646902168037654,
+              "treatment_history_prediction": 0.23478855150856634,
+              "weather_ridge_prediction": 0.23360999892503678
+            },
+            "2023": {
+              "crop_mean_prediction": 0.7352123121411686,
+              "full_ridge_prediction": 0.7480607050647782,
+              "selected_prediction": 0.4769694669091041,
+              "soil_ridge_prediction": 0.6473260290854904,
+              "treatment_history_prediction": 0.4769694669091041,
+              "weather_ridge_prediction": 0.6044830565006061
+            },
+            "2024": {
+              "crop_mean_prediction": 0.749732905276308,
+              "full_ridge_prediction": 0.8549627601879253,
+              "selected_prediction": 0.6280841251809938,
+              "soil_ridge_prediction": 0.6545218626069321,
+              "treatment_history_prediction": 0.6280841251809938,
+              "weather_ridge_prediction": 0.9203531001521857
+            },
+            "2025": {
+              "crop_mean_prediction": 0.5777672635310955,
+              "full_ridge_prediction": 0.6626543527998744,
+              "selected_prediction": 0.518049615462457,
+              "soil_ridge_prediction": 0.6908730158730159,
+              "treatment_history_prediction": 0.518049615462457,
+              "weather_ridge_prediction": 0.6075160947138019
+            }
+          },
+          "full_vs_treatment_mae_improvement_95pct_year_block_interval": [
+            -2.6497414499358065,
+            0.10285241784720739
+          ],
+          "mae_kg_m2": {
+            "crop_mean_prediction": 0.6459575427823708,
+            "full_ridge_prediction": 1.4453121416873607,
+            "selected_prediction": 0.5282656091655674,
+            "soil_ridge_prediction": 1.4764661900946476,
+            "treatment_history_prediction": 0.5282656091655674,
+            "weather_ridge_prediction": 2.4587594294802906
+          },
+          "n_holdout_years": 7,
+          "n_plot_cycle_records": 147,
+          "selected_models_by_year": {
+            "2019": "treatment_history_prediction",
+            "2020": "treatment_history_prediction",
+            "2021": "treatment_history_prediction",
+            "2022": "treatment_history_prediction",
+            "2023": "treatment_history_prediction",
+            "2024": "treatment_history_prediction",
+            "2025": "treatment_history_prediction"
+          },
+          "selected_vs_treatment_mae_improvement_95pct_year_block_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "tomato": {
+          "by_year_mae_kg_m2": {
+            "2019": {
+              "crop_mean_prediction": 1.9096271494708996,
+              "full_ridge_prediction": 1.8551733960411632,
+              "selected_prediction": 1.8096106150793654,
+              "soil_ridge_prediction": 4.708029790336935,
+              "treatment_history_prediction": 1.8096106150793654,
+              "weather_ridge_prediction": 3.106500496031746
+            },
+            "2020": {
+              "crop_mean_prediction": 1.2332827932098764,
+              "full_ridge_prediction": 2.4290075800491806,
+              "selected_prediction": 1.0319800996787603,
+              "soil_ridge_prediction": 4.364730450126519,
+              "treatment_history_prediction": 1.0319800996787603,
+              "weather_ridge_prediction": 1.2224389454657127
+            },
+            "2021": {
+              "crop_mean_prediction": 1.129703662367725,
+              "full_ridge_prediction": 1.0063480904532445,
+              "selected_prediction": 1.1211400380291006,
+              "soil_ridge_prediction": 1.4318286752202452,
+              "treatment_history_prediction": 1.1211400380291006,
+              "weather_ridge_prediction": 1.0077868458227586
+            },
+            "2022": {
+              "crop_mean_prediction": 1.6231620606575967,
+              "full_ridge_prediction": 3.830611136210069,
+              "selected_prediction": 1.4559871866339131,
+              "soil_ridge_prediction": 3.7582870163358106,
+              "treatment_history_prediction": 1.4559871866339131,
+              "weather_ridge_prediction": 3.701711278287962
+            },
+            "2023": {
+              "crop_mean_prediction": 2.006129476095994,
+              "full_ridge_prediction": 3.4017881766288887,
+              "selected_prediction": 2.040969105995573,
+              "soil_ridge_prediction": 2.00553425560199,
+              "treatment_history_prediction": 2.040969105995573,
+              "weather_ridge_prediction": 2.9990331037647553
+            },
+            "2024": {
+              "crop_mean_prediction": 2.4814458313087138,
+              "full_ridge_prediction": 2.7089736747231163,
+              "selected_prediction": 2.4243512613378684,
+              "soil_ridge_prediction": 1.8956999253666524,
+              "treatment_history_prediction": 2.4243512613378684,
+              "weather_ridge_prediction": 3.436624632323161
+            },
+            "2025": {
+              "crop_mean_prediction": 1.1159167286706348,
+              "full_ridge_prediction": 1.0447635480308626,
+              "selected_prediction": 1.0396322039425339,
+              "soil_ridge_prediction": 1.0728576789465119,
+              "treatment_history_prediction": 1.0396322039425339,
+              "weather_ridge_prediction": 0.9595050811612429
+            }
+          },
+          "full_vs_treatment_mae_improvement_95pct_year_block_interval": [
+            -1.4781017416940982,
+            -0.16473308154159155
+          ],
+          "mae_kg_m2": {
+            "crop_mean_prediction": 1.64275252882592,
+            "full_ridge_prediction": 2.3252379431623607,
+            "selected_prediction": 1.5605243586710162,
+            "soil_ridge_prediction": 2.7481382559906664,
+            "treatment_history_prediction": 1.5605243586710162,
+            "weather_ridge_prediction": 2.3476571975510483
+          },
+          "n_holdout_years": 7,
+          "n_plot_cycle_records": 147,
+          "selected_models_by_year": {
+            "2019": "treatment_history_prediction",
+            "2020": "treatment_history_prediction",
+            "2021": "treatment_history_prediction",
+            "2022": "treatment_history_prediction",
+            "2023": "treatment_history_prediction",
+            "2024": "treatment_history_prediction",
+            "2025": "treatment_history_prediction"
+          },
+          "selected_vs_treatment_mae_improvement_95pct_year_block_interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ridge_penalty": 10.0,
+      "selection_rule": "For each outer year, select the lowest-error candidate by inner rolling evaluation using only earlier years; require two inner validation years or use treatment history. This rule was added after inspecting initial ablation results and is exploratory, not an untouched confirmatory test.",
+      "split": "rolling calendar-year forecast; train uses only earlier harvest years, with imputation and standardization fitted within training fold",
+      "status": "measured_preplant_prediction_not_intervention_efficacy",
+      "weather_file": "/Users/lalithmachavarapu/Downloads/hmaos/hmaos_research/data/raw/nasa_power/power_20160101_20250531.json"
+    },
+    "pune_reliability": {
+      "assumptions": {
+        "capacity_mm": 100,
+        "cells": "four equal-area 1 m2 scenario units",
+        "initial_moisture_mm": [
+          30,
+          34,
+          38,
+          42
+        ],
+        "reference_et_mm_day": 4,
+        "total_daily_water_budget_mm_across_four_cells": 8.0
+      },
+      "coordinated_budget_violations": 0,
+      "date_end": "2025-08-31",
+      "date_start": "2025-08-01",
+      "interpretation": "Software constraint check driven by dated gridded weather estimates; soil, ET and policies are assumptions. No measured HMAOS farm outcomes.",
+      "invalid_input_probes": {
+        "invalid_rain": "rejected",
+        "missing_weather_provenance": "rejected",
+        "negative_budget": "rejected",
+        "unproven_field_measurements": "rejected"
+      },
+      "max_abs_water_balance_residual_mm": 0.0,
+      "raw_proposal_over_budget_days": 8,
+      "status": "engineering_scenario_no_field_efficacy_claim",
+      "weather_days_skipped": [],
+      "weather_days_used": 31,
+      "weather_sha256": "c7f93fcf8dbc89cebeab74e3b3550d07045f886497ed1d02ccf0851009fab94c",
+      "weather_site": {
+        "latitude": 18.5204,
+        "longitude": 73.8567
+      },
+      "weather_source": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CPRECTOTCORR&community=AG&longitude=73.8567&latitude=18.5204&start=20250801&end=20250831&format=JSON&time-standard=LST"
+    },
+    "retrieval_check": {
+      "actions_identical_all_days": true,
+      "evidence_sha256": "2f94f68d63b3ff476f70adedac3d3a149b5c0e0921a2bab7d2648c1dddceeccc",
+      "four_arm_rotation_by_retrieval_test": "not estimable: no executable rotation planner or crop outcome model",
+      "n_matched_days": 28,
+      "reason": "Bibliographic context is now retrieved before proposals but is not read by the allocation rule; explanation citations are also attached afterward. The separate observation-schema gate and planner have their own retrieval tests.",
+      "retrieval_off_citation_count": 0,
+      "retrieval_on_citation_count": 56,
+      "rotation_planner_operational": false,
+      "simulated_states_identical_all_days": true,
+      "status": "retrieval_traceability_check_not_rag_agronomic_ablation",
+      "weather_sha256": "cb3a4a3cf75cddbfe17061cc56e6c970b3e84c60afd8ef87a9f289b0fb479bff"
+    },
+    "soil": {
+      "limits": [
+        "Depths are matched exactly; no interpolation or bulk-density conversion.",
+        "Soil treatment associations do not identify HMAOS intervention effects.",
+        "This is one site and one held-out final year."
+      ],
+      "results": {
+        "available_p_mg_kg": {
+          "historical_change_mae": 12.275132404768039,
+          "n_matched_samples": 84,
+          "persistence_mae": 13.34,
+          "unit": "mg/kg"
+        },
+        "exchangeable_k_cmol_kg": {
+          "historical_change_mae": 0.18784345980455674,
+          "n_matched_samples": 84,
+          "persistence_mae": 0.178,
+          "unit": "cmol(+)/kg"
+        },
+        "nitrate_mg_kg": {
+          "n_matched_samples": 0,
+          "status": "not_evaluable_due_to_missing_values"
+        },
+        "organic_c_g_kg": {
+          "historical_change_mae": 0.9996917546268203,
+          "n_matched_samples": 84,
+          "persistence_mae": 0.7610227747672228,
+          "unit": "g/kg"
+        },
+        "ph_h2o": {
+          "historical_change_mae": 0.30297862376873147,
+          "n_matched_samples": 84,
+          "persistence_mae": 0.29154761904761906,
+          "unit": "pH"
+        }
+      },
+      "source_doi": "doi:10.18167/DVN1/CHZ81W",
+      "split": "train earlier measurement pairs only; test later same-plot same-depth pairs",
+      "status": "measured_soil_forward_prediction_only",
+      "test_year": 2023
+    },
+    "source_audit": {
+      "checks": {
+        "exact_cropped_area_for_complete_harvest": true,
+        "no_future_soil_in_preplant_features": true,
+        "no_negative_complete_harvest": true,
+        "source_hashes_match": true,
+        "unique_harvest_plot_cycle": true,
+        "unique_preplant_plot_cycle": true
+      },
+      "counts": {
+        "application_rows": 196,
+        "complete_harvest_rows": 576,
+        "harvest_plot_cycle_rows": 588,
+        "harvest_year_discrepancies": 21,
+        "incomplete_harvest_rows": 12,
+        "management_rows": 28,
+        "preplant_feature_rows": 576,
+        "soil_rows": 718,
+        "weather_daily_rows": 3439
+      },
+      "crop_years": {
+        "carrot": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "lettuce": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "tomato": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      "disclosures": [
+        "The 21 lettuce C10 harvest source-year labels conflict with management year; both are retained.",
+        "Soil depth bands change across years and are never silently pooled.",
+        "Historical synthetic fertilizer is an observed comparator, not a HMAOS-permitted action.",
+        "NASA POWER is gridded, near-real-time contextual weather, not an on-farm sensor.",
+        "No recorded HMAOS interventions occur in the public trial."
+      ],
+      "historical_synthetic_fertilizer_rows": 28,
+      "soil_depth_counts": {
+        "0-10": 224,
+        "0-20": 22,
+        "10-20": 224,
+        "20-40": 246,
+        "40-60": 2
+      },
+      "soil_missing_by_year": {
+        "2016": {
+          "ammonium_mg_kg": {
+            "measured": 128,
+            "missing": 2
+          },
+          "available_p_mg_kg": {
+            "measured": 128,
+            "missing": 2
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 128,
+            "missing": 2
+          },
+          "nitrate_mg_kg": {
+            "measured": 128,
+            "missing": 2
+          },
+          "organic_c_g_kg": {
+            "measured": 44,
+            "missing": 86
+          },
+          "ph_h2o": {
+            "measured": 128,
+            "missing": 2
+          }
+        },
+        "2017": {
+          "ammonium_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "available_p_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "organic_c_g_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        },
+        "2018": {
+          "ammonium_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "available_p_mg_kg": {
+            "measured": 28,
+            "missing": 56
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "organic_c_g_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        },
+        "2019": {
+          "ammonium_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "available_p_mg_kg": {
+            "measured": 28,
+            "missing": 56
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "organic_c_g_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        },
+        "2020": {
+          "ammonium_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "available_p_mg_kg": {
+            "measured": 28,
+            "missing": 56
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "organic_c_g_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        },
+        "2021": {
+          "ammonium_mg_kg": {
+            "measured": 83,
+            "missing": 1
+          },
+          "available_p_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "organic_c_g_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        },
+        "2022": {
+          "ammonium_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "available_p_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "organic_c_g_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        },
+        "2023": {
+          "ammonium_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "available_p_mg_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "exchangeable_k_cmol_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "nitrate_mg_kg": {
+            "measured": 0,
+            "missing": 84
+          },
+          "organic_c_g_kg": {
+            "measured": 84,
+            "missing": 0
+          },
+          "ph_h2o": {
+            "measured": 84,
+            "missing": 0
+          }
+        }
+      },
+      "source_hashes": {
+        "1_DATA_SOIL_SOERE-PRO_SENEGAL.xlsx": {
+          "actual": "0be42c6f6afb7b2b72aa004cc245eeb86e901566b5c0805af73c3113a571ea67",
+          "declared": "0be42c6f6afb7b2b72aa004cc245eeb86e901566b5c0805af73c3113a571ea67",
+          "matches": true
+        },
+        "2_DATA_FERTILIZATION_SOERE-PRO_SENEGAL.xlsx": {
+          "actual": "92470c9101f713cf10e2501c486297d6da8fc994ebf162fff5d54fd6f322eef1",
+          "declared": "92470c9101f713cf10e2501c486297d6da8fc994ebf162fff5d54fd6f322eef1",
+          "matches": true
+        },
+        "3_DATA_MANAGEMENT_SOERE-PRO_SENEGAL.xlsx": {
+          "actual": "b29d1c8838b76b47043c3e39c5871df9dce93332a9d6813ee510f94805e9f59c",
+          "declared": "b29d1c8838b76b47043c3e39c5871df9dce93332a9d6813ee510f94805e9f59c",
+          "matches": true
+        },
+        "4_DATA_CROP_CARROT_SOERE-PRO_SENEGAL.xlsx": {
+          "actual": "7ab56f2413a7ed70c0bb45396faec041b19818e5839c09bdbf95bb1f432e4b89",
+          "declared": "7ab56f2413a7ed70c0bb45396faec041b19818e5839c09bdbf95bb1f432e4b89",
+          "matches": true
+        },
+        "5_DATA_CROP_LETTUCE_SOERE-PRO_SENEGAL.xlsx": {
+          "actual": "4cc26b5a0f328aa9902d90409334b6763a1ca3922592cd8f212249ebf91728f9",
+          "declared": "4cc26b5a0f328aa9902d90409334b6763a1ca3922592cd8f212249ebf91728f9",
+          "matches": true
+        },
+        "6_DATA_CROP_TOMATO_SOERE-PRO_SENEGAL.xlsx": {
+          "actual": "10b389a81e18bc257d0cadc7a28d4e7370ae79882d558d25ca66e17208d109b2",
+          "declared": "10b389a81e18bc257d0cadc7a28d4e7370ae79882d558d25ca66e17208d109b2",
+          "matches": true
+        }
+      },
+      "status": "pass_with_disclosed_source_issues"
+    },
+    "sunflower": {
+      "crop_demand_proxy": "alfalfa-reference ET times source interpolated canopy-cover fraction",
+      "eligible_treatment_years": 79,
+      "evaluated_years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "excluded_treatment_years": [
+        {
+          "reason": "negative_measured_deficit",
+          "treatment_code": 1,
+          "year": 2016
+        }
+      ],
+      "leakage_guard": "Source modeled deficit, calibrated Kcb, water-balance Kcb, calculated ET and stress coefficient excluded",
+      "limitations": [
+        "Same research farm as maize; this is cross-crop/season transfer, not independent-site transfer.",
+        "Interpolated cover uses whole-season cover measurements and is not an operational forecast.",
+        "Cover fraction is an uncalibrated sunflower demand proxy, not a validated crop coefficient.",
+        "Measured-deficit labels depend on source-estimated seasonal field capacity, which was adjusted as needed.",
+        "Recorded future daily weather and irrigation make this retrospective state reconstruction.",
+        "No HMAOS intervention, yield or economic outcome is tested."
+      ],
+      "predeclared_protocol": "docs/SUNFLOWER_TRANSFER_PROTOCOL.md",
+      "schedules": {
+        "every_measurement": {
+          "bias_mm": -15.600446777970689,
+          "by_year": {
+            "2008": {
+              "mae_mm": 25.63305551195685,
+              "n_targets": 85
+            },
+            "2009": {
+              "mae_mm": 18.080657683932497,
+              "n_targets": 28
+            },
+            "2010": {
+              "mae_mm": 22.806098222083072,
+              "n_targets": 84
+            },
+            "2011": {
+              "mae_mm": 16.406932065827526,
+              "n_targets": 138
+            },
+            "2012": {
+              "mae_mm": 18.345586877744335,
+              "n_targets": 397
+            },
+            "2013": {
+              "mae_mm": 20.221177184112335,
+              "n_targets": 324
+            },
+            "2014": {
+              "mae_mm": 14.58217840053217,
+              "n_targets": 312
+            },
+            "2015": {
+              "mae_mm": 16.043824855965603,
+              "n_targets": 328
+            },
+            "2016": {
+              "mae_mm": 19.24501758941643,
+              "n_targets": 286
+            }
+          },
+          "mae_mm": 18.171486201724708,
+          "max_observation_age_days": 22,
+          "n_targets": 1982,
+          "persistence_mae_mm": 20.62948332570434,
+          "rmse_mm": 22.99717201165513,
+          "updates": 1982,
+          "year_block_bootstrap_95pct_mae_improvement_mm": [
+            -0.9709878932368865,
+            4.941162858438185
+          ]
+        },
+        "never": {
+          "bias_mm": -62.80491610119918,
+          "by_year": {
+            "2008": {
+              "mae_mm": 59.73606308160473,
+              "n_targets": 85
+            },
+            "2009": {
+              "mae_mm": 77.02880730092096,
+              "n_targets": 28
+            },
+            "2010": {
+              "mae_mm": 100.57340728724174,
+              "n_targets": 84
+            },
+            "2011": {
+              "mae_mm": 74.43996016063839,
+              "n_targets": 138
+            },
+            "2012": {
+              "mae_mm": 67.09124282620826,
+              "n_targets": 397
+            },
+            "2013": {
+              "mae_mm": 47.92271003018226,
+              "n_targets": 324
+            },
+            "2014": {
+              "mae_mm": 59.00405243961375,
+              "n_targets": 312
+            },
+            "2015": {
+              "mae_mm": 65.01628813546587,
+              "n_targets": 328
+            },
+            "2016": {
+              "mae_mm": 58.915861192572756,
+              "n_targets": 286
+            }
+          },
+          "mae_mm": 62.91724384617075,
+          "max_observation_age_days": 112,
+          "n_targets": 1982,
+          "persistence_mae_mm": 25.860541496382442,
+          "rmse_mm": 70.09708947372101,
+          "updates": 0,
+          "year_block_bootstrap_95pct_mae_improvement_mm": [
+            -43.302542723323405,
+            -30.836019540396407
+          ]
+        }
+      },
+      "source_doi": "10.15482/USDA.ADC/28586066.v2",
+      "source_treatment_years": 80,
+      "status": "fixed_rule_cross_crop_retrospective_transfer",
+      "target": "measured fixed-depth 1350 mm soil-water deficit, treatment level"
+    },
+    "texas": {
+      "balance_doi": "10.15482/USDA.ADC/1528081",
+      "eligible_series": 4,
+      "excluded_series": [],
+      "limitations": [
+        "One farm, two seasons, two adjacent lysimeters; site generalization cannot be estimated.",
+        "NASA POWER temperature is gridded; crop coefficient 1.0 is uncalibrated.",
+        "Recorded future rain and irrigation make this retrospective reconstruction.",
+        "Measured ET is an optimistic, nonoperational diagnostic input.",
+        "No HMAOS action, yield, water saving or income effect is estimated."
+      ],
+      "primary": "hargreaves_et_mm:every_measurement",
+      "protocol": "docs/BUSHLAND_TRANSFER_PROTOCOL.md",
+      "soil_doi": "10.15482/USDA.ADC/1526332",
+      "source_series": 4,
+      "status": "fixed_rule_independent_site_retrospective_transfer",
+      "summary": {
+        "hargreaves_et_mm:every_measurement": {
+          "bias_mm": -6.269945528971036,
+          "by_year_lysimeter": {
+            "2009_NE": {
+              "mae_mm": 22.86892492790111,
+              "n_targets": 7
+            },
+            "2009_SE": {
+              "mae_mm": 25.592503322245445,
+              "n_targets": 7
+            },
+            "2011_NE": {
+              "mae_mm": 29.803510015051465,
+              "n_targets": 7
+            },
+            "2011_SE": {
+              "mae_mm": 28.311280229647203,
+              "n_targets": 7
+            }
+          },
+          "mae_advantage_over_persistence_mm": -9.61015011912654,
+          "mae_mm": 26.644054623711305,
+          "n_targets": 28,
+          "persistence_mae_mm": 17.033904504584765,
+          "rmse_mm": 31.137028518512576
+        },
+        "hargreaves_et_mm:never": {
+          "bias_mm": -17.40953545298407,
+          "by_year_lysimeter": {
+            "2009_NE": {
+              "mae_mm": 25.763364295439082,
+              "n_targets": 7
+            },
+            "2009_SE": {
+              "mae_mm": 43.38136357877316,
+              "n_targets": 7
+            },
+            "2011_NE": {
+              "mae_mm": 41.36628440772775,
+              "n_targets": 7
+            },
+            "2011_SE": {
+              "mae_mm": 29.379220594556575,
+              "n_targets": 7
+            }
+          },
+          "mae_advantage_over_persistence_mm": -14.623044478264102,
+          "mae_mm": 34.97255821912414,
+          "n_targets": 28,
+          "persistence_mae_mm": 20.349513740860036,
+          "rmse_mm": 40.45711352111071
+        },
+        "measured_et_mm:every_measurement": {
+          "bias_mm": 4.8831461620361285,
+          "by_year_lysimeter": {
+            "2009_NE": {
+              "mae_mm": 18.864387398046077,
+              "n_targets": 7
+            },
+            "2009_SE": {
+              "mae_mm": 17.212860456417683,
+              "n_targets": 7
+            },
+            "2011_NE": {
+              "mae_mm": 17.941431147492402,
+              "n_targets": 7
+            },
+            "2011_SE": {
+              "mae_mm": 13.82502597286968,
+              "n_targets": 7
+            }
+          },
+          "mae_advantage_over_persistence_mm": 0.07297826087830472,
+          "mae_mm": 16.96092624370646,
+          "n_targets": 28,
+          "persistence_mae_mm": 17.033904504584765,
+          "rmse_mm": 18.9705205739982
+        },
+        "measured_et_mm:never": {
+          "bias_mm": 9.884806501088049,
+          "by_year_lysimeter": {
+            "2009_NE": {
+              "mae_mm": 30.267504811341244,
+              "n_targets": 7
+            },
+            "2009_SE": {
+              "mae_mm": 15.781037810859237,
+              "n_targets": 7
+            },
+            "2011_NE": {
+              "mae_mm": 10.110355899253502,
+              "n_targets": 7
+            },
+            "2011_SE": {
+              "mae_mm": 14.434139374818967,
+              "n_targets": 7
+            }
+          },
+          "mae_advantage_over_persistence_mm": 2.7012542667918,
+          "mae_mm": 17.648259474068237,
+          "n_targets": 28,
+          "persistence_mae_mm": 20.349513740860036,
+          "rmse_mm": 24.106825365674844
+        }
+      }
+    }
+  },
+  "schema": "hmaos_verified_results_v1",
+  "scope": "numerical research outputs, not a claim of HMAOS farm efficacy",
+  "sources": {
+    "__init___code": {
+      "path": "src/hmaos/__init__.py",
+      "sha256": "89e42a62e4aa6b81ae41a15e3c4490f15d36885f46092fa26c08a9fda6a3ac77"
+    },
+    "agents_code": {
+      "path": "src/hmaos/agents.py",
+      "sha256": "5ff3ae96b485f6deda2ace03ee3ab4bddfb06d5366188c59962d80d86df47a83"
+    },
+    "audit_code": {
+      "path": "src/hmaos/audit.py",
+      "sha256": "8299767959cfd3aa4c17353d3e09ec92fa01e69d8c33bb32072f72788d2178d6"
+    },
+    "bushland_transfer_code": {
+      "path": "src/hmaos/bushland_transfer.py",
+      "sha256": "901a5d697c989aa8f6a4834151a9e426b1213fc7d8f8da1c1516daa9c3a904df"
+    },
+    "cli_code": {
+      "path": "src/hmaos/cli.py",
+      "sha256": "d3081211151ce0c3aadc68ea90302fbe0105b67c6741d3d7f046805bcab73628"
+    },
+    "crop_protocol": {
+      "path": "docs/CROP_RESPONSE_PLANNER_PROTOCOL.md",
+      "sha256": "1d93cb05c55105010a402fd79ed2d0b83c2043386d919a2d028fac07fcbca8f9"
+    },
+    "crop_response": {
+      "path": "results/crop_response/report.json",
+      "sha256": "0b82080ce441a3252ff7aef0c56b67dff4297c440e3e3def46c2cb3bb040e8af"
+    },
+    "crop_response_code": {
+      "path": "src/hmaos/crop_response.py",
+      "sha256": "643cd01bd8c020acbdbf84f0064568f222ea3b814e8edccc554670e3790067c0"
+    },
+    "crop_response_holdout_figure": {
+      "path": "results/figures/crop_response_holdout.png",
+      "sha256": "6982ff5698487afee12ebd06dea5195112cc3659803f2665471b07cadc94e927"
+    },
+    "crop_response_trace": {
+      "path": "results/crop_response/yield_predictions_2013.jsonl",
+      "sha256": "d283f145c6035ec153f09c9be12153013ea42c960a82daa06d3aba9b93899e15"
+    },
+    "crop_schema": {
+      "path": "docs/planner_evidence.json",
+      "sha256": "d2a3e46b4efd4f46862b704487dccf2764d95de4fcb38a39bffd034098608465"
+    },
+    "crop_water_response_trace": {
+      "path": "results/crop_response/daily_crop_trace.jsonl",
+      "sha256": "215058a556f7bc3dc1c74d7295482034e0da339c6420c5ebd355792841ae4f4c"
+    },
+    "decision_benchmark": {
+      "path": "results/decision_benchmark/report.json",
+      "sha256": "16d8a16cba7d191bd0e4e7db6e796e18740c1d6cc0950e88e5f4347d8af61847"
+    },
+    "decision_benchmark_code": {
+      "path": "src/hmaos/decision_benchmark.py",
+      "sha256": "99e58b851176f327a2f6329a1003e549110f758e16399d52c7ab9524b498b184"
+    },
+    "digital_twin_code": {
+      "path": "src/hmaos/digital_twin.py",
+      "sha256": "93e83a43ac6751734196305c175921f3df16ef4a9497cd9992e0e50f25edd730"
+    },
+    "engine_code": {
+      "path": "src/hmaos/engine.py",
+      "sha256": "3e3c939aee0bf4b10e76b5ba11de5a7f76673dd491f88ad46dc970231d84cab5"
+    },
+    "evaluation_code": {
+      "path": "src/hmaos/evaluation.py",
+      "sha256": "5b80f246d38e504b293a8da759123420f7250df6ee6993da673bd111f26e0f91"
+    },
+    "evidence_coverage_figure": {
+      "path": "results/figures/evidence_coverage.png",
+      "sha256": "afbdc05a3fcdd9412ba47e39fa2a166dc0e71b1afe4e1a0c6dc29535661961ac"
+    },
+    "evidence_faults_trace": {
+      "path": "results/evidence_replay/fault_decisions.jsonl",
+      "sha256": "380faa2c007b538f76f7ec1fb9afee56542d7a7e0ce1cbc600fbd67c607cc190"
+    },
+    "evidence_gate_code": {
+      "path": "src/hmaos/evidence_gate.py",
+      "sha256": "d3a46814ec64d3410902b1c06228220855afcd85dede3aa0157845571b7eaa0f"
+    },
+    "evidence_protocol": {
+      "path": "docs/EVIDENCE_REPLAY_PROTOCOL.md",
+      "sha256": "b93ee6366008dd1d474e639588145a5b7389a0547781e736960c10abb033dc97"
+    },
+    "evidence_replay": {
+      "path": "results/evidence_replay/report.json",
+      "sha256": "e4a2c98f6c0ae6d9317b3ee942e21bccceb49980974e233abf6dea7e5f91887e"
+    },
+    "evidence_replay_code": {
+      "path": "src/hmaos/evidence_replay.py",
+      "sha256": "9c53d236f73d450ded7965a4c7b042120bd502ba752d75dbebc68167cdaadb01"
+    },
+    "evidence_replay_trace": {
+      "path": "results/evidence_replay/natural_decisions.jsonl",
+      "sha256": "961f502de13849dc270de8fc862c838010296656fc7b5496dbfa72e68e38ef3b"
+    },
+    "evidence_sensitivities_trace": {
+      "path": "results/evidence_replay/sensitivity_decisions.jsonl.gz",
+      "sha256": "f8a231ed1aba65e6bfe2cf8c7f128808ea4ecafd996b317946e620bfdd96c2a3"
+    },
+    "experiments_code": {
+      "path": "src/hmaos/experiments.py",
+      "sha256": "9b8413c631d79bf7f288c5854e401627aa9934f4ef2956f3d1d6ce95bd07c1ac"
+    },
+    "features_code": {
+      "path": "src/hmaos/features.py",
+      "sha256": "656ecb9ef7987af56e15a02be927efff359daf889a4965dcbfd3698d4e8fc5a9"
+    },
+    "figures_code": {
+      "path": "src/hmaos/figures.py",
+      "sha256": "5ce55fc2661d8d4bbece0ca02cd0cc3cf621a02e87645c9f8382ada406da495d"
+    },
+    "india_market_archive_code": {
+      "path": "src/hmaos/india_market_archive.py",
+      "sha256": "e19fafdc5e4cf8c5dddf5df48cc702390c84209b58469cd91ed6c275f62a57bc"
+    },
+    "india_ogd_code": {
+      "path": "src/hmaos/india_ogd.py",
+      "sha256": "390f9b8e4819a2e18a22520f1dcdb1838ff90357e5e02a30feb93cff6129bfee"
+    },
+    "india_reliability_code": {
+      "path": "src/hmaos/india_reliability.py",
+      "sha256": "5b301cf41ee03707e213156ddf7647450575a2865ea076bc30b293ec6feb6d54"
+    },
+    "irrigation_planner": {
+      "path": "results/irrigation_planner/report.json",
+      "sha256": "d4353ae155a841ff0d81e10dac32a33157af458279821b8cebf08795e37f1dd6"
+    },
+    "irrigation_planner_code": {
+      "path": "src/hmaos/irrigation_planner.py",
+      "sha256": "61acc786056c21100fb883d5e28df17fa5c16929e257337529b4e8ed54e31f9a"
+    },
+    "irrigation_planner_trace": {
+      "path": "results/irrigation_planner/daily_policy_trace.jsonl",
+      "sha256": "6c571c0e2d28fd2e3a0daee4f47e41b025472f69e5ef0218298174f2d7f5491b"
+    },
+    "maize_one_step": {
+      "path": "results/water_validation/water_validation.json",
+      "sha256": "7ef50ec4ca9dbeeb300cec6c3f3439b7c1c9d820ed23cc41b14791f7a0614d14"
+    },
+    "maize_replay": {
+      "path": "results/digital_twin_replay/report.json",
+      "sha256": "279bf103cdb79da70ff42226e65e819682c9da826d96ceafc1ca5f0a1f1a91a1"
+    },
+    "maize_replay_trace": {
+      "path": "results/digital_twin_replay/predictions.jsonl",
+      "sha256": "99a057d248923ce7b5d985382a6f243d5474bb91f5d0fecf09b5250c4a6f170a"
+    },
+    "manuscript_figure_1_trace": {
+      "path": "results/figures/sunflower_transfer.png",
+      "sha256": "91c2db7300907a8dc5f4ea5c8956de3a9d1d8e98e25fd5da2c26bb45680d8383"
+    },
+    "pilot_analysis_code": {
+      "path": "src/hmaos/pilot_analysis.py",
+      "sha256": "36c799aac467e6fd4375797787c9e40eaf3642d98edbcc672e8aaf835fe41fa4"
+    },
+    "pilot_code": {
+      "path": "src/hmaos/pilot.py",
+      "sha256": "921bcb949cfb69a380aeba0636ddb669baca9b7a7125465274437d9dc1a11543"
+    },
+    "pilot_store_code": {
+      "path": "src/hmaos/pilot_store.py",
+      "sha256": "809106fb29792d5254049617cdc76e971591aea9f91efb9e1095af46442d5cd0"
+    },
+    "planted_comparison_code": {
+      "path": "src/hmaos/planted_comparison.py",
+      "sha256": "779dac4d089f12e01616f21286764afad0afdd29c5d38528da5492710397ca4c"
+    },
+    "planted_scenario": {
+      "path": "results/planted_comparison/report.json",
+      "sha256": "7c860e73553551f6cf3768e5195fa0374b63223e602fe2d4e0508efd4b6e1a1b"
+    },
+    "planted_scenario_trace": {
+      "path": "results/planted_comparison/daily_planted_trace.jsonl",
+      "sha256": "9d412eff08c6bd766aa4d2fec89eb1d24ae99e0ef71a955c40988e081c6eff52"
+    },
+    "preplant": {
+      "path": "results/preplant_prediction/preplant_benchmark.json",
+      "sha256": "9fe3422ed9d63e8d3be763e1c549076dc4e6a6300568177e881518f4caa045fe"
+    },
+    "preplant_benchmark_code": {
+      "path": "src/hmaos/preplant_benchmark.py",
+      "sha256": "e055f365df701dbe7abc763b3a9eea5928e8279fc3cd6f115abaad7ebb0c9562"
+    },
+    "preplant_trace": {
+      "path": "results/preplant_prediction/preplant_predictions.jsonl",
+      "sha256": "1cb1803dbd841be647272698a9604fc1a89fc540c4ef5ea78c61a4154ac2bfb0"
+    },
+    "pune_february_weather": {
+      "manifest": {
+        "file": "data/raw/nasa_power/pune/power_20250201_20250228.json",
+        "interpretation": "NASA POWER daily gridded estimates, not an on-farm sensor",
+        "latitude": 18.5204,
+        "longitude": 73.8567,
+        "retrieved_utc": "2026-09-30T10:07:23.945488+00:00",
+        "sha256": "cb3a4a3cf75cddbfe17061cc56e6c970b3e84c60afd8ef87a9f289b0fb479bff",
+        "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M%2CT2M_MAX%2CT2M_MIN%2CPRECTOTCORR&community=AG&longitude=73.8567&latitude=18.5204&start=20250201&end=20250228&format=JSON&time-standard=LST"
+      },
+      "path": "data/raw/nasa_power/pune/power_20250201_20250228.json",
+      "sha256": "cb3a4a3cf75cddbfe17061cc56e6c970b3e84c60afd8ef87a9f289b0fb479bff"
+    },
+    "pune_reliability": {
+      "path": "results/india_reliability/report.json",
+      "sha256": "fe8723d91bd1b14deeaafbc5a45b07e8cb648910ee608039a498eae67b5431c7"
+    },
+    "raw:data/raw/bushland_sunflower/2009_E_Sunflower_water_balance.xlsx": {
+      "path": "data/raw/bushland_sunflower/2009_E_Sunflower_water_balance.xlsx",
+      "sha256": "3a00796f0b74d2b149dde891144edfcd16514867996970a121f72ef56c551752"
+    },
+    "raw:data/raw/bushland_sunflower/2009_East_Sunflower_Soil-water.xlsx": {
+      "path": "data/raw/bushland_sunflower/2009_East_Sunflower_Soil-water.xlsx",
+      "sha256": "ea1eee971e5dcee3210d1df5e97628aea083de390912ed3fd5c6b83ed25b9cfb"
+    },
+    "raw:data/raw/bushland_sunflower/2011_E_Sunflower_water_balance.xlsx": {
+      "path": "data/raw/bushland_sunflower/2011_E_Sunflower_water_balance.xlsx",
+      "sha256": "f99751023c435b7d867748a048b038831378c568a6a5c0cdd5017dba66e34dd6"
+    },
+    "raw:data/raw/bushland_sunflower/2011_East_Sunflower_Soil-water.xlsx": {
+      "path": "data/raw/bushland_sunflower/2011_East_Sunflower_Soil-water.xlsx",
+      "sha256": "ce2491c41cfa3549903982b7e68a3d393f85ad3af1045c2a1c4965f78f96e570"
+    },
+    "raw:data/raw/usda_maize/2012-2013_Maize_Compiled_database.xlsx": {
+      "path": "data/raw/usda_maize/2012-2013_Maize_Compiled_database.xlsx",
+      "sha256": "90cdefe84e4c5092d8dd217f8cf4dc5fabac38731844290fdee9ade523a95e31"
+    },
+    "raw:data/raw/usda_sunflower/Daily Waterbalance.csv": {
+      "path": "data/raw/usda_sunflower/Daily Waterbalance.csv",
+      "sha256": "b2bda36fb23036655b6d74554f6445b8ffbeb25aff1551aa1e2861e5d9abbfe1"
+    },
+    "retrieval_check": {
+      "path": "results/retrieval_effect/report.json",
+      "sha256": "a6414d0c1d3accff013ad319f63daca55f48a47b2156706c8bb5cf7cb2afd715"
+    },
+    "retrieval_check_trace": {
+      "path": "results/retrieval_effect/matched_days.jsonl",
+      "sha256": "05bc6cb2d950d8f9c732ca9ab5c02d6fa7fffffc502a2ccca5cbb22c23d57be7"
+    },
+    "retrieval_code": {
+      "path": "src/hmaos/retrieval.py",
+      "sha256": "2c411199ab65f1023538ff204ec9a146f4d2b33ced3ca17b7ea2c4718182ab80"
+    },
+    "soere_code": {
+      "path": "src/hmaos/soere.py",
+      "sha256": "c4c8f13686c9d33c423efbd570556a2c41d08ab58d45b8b599824a19dbaabb50"
+    },
+    "soil": {
+      "path": "results/soil_prediction/soil_benchmark.json",
+      "sha256": "584778ccf05269bfe2c8ee290c6c0f2f50d273971a540bf1e6d08310ff9d0f4e"
+    },
+    "soil_benchmark_code": {
+      "path": "src/hmaos/soil_benchmark.py",
+      "sha256": "04da57520d4b7507324f5d3a699c3a3439cfcb3dbfdf2df2d2868e3cb5dbc176"
+    },
+    "source_audit": {
+      "path": "results/source_audit/source_audit.json",
+      "sha256": "043fb50f397cca2a128e59fd0023ebc82e66cd8d3bb3c79443d4a255923f39f9"
+    },
+    "source_schema": {
+      "path": "docs/source_schemas.json",
+      "sha256": "d497c8de2d90fc64aa73961290189204a96cfb77684f0a7985f4f066f44c1287"
+    },
+    "sources_code": {
+      "path": "src/hmaos/sources.py",
+      "sha256": "9e15aee1d540f7a8f7674c05b11b18a2050b285addf97b72e44ac97a10ff085d"
+    },
+    "sunflower": {
+      "path": "results/sunflower_transfer/report.json",
+      "sha256": "c56662aced3cbd5d3d3344355f5ad9dbfa1ce9b094a3dc26e8f34dc539902e1c"
+    },
+    "sunflower_trace": {
+      "path": "results/sunflower_transfer/predictions.jsonl",
+      "sha256": "c6de44edabe601c538118dc832df3f2498f1063c31fa6bae4f93f04f9376d108"
+    },
+    "sunflower_transfer_code": {
+      "path": "src/hmaos/sunflower_transfer.py",
+      "sha256": "0d536c424c77dd6a604d8ecb62a57d0923dfc2964f3ed2197e49a7fb75be1b1e"
+    },
+    "texas": {
+      "path": "results/bushland_transfer/report.json",
+      "sha256": "17fca316597e9ea63c5282fc9dd57b942d5441f9f02f102fb847d0bec4e15c0a"
+    },
+    "texas_trace": {
+      "path": "results/bushland_transfer/predictions.jsonl",
+      "sha256": "7a22fd9d3938afa00f5970f9c827dd5d128830f5d0d33b3caed857ba8557a19c"
+    },
+    "twin_code": {
+      "path": "src/hmaos/twin.py",
+      "sha256": "174416353a338e4555cb5cdc21de9fda29bf82c2330a15e94fb8d78b341adc96"
+    },
+    "twin_replay_code": {
+      "path": "src/hmaos/twin_replay.py",
+      "sha256": "f152f342b080b3ecd64920570e7f6c8db8645572cce796350e8152f792a0898a"
+    },
+    "usda_maize_code": {
+      "path": "src/hmaos/usda_maize.py",
+      "sha256": "0627ea587ae9dbb4c97037de686f90f6b7590fbc2aa84e0abc50988e55ad7744"
+    },
+    "usda_sunflower_code": {
+      "path": "src/hmaos/usda_sunflower.py",
+      "sha256": "eb7c4dab293ce051a74ab978c088b93d382396f6a0891d2b5a770112c28f438a"
+    },
+    "water_validation_code": {
+      "path": "src/hmaos/water_validation.py",
+      "sha256": "78b63170a2ceb358c77f953bc979518a4852095ab278b0f243383dc8737a0b91"
+    }
+  }
+}

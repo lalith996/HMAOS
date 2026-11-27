@@ -1,0 +1,35 @@
+{
+  "development": [
+    "2014_F013B4_CO_ISOS",
+    "2016_F013B4_CO_ITR",
+    "2019_F013B4_CO_PIT",
+    "2021_F013B4_CO_ISSWC",
+    "2022_F013B4_CO_IRATE"
+  ],
+  "frozen_utc": "2026-10-17T17:11:51.698412+00:00",
+  "reserved": [
+    "2009_F033_CO_RSIS",
+    "2002_F105_CO_FISE",
+    "2003_F105_CO_FISE"
+  ],
+  "sha256": {
+    "data/raw/sat_next_candidate/maricopa/geojson/2014_F013B4_CO_ISOS/2014_F013B4_CO_ISOS_Plot.geojson": "c6272b5d39142bcb5f5fb9d810a9adeb49665acf7f82e3f72a202c6acec000d3",
+    "data/raw/sat_next_candidate/maricopa/geojson/2014_F013B4_CO_ISOS/2014_F013B4_CO_ISOS_SoilWaterContent.geojson": "df554124a8bb33a7fb943a10fe37113a0c906833975549b2bb1dcd2d8da251d0",
+    "data/raw/sat_next_candidate/maricopa/geojson/2016_F013B4_CO_ITR/2016_F013B4_CO_ITR_Plot.geojson": "ad0097c4ac5382a982610dec7116ee7bb0c57e9d846d12688b12d65db7576f23",
+    "data/raw/sat_next_candidate/maricopa/geojson/2016_F013B4_CO_ITR/2016_F013B4_CO_ITR_SoilWaterContent.geojson": "d40c8ef3a2e4a2229254e91a8c206cb02c36a9852a70fb45815218e7fc3e424e",
+    "data/raw/sat_next_candidate/maricopa/geojson/2019_F013B4_CO_PIT/2019_F013B4_CO_PIT_Plot.geojson": "496bb137d43c5f353edf72c65a406cc807a07a93299a711590e100a53a42969d",
+    "data/raw/sat_next_candidate/maricopa/geojson/2019_F013B4_CO_PIT/2019_F013B4_CO_PIT_SoilWaterContent.geojson": "8bd7a3e9d1898747b71dd39857cd40c60398324873b648efa036574577f94089",
+    "data/raw/sat_next_candidate/maricopa/geojson/2021_F013B4_CO_ISSWC/2021_F013B4_CO_ISSWC_Plot.geojson": "b9e469b326b9b4c380d8f577a6e4644eae685353f24f0228cd1a1f9aa3e606c1",
+    "data/raw/sat_next_candidate/maricopa/geojson/2021_F013B4_CO_ISSWC/2021_F013B4_CO_ISSWC_SoilWaterContent.geojson": "dfb7df31f88f4fe7ec16bf60446c2baac9f2464deb8e6b56beed01f61bbd95d0",
+    "data/raw/sat_next_candidate/maricopa/geojson/2022_F013B4_CO_IRATE/2022_F013B4_CO_IRATE_Plot.geojson": "c92001094bd980edac7ef11683e245c828421c87024c26a47ec457e473a733a3",
+    "data/raw/sat_next_candidate/maricopa/geojson/2022_F013B4_CO_IRATE/2022_F013B4_CO_IRATE_SoilWaterContent.geojson": "ceb08f6e99049ea05cad5afa04133501eb114a52fef3ad8bbe0b47be0bfe1016",
+    "docs/SAT_COTTON_RESERVED_PROTOCOL.md": "427ac0564c5dd02cb5fd15fc528e2760b9b5007e6b266bea6b7d8b6e0023bbd2",
+    "src/hmaos/cotton_archive.py": "f826ae34e44c076d4f83741891be84cb7654d9551f54d6d4a4428c1f1b445281",
+    "src/hmaos/cotton_decision.py": "044a66236cd36fcaed100d0bdc4ab0466795a3a6b3e3c57b485d27f482290892",
+    "tests/test_cotton_decision.py": "dd17db84177c3f7d0a89b341a60f8a59479e5591ce481dfa69d84eacc239115f",
+    "tools/acquire_cotton_archive.py": "eb7fd37751db584ab3789c2cb5706216afe82c734d89e781592809b8fbccd631",
+    "tools/run_cotton_reserved.py": "180176ea115c36b06a7a1f1bc7e07ce73caf839f26458f4b9d3181f41908e477"
+  },
+  "source_doi": "10.15482/USDA.ADC/33213621.v1",
+  "study": "cotton_40_120cm_reserved_v1"
+}

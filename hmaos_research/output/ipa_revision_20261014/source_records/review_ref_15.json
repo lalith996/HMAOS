@@ -1,0 +1,1605 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ],
+      "date-time": "2026-10-06T23:50:31Z",
+      "timestamp": 1791330631405,
+      "version": "4.3.1"
+    },
+    "reference-count": 127,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              14
+            ]
+          ],
+          "date-time": "2026-08-14T00:00:00Z",
+          "timestamp": 1786665600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 13,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100005825",
+        "name": "National Institute of Food and Agriculture",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2023-77038-38865"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2023-77038-38865"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100005825",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aiia.2026.08.005",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          26
+        ]
+      ],
+      "date-time": "2026-08-26T23:41:12Z",
+      "timestamp": 1787787672000
+    },
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Artificial intelligence in modern agriculture: recent advances, challenges, and future directions: a systematic review"
+    ],
+    "prefix": "10.1016",
+    "author": [
+      {
+        "given": "Nanziba",
+        "family": "Ibnat",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad Abul Kalam",
+        "family": "Azad",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Saleh Shafique",
+        "family": "Chowdhury",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Julio O.",
+        "family": "Giordano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Adedeji O.",
+        "family": "Adetunji",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3131-6692",
+        "authenticated-orcid": false,
+        "given": "Shahidul",
+        "family": "Islam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0005",
+        "article-title": "A novel application with explainable machine learning (SHAP and LIME) to predict soil N, P, and K nutrient content in cabbage cultivation",
+        "volume": "11",
+        "author": "Abekoon",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0010",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/su14010416",
+        "article-title": "Deep learning models to determine nutrient concentration in hydroponically grown lettuce cultivars (Lactuca sativa L.)",
+        "volume": "14",
+        "author": "Ahsan",
+        "year": "2022",
+        "journal-title": "Sustainability"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "4485",
+        "DOI": "10.1109/ACCESS.2024.3349418",
+        "article-title": "A comprehensive review on deep learning assisted computer vision techniques for smart greenhouse agriculture",
+        "volume": "12",
+        "author": "Akbar",
+        "year": "2024",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.aiia.2026.08.005_bb0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "5602",
+        "DOI": "10.1016/j.jksuci.2021.05.013",
+        "article-title": "Precision agriculture using IoT data analytics and machine learning",
+        "volume": "34",
+        "author": "Akhter",
+        "year": "2022",
+        "journal-title": "J. King Saud Univ. - Comput. Inf. Sci."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.aiia.2026.08.005_bb0025",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture15141523",
+        "article-title": "AgriFusionNet: a lightweight deep learning model for multisource plant disease diagnosis",
+        "volume": "15",
+        "author": "Albahli",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.aiia.2026.08.005_bb0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "7763",
+        "DOI": "10.1007/s13042-025-02685-y",
+        "article-title": "Employing IoT and pest sound analysis with multi-feature and multi-deep learning networks for detecting, preventing and controlling the pests in expansive farmland",
+        "volume": "16",
+        "author": "Ali",
+        "year": "2025",
+        "journal-title": "Int. J. Mach. Learn. Cybern."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "295",
+        "DOI": "10.1109/TGCN.2021.3132561",
+        "article-title": "Drones\u2019 edge intelligence over smart environments in B5G: blockchain and federated learning synergy",
+        "volume": "6",
+        "author": "Alsamhi",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Green Commun. Netw."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0040",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.asoc.2025.112985",
+        "article-title": "Dynamic light optimization in vertical farming using an IoT-driven digital twin framework and artificial intelligence",
+        "volume": "174",
+        "author": "Alves",
+        "year": "2025",
+        "journal-title": "Appl. Soft Comput."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0045",
+        "article-title": "Scalable machine learning framework for adaptive irrigation management of maize and soybean in the U.S",
+        "volume": "237",
+        "author": "Amori",
+        "year": "2025",
+        "journal-title": "Midwest. Comput. Electron. Agric."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.aiia.2026.08.005_bb0050",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture15141536",
+        "article-title": "Data-efficient sowing position estimation for agricultural robots combining image analysis and expert knowledge",
+        "volume": "15",
+        "author": "Aotake",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.aiia.2026.08.005_bb0055",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture13040801",
+        "article-title": "Machine-learning approach to non-destructive biomass and relative growth rate estimation in aeroponic cultivation",
+        "volume": "13",
+        "author": "\u00c5str\u00f6m",
+        "year": "2023",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0060",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.107119",
+        "article-title": "Towards leveraging the role of machine learning and artificial intelligence in precision agriculture and smart farming",
+        "volume": "198",
+        "author": "Ayoub Shaikh",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0065",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.106911",
+        "article-title": "Non-destructive Leaf Area Index estimation via guided optical imaging for large scale greenhouse environments",
+        "volume": "197",
+        "author": "Baar",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0070",
+        "series-title": "Integrating Agriculture, Green Marketing Strategies, and Artificial Intelligence",
+        "first-page": "163",
+        "article-title": "Empowering farmers and rural communities by harnessing AI for sustainable livelihoods",
+        "author": "Bagri",
+        "year": "2025"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.aiia.2026.08.005_bb0075",
+        "article-title": "Ultrasonic sensor-based automatic control volume sprayer for pesticides and growth regulators application in vineyards",
+        "volume": "4",
+        "author": "Bhalekar",
+        "year": "2023",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.aiia.2026.08.005_bb0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "14584",
+        "DOI": "10.1109/JSEN.2022.3177777",
+        "article-title": "Sensor fusion-based intelligent hydroponic farming and nursing system",
+        "volume": "22",
+        "author": "Bhargava",
+        "year": "2022",
+        "journal-title": "IEEE Sensors J."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.aiia.2026.08.005_bb0085",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/biology12101298",
+        "article-title": "An integrated multi-omics and artificial intelligence framework for advanced plant phenotyping in horticulture",
+        "volume": "12",
+        "author": "Cembrowska-Lech",
+        "year": "2023",
+        "journal-title": "Biology"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "77",
+        "DOI": "10.1016/j.biosystemseng.2021.09.015",
+        "article-title": "Artificial intelligence approaches to predict growth, harvest day, and quality of lettuce (Lactuca sativa L.) in an IoT-enabled greenhouse system",
+        "volume": "212",
+        "author": "Chang",
+        "year": "2021",
+        "journal-title": "Biosyst. Eng."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0095",
+        "series-title": "*2025 IEEE 7th Adv. Inf. Manag., Commun., Electron",
+        "article-title": "Design and optimization of an intelligent agricultural environment monitoring system based on NB-IoT and STM32 microcontroller",
+        "author": "Che",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0100",
+        "article-title": "AIoT based soil nutrient analysis and recommendation system for crops using machine learning",
+        "volume": "11",
+        "author": "Cheema",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0105",
+        "article-title": "The role of modern agricultural technologies in improving agricultural productivity and land use efficiency",
+        "volume": "16",
+        "author": "Chen",
+        "year": "2025",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0110",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.110351",
+        "article-title": "A collaborative robotic fleet for yield mapping and manual fruit harvesting assistance",
+        "volume": "235",
+        "author": "Conejero",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0115",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agronomy13010196",
+        "article-title": "Research on instance segmentation algorithm of greenhouse sweet pepper detection based on improved Mask R-CNN",
+        "volume": "13",
+        "author": "Cong",
+        "year": "2023",
+        "journal-title": "Agronomy"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.005_bb0120",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture12111838",
+        "article-title": "Detection of Parthenium weed (Parthenium hysterophorus L.) and its growth stages using artificial intelligence",
+        "volume": "12",
+        "author": "Costello",
+        "year": "2022",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "709",
+        "DOI": "10.1016/j.ifacol.2022.04.116",
+        "article-title": "A tomato fruit biomass prediction model for aquaponics system using machine learning algorithms",
+        "volume": "55",
+        "author": "Debroy",
+        "year": "2022",
+        "journal-title": "IFAC-PapersOnLine"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0130",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/s42452-025-06472-w",
+        "article-title": "Leveraging artificial intelligence and advanced food processing techniques for enhanced food safety, quality, and security: a comprehensive review",
+        "volume": "7",
+        "author": "Dhal",
+        "year": "2025",
+        "journal-title": "Discov. Appl. Sci."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "86",
+        "DOI": "10.1109/TAFE.2024.3492323",
+        "article-title": "Pest and disease management in ginger plants: Artificial intelligence of things (AIoT)",
+        "volume": "3",
+        "author": "Elijah",
+        "year": "2025",
+        "journal-title": "IEEE Trans. AgriFood Electron."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.08.005_bb0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "770",
+        "DOI": "10.3390/plants14050770",
+        "article-title": "The Effects of AI-Supported Autonomous Irrigation Systems on Water Efficiency and Plant Quality: A Case Study of Geranium psilostemon Ledeb",
+        "volume": "14",
+        "author": "Ercan O\u011fuzt\u00fcrk",
+        "year": "2025",
+        "journal-title": "Plants"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0145",
+        "series-title": "Intelligent Computing",
+        "first-page": "261",
+        "article-title": "EnviroSense: AI-driven microclimate control for sustainable agriculture using edge computing",
+        "author": "Faisal",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0150",
+        "doi-asserted-by": "crossref",
+        "first-page": "53374",
+        "DOI": "10.1109/ACCESS.2022.3166634",
+        "article-title": "Internet of Things in greenhouse agriculture: a survey on enabling technologies, applications, and protocols",
+        "volume": "10",
+        "author": "Farooq",
+        "year": "2022",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "636",
+        "DOI": "10.1016/j.procir.2023.02.107",
+        "article-title": "A smart aeroponic system for sustainable indoor farming",
+        "volume": "116",
+        "author": "Fasciolo",
+        "year": "2023",
+        "journal-title": "Procedia CIRP"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0160",
+        "article-title": "Realizing an intelligent agricultural robot: an analysis of the ease of tomato harvesting",
+        "volume": "12",
+        "author": "Fujinaga",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.aiia.2026.08.005_bb0165",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/s25041199",
+        "article-title": "Integrating artificial intelligence into an automated irrigation system",
+        "volume": "25",
+        "author": "Gaitan",
+        "year": "2025",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bib666",
+        "article-title": "New Agriculture Technology in Modern Farming",
+        "author": "Ganeshan",
+        "year": "2021",
+        "journal-title": "International Journal of Management Research and Social Science"
+      },
+      {
+        "issue": "15",
+        "key": "10.1016/j.aiia.2026.08.005_bb0175",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/s22155499",
+        "article-title": "Estimation of greenhouse lettuce growth indices based on a two-stage CNN using RGB-D images",
+        "volume": "22",
+        "author": "Gang",
+        "year": "2022",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0180",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.eswa.2021.115511",
+        "article-title": "DeepYield: a combined convolutional neural network with long short-term memory for crop yield forecasting",
+        "volume": "184",
+        "author": "Gavahi",
+        "year": "2021",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0185",
+        "first-page": "64",
+        "article-title": "Computer vision in smart agriculture and precision farming: techniques and applications",
+        "volume": "13",
+        "author": "Ghazal",
+        "year": "2024",
+        "journal-title": "Artif. Intell. Agric."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0190",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.31083/j.fbl2901020",
+        "article-title": "Machine and deep learning: artificial intelligence application in biotic and abiotic stress management in plants",
+        "volume": "29",
+        "author": "Gou",
+        "year": "2024",
+        "journal-title": "Front. Biosci.-Landmark"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.aiia.2026.08.005_bb0195",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/s23125407",
+        "article-title": "Exploiting pre-trained convolutional neural networks for the detection of nutrient deficiencies in hydroponic basil",
+        "volume": "23",
+        "author": "Gul",
+        "year": "2023",
+        "journal-title": "Sensors"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0200",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agronomy13010106",
+        "article-title": "Study on the identification of mildew disease of cuttings at the base of mulberry cuttings by aeroponics rapid propagation based on a BP neural network",
+        "volume": "13",
+        "author": "Guo",
+        "year": "2023",
+        "journal-title": "Agronomy"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0205",
+        "series-title": "2024 IEEE Int. Conf. Distrib. Comput., VLSI, Electr. Circuits Robot. (DISCOVER)",
+        "first-page": "434",
+        "article-title": "AI controlled smart IoT based greenhouse monitoring system",
+        "author": "Harisha",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0210",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.sna.2022.114151",
+        "article-title": "Nondestructive prediction of pepper seed viability using single and fusion information of hyperspectral and X-ray images",
+        "volume": "350",
+        "author": "Hong",
+        "year": "2023",
+        "journal-title": "Sens. Actuators A Phys."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.08.005_bb0215",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture12050656",
+        "article-title": "Crop growth monitoring system in vertical farms based on region-of-interest prediction",
+        "volume": "12",
+        "author": "Hwang",
+        "year": "2022",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.005_bb0220",
+        "article-title": "Machine learning enabled IoT system for soil nutrients monitoring and crop recommendation",
+        "volume": "14",
+        "author": "Islam",
+        "year": "2023",
+        "journal-title": "J. Agric. Food Res."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0230",
+        "series-title": "2021 3rd Int. Conf. Advancements Comput. (ICAC)",
+        "first-page": "228",
+        "article-title": "Automated crop harvesting, growth monitoring and disease detection system for vertical farming greenhouse",
+        "author": "Jayasekara",
+        "year": "2021"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.005_bb0235",
+        "doi-asserted-by": "crossref",
+        "first-page": "2153",
+        "DOI": "10.1109/TMC.2023.3253135",
+        "article-title": "SoilTAG: fine-grained soil moisture sensing through chipless tags",
+        "volume": "23",
+        "author": "Jiao",
+        "year": "2024",
+        "journal-title": "IEEE Trans. Mob. Comput."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0240",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.108938",
+        "article-title": "Robotic arms in precision agriculture: a comprehensive review of the technologies, applications, challenges, and future prospects",
+        "volume": "221",
+        "author": "Jin",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.005_bb0245",
+        "doi-asserted-by": "crossref",
+        "first-page": "15",
+        "DOI": "10.1016/j.copbio.2020.09.003",
+        "article-title": "The potential of remote sensing and artificial intelligence as tools to improve the resilience of agriculture production systems",
+        "volume": "70",
+        "author": "Jung",
+        "year": "2021",
+        "journal-title": "Curr. Opin. Biotechnol."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.005_bb0250",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/horticulturae9111229",
+        "article-title": "Technological trends and engineering issues on vertical farms: a review",
+        "volume": "9",
+        "author": "Kabir",
+        "year": "2023",
+        "journal-title": "Horticulturae"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "99479",
+        "DOI": "10.1109/ACCESS.2025.3576440",
+        "article-title": "Machine learning and explainable AI for Thai basil growth prediction in hydroponics",
+        "volume": "13",
+        "author": "Kadam",
+        "year": "2025",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.08.005_bb0260",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriengineering7020029",
+        "article-title": "AI-driven insect detection, real-time monitoring, and population forecasting in greenhouses",
+        "volume": "7",
+        "author": "Kapetas",
+        "year": "2025",
+        "journal-title": "AgriEngineering"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0265",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.envres.2023.115313",
+        "article-title": "Comparative analysis of IoT-based controlled environment and an uncontrolled environment plant growth monitoring system for hydroponic indoor vertical farm",
+        "volume": "222",
+        "author": "Kaur",
+        "year": "2023",
+        "journal-title": "Environ. Res."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0270",
+        "series-title": "2025 2nd Int. Conf. Comput. Intell. Comput. Appl. (ICCICA)",
+        "first-page": "341",
+        "article-title": "AI-powered optimization in vertical farming: predicting crop yield using environmental parameters",
+        "author": "Kaur",
+        "year": "2025"
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.aiia.2026.08.005_bb0275",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture15141534",
+        "article-title": "Machine learning (AutoML)-driven wheat yield prediction for European varieties: enhanced accuracy using multispectral UAV data",
+        "volume": "15",
+        "author": "Ke\u0161elj",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0280",
+        "doi-asserted-by": "crossref",
+        "first-page": "15",
+        "DOI": "10.1007/s40808-024-02188-9",
+        "article-title": "Optimizing machine learning models for wheat yield estimation using a comprehensive UAV dataset",
+        "volume": "11",
+        "author": "Khodjaev",
+        "year": "2024",
+        "journal-title": "Model. Earth Syst. Environ."
+      },
+      {
+        "issue": "SP1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0285",
+        "article-title": "Weed and crop species classification using computer vision and deep learning technologies in greenhouse conditions",
+        "volume": "9",
+        "author": "Knezevic",
+        "year": "2022",
+        "journal-title": "J. Agric. Food Res."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0290",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.engappai.2025.110401",
+        "article-title": "Systematic review on machine learning and computer vision in precision agriculture: applications, trends, and emerging techniques",
+        "volume": "148",
+        "author": "Kuan",
+        "year": "2025",
+        "journal-title": "Eng. Appl. Artif. Intell."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0300",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2021.106048",
+        "article-title": "Field detection of tiny pests from sticky trap images using deep learning in agricultural greenhouse",
+        "volume": "183",
+        "author": "Li",
+        "year": "2021",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0305",
+        "series-title": "2021 2nd Int. Conf. Smart Electron. Commun. (ICOSEC)",
+        "first-page": "820",
+        "article-title": "Apple fruit disease detection for hydroponic plants using leading edge technology machine learning and image processing",
+        "author": "Lisha Kamala",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0310",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.110211",
+        "article-title": "A hybrid approach using chained-SVR, MODE and DEA to optimize environmental control values in plant factories",
+        "volume": "233",
+        "author": "Lu",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.aiia.2026.08.005_bb0315",
+        "doi-asserted-by": "crossref",
+        "first-page": "7357",
+        "DOI": "10.1109/LRA.2024.3421788",
+        "article-title": "Improving robotic fruit harvesting within cluttered environments through 3D shape completion",
+        "volume": "9",
+        "author": "Magistri",
+        "year": "2024",
+        "journal-title": "IEEE Robot. Autom. Lett."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0320",
+        "article-title": "Microclimate monitoring system for irrigation water optimization using IoT",
+        "volume": "27",
+        "author": "Malar",
+        "year": "2023",
+        "journal-title": "Meas.: Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0325",
+        "article-title": "Machine learning based crop growth management in greenhouse environment using hydroponics farming techniques",
+        "volume": "25",
+        "author": "Mamatha",
+        "year": "2023",
+        "journal-title": "Meas.: Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0330",
+        "article-title": "Sustainable AI-based production agriculture: exploring AI applications and implications in agricultural practices",
+        "volume": "7",
+        "author": "Mana",
+        "year": "2024",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0335",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fpls.2025.1587869",
+        "article-title": "Integration of smart sensors and IoT in precision agriculture: trends, challenges and future prospects",
+        "volume": "16",
+        "author": "Mansoor",
+        "year": "2025",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0340",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/app13010014",
+        "article-title": "Incorporating artificial intelligence technology in smart greenhouses: current state of the art",
+        "volume": "13",
+        "author": "Maraveas",
+        "year": "2023",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.08.005_bb0345",
+        "doi-asserted-by": "crossref",
+        "first-page": "1407",
+        "DOI": "10.1007/s00271-024-00993-9",
+        "article-title": "Smart irrigation for management of processing tomato: a machine learning approach",
+        "volume": "43",
+        "author": "Martelli",
+        "year": "2025",
+        "journal-title": "Irrig. Sci."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.aiia.2026.08.005_bb0350",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture15141508",
+        "article-title": "Intelligent fruit localization and grasping method based on YOLO VX model and 3D vision",
+        "volume": "15",
+        "author": "Mei",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0355",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.engappai.2025.111214",
+        "article-title": "Enhancing hydroponic farming with machine learning: growth prediction and anomaly detection",
+        "volume": "157",
+        "author": "M\u00e9twalli",
+        "year": "2025",
+        "journal-title": "Eng. Appl. Artif. Intell."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.aiia.2026.08.005_bb0360",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/s25123583",
+        "article-title": "The IoT and AI in agriculture: the time is now\u2014a systematic review of smart sensing technologies",
+        "volume": "25",
+        "author": "Miller",
+        "year": "2025",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0365",
+        "article-title": "Intelligent recognition of greenhouse cucumber canopy vine top with deep learning model",
+        "volume": "213",
+        "author": "Mingdong",
+        "year": "2023",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0370",
+        "doi-asserted-by": "crossref",
+        "first-page": "100183",
+        "DOI": "10.1109/ACCESS.2025.3571730",
+        "article-title": "Optimizing nutrient formulations through artificial intelligence model to reduce excessive fertigation in lettuce grown in hydroponic systems",
+        "volume": "13",
+        "author": "Mohmed",
+        "year": "2025",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.aiia.2026.08.005_bb0375",
+        "article-title": "Fuzzy-logic-based IoT system for optimizing irrigation with cloud computing: enhancing water sustainability in smart agriculture",
+        "volume": "11",
+        "author": "Morchid",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.aiia.2026.08.005_bb0380",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/s23073502",
+        "article-title": "Vertical farming monitoring: how does it work and how much does it cost?",
+        "volume": "23",
+        "author": "Morella",
+        "year": "2023",
+        "journal-title": "Sensors"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.08.005_bb0385",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/jlpea12020024",
+        "article-title": "Low-power deep learning model for plant disease detection for smart-hydroponics using knowledge distillation techniques",
+        "volume": "12",
+        "author": "Musa",
+        "year": "2022",
+        "journal-title": "J. Low Power Electron. Appl."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0390",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ijheatmasstransfer.2021.122460",
+        "article-title": "Computational analysis of the environment in an indoor vertical farming system",
+        "volume": "186",
+        "author": "Naranjani",
+        "year": "2022",
+        "journal-title": "Int. J. Heat Mass Transf."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.005_bb0395",
+        "article-title": "IoT-enabled solar-powered smart irrigation for precision agriculture",
+        "volume": "10",
+        "author": "Navi Khan",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0400",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-025-06452-5",
+        "article-title": "AI and IoT-powered edge device optimized for crop pest and disease detection",
+        "volume": "15",
+        "author": "Nyakuri",
+        "year": "2025",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.005_bb0410",
+        "doi-asserted-by": "crossref",
+        "first-page": "47",
+        "DOI": "10.36348/gajab.2025.v07i03.002",
+        "article-title": "Artificial intelligence in agricultural extension for sustainable livelihoods among rural farmers in Abuja, Nigeria",
+        "volume": "7",
+        "author": "Olawumi",
+        "year": "2025",
+        "journal-title": "Glob. Acad. J. Agricult. Biosci."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.08.005_bb0415",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture15050467",
+        "article-title": "Design and experiment of an Internet of Things-based wireless system for farmland soil information monitoring",
+        "volume": "15",
+        "author": "Ou",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0420",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.62486/latia2025131",
+        "article-title": "Advances in vertical farming: the role of artificial intelligence and automation in sustainable agriculture",
+        "volume": "3",
+        "author": "Padhiary",
+        "year": "2025",
+        "journal-title": "LatIA"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0425",
+        "article-title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews",
+        "volume": "372",
+        "author": "Page",
+        "year": "2021",
+        "journal-title": "BMJ"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0430",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.micpro.2023.104894",
+        "article-title": "A systematic review on performance evaluation metric selection method for IoT-based applications",
+        "volume": "101",
+        "author": "Patel",
+        "year": "2023",
+        "journal-title": "Microprocess. Microsyst."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.aiia.2026.08.005_bb0435",
+        "doi-asserted-by": "crossref",
+        "first-page": "497",
+        "DOI": "10.1007/s44230-024-00081-3",
+        "article-title": "Enhancing agricultural productivity: a machine learning approach to crop recommendations",
+        "volume": "4",
+        "author": "Prity",
+        "year": "2024",
+        "journal-title": "Hum.-Centric Intell. Syst."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0440",
+        "article-title": "Crop yield prediction from multi-spectral, multi-temporal remotely sensed imagery using recurrent 3D convolutional neural networks",
+        "volume": "102",
+        "author": "Qiao",
+        "year": "2021",
+        "journal-title": "Int. J. Appl. Earth Obs. Geoinf."
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.aiia.2026.08.005_bb0445",
+        "doi-asserted-by": "crossref",
+        "first-page": "4157",
+        "DOI": "10.3390/s24134157",
+        "article-title": "Privacy-centric AI and IoT solutions for smart rural farm monitoring and control",
+        "volume": "24",
+        "author": "Rahaman",
+        "year": "2024",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0450",
+        "article-title": "An AIoT-based hydroponic system for crop recommendation and nutrient parameter monitorization",
+        "volume": "8",
+        "author": "Rahman",
+        "year": "2024",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0455",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1155/2022/4435591",
+        "article-title": "Design and implementation of smart hydroponics farming using IoT-based AI controller with mobile application system",
+        "volume": "2022",
+        "author": "Ramakrishnam Raju",
+        "year": "2022",
+        "journal-title": "J. Nanomater."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0460",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture16010022",
+        "article-title": "Soybean yield prediction with high-throughput phenotyping data and machine learning",
+        "volume": "16",
+        "author": "Ran\u0111elovi\u0107",
+        "year": "2026",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "15",
+        "key": "10.1016/j.aiia.2026.08.005_bb0465",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.heliyon.2024.e34998",
+        "article-title": "Empowering vertical farming through IoT and AI-driven technologies: a comprehensive review",
+        "volume": "10",
+        "author": "Rathor",
+        "year": "2024",
+        "journal-title": "Heliyon"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0470",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.pce.2025.104080",
+        "article-title": "A mathematical modelling-based interpretable deep learning approach for lettuce disease detection in extreme environmental conditions",
+        "author": "Rathor",
+        "year": "2025",
+        "journal-title": "Phys. Chem. Earth"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0485",
+        "first-page": "99",
+        "article-title": "Enhancing crop yield prediction in Senegal using advanced machine learning techniques and synthetic data",
+        "volume": "14",
+        "author": "Razavi",
+        "year": "2024",
+        "journal-title": "Artif. Intell. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0490",
+        "doi-asserted-by": "crossref",
+        "first-page": "20795",
+        "DOI": "10.1109/ACCESS.2023.3249205",
+        "article-title": "Accelerating crop yield: multisensor data fusion and machine learning for agriculture text classification",
+        "volume": "11",
+        "author": "Reyana",
+        "year": "2023",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0495",
+        "series-title": "Embedding Anticipatory Governance in Europe\u2019s Transitions: A Policy Brief by the Expert Group on the Economic and Societal Impact of Research and Innovation (ESIR)",
+        "author": "Richardson",
+        "year": "2024"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.005_bb0500",
+        "doi-asserted-by": "crossref",
+        "first-page": "3043",
+        "DOI": "10.1007/s13369-023-07887-6",
+        "article-title": "Artificial intelligence enabled smart monitoring and controlling of IoT-greenhouse",
+        "volume": "49",
+        "author": "Riskiawan",
+        "year": "2024",
+        "journal-title": "Arab. J. Sci. Eng."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.aiia.2026.08.005_bb0505",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/electronics10121422",
+        "article-title": "State of the art of urban smart vertical farming automation system: advanced topologies, issues and recommendations",
+        "volume": "10",
+        "author": "Saad",
+        "year": "2021",
+        "journal-title": "Electronics"
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.aiia.2026.08.005_bb0510",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/s10661-023-11609-8",
+        "article-title": "Is deeper always better? Evaluating deep learning models for yield forecasting with small data",
+        "volume": "195",
+        "author": "Sabo",
+        "year": "2023",
+        "journal-title": "Environ. Monit. Assess."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0515",
+        "doi-asserted-by": "crossref",
+        "first-page": "377",
+        "DOI": "10.1016/j.ejor.2021.01.034",
+        "article-title": "The crop growth planning problem in vertical farming",
+        "volume": "294",
+        "author": "Santini",
+        "year": "2021",
+        "journal-title": "Eur. J. Oper. Res."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.005_bb0520",
+        "doi-asserted-by": "crossref",
+        "first-page": "73",
+        "DOI": "10.1007/s12145-024-01516-y",
+        "article-title": "AI-driven environmental monitoring for hydroponic agriculture: ExCNN-LFCP approach",
+        "volume": "18",
+        "author": "Senthil Pandi",
+        "year": "2024",
+        "journal-title": "Earth Sci. Inf."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.005_bb0525",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agronomy11112211",
+        "article-title": "Development of monitoring robot system for tomato fruits in hydroponic greenhouses",
+        "volume": "11",
+        "author": "Seo",
+        "year": "2021",
+        "journal-title": "Agronomy"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.aiia.2026.08.005_bb0530",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/app13095556",
+        "article-title": "Development of an IoT-based precision irrigation system for tomato production from indoor seedling germination to outdoor field production",
+        "volume": "13",
+        "author": "Seyar",
+        "year": "2023",
+        "journal-title": "Appl. Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0535",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.108851",
+        "article-title": "IoT-based agriculture management techniques for sustainable farming: a comprehensive review",
+        "volume": "220",
+        "author": "Shahab",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0540",
+        "article-title": "IoT-driven smart agricultural technology for real-time soil and crop optimization",
+        "volume": "10",
+        "author": "Shahab",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0550",
+        "article-title": "A novel AVOA optimized DNN-BiLSTM-attention model for improved gesture classification using electromyography signal",
+        "author": "Sharma",
+        "year": "2025",
+        "journal-title": "Results Eng."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.08.005_bb0555",
+        "doi-asserted-by": "crossref",
+        "first-page": "1787",
+        "DOI": "10.1016/j.jia.2023.10.019",
+        "article-title": "Integrating artificial intelligence and high-throughput phenotyping for crop improvement",
+        "volume": "23",
+        "author": "Sheikh",
+        "year": "2024",
+        "journal-title": "J. Integr. Agric."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.08.005_bb0560",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture13020403",
+        "article-title": "Prediction of maturity date of leafy greens based on causal inference and convolutional neural network",
+        "volume": "13",
+        "author": "Shi",
+        "year": "2023",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.aiia.2026.08.005_bb0565",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/computers11090135",
+        "article-title": "Vertical farming perspectives in support of precision agriculture using artificial intelligence: a review",
+        "volume": "11",
+        "author": "Siregar",
+        "year": "2022",
+        "journal-title": "Computers"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.aiia.2026.08.005_bb0570",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agronomy12071638",
+        "article-title": "Tomato maturity classification based on SE-YOLOv3-MobileNetV1 network under nature greenhouse environment",
+        "volume": "12",
+        "author": "Su",
+        "year": "2022",
+        "journal-title": "Agronomy"
+      },
+      {
+        "issue": "20",
+        "key": "10.1016/j.aiia.2026.08.005_bb0575",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/w15203548",
+        "article-title": "Empowering greenhouse cultivation: dynamic factors and machine learning unite for advanced microclimate prediction",
+        "volume": "15",
+        "author": "Sun",
+        "year": "2023",
+        "journal-title": "Water"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0580",
+        "doi-asserted-by": "crossref",
+        "first-page": "1025",
+        "DOI": "10.1016/j.egyr.2022.07.088",
+        "article-title": "Smart irrigation system based on IoT and machine learning",
+        "volume": "8",
+        "author": "Tace",
+        "year": "2022",
+        "journal-title": "Energy Rep."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0585",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.fcr.2022.108786",
+        "article-title": "Winter wheat yield prediction using convolutional neural networks and UAV-based multispectral imagery",
+        "volume": "291",
+        "author": "Tanabe",
+        "year": "2023",
+        "journal-title": "Field Crop Res."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0590",
+        "series-title": "2018 IEEE Global Eng. Educ. Conf. (EDUCON)",
+        "first-page": "1364",
+        "article-title": "Methodology for systematic literature review applied to engineering and education",
+        "author": "Torres-Carri\u00f3n",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0595",
+        "series-title": "Agriculture Digitalization and Organic Production",
+        "first-page": "323",
+        "article-title": "Scouting of whiteflies in tomato greenhouse environment using deep learning",
+        "author": "Ture\u010dek",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0600",
+        "doi-asserted-by": "crossref",
+        "first-page": "84420",
+        "DOI": "10.1109/ACCESS.2024.3413979",
+        "article-title": "Enhancing precision agriculture pest control: a generalized deep learning approach with YOLOv8-based insect detection",
+        "volume": "12",
+        "author": "Vilar-Andreu",
+        "year": "2024",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.08.005_bb0605",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture11060503",
+        "article-title": "Comparative assessment of hydroponic lettuce production either under artificial lighting, or in a Mediterranean greenhouse during wintertime",
+        "volume": "11",
+        "author": "Voutsinos",
+        "year": "2021",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0610",
+        "article-title": "Deep reinforcement learning enables adaptive-image augmentation for automated optical inspection of plant rust",
+        "volume": "14",
+        "author": "Wang",
+        "year": "2023",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0615",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fsufs.2023.973341",
+        "article-title": "Sustainable production systems of urban agriculture in the future: a case study on investigation and development countermeasures of plant factories and vertical farms in China",
+        "volume": "7",
+        "author": "Wang",
+        "year": "2023",
+        "journal-title": "Front. Sustain. Food Syst."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0620",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3233/ATDE77",
+        "article-title": "A machine learning-based irrigation prediction model for cherry tomatoes in greenhouses: leveraging optimal growth data for precision irrigation",
+        "volume": "237",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0625",
+        "first-page": "61",
+        "article-title": "Automated quality inspection of baby corn using image processing and deep learning",
+        "volume": "11",
+        "author": "Wonggasem",
+        "year": "2024",
+        "journal-title": "Artif. Intell. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0630",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2021.106443",
+        "article-title": "Segmentation of abnormal leaves of hydroponic lettuce based on DeepLabV3+ for robotic sorting",
+        "volume": "190",
+        "author": "Wu",
+        "year": "2021",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0635",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.106991",
+        "article-title": "Visual recognition of cherry tomatoes in plant factory based on improved deep instance segmentation",
+        "volume": "197",
+        "author": "Xu",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.08.005_bb0640",
+        "doi-asserted-by": "crossref",
+        "first-page": "985",
+        "DOI": "10.1007/s11554-022-01239-7",
+        "article-title": "Real-time object detection method of melon leaf diseases under complex background in greenhouse",
+        "volume": "19",
+        "author": "Xu",
+        "year": "2022",
+        "journal-title": "J. Real-Time Image Proc."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0645",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109305",
+        "article-title": "Optimized placement of sensor networks by machine learning for microclimate evaluation",
+        "volume": "225",
+        "author": "Zanchi",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0650",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.106714",
+        "article-title": "EPSA-YOLO-V5s: a novel method for detecting the survival rate of rapeseed in a plant factory based on multiple guarantee mechanisms",
+        "volume": "193",
+        "author": "Zhang",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.005_bb0655",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.107176",
+        "article-title": "Multiple disease detection method for greenhouse-cultivated strawberry based on multiscale feature fusion Faster R-CNN",
+        "volume": "199",
+        "author": "Zhao",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.aiia.2026.08.005_bb0660",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture15080900",
+        "article-title": "ARIMA-Kriging and GWO-BiLSTM multi-model coupling in greenhouse temperature prediction",
+        "volume": "15",
+        "author": "Zhou",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.aiia.2026.08.005_bb0665",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/app131810104",
+        "article-title": "A special robot for precise grading and metering of mushrooms based on Yolov5",
+        "volume": "13",
+        "author": "Zhu",
+        "year": "2023",
+        "journal-title": "Appl. Sci."
+      }
+    ],
+    "container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000917?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000917?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          6
+        ]
+      ],
+      "date-time": "2026-10-06T23:01:05Z",
+      "timestamp": 1791327665000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2589721726000917"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "references-count": 127,
+    "alternative-id": [
+      "S2589721726000917"
+    ],
+    "URL": "https://doi.org/10.1016/j.aiia.2026.08.005",
+    "relation": {},
+    "ISSN": [
+      "2589-7217"
+    ],
+    "issn-type": [
+      {
+        "value": "2589-7217",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Artificial intelligence in modern agriculture: recent advances, challenges, and future directions: a systematic review",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Artificial Intelligence in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.aiia.2026.08.005",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Publishing services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

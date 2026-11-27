@@ -1,0 +1,22 @@
+{
+  "source_url": "https://www.ars.usda.gov/ARSUserFiles/3495/6.%20Simulation%20of%20crop%20evapotranspiration%20and%20crop.pdf",
+  "doi": "10.1016/j.agwat.2016.08.009",
+  "source_table": "Table 2, journal page 277, PDF page 5",
+  "provenance": "Nearby soil measurements and pedotransfer initial values refined by inverse modelling of 1990 lysimeter water content. Independently published relative to HMAOS development/test, but NOT direct hydraulic measurements for 2013/2016/2018 tubes.",
+  "direct_independent_tube_hydraulics": false,
+  "boundaries_note": "Printed 0-15,16-41,42-74,75-112,112-189 cm intervals interpreted as contiguous boundaries 0,15,41,74,112,189 cm to remove rounding gaps; explicit geometric assumption.",
+  "horizons": [
+    {"top_cm": 0, "bottom_cm": 15, "saturation_vwc": 0.442, "field_capacity_vwc": 0.280, "wilting_vwc": 0.185},
+    {"top_cm": 15, "bottom_cm": 41, "saturation_vwc": 0.442, "field_capacity_vwc": 0.280, "wilting_vwc": 0.185},
+    {"top_cm": 41, "bottom_cm": 74, "saturation_vwc": 0.396, "field_capacity_vwc": 0.267, "wilting_vwc": 0.181},
+    {"top_cm": 74, "bottom_cm": 112, "saturation_vwc": 0.404, "field_capacity_vwc": 0.248, "wilting_vwc": 0.157},
+    {"top_cm": 112, "bottom_cm": 189, "saturation_vwc": 0.377, "field_capacity_vwc": 0.244, "wilting_vwc": 0.167}
+  ],
+  "observation_centres_cm": [10, 30, 50, 70, 90, 110, 130, 150],
+  "profile_bottom_cm": 160,
+  "layer_thickness_mm": 200,
+  "root_depth_assumption": "0.2 m at planting, linear 0.02 m/day growth to 1.4 m maximum; maximum supported by reported restrictive calcareous horizon, trajectory not independently measured.",
+  "irrigation_placement_assumption": "East SDI input at 0.2-0.4 m cell; West sprinkler input at surface. One-dimensional mixing omits emitter wetting geometry and capillary rise.",
+  "field_capacity_shift_sensitivity_vwc": [-0.02, 0.02],
+  "shift_is_statistical_confidence_interval": false
+}

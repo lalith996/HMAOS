@@ -1,0 +1,1 @@
+farm_id,block_id,plot_id,crop,cycle_id,cropped_area_m2,observation_timestamp,arrival_timestamp,measured_total_mass_kg,marketable_mass_kg,moisture_basis,measurement_method,source_id,verified_zero,loss_reason,harvest_closeout_timestamp

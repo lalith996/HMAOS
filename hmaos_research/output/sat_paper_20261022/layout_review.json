@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "documents": {
+    "Benchmark_Manuscript": 12,
+    "Supplementary_Evidence": 6,
+    "Response_to_Review": 2
+  },
+  "review": "Rendered every page and visually inspected all pages. Short main tables kept intact with notes; long supplementary tables repeat headers. Figures and captions checked.",
+  "limitations": "Anonymous author-review draft. Journal-specific final upload requirements remain to be checked."
+}

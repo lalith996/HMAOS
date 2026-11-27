@@ -1,0 +1,668 @@
+{
+  "doi": "10.1002/2017WR021307",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.1002%2F2017WR021307",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            9
+          ]
+        ],
+        "date-time": "2026-07-09T03:47:47Z",
+        "timestamp": 1783568867251,
+        "version": "3.55.0"
+      },
+      "reference-count": 62,
+      "publisher": "American Geophysical Union (AGU)",
+      "issue": "12",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                12,
+                21
+              ]
+            ],
+            "date-time": "2017-12-21T00:00:00Z",
+            "timestamp": 1513814400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 20,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100005825",
+          "name": "National Institute of Food and Agriculture",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100005825",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100000199",
+          "name": "U.S. Department of Agriculture",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "2011\u201067003\u201030341"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "2011\u201067003\u201030341"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100000199",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Water Resources Research"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title><jats:p>We describe a soil water content monitoring data set and auxiliary data collected at a 37 ha experimental no\u2010till farm in the Northwestern United States. Water content measurements have been compiled hourly since 2007 by ECH2O\u2010TE and 5TE sensors installed at 42 locations and five depths (0.3, 0.6, 0.9, 1.2, and 1.5 m, 210 sensors total) across the R.J. Cook Agronomy Farm, a Long\u2010Term Agro\u2010Ecosystem Research Site stationed on complex terrain in a Mediterranean climate. In addition to soil water content readings, the data set includes hourly and daily soil temperature readings, annual crop histories, a digital elevation model, Bt horizon maps, seasonal apparent electrical conductivity, soil texture, and soil bulk density. Meteorological records are also available for this location. We discuss the unique challenges of maintaining the network on an operating farm and demonstrate the nature and complexity of the soil water content data. This data set is accessible online through the National Agriculture Library, has been assigned a DOI, and will be maintained for the long term.</jats:p>",
+      "DOI": "10.1002/2017wr021307",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2017,
+            12,
+            5
+          ]
+        ],
+        "date-time": "2017-12-05T11:42:09Z",
+        "timestamp": 1512474129000
+      },
+      "page": "10878-10887",
+      "source": "Crossref",
+      "is-referenced-by-count": 34,
+      "title": [
+        "A Field\u2010Scale Sensor Network Data Set for Monitoring and Modeling the Spatial and Temporal Variation of Soil Water Content in a Dryland Agricultural Field"
+      ],
+      "prefix": "10.1029",
+      "volume": "53",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-5755-8468",
+          "authenticated-orcid": false,
+          "given": "C. K.",
+          "family": "Gasch",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Soil Science North Dakota State University Fargo ND USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "D. J.",
+          "family": "Brown",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Soil Science North Dakota State University Fargo ND USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "C. S.",
+          "family": "Campbell",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Soil Science North Dakota State University Fargo ND USA"
+            },
+            {
+              "name": "METER Group, Inc. Pullman WA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "D. R.",
+          "family": "Cobos",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Soil Science North Dakota State University Fargo ND USA"
+            },
+            {
+              "name": "METER Group, Inc. Pullman WA USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "E. S.",
+          "family": "Brooks",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Biological and Agricultural Engineering University of Idaho Moscow ID USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.",
+          "family": "Chahal",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Soil Science North Dakota State University Fargo ND USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.",
+          "family": "Poggio",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Soil Science North Dakota State University Fargo ND USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "13",
+      "published-online": {
+        "date-parts": [
+          [
+            2017,
+            12,
+            21
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_2_6_2_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.13031/2013.25432"
+        },
+        {
+          "key": "e_1_2_6_3_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2014.02.031"
+        },
+        {
+          "key": "e_1_2_6_4_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/2015WR016884"
+        },
+        {
+          "key": "e_1_2_6_5_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.fcr.2005.10.005"
+        },
+        {
+          "key": "e_1_2_6_6_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/02626667909491834"
+        },
+        {
+          "key": "e_1_2_6_7_1",
+          "unstructured": "Bivand R. Keitt T. &Rowlingson B.(2015).rgdal: Bindings for the Geospatial Data Abstraction Library. R package version 1.0\u20134."
+        },
+        {
+          "key": "e_1_2_6_8_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/sssabookser5.1.2ed.c13"
+        },
+        {
+          "key": "e_1_2_6_9_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1029/2009WR008016"
+        },
+        {
+          "key": "e_1_2_6_10_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2006.09.004"
+        },
+        {
+          "key": "e_1_2_6_11_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1029/2003WR002858"
+        },
+        {
+          "key": "e_1_2_6_12_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/hyp.6230"
+        },
+        {
+          "key": "e_1_2_6_13_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/B978-0-12-386941-8.00010-1"
+        },
+        {
+          "key": "e_1_2_6_14_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2003.08.018"
+        },
+        {
+          "key": "e_1_2_6_15_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.agrformet.2015.11.019"
+        },
+        {
+          "key": "e_1_2_6_16_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2005.08.020"
+        },
+        {
+          "key": "e_1_2_6_17_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1029/2011RG000372"
+        },
+        {
+          "key": "e_1_2_6_18_1",
+          "volume-title": "5TE water content, EC and temperature sensor (product manual)",
+          "author": "Decagon Devices, Inc",
+          "year": "2014"
+        },
+        {
+          "key": "e_1_2_6_19_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5194/hess-15-1675-2011"
+        },
+        {
+          "key": "e_1_2_6_20_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/vzj2012.0097"
+        },
+        {
+          "key": "e_1_2_6_21_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compag.2017.03.018"
+        },
+        {
+          "key": "e_1_2_6_22_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.spasta.2015.04.001"
+        },
+        {
+          "key": "e_1_2_6_23_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/sssabookser5.1.2ed.c15"
+        },
+        {
+          "key": "e_1_2_6_24_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1071/AR9870513"
+        },
+        {
+          "key": "e_1_2_6_25_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cageo.2007.05.001"
+        },
+        {
+          "key": "e_1_2_6_26_1",
+          "unstructured": "Hijmans R. (Robert) J.(2015).raster: Geographic Data Analysis and Modeling. R package version 2.3\u201340."
+        },
+        {
+          "key": "e_1_2_6_27_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/sssaj2000.6461922x"
+        },
+        {
+          "key": "e_1_2_6_28_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12155-014-9438-4"
+        },
+        {
+          "key": "e_1_2_6_29_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2011.04.029"
+        },
+        {
+          "key": "e_1_2_6_30_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2003.07.005"
+        },
+        {
+          "key": "e_1_2_6_31_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2134/jeq2006.0515"
+        },
+        {
+          "key": "e_1_2_6_32_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1890/1540-9295(2008)6[282:ACSFTN]2.0.CO;2"
+        },
+        {
+          "key": "e_1_2_6_33_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/hyp.11152"
+        },
+        {
+          "key": "e_1_2_6_34_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2134/agronj2006.0090"
+        },
+        {
+          "key": "e_1_2_6_35_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2008.01.021"
+        },
+        {
+          "key": "e_1_2_6_36_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jhydrol.2014.11.042"
+        },
+        {
+          "key": "e_1_2_6_37_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.agrformet.2015.11.009"
+        },
+        {
+          "key": "e_1_2_6_38_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.rse.2015.11.013"
+        },
+        {
+          "key": "e_1_2_6_39_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.catena.2007.05.011"
+        },
+        {
+          "key": "e_1_2_6_40_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1023/B:ENMO.0000032096.13649.92"
+        },
+        {
+          "key": "e_1_2_6_41_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/sssaj2013.03.0093"
+        },
+        {
+          "key": "e_1_2_6_42_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/vzj2014.08.0114"
+        },
+        {
+          "key": "e_1_2_6_43_1",
+          "unstructured": "Painter K. &Huggins D.(2007).Economics of no\u2010till cropping systems across the landscape from 2001\u20132006: Cook Agronomy Farm Pullman Washington. Poster Presented at ASA\u2010CSSA\u2010SSSA Meetings New Orleans LA November 2007."
+        },
+        {
+          "key": "e_1_2_6_44_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1080/07060660309507082"
+        },
+        {
+          "key": "e_1_2_6_45_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cageo.2004.03.012"
+        },
+        {
+          "key": "e_1_2_6_46_1",
+          "volume-title": "R: A language and environment for statistical computing",
+          "author": "R Core Team",
+          "year": "2017"
+        },
+        {
+          "key": "e_1_2_6_47_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/vzj2007.0143"
+        },
+        {
+          "key": "e_1_2_6_48_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/vzj2009.0036"
+        },
+        {
+          "key": "e_1_2_6_49_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.soilbio.2016.08.016"
+        },
+        {
+          "key": "e_1_2_6_50_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1614/WS-D-11-00069.1"
+        },
+        {
+          "key": "e_1_2_6_51_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1061/(ASCE)IR.1943-4774.0000647"
+        },
+        {
+          "key": "e_1_2_6_52_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S1161-0301(02)00109-0"
+        },
+        {
+          "key": "e_1_2_6_53_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/S0168-1699(00)00185-X"
+        },
+        {
+          "key": "e_1_2_6_54_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1071/AR9950035"
+        },
+        {
+          "key": "e_1_2_6_55_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1029/2008WR006829"
+        },
+        {
+          "key": "e_1_2_6_56_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/2014WR016852"
+        },
+        {
+          "key": "e_1_2_6_57_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.agrformet.2015.11.018"
+        },
+        {
+          "key": "e_1_2_6_58_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/rs70911372"
+        },
+        {
+          "key": "e_1_2_6_59_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1029/98WR01833"
+        },
+        {
+          "key": "e_1_2_6_60_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/(SICI)1099-1085(19990415)13:5<633::AID-HYP770>3.0.CO;2-8"
+        },
+        {
+          "key": "e_1_2_6_61_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.18637/jss.v040.i01"
+        },
+        {
+          "key": "e_1_2_6_62_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2134/agronj1993.00021962008500040024x"
+        },
+        {
+          "key": "e_1_2_6_63_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2136/vzj2010.0139"
+        }
+      ],
+      "container-title": [
+        "Water Resources Research"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2F2017WR021307",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1002/2017WR021307",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/full-xml/10.1002/2017WR021307",
+          "content-type": "application/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://agupubs.onlinelibrary.wiley.com/doi/am-pdf/10.1002/2017WR021307",
+          "content-type": "application/pdf",
+          "content-version": "am",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1002/2017WR021307",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            11
+          ]
+        ],
+        "date-time": "2024-12-11T10:37:52Z",
+        "timestamp": 1733913472000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2017WR021307"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      },
+      "references-count": 62,
+      "journal-issue": {
+        "issue": "12",
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              12
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1002/2017WR021307"
+      ],
+      "URL": "https://doi.org/10.1002/2017wr021307",
+      "archive": [
+        "Portico"
+      ],
+      "relation": {},
+      "ISSN": [
+        "0043-1397",
+        "1944-7973"
+      ],
+      "issn-type": [
+        {
+          "value": "0043-1397",
+          "type": "print"
+        },
+        {
+          "value": "1944-7973",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            12
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,974 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          3
+        ]
+      ],
+      "date-time": "2026-07-03T03:16:18Z",
+      "timestamp": 1783048578995,
+      "version": "3.54.6"
+    },
+    "reference-count": 49,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key Research and Development Program of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2022ZD0119500"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2022ZD0119500"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002855",
+        "name": "Ministry of Science and Technology of the People&apos;s Republic of China",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100002855",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100005196",
+        "name": "Chinese Academy of Agricultural Sciences",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "JBYW-AII-2026-46"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "JBYW-AII-2026-46"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005196",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100005196",
+        "name": "Chinese Academy of Agricultural Sciences",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "JBYW-AII-2026-47"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "JBYW-AII-2026-47"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005196",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100005196",
+        "name": "Chinese Academy of Agricultural Sciences",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "JBYW-AII-2026-13"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "JBYW-AII-2026-13"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100005196",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compag.2026.111970",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          1
+        ]
+      ],
+      "date-time": "2026-06-01T19:11:14Z",
+      "timestamp": 1780341074000
+    },
+    "page": "111970",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+      "Autonomous construction of crop pest and disease knowledge graphs at scale via LLM-driven expert modeling"
+    ],
+    "prefix": "10.1016",
+    "volume": "250",
+    "author": [
+      {
+        "given": "Hao",
+        "family": "Wu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3593-8480",
+        "authenticated-orcid": false,
+        "given": "Nengfu",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "JingChao",
+        "family": "Fan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaoli",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hailong",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huoguo",
+        "family": "Zheng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qian",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhibo",
+        "family": "Meng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xin",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Qianjie",
+        "family": "Lv",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111970_b0005",
+        "first-page": "64",
+        "article-title": "Analysis and performance evaluation of selected pattern matching algorithms",
+        "volume": "3",
+        "author": "Aigbe",
+        "year": "2021",
+        "journal-title": "NIPES-J. Sci. Technol. Res."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "123855",
+        "DOI": "10.1109/ACCESS.2025.3589241",
+        "article-title": "RAG-driven memory architectures in conversational LLMs\u2014a literature review with insights into emerging agriculture data sharing",
+        "volume": "13",
+        "author": "Akbar",
+        "year": "2025",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0015",
+        "article-title": "A unified approach to publish semantic annotations of agricultural documents as knowledge graphs",
+        "volume": "8",
+        "author": "Ayadi",
+        "year": "2024",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111970_b0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "325",
+        "DOI": "10.1007/s10115-021-01642-9",
+        "article-title": "Named entity disambiguation in short texts over knowledge graphs",
+        "volume": "64",
+        "author": "Bouarroudj",
+        "year": "2022",
+        "journal-title": "Knowl. Inf. Syst."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0025",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chen L, Li S. (2018). Improvement research and application of text recognition algorithm based on CRNN. Proceedings of the 2018 international conference on signal processing and machine learning. Association for Computing Machinery, New York, NY, USA. 166-170. 10.1145/3297067.3297073.",
+        "DOI": "10.1145/3297067.3297073"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compag.2026.111970_b0030",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ipm.2025.104278",
+        "article-title": "MedScaleRE-PF: a prompt-based framework with retrieval-augmented generation, chain-of-thought, and self-verification for scale-specific relation extraction in Chinese medical literature",
+        "volume": "62",
+        "author": "Chen",
+        "year": "2025",
+        "journal-title": "Inf. Process. Manage."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0035",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chowdhary K. (2020). Natural language processing. Fundamentals of artificial intelligence. Springer, New Delhi. 603-649. 10.1007/978-81-322-3972-7_19.",
+        "DOI": "10.1007/978-81-322-3972-7_19"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.compag.2026.111970_b0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "287",
+        "DOI": "10.1007/s10462-025-11280-0",
+        "article-title": "A survey on cutting-edge relation extraction techniques based on language models",
+        "volume": "58",
+        "author": "Diaz-Garcia",
+        "year": "2025",
+        "journal-title": "Artif. Intell. Rev."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111970_b0045",
+        "first-page": "971",
+        "article-title": "Artificial intelligence in agricultural pest and disease management: current applications and future prospects",
+        "volume": "5",
+        "author": "Dong",
+        "year": "2025",
+        "journal-title": "Adv. Resour. Res."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compag.2026.111970_b0050",
+        "article-title": "Retrieval-augmented generation-based relation extraction",
+        "volume": "16",
+        "author": "Efeoglu",
+        "year": "2025",
+        "journal-title": "Semantic Web."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1214/09-SS051",
+        "article-title": "Wilcoxon-Mann-Whitney or t-test? On assumptions for hypothesis tests and multiple interpretations of decision rules",
+        "volume": "4",
+        "author": "Fay",
+        "year": "2010",
+        "journal-title": "Stat. Surv."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111970_b0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "109",
+        "DOI": "10.1007/s11229-023-04334-9",
+        "article-title": "Beyond generalization: a theory of robustness in machine learning",
+        "volume": "202",
+        "author": "Freiesleben",
+        "year": "2023",
+        "journal-title": "Synthese"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.compag.2026.111970_b0065",
+        "first-page": "305",
+        "article-title": "Deep learning for table detection and structure recognition: a survey",
+        "volume": "56",
+        "author": "Kasem",
+        "year": "2024",
+        "journal-title": "ACM Comput. Surv."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111970_b0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "18",
+        "DOI": "10.1186/s40537-023-00876-4",
+        "article-title": "A review of graph neural networks: concepts, architectures, techniques, challenges, datasets, applications, and future directions",
+        "volume": "11",
+        "author": "Khemani",
+        "year": "2024",
+        "journal-title": "J. Big Data"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111970_b0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.4018/ijec.2015040101",
+        "article-title": "One-tailed or two-tailed P values in PLS-SEM?",
+        "volume": "11",
+        "author": "Kock",
+        "year": "2015",
+        "journal-title": "Int. J. e-Collaboration (IJeC)"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0080",
+        "article-title": "Applying large language models and chain-of-thought for automatic scoring",
+        "volume": "6",
+        "author": "Lee",
+        "year": "2024",
+        "journal-title": "Comput. Educ.: Artif. Intell."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111970_b0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "919",
+        "DOI": "10.1109/TPAMI.2022.3155612",
+        "article-title": "Real-time scene text detection with differentiable binarization and adaptive scale fusion",
+        "volume": "45",
+        "author": "Liao",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Pattern Anal. Mach. Intell."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "1102",
+        "DOI": "10.1007/s10489-025-06885-5",
+        "article-title": "Knowledge graph-extended retrieval augmented generation for question answering",
+        "volume": "55",
+        "author": "Linders",
+        "year": "2025",
+        "journal-title": "Appl. Intell."
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.compag.2026.111970_b0095",
+        "first-page": "1",
+        "article-title": "Pre-train, prompt, and predict: a systematic survey of prompting methods in natural language processing",
+        "volume": "55",
+        "author": "Liu",
+        "year": "2023",
+        "journal-title": "ACM Comput. Surv."
+      },
+      {
+        "issue": "10",
+        "key": "10.1016/j.compag.2026.111970_b0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "255",
+        "DOI": "10.1145/3789253",
+        "article-title": "Prompting frameworks for large language models: a survey",
+        "volume": "58",
+        "author": "Liu",
+        "year": "2026",
+        "journal-title": "ACM Comput. Surv."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0105",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.eswa.2023.121103",
+        "article-title": "Naming entity recognition of citrus pests and diseases based on the BERT-BiLSTM-CRF model",
+        "volume": "234",
+        "author": "Liu",
+        "year": "2023",
+        "journal-title": "Expert Syst. Appl."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.compag.2026.111970_b0110",
+        "first-page": "13318",
+        "article-title": "Universal information extraction as unified semantic matching",
+        "volume": "37",
+        "author": "Lou",
+        "year": "2023",
+        "journal-title": "Proc. AAAI Conf. Artif. Intell."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0115",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Naidu, G., Zuva, T., Sibanda, E.M., 2023. A review of evaluation metrics in machine learning algorithms. Lecture Notes in Networks and Systems. Springer, Cham. 724, 15-25. 10.1007/978-3-031-35314-7_2.",
+        "DOI": "10.1007/978-3-031-35314-7_2"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compag.2026.111970_b0120",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1145/3453476",
+        "article-title": "Survey of post-OCR processing approaches",
+        "volume": "54",
+        "author": "Nguyen",
+        "year": "2021",
+        "journal-title": "ACM Comput Surveys (CSUR)"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0125",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Okoye, K., Hosseini, S., 2024. T-test statistics in R: Independent samples, paired sample, and one sample T-tests. R programming. Springer, Singapore. 159-186. 10.1007/978-981-97-3385-9_8.",
+        "DOI": "10.1007/978-981-97-3385-9_8"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111970_b0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "2435",
+        "DOI": "10.1007/s00521-024-10758-2",
+        "article-title": "Enhancement of tea leaf diseases identification using modified SOTA models",
+        "volume": "37",
+        "author": "Panchbhai",
+        "year": "2025",
+        "journal-title": "Neural Comput. Applic."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0135",
+        "series-title": "Doclaynet: A Large Human-Annotated Dataset for Document-Layout Segmentation",
+        "first-page": "3743",
+        "author": "Pfitzmann",
+        "year": "2022"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111970_b0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "1019",
+        "DOI": "10.1177/01655515221112844",
+        "article-title": "Knowledge-graph-based explainable AI: a systematic review",
+        "volume": "50",
+        "author": "Rajabi",
+        "year": "2024",
+        "journal-title": "J. Inf. Sci."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.compag.2026.111970_b0145",
+        "doi-asserted-by": "crossref",
+        "first-page": "8219",
+        "DOI": "10.1007/s10462-022-10366-3",
+        "article-title": "Comprehensive survey on hierarchical clustering algorithms and the recent developments",
+        "volume": "56",
+        "author": "Ran",
+        "year": "2023",
+        "journal-title": "Artif. Intell. Rev."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0150",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Steck, H., Ekanadham, C., Kallus, N., 2024. Is cosine-similarity of embeddings really about similarity?. In: Companion Proceedings of the ACM Web Conference 2024. Association for Computing Machinery, New York, NY, USA. 887-890. 10.1145/3589335.3651526.",
+        "DOI": "10.1145/3589335.3651526"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "100700",
+        "DOI": "10.1109/ACCESS.2022.3207765",
+        "article-title": "Explainable AI for time series classification: a review, taxonomy and research directions",
+        "volume": "10",
+        "author": "Theissler",
+        "year": "2022",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compag.2026.111970_b0160",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.ipm.2025.104145",
+        "article-title": "Knowledge graph validation by integrating LLMs and human-in-the-loop",
+        "volume": "62",
+        "author": "Tsaneva",
+        "year": "2025",
+        "journal-title": "Inf. Process. Manage."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0165",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tyagi, K., Rane, C., Sriram, R., Manry, M., 2022. Unsupervised learning. In Artificial intelligence and machine learning for edge computing. 33-52. 10.1016/B978-0-12-824054-0.00012-5.",
+        "DOI": "10.1016/B978-0-12-824054-0.00012-5"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111970_b0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "2307",
+        "DOI": "10.1007/s10340-025-01939-6",
+        "article-title": "Evolving strategies in agroecosystem pest control: Transitioning from chemical to green management",
+        "volume": "98",
+        "author": "Ullah",
+        "year": "2025",
+        "journal-title": "J. Pest. Sci."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0175",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Upadhyay, A., Patel, A., Patel, A., Chandel, N.S., Chakraborty, S.K., Bhalekar, D.G., 2025. Leveraging AI and ML in Precision Farming for Pest and Disease Management: Benefits, Challenges, and Future Prospects. Ecologically Mediated Development: Promoting Biodiversity Conservation and Food Security. 41, 511-528. 10.1007/978-981-96-2413-3_23.",
+        "DOI": "10.1007/978-981-96-2413-3_23"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0180",
+        "first-page": "1",
+        "volume": "332",
+        "author": "Vaithilingam",
+        "year": "2022",
+        "journal-title": "Expectation Vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111970_b0185",
+        "first-page": "16",
+        "article-title": "Models and techniques for domain relation extraction: a survey",
+        "volume": "3",
+        "author": "Wang",
+        "year": "2023",
+        "journal-title": "J. Data Sci. Intell. Syst."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0190",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xiong, W., Gupta, A., Toshniwal, S., Mehdad, Y., Yih, S., 2023. Adapting pretrained text-to-text models for long text sequences. Findings of the Association for Computational Linguistics: EMNLP 2023. Singapore. 5566-5578. 10.18653/v1/2023.findings-emnlp.370.",
+        "DOI": "10.18653/v1/2023.findings-emnlp.370"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0195",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Xue, C., Huang, J., Zhang, W., Lu, S., Wang, C., Bai, S., 2022. Contextual text block detection towards scene text understanding. Lecture Notes in Computer Science. Springer, Cham. 13688, 374-391. 10.1007/978-3-031-19815-1_22.",
+        "DOI": "10.1007/978-3-031-19815-1_22"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111970_b0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "222",
+        "DOI": "10.1038/s41597-025-04492-0",
+        "article-title": "A knowledge graph for crop diseases and pests in China",
+        "volume": "12",
+        "author": "Yan",
+        "year": "2025",
+        "journal-title": "Sci. Data"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0205",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.knosys.2024.112155",
+        "article-title": "Enhancing text-based knowledge graph completion with zero-shot large language models: a focus on semantic enhancement",
+        "volume": "300",
+        "author": "Yang",
+        "year": "2024",
+        "journal-title": "Knowl.-Based Syst."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0210",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yang, S., Liu, Z., Mayer, W., Ding, N., Wang, Y., Huang, Y., et al., 2024. ShizishanGPT: An agricultural large language model integrating tools and resources. Lecture Notes in Computer Science. Springer, Singapore.15439, 284-298. 10.1007/978-981-96-0573-6_21.",
+        "DOI": "10.1007/978-981-96-0573-6_21"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0215",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yang, W., Yu, M., 2025. Automatic Extraction of PDF Table Data Based on Deep Learning. Proceedings of the 2025 4th International Conference on Big Data, Information and Computer Network. Association for Computing Machinery, New York, NY, USA. 222-226. 10.1145/3727353.3727391.",
+        "DOI": "10.1145/3727353.3727391"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "162179",
+        "DOI": "10.1109/ACCESS.2019.2951785",
+        "article-title": "Entity alignment algorithm based on dual-attention and incremental learning mechanism",
+        "volume": "7",
+        "author": "Yang",
+        "year": "2019",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0225",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ye, Q., Ahmed, M., Pryzant, R., Khani, F., 2024. Prompt engineering a prompt engineer. Findings of the Association for Computational Linguistics: ACL 2024. Bangkok, Thailand. Association for Computational Linguistics. 355-385. 10.18653/v1/2024.findings-acl.21.",
+        "DOI": "10.18653/v1/2024.findings-acl.21"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0230",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1007/s41019-025-00335-5",
+        "article-title": "Retrieval-augmented generation for AI-generated content: a survey",
+        "volume": "11",
+        "author": "Zhao",
+        "year": "2026",
+        "journal-title": "Data Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111970_b0235",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhao, Z., Luo, X., Chen, M., Ma, L., 2024. A Survey of Knowledge Graph Construction Using Machine Learning. CMES-Computer Modeling in Engineering & Sciences. 139(1), 225-257. 10.32604/cmes.2023.031513.",
+        "DOI": "10.32604/cmes.2023.031513"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111970_b0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1145/3618295",
+        "article-title": "A comprehensive survey on automatic knowledge graph construction",
+        "volume": "56",
+        "author": "Zhong",
+        "year": "2023",
+        "journal-title": "ACM Comput. Surv."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compag.2026.111970_b0245",
+        "doi-asserted-by": "crossref",
+        "first-page": "58",
+        "DOI": "10.1007/s11280-024-01297-w",
+        "article-title": "Llms for knowledge graph construction and reasoning: recent capabilities and future opportunities",
+        "volume": "27",
+        "author": "Zhu",
+        "year": "2024",
+        "journal-title": "World Wide Web"
+      }
+    ],
+    "container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S016816992600565X?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S016816992600565X?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          3
+        ]
+      ],
+      "date-time": "2026-07-03T02:26:55Z",
+      "timestamp": 1783045615000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S016816992600565X"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "references-count": 49,
+    "alternative-id": [
+      "S016816992600565X"
+    ],
+    "URL": "https://doi.org/10.1016/j.compag.2026.111970",
+    "relation": {},
+    "ISSN": [
+      "0168-1699"
+    ],
+    "issn-type": [
+      {
+        "value": "0168-1699",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Autonomous construction of crop pest and disease knowledge graphs at scale via LLM-driven expert modeling",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Computers and Electronics in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.compag.2026.111970",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "111970"
+  }
+}

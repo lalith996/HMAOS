@@ -1,0 +1,33 @@
+{
+  "status": "RESOLVED_FOR_PINNED_IMPLEMENTATION",
+  "pcse_version": "6.0.13",
+  "source_sha256": "ac5130277fcfe2e4b9b14219fe93c19919a8a91949f6fedb855933dcc34a42b8",
+  "source": "/Users/lalithmachavarapu/Downloads/hmaos/hmaos_research/.venv-twin/lib/python3.13/site-packages/pcse/soil/snomin.py",
+  "NH4I_basis": "kg ammonium-N per hectare per layer",
+  "NO3I_basis": "kg nitrate-N per hectare per layer",
+  "state_basis": "kg N per square metre",
+  "conversion_factor": 0.0001,
+  "evidence": [
+    {
+      "line": 40,
+      "text": "NH4I       Initial amount of NH4-N :sup:`1`                      kg NH4+-N ha-1)"
+    },
+    {
+      "line": 129,
+      "text": "m2_to_ha = 1e-4"
+    },
+    {
+      "line": 230,
+      "text": "NH4I = Instance(list)       # Initial amount of NH4-N (kg N ha-1)"
+    },
+    {
+      "line": 257,
+      "text": "NH4[il] = self.params.NH4I[il] * self.m2_to_ha"
+    },
+    {
+      "line": 258,
+      "text": "NO3[il] = self.params.NO3I[il] * self.m2_to_ha"
+    }
+  ],
+  "provider_documentation_note": "Short provider documentation omits the -N suffix; module documentation and initialization agree on nitrogen mass."
+}

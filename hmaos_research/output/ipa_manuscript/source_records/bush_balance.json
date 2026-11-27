@@ -1,0 +1,263 @@
+{
+  "doi": "10.15482/USDA.ADC/1528081",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.15482%2FUSDA.ADC%2F1528081",
+  "record": {
+    "data": {
+      "id": "10.15482/usda.adc/1528081",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.15482/usda.adc/1528081",
+        "prefix": "10.15482",
+        "suffix": "usda.adc/1528081",
+        "identifiers": [
+          {
+            "identifier": "1528081",
+            "identifierType": "IAD ID"
+          },
+          {
+            "identifier": "c72dc745-0531-4221-badd-b6b533f0bd77",
+            "identifierType": "Site ID"
+          }
+        ],
+        "alternateIdentifiers": [
+          {
+            "alternateIdentifierType": "IAD ID",
+            "alternateIdentifier": "1528081"
+          },
+          {
+            "alternateIdentifierType": "Site ID",
+            "alternateIdentifier": "c72dc745-0531-4221-badd-b6b533f0bd77"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Steven",
+            "familyName": "Evett",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "https://orcid.org/0000-0003-3418-5771",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Gary",
+            "familyName": "Marek",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "https://orcid.org/0000-0001-8682-2539",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Karen",
+            "familyName": "Copeland",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "https://orcid.org/0000-0002-2826-0280",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Terry A. Sr.",
+            "familyName": "Howell",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "https://orcid.org/0000-0002-5541-4564",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Paul",
+            "familyName": "Colaizzi",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "https://orcid.org/0000-0003-4251-8724",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "David",
+            "familyName": "Brauer",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Brice",
+            "familyName": "Ruthardt",
+            "nameIdentifiers": [
+              {
+                "nameIdentifier": "https://orcid.org/0000-0002-6250-3952",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Evapotranspiration, Irrigation, Dew/frost - Water Balance Data for The Bushland, Texas Sunflower Datasets"
+          }
+        ],
+        "publisher": "Ag Data Commons",
+        "container": {},
+        "publicationYear": 2022,
+        "subjects": [
+          {
+            "subject": "NP211,Evapotranspiration,irrigation,detailed precipitation,frost,dew accumulation,sunflower,evapotranspiration,dew,frost,Texas,data collection,growing season,Agricultural Research Service,lysimeters,microirrigation,soil water,soil profiles,water content,neutron probes,soil water storage,irrigation rates,surface area,rain,snow,drainage,tanks,quality control,algorithms,tillage,winter,humidity,cloud cover,crop coefficient,irrigation scheduling,harvest index,plant cultural practices,cultivars,simulation models,satellites,meteorological data,weather,crop yield,Helianthus annuus"
+          }
+        ],
+        "contributors": [],
+        "dates": [],
+        "language": null,
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsReferencedBy",
+            "relatedIdentifier": "https://doi.org/10.1016/j.agwat.2015.08.008",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsPartOf",
+            "relatedIdentifier": "https://data.nal.usda.gov/node/482341",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsDocumentedBy",
+            "relatedIdentifier": "10.13031/trans.57.10433",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsDocumentedBy",
+            "relatedIdentifier": "10.2134/age2018.09.0036",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsDocumentedBy",
+            "relatedIdentifier": "10.13031/2013.30734 ",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [],
+        "descriptions": [
+          {
+            "description": "This dataset contains water balance data for each year when sunflower was grown at the USDA-ARS Conservation and Production Laboratory (CPRL), Soil and Water Management Research Unit (SWMRU), Bushland, Texas (Lat. 35.186714\u00b0, Long. -102.094189\u00b0, elevation 1170 m above MSL). Sunflower was grown on two large, precision weighing lysimeters, each in the center of a 4.44 ha square field in 2009 and 2011. Irrigation was by linear move sprinkler system. Full irrigations were managed to replenish soil water used by the crop on a weekly or more frequent basis as determined by soil profile water content readings made with a neutron probe to 2.4-m depth in the field. Deficit irrigations were less than full - see crop calendars and irrigation data in these files for details. The weighing lysimeters were used to measure relative soil water storage to 0.05 mm accuracy at 5-minute intervals, and the 5-minute change in soil water storage was used along with precipitation and irrigation amounts to calculate crop evapotranspiration (ET), which is reported at 15-minute intervals. Because the large (3 m by 3 m surface area) weighing lysimeters are better rain gages than are tipping bucket gages, the 15-minute precipitation data are derived for each lysimeter from changes in lysimeter mass. The land slope is &lt;0.3% and flat.\nThe water balance data consist of 15-minute and daily amounts of evapotranspiration (ET), dew/frost fall, precipitation (rain/snow), irrigation, scale counterweight adjustment, and emptying of drainage tanks, all in mm. The values are the result of a rigorous quality control process involving algorithms for detecting dew/frost accumulations, and precipitation (rain and snow). Changes in lysimeter mass due to emptying of drainage tanks, counterweight adjustment, maintenance activity, and harvest are accounted for such that ET values are minimally affected. The ET data should be considered to be the best values offered in these datasets. Even though ET data are also presented in the \"lysimeter\" datasets, the values herein are the result of a more rigorous quality control process. Dew and frost accumulation varies from year to year and seasonally within a year, and it is affected by lysimeter surface condition [bare soil, tillage condition, residue amount and orientation (flat or standing), etc.]. Particularly during winter and depending on humidity and cloud cover, dew and frost accumulation sometimes accounts for an appreciable percentage of total daily ET.\nThese datasets originate from research aimed at determining crop water use (ET), crop coefficients for use in ET-based irrigation scheduling based on a reference ET, crop growth, yield, harvest index, and crop water productivity as affected by irrigation method, timing, amount (full or some degree of deficit), agronomic practices, cultivar, and weather. Prior publications have focused on sunflower ET, crop coefficients, and crop water productivity. Crop coefficients have been used by ET networks. The data have utility for testing simulation models of crop ET, growth, and yield.\n",
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMTU0ODIvVVNEQS5BREMvMTUyODA4MTwvaWRlbnRpZmllcj4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RXZldHQsIFN0ZXZlbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+U3RldmVuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkV2ZXR0PC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAzLTM0MTgtNTc3MTwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+TWFyZWssIEdhcnk8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkdhcnk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWFyZWs8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDEtODY4Mi0yNTM5PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Db3BlbGFuZCwgS2FyZW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkthcmVuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkNvcGVsYW5kPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTI4MjYtMDI4MDwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+SG93ZWxsLCBUZXJyeSBBLiBTci48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlRlcnJ5IEEuIFNyLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Ib3dlbGw8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItNTU0MS00NTY0PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Db2xhaXp6aSwgUGF1bDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+UGF1bDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Db2xhaXp6aTwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSIiPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMy00MjUxLTg3MjQ8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkJyYXVlciwgRGF2aWQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkRhdmlkPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkJyYXVlcjwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5SdXRoYXJkdCwgQnJpY2U8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkJyaWNlPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJ1dGhhcmR0PC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9IiI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTYyNTAtMzk1MjwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkV2YXBvdHJhbnNwaXJhdGlvbiwgSXJyaWdhdGlvbiwgRGV3L2Zyb3N0IC0gV2F0ZXIgQmFsYW5jZSBEYXRhIGZvciBUaGUgQnVzaGxhbmQsIFRleGFzIFN1bmZsb3dlciBEYXRhc2V0czwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5BZyBEYXRhIENvbW1vbnM8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjI8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdD5OUDIxMSxFdmFwb3RyYW5zcGlyYXRpb24saXJyaWdhdGlvbixkZXRhaWxlZCBwcmVjaXBpdGF0aW9uLGZyb3N0LGRldyBhY2N1bXVsYXRpb24sc3VuZmxvd2VyLGV2YXBvdHJhbnNwaXJhdGlvbixkZXcsZnJvc3QsVGV4YXMsZGF0YSBjb2xsZWN0aW9uLGdyb3dpbmcgc2Vhc29uLEFncmljdWx0dXJhbCBSZXNlYXJjaCBTZXJ2aWNlLGx5c2ltZXRlcnMsbWljcm9pcnJpZ2F0aW9uLHNvaWwgd2F0ZXIsc29pbCBwcm9maWxlcyx3YXRlciBjb250ZW50LG5ldXRyb24gcHJvYmVzLHNvaWwgd2F0ZXIgc3RvcmFnZSxpcnJpZ2F0aW9uIHJhdGVzLHN1cmZhY2UgYXJlYSxyYWluLHNub3csZHJhaW5hZ2UsdGFua3MscXVhbGl0eSBjb250cm9sLGFsZ29yaXRobXMsdGlsbGFnZSx3aW50ZXIsaHVtaWRpdHksY2xvdWQgY292ZXIsY3JvcCBjb2VmZmljaWVudCxpcnJpZ2F0aW9uIHNjaGVkdWxpbmcsaGFydmVzdCBpbmRleCxwbGFudCBjdWx0dXJhbCBwcmFjdGljZXMsY3VsdGl2YXJzLHNpbXVsYXRpb24gbW9kZWxzLHNhdGVsbGl0ZXMsbWV0ZW9yb2xvZ2ljYWwgZGF0YSx3ZWF0aGVyLGNyb3AgeWllbGQsSGVsaWFudGh1cyBhbm51dXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iSUFEIElEIj4xNTI4MDgxPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9IlNpdGUgSUQiPmM3MmRjNzQ1LTA1MzEtNDIyMS1iYWRkLWI2YjUzM2YwYmQ3NzwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNSZWZlcmVuY2VkQnkiPmh0dHBzOi8vZG9pLm9yZy8xMC4xMDE2L2ouYWd3YXQuMjAxNS4wOC4wMDg8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iVVJMIiByZWxhdGlvblR5cGU9IklzUGFydE9mIj5odHRwczovL2RhdGEubmFsLnVzZGEuZ292L25vZGUvNDgyMzQxPC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc0RvY3VtZW50ZWRCeSI+MTAuMTMwMzEvdHJhbnMuNTcuMTA0MzM8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzRG9jdW1lbnRlZEJ5Ij4xMC4yMTM0L2FnZTIwMTguMDkuMDAzNjwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNEb2N1bWVudGVkQnkiPjEwLjEzMDMxLzIwMTMuMzA3MzQgPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzLz4KICA8dmVyc2lvbi8+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGlzIGRhdGFzZXQgY29udGFpbnMgd2F0ZXIgYmFsYW5jZSBkYXRhIGZvciBlYWNoIHllYXIgd2hlbiBzdW5mbG93ZXIgd2FzIGdyb3duIGF0IHRoZSBVU0RBLUFSUyBDb25zZXJ2YXRpb24gYW5kIFByb2R1Y3Rpb24gTGFib3JhdG9yeSAoQ1BSTCksIFNvaWwgYW5kIFdhdGVyIE1hbmFnZW1lbnQgUmVzZWFyY2ggVW5pdCAoU1dNUlUpLCBCdXNobGFuZCwgVGV4YXMgKExhdC4gMzUuMTg2NzE0wrAsIExvbmcuIC0xMDIuMDk0MTg5wrAsIGVsZXZhdGlvbiAxMTcwIG0gYWJvdmUgTVNMKS4gU3VuZmxvd2VyIHdhcyBncm93biBvbiB0d28gbGFyZ2UsIHByZWNpc2lvbiB3ZWlnaGluZyBseXNpbWV0ZXJzLCBlYWNoIGluIHRoZSBjZW50ZXIgb2YgYSA0LjQ0IGhhIHNxdWFyZSBmaWVsZCBpbiAyMDA5IGFuZCAyMDExLiBJcnJpZ2F0aW9uIHdhcyBieSBsaW5lYXIgbW92ZSBzcHJpbmtsZXIgc3lzdGVtLiBGdWxsIGlycmlnYXRpb25zIHdlcmUgbWFuYWdlZCB0byByZXBsZW5pc2ggc29pbCB3YXRlciB1c2VkIGJ5IHRoZSBjcm9wIG9uIGEgd2Vla2x5IG9yIG1vcmUgZnJlcXVlbnQgYmFzaXMgYXMgZGV0ZXJtaW5lZCBieSBzb2lsIHByb2ZpbGUgd2F0ZXIgY29udGVudCByZWFkaW5ncyBtYWRlIHdpdGggYSBuZXV0cm9uIHByb2JlIHRvIDIuNC1tIGRlcHRoIGluIHRoZSBmaWVsZC4gRGVmaWNpdCBpcnJpZ2F0aW9ucyB3ZXJlIGxlc3MgdGhhbiBmdWxsIC0gc2VlIGNyb3AgY2FsZW5kYXJzIGFuZCBpcnJpZ2F0aW9uIGRhdGEgaW4gdGhlc2UgZmlsZXMgZm9yIGRldGFpbHMuIFRoZSB3ZWlnaGluZyBseXNpbWV0ZXJzIHdlcmUgdXNlZCB0byBtZWFzdXJlIHJlbGF0aXZlIHNvaWwgd2F0ZXIgc3RvcmFnZSB0byAwLjA1IG1tIGFjY3VyYWN5IGF0IDUtbWludXRlIGludGVydmFscywgYW5kIHRoZSA1LW1pbnV0ZSBjaGFuZ2UgaW4gc29pbCB3YXRlciBzdG9yYWdlIHdhcyB1c2VkIGFsb25nIHdpdGggcHJlY2lwaXRhdGlvbiBhbmQgaXJyaWdhdGlvbiBhbW91bnRzIHRvIGNhbGN1bGF0ZSBjcm9wIGV2YXBvdHJhbnNwaXJhdGlvbiAoRVQpLCB3aGljaCBpcyByZXBvcnRlZCBhdCAxNS1taW51dGUgaW50ZXJ2YWxzLiBCZWNhdXNlIHRoZSBsYXJnZSAoMyBtIGJ5IDMgbSBzdXJmYWNlIGFyZWEpIHdlaWdoaW5nIGx5c2ltZXRlcnMgYXJlIGJldHRlciByYWluIGdhZ2VzIHRoYW4gYXJlIHRpcHBpbmcgYnVja2V0IGdhZ2VzLCB0aGUgMTUtbWludXRlIHByZWNpcGl0YXRpb24gZGF0YSBhcmUgZGVyaXZlZCBmb3IgZWFjaCBseXNpbWV0ZXIgZnJvbSBjaGFuZ2VzIGluIGx5c2ltZXRlciBtYXNzLiBUaGUgbGFuZCBzbG9wZSBpcyAmYW1wO2x0OzAuMyUgYW5kIGZsYXQuClRoZSB3YXRlciBiYWxhbmNlIGRhdGEgY29uc2lzdCBvZiAxNS1taW51dGUgYW5kIGRhaWx5IGFtb3VudHMgb2YgZXZhcG90cmFuc3BpcmF0aW9uIChFVCksIGRldy9mcm9zdCBmYWxsLCBwcmVjaXBpdGF0aW9uIChyYWluL3Nub3cpLCBpcnJpZ2F0aW9uLCBzY2FsZSBjb3VudGVyd2VpZ2h0IGFkanVzdG1lbnQsIGFuZCBlbXB0eWluZyBvZiBkcmFpbmFnZSB0YW5rcywgYWxsIGluIG1tLiBUaGUgdmFsdWVzIGFyZSB0aGUgcmVzdWx0IG9mIGEgcmlnb3JvdXMgcXVhbGl0eSBjb250cm9sIHByb2Nlc3MgaW52b2x2aW5nIGFsZ29yaXRobXMgZm9yIGRldGVjdGluZyBkZXcvZnJvc3QgYWNjdW11bGF0aW9ucywgYW5kIHByZWNpcGl0YXRpb24gKHJhaW4gYW5kIHNub3cpLiBDaGFuZ2VzIGluIGx5c2ltZXRlciBtYXNzIGR1ZSB0byBlbXB0eWluZyBvZiBkcmFpbmFnZSB0YW5rcywgY291bnRlcndlaWdodCBhZGp1c3RtZW50LCBtYWludGVuYW5jZSBhY3Rpdml0eSwgYW5kIGhhcnZlc3QgYXJlIGFjY291bnRlZCBmb3Igc3VjaCB0aGF0IEVUIHZhbHVlcyBhcmUgbWluaW1hbGx5IGFmZmVjdGVkLiBUaGUgRVQgZGF0YSBzaG91bGQgYmUgY29uc2lkZXJlZCB0byBiZSB0aGUgYmVzdCB2YWx1ZXMgb2ZmZXJlZCBpbiB0aGVzZSBkYXRhc2V0cy4gRXZlbiB0aG91Z2ggRVQgZGF0YSBhcmUgYWxzbyBwcmVzZW50ZWQgaW4gdGhlICJseXNpbWV0ZXIiIGRhdGFzZXRzLCB0aGUgdmFsdWVzIGhlcmVpbiBhcmUgdGhlIHJlc3VsdCBvZiBhIG1vcmUgcmlnb3JvdXMgcXVhbGl0eSBjb250cm9sIHByb2Nlc3MuIERldyBhbmQgZnJvc3QgYWNjdW11bGF0aW9uIHZhcmllcyBmcm9tIHllYXIgdG8geWVhciBhbmQgc2Vhc29uYWxseSB3aXRoaW4gYSB5ZWFyLCBhbmQgaXQgaXMgYWZmZWN0ZWQgYnkgbHlzaW1ldGVyIHN1cmZhY2UgY29uZGl0aW9uIFtiYXJlIHNvaWwsIHRpbGxhZ2UgY29uZGl0aW9uLCByZXNpZHVlIGFtb3VudCBhbmQgb3JpZW50YXRpb24gKGZsYXQgb3Igc3RhbmRpbmcpLCBldGMuXS4gUGFydGljdWxhcmx5IGR1cmluZyB3aW50ZXIgYW5kIGRlcGVuZGluZyBvbiBodW1pZGl0eSBhbmQgY2xvdWQgY292ZXIsIGRldyBhbmQgZnJvc3QgYWNjdW11bGF0aW9uIHNvbWV0aW1lcyBhY2NvdW50cyBmb3IgYW4gYXBwcmVjaWFibGUgcGVyY2VudGFnZSBvZiB0b3RhbCBkYWlseSBFVC4KVGhlc2UgZGF0YXNldHMgb3JpZ2luYXRlIGZyb20gcmVzZWFyY2ggYWltZWQgYXQgZGV0ZXJtaW5pbmcgY3JvcCB3YXRlciB1c2UgKEVUKSwgY3JvcCBjb2VmZmljaWVudHMgZm9yIHVzZSBpbiBFVC1iYXNlZCBpcnJpZ2F0aW9uIHNjaGVkdWxpbmcgYmFzZWQgb24gYSByZWZlcmVuY2UgRVQsIGNyb3AgZ3Jvd3RoLCB5aWVsZCwgaGFydmVzdCBpbmRleCwgYW5kIGNyb3Agd2F0ZXIgcHJvZHVjdGl2aXR5IGFzIGFmZmVjdGVkIGJ5IGlycmlnYXRpb24gbWV0aG9kLCB0aW1pbmcsIGFtb3VudCAoZnVsbCBvciBzb21lIGRlZ3JlZSBvZiBkZWZpY2l0KSwgYWdyb25vbWljIHByYWN0aWNlcywgY3VsdGl2YXIsIGFuZCB3ZWF0aGVyLiBQcmlvciBwdWJsaWNhdGlvbnMgaGF2ZSBmb2N1c2VkIG9uIHN1bmZsb3dlciBFVCwgY3JvcCBjb2VmZmljaWVudHMsIGFuZCBjcm9wIHdhdGVyIHByb2R1Y3Rpdml0eS4gQ3JvcCBjb2VmZmljaWVudHMgaGF2ZSBiZWVuIHVzZWQgYnkgRVQgbmV0d29ya3MuIFRoZSBkYXRhIGhhdmUgdXRpbGl0eSBmb3IgdGVzdGluZyBzaW11bGF0aW9uIG1vZGVscyBvZiBjcm9wIEVULCBncm93dGgsIGFuZCB5aWVsZC4KPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4K",
+        "url": "https://data.nal.usda.gov/node/458648",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": null,
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 1,
+        "viewsOverTime": [
+          {
+            "yearMonth": "2025-09",
+            "total": 1
+          }
+        ],
+        "downloadCount": 0,
+        "downloadsOverTime": [
+          {
+            "yearMonth": "2025-09",
+            "total": 0
+          }
+        ],
+        "referenceCount": 0,
+        "citationCount": 1,
+        "citationsOverTime": [
+          {
+            "year": "2025",
+            "total": 1
+          }
+        ],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2022-10-11T17:45:35.000Z",
+        "registered": "2022-10-11T17:45:36.000Z",
+        "published": "2022",
+        "updated": "2022-10-11T17:45:36.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "usda.usda",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "usdag",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.15482/usda.adc/1528081",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": [
+            {
+              "id": "10.1038/s41597-025-06225-9",
+              "type": "dois"
+            }
+          ]
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

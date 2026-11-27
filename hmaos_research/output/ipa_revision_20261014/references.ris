@@ -1,0 +1,485 @@
+TY  - JOUR
+TI  - An agent-Based service architecture for smart greenhouses: Telemetry analytics and decision support with RAG-grounded LLM agents
+PY  - 2026
+JO  - Smart Agricultural Technology
+AU  - Pardo-Pina, S
+AU  - Germer, J
+AU  - Suay-Cortés, R
+AU  - Platero-Horcajadas, M
+AU  - Ferrández-Pastor, FJ
+DO  - 10.1016/j.atech.2026.101872
+UR  - https://doi.org/10.1016/j.atech.2026.101872
+ER  - 
+
+TY  - JOUR
+TI  - An integrated computer vision and RAG-based decision support system for stage-specific environmental control in strawberry greenhouses
+PY  - 2026
+JO  - Smart Agricultural Technology
+AU  - Park, SJ
+AU  - Choi, CW
+AU  - Jeon, YJ
+AU  - Lee, H
+AU  - Park, YJ
+AU  - Kim, MW
+AU  - Jung, DH
+DO  - 10.1016/j.atech.2026.102400
+UR  - https://doi.org/10.1016/j.atech.2026.102400
+ER  - 
+
+TY  - JOUR
+TI  - Hybrid Large Language Model-quantitative model fusion framework for consistency tuning of open-field white radish planting-to-harvesting
+PY  - 2026
+JO  - Smart Agricultural Technology
+AU  - Li, Y
+AU  - Chu, H
+AU  - Li, T
+AU  - Wu, H
+AU  - Zhu, H
+DO  - 10.1016/j.atech.2026.102209
+UR  - https://doi.org/10.1016/j.atech.2026.102209
+ER  - 
+
+TY  - JOUR
+TI  - A two-layer intelligent decision-making framework for optimizing irrigation and fertilization scheduling in irrigated farmland systems
+PY  - 2026
+JO  - Computers and Electronics in Agriculture
+AU  - Li, Y
+AU  - Hu, M
+AU  - Chen, Z
+AU  - Han, Y
+AU  - Ren, D
+AU  - Xu, X
+AU  - Xiong, Y
+AU  - Huang, Q
+AU  - Huang, G
+DO  - 10.1016/j.compag.2026.111721
+UR  - https://doi.org/10.1016/j.compag.2026.111721
+ER  - 
+
+TY  - JOUR
+TI  - Optimizing irrigation decisions with Seq2Seq modeling and deep reinforcement learning
+PY  - 2026
+JO  - Computers and Electronics in Agriculture
+AU  - Mukti, AJTW
+AU  - Ertal, C
+AU  - Delibasi, A
+DO  - 10.1016/j.compag.2026.111448
+UR  - https://doi.org/10.1016/j.compag.2026.111448
+ER  - 
+
+TY  - JOUR
+TI  - Technical validation of the Predictive Optimal Water and Energy Irrigation (POWEIr) controller for solar-powered drip irrigation
+PY  - 2026
+JO  - Smart Agricultural Technology
+AU  - Sheline, C
+AU  - Grant, F
+AU  - van de Zande, G
+AU  - Pratt, S
+AU  - Talozi, S
+AU  - Namarneh, A
+AU  - Mansouri, A
+AU  - Wifaya, A
+AU  - Nangia, V
+AU  - Amrose, S
+AU  - Winter V, AG
+DO  - 10.1016/j.atech.2026.102147
+UR  - https://doi.org/10.1016/j.atech.2026.102147
+ER  - 
+
+TY  - JOUR
+TI  - Can generative AI make farming decisions? Current status and future pathways – A case study in row crop production with ChatGPT
+PY  - 2026
+JO  - Artificial Intelligence in Agriculture
+AU  - Chamara, N
+AU  - Pan, Y
+AU  - Taghvaeian, S
+AU  - Walters, C
+AU  - Proctor, C
+AU  - Rudnick, D
+AU  - Redfearn, D
+AU  - Luck, J
+AU  - Ge, Y
+DO  - 10.1016/j.aiia.2026.03.008
+UR  - https://doi.org/10.1016/j.aiia.2026.03.008
+ER  - 
+
+TY  - JOUR
+TI  - Integrating machine learning models with ground sensors to enhance soil moisture prediction in agroecosystems of Texas
+PY  - 2026
+JO  - Computers and Electronics in Agriculture
+AU  - Tefera, GW
+AU  - Ray, RL
+AU  - Jackson, R
+AU  - Deegala, B
+AU  - Akenzua, O
+DO  - 10.1016/j.compag.2025.111358
+UR  - https://doi.org/10.1016/j.compag.2025.111358
+ER  - 
+
+TY  - JOUR
+TI  - CropFusionNet: an interpretable deep learning framework for uncertainty-aware crop yield forecasting across Germany
+PY  - 2026
+JO  - Artificial Intelligence in Agriculture
+AU  - Srivastava, AK
+AU  - Halder, K
+AU  - Lopez, G
+AU  - Muduchuru, K
+AU  - Barbosa, LAP
+AU  - Rahaman, KJ
+AU  - Behrend, D
+AU  - Han, L
+AU  - Nendel, C
+AU  - Zhao, G
+AU  - Gaiser, T
+AU  - Singh, M
+AU  - Lanka, K
+AU  - Han, J
+AU  - Athanasiadis, IN
+AU  - Maerker, M
+AU  - Zeng, W
+AU  - Alsafadi, K
+AU  - Rahimi, J
+AU  - Ewert, F
+DO  - 10.1016/j.aiia.2026.08.016
+UR  - https://doi.org/10.1016/j.aiia.2026.08.016
+ER  - 
+
+TY  - JOUR
+TI  - Autonomous construction of crop pest and disease knowledge graphs at scale via LLM-driven expert modeling
+PY  - 2026
+JO  - Computers and Electronics in Agriculture
+AU  - Wu, H
+AU  - Xie, N
+AU  - Fan, J
+AU  - Wang, X
+AU  - Liu, H
+AU  - Zheng, H
+AU  - Xu, Q
+AU  - Meng, Z
+AU  - Wang, X
+AU  - Lv, Q
+DO  - 10.1016/j.compag.2026.111970
+UR  - https://doi.org/10.1016/j.compag.2026.111970
+ER  - 
+
+TY  - JOUR
+TI  - Integrating machine learning and large language models to enhance risk assessment and priority management for plant biosecurity
+PY  - 2026
+JO  - Artificial Intelligence in Agriculture
+AU  - Zhao, H
+AU  - Yi, S
+AU  - Sheppard, A
+AU  - van Klinken, R
+AU  - Yang, N
+AU  - Wang, J
+AU  - Xian, X
+AU  - Wan, F
+AU  - Liu, W
+DO  - 10.1016/j.aiia.2026.07.004
+UR  - https://doi.org/10.1016/j.aiia.2026.07.004
+ER  - 
+
+TY  - JOUR
+TI  - Optimized modular transfer learning framework integrating PROSAIL and UAV-based hyperspectral reconstruction for cotton canopy water and nitrogen content retrieval
+PY  - 2026
+JO  - Artificial Intelligence in Agriculture
+AU  - Yang, W
+AU  - Fu, H
+AU  - Xu, W
+AU  - Wu, J
+AU  - Liu, S
+AU  - Tan, J
+AU  - Wang, C
+AU  - Chen, T
+AU  - Lan, Y
+AU  - Zhang, L
+DO  - 10.1016/j.aiia.2026.03.004
+UR  - https://doi.org/10.1016/j.aiia.2026.03.004
+ER  - 
+
+TY  - JOUR
+TI  - A human-centric framework for enhancing usability in a vineyard digital twin system
+PY  - 2026
+JO  - Computers and Electronics in Agriculture
+AU  - Zareiee, M
+AU  - Zhao, B
+AU  - Palmer, C
+AU  - Mehrad, M
+AU  - Goh, YM
+AU  - Grant, R
+AU  - Hubbard, EM
+AU  - Mehnen, J
+AU  - Maier, A
+DO  - 10.1016/j.compag.2026.111490
+UR  - https://doi.org/10.1016/j.compag.2026.111490
+ER  - 
+
+TY  - JOUR
+TI  - Digital twins in agriculture: A systematic literature review on modeling, semantics, and interoperability
+PY  - 2026
+JO  - Smart Agricultural Technology
+AU  - Morgan Pereira, PH
+AU  - Costa Piazza, G
+AU  - Usman, K
+AU  - Santos Comelli da Silveira, L
+AU  - Cella Ceriotti, V
+AU  - de Souza Pazin, Y
+AU  - Pignaton de Freitas, E
+DO  - 10.1016/j.atech.2026.102283
+UR  - https://doi.org/10.1016/j.atech.2026.102283
+ER  - 
+
+TY  - JOUR
+TI  - Artificial intelligence in modern agriculture: recent advances, challenges, and future directions: a systematic review
+PY  - 2026
+JO  - Artificial Intelligence in Agriculture
+AU  - Ibnat, N
+AU  - Azad, MAK
+AU  - Chowdhury, SS
+AU  - Giordano, JO
+AU  - Adetunji, AO
+AU  - Islam, S
+DO  - 10.1016/j.aiia.2026.08.005
+UR  - https://doi.org/10.1016/j.aiia.2026.08.005
+ER  - 
+
+TY  - JOUR
+TI  - Digital twins in smart farming
+PY  - 2021
+JO  - Agricultural Systems
+AU  - Verdouw, C
+AU  - Tekinerdogan, B
+AU  - Beulens, A
+AU  - Wolfert, S
+DO  - 10.1016/j.agsy.2020.103046
+UR  - https://edepot.wur.nl/541204
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twins in Agriculture: Orchestration and Applications
+PY  - 2024
+JO  - Journal of Agricultural and Food Chemistry
+AU  - Escribà-Gelonch, M
+AU  - Liang, S
+AU  - van Schalkwyk, P
+AU  - Fisk, I
+AU  - Long, NVD
+AU  - Hessel, V
+DO  - 10.1021/acs.jafc.4c01934
+UR  - https://doi.org/10.1021/acs.jafc.4c01934
+ER  - 
+
+TY  - DATA
+TI  - USDA-ARS Colorado Maize Water Productivity Dataset 2008-2011
+PY  - 2016
+JO  - Ag Data Commons
+AU  - Trout, T
+DO  - 10.15482/USDA.ADC/1254006
+UR  - https://doi.org/10.15482/USDA.ADC/1254006
+ER  - 
+
+TY  - DATA
+TI  - USDA-ARS Colorado Maize Water Productivity Dataset 2012-2013
+PY  - 2018
+JO  - Ag Data Commons
+AU  - Comas, L
+AU  - Trout, T
+AU  - Banks, G
+AU  - DeJonge, K
+AU  - Zhang, H
+AU  - Gleason, S
+DO  - 10.15482/USDA.ADC/1439968
+UR  - https://doi.org/10.15482/USDA.ADC/1439968
+ER  - 
+
+TY  - DATA
+TI  - USDA-ARS Colorado Sunflower Water Use and Productivity Dataset
+PY  - 2025
+JO  - Ag Data Commons
+AU  - Trout, T
+AU  - Comas, L
+AU  - DeJonge, K
+AU  - Zhang, H
+DO  - 10.15482/USDA.ADC/28586066.v2
+UR  - https://doi.org/10.15482/USDA.ADC/28586066.v2
+ER  - 
+
+TY  - DATA
+TI  - Soil Water Content Data for The Bushland, Texas Large Weighing Lysimeter Experiments
+PY  - 2022
+JO  - Ag Data Commons
+AU  - Evett, S
+AU  - Marek, G
+AU  - Copeland, K
+AU  - Howell, TAS
+AU  - Colaizzi, P
+AU  - Brauer, D
+AU  - Ruthardt, B
+DO  - 10.15482/USDA.ADC/1526332
+UR  - https://doi.org/10.15482/USDA.ADC/1526332
+ER  - 
+
+TY  - DATA
+TI  - Evapotranspiration, Irrigation, Dew/frost - Water Balance Data for The Bushland, Texas Sunflower Datasets
+PY  - 2022
+JO  - Ag Data Commons
+AU  - Evett, S
+AU  - Marek, G
+AU  - Copeland, K
+AU  - Howell, TAS
+AU  - Colaizzi, P
+AU  - Brauer, D
+AU  - Ruthardt, B
+DO  - 10.15482/USDA.ADC/1528081
+UR  - https://doi.org/10.15482/USDA.ADC/1528081
+ER  - 
+
+TY  - DATA
+TI  - Soil moisture measurements and field data from agricultural fields in Flanders (2021–2023)
+PY  - 2025
+JO  - KU Leuven RDR
+AU  - Hendrickx, M
+AU  - Diels, J
+AU  - Vanderborght, J
+AU  - Bombeke, S
+AU  - Matthyssen, E
+AU  - Waverijn, A
+AU  - Janssens, P
+DO  - 10.48804/FQAAAM
+UR  - https://doi.org/10.48804/FQAAAM
+ER  - 
+
+TY  - JOUR
+TI  - Pooled error variance and covariance estimation of sparse in situ soil moisture sensor measurements in agricultural fields in Flanders
+PY  - 2025
+JO  - SOIL
+AU  - Hendrickx, MGA
+AU  - Vanderborght, J
+AU  - Janssens, P
+AU  - Bombeke, S
+AU  - Matthyssen, E
+AU  - Waverijn, A
+AU  - Diels, J
+DO  - 10.5194/soil-11-435-2025
+UR  - https://doi.org/10.5194/soil-11-435-2025
+ER  - 
+
+TY  - JOUR
+TI  - A Field‐Scale Sensor Network Data Set for Monitoring and Modeling the Spatial and Temporal Variation of Soil Water Content in a Dryland Agricultural Field
+PY  - 2017
+JO  - Water Resources Research
+AU  - Gasch, CK
+AU  - Brown, DJ
+AU  - Campbell, CS
+AU  - Cobos, DR
+AU  - Brooks, ES
+AU  - Chahal, M
+AU  - Poggio, M
+DO  - 10.1002/2017WR021307
+UR  - https://doi.org/10.1002/2017WR021307
+ER  - 
+
+TY  - DATA
+TI  - Data from: A field-scale sensor network data set for monitoring and modeling the spatial and temporal variation of soil moisture in a dryland agricultural field
+PY  - 2017
+JO  - Ag Data Commons
+AU  - Gasch, C
+AU  - Brown, D
+DO  - 10.15482/USDA.ADC/1349683
+UR  - https://doi.org/10.15482/USDA.ADC/1349683
+ER  - 
+
+TY  - JOUR
+TI  - SelectiveNet: A deep neural network with an integrated reject option
+PY  - 2019
+JO  - Proceedings of Machine Learning Research
+AU  - Geifman, Y
+AU  - El-Yaniv, R
+UR  - https://proceedings.mlr.press/v97/geifman19a.html
+ER  - 
+
+TY  - JOUR
+TI  - Adaptive conformal inference under distribution shift
+PY  - 2021
+JO  - Advances in Neural Information Processing Systems
+AU  - Gibbs, I
+AU  - Candès, E
+UR  - https://papers.neurips.cc/paper_files/paper/2021/hash/0d441de75945e5acbc865406fc9a2559-Abstract.html
+ER  - 
+
+TY  - JOUR
+TI  - Crop evapotranspiration: Guidelines for computing crop water requirements
+PY  - 1998
+JO  - FAO Irrigation and Drainage Paper 56. Rome: Food and Agriculture Organization
+AU  - Allen, RG
+AU  - Pereira, LS
+AU  - Raes, D
+AU  - Smith, M
+UR  - https://www.fao.org/4/x0490e/x0490e00.htm
+ER  - 
+
+TY  - JOUR
+TI  - Simulation of crop evapotranspiration and crop coefficients with data in weighing lysimeters
+PY  - 2016
+JO  - Agricultural Water Management
+AU  - Anapalli, SS
+AU  - Ahuja, LR
+AU  - Gowda, PH
+AU  - Ma, L
+AU  - Marek, G
+AU  - Evett, SR
+AU  - Howell, TA
+DO  - 10.1016/j.agwat.2016.08.009
+UR  - https://doi.org/10.1016/j.agwat.2016.08.009
+ER  - 
+
+TY  - DATA
+TI  - Sustainable Corn CAP Research Data (USDA-NIFA Award No. 2011-68002-30190)
+PY  - 2016
+JO  - National Agricultural Library - ARS - USDA
+AU  - Abendroth, LJ
+AU  - Herzmann, DE
+AU  - Chighladze, G
+AU  - Kladivko, EJ
+AU  - Helmers, MJ
+AU  - Bowling, L
+AU  - Castellano, M
+AU  - Cruse, RM
+AU  - Dick, WA
+AU  - Fausey, NR
+AU  - Frankenberger, J
+AU  - Gassmann, AJ
+AU  - Kravchenko, A
+AU  - Lal, R
+AU  - Lauer, JG
+AU  - Mueller, DS
+AU  - Nafziger, ED
+AU  - Nkongolo, N
+AU  - O'Neal, M
+AU  - Sawyer, JE
+AU  - Scharf, P
+AU  - Strock, JS
+AU  - Villamil, MB
+DO  - 10.15482/USDA.ADC/1411953
+UR  - https://doi.org/10.15482/USDA.ADC/1411953
+ER  - 
+
+TY  - JOUR
+TI  - Harvesting Trust Indicators: A Method for Evaluating Trustworthiness of RAG-Driven Advice
+PY  - 2026
+JO  - Frontiers in Artificial Intelligence and Applications
+AU  - di Scala, DL
+AU  - de Boer, MHT
+DO  - 10.3233/FAIA260518
+UR  - https://doi.org/10.3233/FAIA260518
+ER  - 
+
+TY  - JOUR
+TI  - The Probabilistic Relevance Framework: BM25 and Beyond
+PY  - 2009
+JO  - Foundations and Trends® in Information Retrieval
+AU  - Robertson, S
+AU  - Zaragoza, H
+DO  - 10.1561/1500000019
+UR  - https://www.nowpublishers.com/article/Details/INR-019
+ER  - 

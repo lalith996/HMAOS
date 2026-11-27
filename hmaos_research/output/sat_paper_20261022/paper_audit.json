@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "frozen_primary_integrity": "PASS",
+  "diagnostic_equivalence": "PASS",
+  "primary_table_arithmetic": "PASS",
+  "citation_numbering": "PASS",
+  "citation_scope": "manual primary-source check recorded separately",
+  "docx_placeholders": "none",
+  "scientific_primary_success": false,
+  "full_workspace_tests": {
+    "passed": 107,
+    "result": "OK",
+    "record": "Executed during this work session; focused package is not the entire test suite."
+  },
+  "numerical_claim_sources": [
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "flux_online_10_45",
+      "metric": "loss_per_decision",
+      "value": 0.20052219321148818,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "flux_online_10_45",
+      "metric": "coverage",
+      "value": 0.7441253263707572,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "flux_online_10_45",
+      "metric": "brier_on_available",
+      "value": 0.0544343006855806,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "cost",
+      "metric": "loss_per_decision",
+      "value": 0.1817232375979113,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "cost",
+      "metric": "coverage",
+      "value": 0.7232375979112271,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "cost",
+      "metric": "brier_on_available",
+      "value": 0.03741295721699931,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "query_abstain",
+      "metric": "loss_per_decision",
+      "value": 0.17451697127937352,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "query_abstain",
+      "metric": "coverage",
+      "value": 0.741514360313316,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "query_abstain",
+      "metric": "brier_on_available",
+      "value": 0.036585695885218074,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "flux_online_10_45",
+      "metric": "loss_per_decision",
+      "value": 0.20266666666666688,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "flux_online_10_45",
+      "metric": "coverage",
+      "value": 0.74,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "flux_online_10_45",
+      "metric": "brier_on_available",
+      "value": 0.04740472386650757,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "cost",
+      "metric": "loss_per_decision",
+      "value": 0.17800000000000027,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "cost",
+      "metric": "coverage",
+      "value": 0.7033333333333334,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "cost",
+      "metric": "brier_on_available",
+      "value": 0.02382938527129512,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "persistence",
+      "metric": "loss_per_decision",
+      "value": 0.04799999999999998,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "persistence",
+      "metric": "coverage",
+      "value": 0.92,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "persistence",
+      "metric": "brier_on_available",
+      "value": 0.02382938527129512,
+      "source": "output/sat_flux_20261022/reserved_report.json"
+    }
+  ]
+}

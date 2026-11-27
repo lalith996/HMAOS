@@ -1,0 +1,1148 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        2
+      ]
+    ],
+    "date-time": "2026-09-02T17:17:08Z",
+    "timestamp": 1788369428701,
+    "version": "build-2803163510"
+  },
+  "reference-count": 85,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2026-08-01T00:00:00Z",
+        "timestamp": 1785542400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2026-08-01T00:00:00Z",
+        "timestamp": 1785542400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            21
+          ]
+        ],
+        "date-time": "2026-04-21T00:00:00Z",
+        "timestamp": 1776729600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100006919",
+      "name": "Massachusetts Institute of Technology",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100006919",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100006488",
+      "name": "Institut National de la Recherche Agronomique",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100006488",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100031358",
+      "name": "Julia Burke Foundation",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100031358",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100010975",
+      "name": "Instituto Nacional de Investigaciones Agropecuarias",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100010975",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000200",
+      "name": "USAID",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "AID-OAA-A-16-00058"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "AID-OAA-A-16-00058"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000200",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.atech.2026.102147",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        22
+      ]
+    ],
+    "date-time": "2026-04-22T23:40:06Z",
+    "timestamp": 1776901206000
+  },
+  "page": "102147",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "special_numbering": "C",
+  "title": [
+    "Technical validation of the Predictive Optimal Water and Energy Irrigation (POWEIr) controller for solar-powered drip irrigation"
+  ],
+  "prefix": "10.1016",
+  "volume": "14",
+  "author": [
+    {
+      "given": "Carolyn",
+      "family": "Sheline",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0629-4164",
+      "authenticated-orcid": false,
+      "given": "Fiona",
+      "family": "Grant",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2667-1593",
+      "authenticated-orcid": false,
+      "given": "Georgia",
+      "family": "van de Zande",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shane",
+      "family": "Pratt",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Samer",
+      "family": "Talozi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ammar",
+      "family": "Namarneh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anas",
+      "family": "Mansouri",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ahmed",
+      "family": "Wifaya",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5148-8614",
+      "authenticated-orcid": false,
+      "given": "Vinay",
+      "family": "Nangia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8037-1690",
+      "authenticated-orcid": false,
+      "given": "Susan",
+      "family": "Amrose",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Amos G.",
+      "family": "Winter V",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0001",
+      "series-title": "The Sustainable Development Goals Report 2023: Special Edition",
+      "author": "UN",
+      "year": "2023"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0002",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jclepro.2020.124999",
+      "article-title": "Smallholder farmers\u2019 adaptation to climate change and its potential contribution to UN\u2019s sustainable development goals of zero hunger and no poverty",
+      "volume": "281",
+      "author": "Khanal",
+      "year": "2021",
+      "journal-title": "J. Clean. Prod."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.atech.2026.102147_bib0003",
+      "doi-asserted-by": "crossref",
+      "first-page": "805",
+      "DOI": "10.1038/s41893-019-0352-9",
+      "article-title": "Six transformations to achieve the sustainable development goals",
+      "volume": "2",
+      "author": "Sachs",
+      "year": "2019",
+      "journal-title": "Nat. Sustain."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0004",
+      "unstructured": "United Nations Global Sustainable Development Goal (SDG) Indicators Data Platform, (2023), (https://unstats.un.org/sdgs/dataportal). [Accessed: 2023-09-30]."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0005",
+      "unstructured": "Food and Agriculture Organization of the United Nations Data Platform, (2010), (https://www.fao.org/faostat). [Accessed: 2010-09-30]."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.atech.2026.102147_bib0006",
+      "doi-asserted-by": "crossref",
+      "first-page": "198",
+      "DOI": "10.1038/s43016-021-00225-9",
+      "article-title": "Food systems are responsible for a third of global anthropogenic GHG emissions",
+      "volume": "2",
+      "author": "Crippa",
+      "year": "2021",
+      "journal-title": "Nat. Food"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0007",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.rser.2022.112098",
+      "article-title": "Energy use in open-field agriculture in the EU: a critical review recommending energy efficiency measures and renewable energy sources adoption",
+      "volume": "158",
+      "author": "Paris",
+      "year": "2022",
+      "journal-title": "Renew. Sustain. Energy Rev."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0008",
+      "series-title": "Beyond Scarcity: Water Security in the Middle East and North Africa",
+      "author": "Bank",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0009",
+      "series-title": "Renewable Energy for Agri-Food Systems \u2013 Towards the Sustainable Development Goals and the Paris agreement",
+      "author": "IRENA and FAO",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "256",
+      "DOI": "10.1126/science.adi9497",
+      "article-title": "Risks from solar-powered groundwater irrigation",
+      "volume": "383",
+      "author": "Balasubramanya",
+      "year": "2024",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0011",
+      "unstructured": "GeoFactbook: World Facts and Statistics, \u201cIrrigated Land 2025\u201d, 2026, (https://geofactbook.com/fact/irrigated-land/2025). [Accessed 31-03-2026]."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0012",
+      "unstructured": "A. Dutta, Solar promises in parched fields: is PM-KUSUM India\u2019s quiet agricultural revolution(2026). [Accessed 31-03-2026]."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0013",
+      "unstructured": "India Ministry of New and Renewable Energy, \u201cPM-KUSUM Benefits Reach Over 21.77 Lakh Farmers Across the Country\u201d, 2026, (Press releas https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244667%26reg=3%26lang=2). [Accessed 31-03-2026]."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.atech.2026.102147_bib0014",
+      "doi-asserted-by": "crossref",
+      "first-page": "3073",
+      "DOI": "10.5194/hess-19-3073-2015",
+      "article-title": "Water savings potentials of irrigation systems: global simulation of processes and linkages",
+      "volume": "19",
+      "author": "J\u00e4germeyr",
+      "year": "2015",
+      "journal-title": "Hydrol. Earth Syst. Sci."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.atech.2026.102147_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "1733",
+      "DOI": "10.3390/w15091733",
+      "article-title": "Review on drip irrigation: impact on crop yield, quality, and water productivity in China",
+      "volume": "15",
+      "author": "Yang",
+      "year": "2023",
+      "journal-title": "Water"
+    },
+    {
+      "issue": "19",
+      "key": "10.1016/j.atech.2026.102147_bib0016",
+      "doi-asserted-by": "crossref",
+      "first-page": "8402",
+      "DOI": "10.3390/su16198402",
+      "article-title": "Design and evaluation of a precision irrigation tool\u2019s human-machine interaction to bring water-and energy-efficient irrigation to resource-constrained farmers",
+      "volume": "16",
+      "author": "Van de Zande",
+      "year": "2024",
+      "journal-title": "Sustainability"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.atech.2026.102147_bib0017",
+      "doi-asserted-by": "crossref",
+      "first-page": "554",
+      "DOI": "10.3390/agriculture15050554",
+      "article-title": "Energy-efficient smart irrigation technologies: a pathway to water and energy sustainability in agriculture",
+      "volume": "15",
+      "author": "Daraz",
+      "year": "2025",
+      "journal-title": "Agriculture"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0018",
+      "article-title": "Designing a predictive optimal water and energy irrigation (POWEIr) controller for solar-powered drip irrigation systems in resource-constrained contexts",
+      "author": "Sheline",
+      "year": "2024",
+      "journal-title": "Appl. Energy"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0019",
+      "series-title": "Innovative Biosystems Engineering for Sustainable Agriculture, Forestry and Food Production",
+      "first-page": "585",
+      "article-title": "Does precision photovoltaic irrigation represent a sustainable alternative to traditional systems?",
+      "author": "Todde",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "670",
+      "DOI": "10.1016/j.jclepro.2017.12.093",
+      "article-title": "Coupling irrigation scheduling with solar energy production in a smart irrigation management system",
+      "volume": "175",
+      "author": "Merida Garcia",
+      "year": "2018",
+      "journal-title": "J. Clean. Prod."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0021",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.esr.2024.101294",
+      "article-title": "Barriers to the uptake of solar-powered irrigation by smallholder farmers in sub-saharan Africa: a review",
+      "volume": "51",
+      "author": "Durga",
+      "year": "2024",
+      "journal-title": "Energy Strategy Rev."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0022",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.esr.2026.102094",
+      "article-title": "Economic feasibility and farmers\u2019 willingness to adopt solar-powered irrigation pumps (SPIPs) for self-reliance",
+      "volume": "64",
+      "author": "Hebsale Mallappa",
+      "year": "2026",
+      "journal-title": "Energy Strategy Rev."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0023",
+      "article-title": "Artificial intelligence-driven solar smart irrigation for sustainable agriculture: trends, challenges, and SDG implications - A systematic review",
+      "volume": "12",
+      "author": "Nurmalitasari",
+      "year": "2025",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.atech.2026.102147_bib0024",
+      "doi-asserted-by": "crossref",
+      "first-page": "393",
+      "DOI": "10.1080/07900627.2015.1020146",
+      "article-title": "To what end? Drip irrigation and the water-energy-food nexus in Morocco",
+      "volume": "31",
+      "author": "Jobbins",
+      "year": "2015",
+      "journal-title": "Int. J. Water Resour. Dev."
+    },
+    {
+      "issue": "47",
+      "key": "10.1016/j.atech.2026.102147_bib0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "18215",
+      "DOI": "10.1073/pnas.0805554105",
+      "article-title": "Water conservation in irrigation can increase water use",
+      "volume": "105",
+      "author": "Ward",
+      "year": "2008",
+      "journal-title": "Proc. Natl. Acad. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0026",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1007/s00271-014-0438-0",
+      "article-title": "Making the user visible: analysing irrigation practices and farmers\u2019 logic to explain actual drip irrigation performance",
+      "volume": "32",
+      "author": "Benouniche",
+      "year": "2014",
+      "journal-title": "Irrig. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0027",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.agwat.2021.107324",
+      "article-title": "Smart irrigation monitoring and control strategies for improving water use efficiency in precision agriculture: a review",
+      "volume": "260",
+      "author": "Bwambale",
+      "year": "2022",
+      "journal-title": "Agric. Water Manag."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0028",
+      "series-title": "Volume 6: 34th International Conference on Design Theory and Methodology (DTM)",
+      "article-title": "Evaluating the potential for a novel irrigation system controller to be adopted by medium-scale contract farmers in East Africa",
+      "author": "Van de Zande",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0029",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2020.105441",
+      "article-title": "A review on monitoring and advanced control strategies for precision irrigation",
+      "volume": "173",
+      "author": "Abioye",
+      "year": "2020",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.atech.2026.102147_bib0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "137",
+      "DOI": "10.3390/computers15020137",
+      "article-title": "Agroclimatic sensing, communication, and computational systems-based methods and technologies for precision irrigation management: current state and prospects",
+      "volume": "15",
+      "author": "Sarr",
+      "year": "2026",
+      "journal-title": "Computers"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0031",
+      "series-title": "Leveraging Automation in Agriculture for Transforming Agrifood Systems",
+      "article-title": "The state of food and agriculture 2022",
+      "author": "FAO",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0032",
+      "series-title": "2025 International Conference on Big Data, Knowledge and Control Systems Engineering (BdKCSE)",
+      "first-page": "1",
+      "article-title": "Smart irrigation for precision agriculture: a pathway to sustainable farming in low-income regions",
+      "author": "Kasereka",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0033",
+      "article-title": "Artificial intelligence of things (AIoT) for precision agriculture: applications in smart irrigation, nutrient and disease management",
+      "volume": "12",
+      "author": "Bayar",
+      "year": "2025",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0034",
+      "article-title": "A review of model predictive control in precision agriculture",
+      "volume": "10",
+      "author": "Bwambale",
+      "year": "2025",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0035",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2024.109230",
+      "article-title": "Sensitivity study of the predictive optimal water and energy irrigation (POWEIr) controller\u2019s schedules for sustainable agriculture systems in resource-constrained contexts",
+      "author": "Sheline",
+      "year": "2024",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0036",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2020.105953",
+      "article-title": "A model predictive controller for precision irrigation using discrete lagurre networks",
+      "volume": "181",
+      "author": "Abioye",
+      "year": "2021",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0037",
+      "doi-asserted-by": "crossref",
+      "first-page": "104",
+      "DOI": "10.1016/j.compag.2018.06.004",
+      "article-title": "Model predictive control and its application in agriculture: a review",
+      "volume": "151",
+      "author": "Ding",
+      "year": "2018",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0038",
+      "doi-asserted-by": "crossref",
+      "first-page": "40",
+      "DOI": "10.1016/j.envsoft.2015.12.012",
+      "article-title": "Irrigation control based on model predictive control (MPC): formulation of theory and validation using weather forecast data and AQUACROP model",
+      "volume": "78",
+      "author": "Delgoda",
+      "year": "2016",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "issue": "18",
+      "key": "10.1016/j.atech.2026.102147_bib0039",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.heliyon.2024.e38095",
+      "article-title": "Towards a modelling, optimization and predictive control framework for smart irrigation",
+      "volume": "10",
+      "author": "Bwambale",
+      "year": "2024",
+      "journal-title": "Heliyon"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.atech.2026.102147_bib0040",
+      "doi-asserted-by": "crossref",
+      "first-page": "527",
+      "DOI": "10.3390/agriculture15050527",
+      "article-title": "Model predictive control of adaptive irrigation decisions incorporating rainfall intensity and soil properties",
+      "volume": "15",
+      "author": "Liu",
+      "year": "2025",
+      "journal-title": "Agriculture"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0041",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1155/2016/9784071",
+      "article-title": "Sensor-based model driven control strategy for precision irrigation",
+      "volume": "2016",
+      "author": "Lozoya",
+      "year": "2016",
+      "journal-title": "J. Sens."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.atech.2026.102147_bib0042",
+      "doi-asserted-by": "crossref",
+      "first-page": "2855",
+      "DOI": "10.1007/s11269-013-0319-y",
+      "article-title": "Optimal operation of pressurized irrigation networks with several supply sources",
+      "volume": "27",
+      "author": "Fern\u00e1ndez Garc\u00eda",
+      "year": "2013",
+      "journal-title": "Water Resour. Manag."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0043",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.jenvman.2012.06.034",
+      "article-title": "Impacts of irrigation network sectoring as an energy saving measure on olive grove production",
+      "volume": "111",
+      "author": "Navarro Navajas",
+      "year": "2012",
+      "journal-title": "J. Environ. Manag."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0044",
+      "series-title": "\u201dMastering the Requirements Process: Getting Requirements Right\u201d",
+      "author": "Robertson",
+      "year": "2012"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0045",
+      "series-title": "Product Design and Development",
+      "author": "Ulrich",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0046",
+      "series-title": "National Water Strategy 2023\u20132040",
+      "year": "2023"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0047",
+      "series-title": "Generation Green 2020\u20132030",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0048",
+      "series-title": "Proceedings of the International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
+      "article-title": "Water savings and user-centered validation of an automatic scheduling-manual operation (AS-MO) irrigation tool: a case study on a Jordanian farm",
+      "author": "Van de Zande",
+      "year": "2024"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0049",
+      "doi-asserted-by": "crossref",
+      "first-page": "342",
+      "DOI": "10.1126/science.aav7274",
+      "article-title": "Advances in weather prediction",
+      "volume": "363",
+      "author": "Alley",
+      "year": "2019",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0050",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1088/1748-9326/ab4dfe",
+      "article-title": "Identifying user needs for weather and climate services to enhance resilience to climate shocks in sub-Saharan Africa",
+      "volume": "14",
+      "author": "Nkiaka",
+      "year": "2019",
+      "journal-title": "Environ. Res. Lett."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.atech.2026.102147_bib0051",
+      "doi-asserted-by": "crossref",
+      "first-page": "E909",
+      "DOI": "10.1175/BAMS-D-21-0262.1",
+      "article-title": "Advancing weather and climate forecasting for our changing world",
+      "volume": "104",
+      "author": "Brunet",
+      "year": "2023",
+      "journal-title": "Bull. Am. Meteorol. Soc."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0052",
+      "series-title": "Weathering the Change: How to Improve Hydromet Services in Developing Countries?",
+      "author": "Rogers",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0053",
+      "series-title": "3B: 47th Design Automation Conference (DAC)",
+      "article-title": "Machine learning method for forecasting weather needed for crop water demand estimations in low-resource settings using a case study in Morocco",
+      "author": "Sheline",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0054",
+      "series-title": "Crop evapotranspiration: guidlines for computing crop water requirements",
+      "author": "Allen",
+      "year": "1998"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0055",
+      "series-title": "Crop yield response to water",
+      "author": "Steduto",
+      "year": "2012"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0056",
+      "series-title": "Yield response to water",
+      "author": "Doorenbos",
+      "year": "1979"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0057",
+      "doi-asserted-by": "crossref",
+      "first-page": "73",
+      "DOI": "10.1016/0379-6787(88)90059-2",
+      "article-title": "Computer simulation of the effects of electrical mismatches in photovoltaic cell interconnection circuits",
+      "volume": "25",
+      "author": "Bishop",
+      "year": "1988",
+      "journal-title": "Sol. Cells"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.atech.2026.102147_bib0058",
+      "doi-asserted-by": "crossref",
+      "first-page": "78",
+      "DOI": "10.1016/j.solener.2005.06.010",
+      "article-title": "Improvement and validation of a model for photovoltaic array performance",
+      "volume": "80",
+      "author": "De Soto",
+      "year": "2006",
+      "journal-title": "Sol. Energy"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0059",
+      "unstructured": "S. Gautam, Time Series Forecasting of Solar Radiation, 2021, (https://towardsdatascience.com/time-series-forecasting-of-solar-radiation-294b2a0c94e5). [Accessed: 2021-12-01]."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0060",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.energy.2019.07.168",
+      "article-title": "Day-ahead power forecasting in a large-scale photovoltaic plant based on weather classification using LSTM",
+      "volume": "187",
+      "author": "Gao",
+      "year": "2019",
+      "journal-title": "Energy"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0061",
+      "doi-asserted-by": "crossref",
+      "first-page": "461",
+      "DOI": "10.1016/j.energy.2018.01.177",
+      "article-title": "Hourly day-ahead solar irradiance prediction using weather forecasts by LSTM",
+      "volume": "148",
+      "author": "Qing",
+      "year": "2018",
+      "journal-title": "Energy"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0062",
+      "unstructured": "Keras, 2021, (https://keras.io/). [Accessed: 2021-11-30]."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0063",
+      "unstructured": "D.P. Kingma, J. Ba, Adam: a method for stochastic optimization, (2014). arXiv: 1412.6980."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.atech.2026.102147_bib0064",
+      "doi-asserted-by": "crossref",
+      "first-page": "217",
+      "DOI": "10.1007/s00271-022-00771-5",
+      "article-title": "Analytical model for predicting activation pressure and flow rate of pressure-compensating inline drip emitters and its use in low-pressure emitter design",
+      "volume": "40",
+      "author": "Sokol",
+      "year": "2022",
+      "journal-title": "Irrig. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0065",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.apenergy.2022.119563",
+      "article-title": "Creating a solar-powered drip irrigation optimal performance model (SDrOP) to lower the cost of drip irrigation systems for smallholder farmers",
+      "volume": "323",
+      "author": "Grant",
+      "year": "2022",
+      "journal-title": "Appl. Energy"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0066",
+      "series-title": "Volume 11B: 46th Design Automation Conference (DAC)",
+      "article-title": "Validation of an analytical model to lower the cost of solar-powered drip irrigation systems for smallholder farmers in the MENA region",
+      "author": "Grant",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0067",
+      "series-title": "Product Architectures for Solar-Powered Drip Irrigation (SPDI) Systems in the Middle East and North Africa",
+      "author": "Grant",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0068",
+      "unstructured": "L.E. Williams, Irrigation Scheduling: Use of Reference ET (ETo) and Crop Coefficients (Kc), 2019, (UC Davis Viticulture and Enology, Kearney Agricultural Research and Extension Center). Workshop presentation, https://wineserver.ucdavis.edu/sites/g/files/dgvnsk2676/files/inline-files/1%20LEW%20Irrigation%20Shortcourse%20Napa%202019.pdf."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0069",
+      "first-page": "313",
+      "article-title": "Response of okra to water stress",
+      "volume": "24",
+      "author": "Unlukara",
+      "year": "2019",
+      "journal-title": "Mustafa Kemal \u201dUniv. Tar/Bilim. Derg."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.atech.2026.102147_bib0070",
+      "first-page": "2225",
+      "article-title": "Response of okra (Abelmoschus Esculentus l. Yalova Akk\u00f6y-41) to different irrigation and fertigation levels",
+      "volume": "8",
+      "author": "Ayas",
+      "year": "2020",
+      "journal-title": "Turk. J. Agric.-Food Sci. Technol."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.atech.2026.102147_bib0071",
+      "doi-asserted-by": "crossref",
+      "first-page": "121",
+      "DOI": "10.54302/mausam.v61i1.783",
+      "article-title": "Crop coefficient and water requirement of Okra (Abelmoschus Esculentus L. Moench)",
+      "volume": "61",
+      "author": "Patil",
+      "year": "2010",
+      "journal-title": "Mausam"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0072",
+      "unstructured": "R. Folea, Click PLC: Temperature PID Tuning Resource Page, 2021. https://library.automationdirect.com/click-plc-temperature-pid-tuning-resource-page/."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0073",
+      "unstructured": "System Identification: Identify Models of Dynamic Systems From Measured Data - MATLAB, 2026. https://www.mathworks.com/help/ident/ref/systemidentification-app.html?s_tid=srchtitle_site_search_1_systemidentification."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0074",
+      "series-title": "Feedback Control of Dynamic Systems",
+      "author": "Franklin",
+      "year": "2014"
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.atech.2026.102147_bib0075",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.32473/edis-hs1222-2013",
+      "article-title": "Minimum number of soil moisture sensors for monitoring and irrigation purposes",
+      "volume": "2013",
+      "author": "Zotarelli",
+      "year": "2013",
+      "journal-title": "Edis"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0076",
+      "series-title": "Water Quality for Agriculture",
+      "volume": "vol. 29",
+      "author": "Ayers",
+      "year": "1985"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.atech.2026.102147_bib0077",
+      "first-page": "144",
+      "article-title": "Biology, yield loss and integrated management of root-knot nematode, Meloidogyne hapla infecting carrot in Nilgiris",
+      "volume": "41",
+      "author": "Anita",
+      "year": "2011",
+      "journal-title": "Indian J. Nematol."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.atech.2026.102147_bib0078",
+      "article-title": "Incidence and population density of plant-parasitic nematodes infecting vegetable crops and associated yield losses in Punjab, Pakistan",
+      "volume": "44",
+      "author": "Anwar",
+      "year": "2012",
+      "journal-title": "Pak. J. Zool."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0079",
+      "series-title": "General Concepts in Integrated Pest and Disease Management",
+      "first-page": "149",
+      "article-title": "Integrated approaches for carrot pests and diseases management",
+      "author": "Davis",
+      "year": "2007"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.atech.2026.102147_bib0080",
+      "first-page": "2812",
+      "article-title": "Assessment of nematode distribution and yield losses in vegetable crops of Western Uttar Pradesh in India",
+      "volume": "4",
+      "author": "Singh",
+      "year": "2015",
+      "journal-title": "Int. J. Sci. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0081",
+      "series-title": "Technical Report",
+      "article-title": "The northern root-knot nematode on carrot, lettuce, and onion in New York",
+      "author": "Widmer",
+      "year": "1999"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0082",
+      "doi-asserted-by": "crossref",
+      "first-page": "258",
+      "DOI": "10.1016/j.agwat.2014.10.015",
+      "article-title": "Investigating the effects of soil moisture sensors positioning and accuracy on soil moisture based drip irrigation scheduling systems",
+      "volume": "148",
+      "author": "Soulis",
+      "year": "2015",
+      "journal-title": "Agric. Water Manag."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0083",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/ird.2735",
+      "article-title": "A review on smart irrigation management strategies and their effect on water savings and crop yield",
+      "author": "Touil",
+      "year": "2022",
+      "journal-title": "Irrig. Drain."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0084",
+      "unstructured": "OpenJS Foundation and ContributorsNode-RED[Online](2023) Available:https://nodered.org."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102147_bib0085",
+      "unstructured": "Influx Data IncInfluxDB(2023) [Online]. Available: https://www.influxdata.com/."
+    }
+  ],
+  "container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375526003679?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375526003679?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        2
+      ]
+    ],
+    "date-time": "2026-09-02T16:55:04Z",
+    "timestamp": 1788368104000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375526003679"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "references-count": 85,
+  "alternative-id": [
+    "S2772375526003679"
+  ],
+  "URL": "https://doi.org/10.1016/j.atech.2026.102147",
+  "relation": {},
+  "ISSN": [
+    "2772-3755"
+  ],
+  "issn-type": [
+    {
+      "value": "2772-3755",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Technical validation of the Predictive Optimal Water and Energy Irrigation (POWEIr) controller for solar-powered drip irrigation",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Smart Agricultural Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.atech.2026.102147",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "\u00a9 2026 The Author(s). Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "102147"
+}

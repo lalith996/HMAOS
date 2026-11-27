@@ -1,0 +1,581 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        9
+      ]
+    ],
+    "date-time": "2026-09-09T13:33:02Z",
+    "timestamp": 1788960782881,
+    "version": "build-2803163510"
+  },
+  "reference-count": 33,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2026-03-01T00:00:00Z",
+        "timestamp": 1772323200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            1
+          ]
+        ],
+        "date-time": "2026-03-01T00:00:00Z",
+        "timestamp": 1772323200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            11
+          ]
+        ],
+        "date-time": "2026-02-11T00:00:00Z",
+        "timestamp": 1770768000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100009092",
+      "name": "Universidad de Alicante",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100009092",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        3
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.atech.2026.101872",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        20
+      ]
+    ],
+    "date-time": "2026-02-20T07:55:57Z",
+    "timestamp": 1771574157000
+  },
+  "page": "101872",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "special_numbering": "C",
+  "title": [
+    "An agent-Based service architecture for smart greenhouses: Telemetry analytics and decision support with RAG-grounded LLM agents"
+  ],
+  "prefix": "10.1016",
+  "volume": "13",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0008-1871-0293",
+      "authenticated-orcid": false,
+      "given": "Sof\u00eda",
+      "family": "Pardo-Pina",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4118-2635",
+      "authenticated-orcid": false,
+      "given": "J\u00f6rn",
+      "family": "Germer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1604-8132",
+      "authenticated-orcid": false,
+      "given": "Ricardo",
+      "family": "Suay-Cort\u00e9s",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9211-7027",
+      "authenticated-orcid": false,
+      "given": "Manuel",
+      "family": "Platero-Horcajadas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3763-4790",
+      "authenticated-orcid": false,
+      "given": "Francisco-Javier",
+      "family": "Ferr\u00e1ndez-Pastor",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "1",
+      "key": "10.1016/j.atech.2026.101872_bib0001",
+      "doi-asserted-by": "crossref",
+      "first-page": "773",
+      "DOI": "10.3390/agriengineering6010044",
+      "article-title": "Design of an Internet of Things (IoT)-Based Photosynthetically Active Radiation (PAR) Monitoring System",
+      "volume": "6",
+      "author": "Hansen",
+      "year": "2024",
+      "journal-title": "AgriEngineering"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0002",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.15837/ijccc.2022.6.5039",
+      "article-title": "Smart Agriculture: IoT-based Greenhouse Monitoring System",
+      "author": "Simo",
+      "year": "2022",
+      "journal-title": "International Journal of Computers Communications and Control"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0003",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2024.109721",
+      "article-title": "Unveiling the potential of sustainable agriculture: a comprehensive survey on the advancement of AI and sensory data for smart greenhouses",
+      "volume": "229",
+      "author": "Al-Qudah",
+      "year": "2025",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0004",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jnca.2024.103905",
+      "article-title": "Artificial Intelligence of Things (AIoT) for smart agriculture: a review of architectures, technologies and solutions",
+      "author": "Muhammed",
+      "year": "2024",
+      "journal-title": "J. Netw. Comput. Appl."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0005",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2025.110335",
+      "article-title": "Learning hidden relationship between environment and control variables for direct control of automated greenhouse using transformer-based model",
+      "volume": "235",
+      "author": "Lee",
+      "year": "2025",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0006",
+      "doi-asserted-by": "crossref",
+      "unstructured": "S. Mansoor, S. Iqbal, S.M. Popescu, S.L. Kim, Y.S. Chung and J.H. Baek, Integration of smart sensors and IOT in precision agriculture: trends, challenges and future prospectives, (2025), Front. Plant Sci10.3389/fpls.2025.1587869.",
+      "DOI": "10.3389/fpls.2025.1587869"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0007",
+      "unstructured": "International Society of Precision Agriculture, Precision Ag Definition, 2024, (Website). Accessed: 2026-01-09, https://www.ispag.org/."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0008",
+      "series-title": "Artificial Intelligence & the Future of Humanity",
+      "first-page": "187",
+      "article-title": "Precision agriculture in the age of AI and nanotechnology: global trends and latin america\u2019s transition",
+      "author": "del Carmen Arreola",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0009",
+      "unstructured": "Sustainability Directory, AI Driven Urban Agriculture Resilience, Scenario (2025). https://www.scenariomag.com/ai-driven-urban-agriculture-resilience."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0010",
+      "first-page": "296",
+      "article-title": "AI-IoT-enabled controlled environment agriculture",
+      "author": "Alkamely",
+      "year": "2021",
+      "journal-title": "Institution of Engineering and Technology"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0011",
+      "article-title": "AI-Powered sensor fault detection for cost-effective smart greenhouses",
+      "volume": "224",
+      "author": "Shekarian",
+      "year": "2024",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "issue": "19",
+      "key": "10.1016/j.atech.2026.101872_bib0012",
+      "doi-asserted-by": "crossref",
+      "first-page": "6134",
+      "DOI": "10.3390/s25196134",
+      "article-title": "Multi-Sensor monitoring, intelligent control, and data processing for smart greenhouse environment management",
+      "volume": "25",
+      "author": "Bicamumakuba",
+      "year": "2025",
+      "journal-title": "Sensors"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0013",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2023.108372",
+      "article-title": "Reinforcement learning versus model predictive control on greenhouse climate control",
+      "volume": "215",
+      "author": "Morcego",
+      "year": "2023",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0014",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.4081/jae.2026.1908",
+      "article-title": "Empowering farmers with artificial intelligence: a retrieval-augmented generation based large language model advisory framework",
+      "author": "Sawant",
+      "year": "2026",
+      "journal-title": "J. Agric. Eng."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0015",
+      "doi-asserted-by": "crossref",
+      "unstructured": "M.T. Hasan, A.A. Khan, M. Saari, V. Bankhele, P. Abrahamsson, Towards AI Evaluation in Domain-Specific RAG Systems: The AgriHubi Case Study, (2026), 10.48550/arXiv.2602.02208.",
+      "DOI": "10.1109/MIPRO70003.2026.11591873"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0016",
+      "article-title": "Advances in intelligent and autonomous greenhouse systems: a comprehensive review of internet of things, artificial intelligence, and robotics integration",
+      "volume": "13",
+      "author": "Al-Najadi",
+      "year": "2026",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0017",
+      "doi-asserted-by": "crossref",
+      "first-page": "2419",
+      "DOI": "10.1016/j.procs.2025.01.302",
+      "article-title": "Digital twin enhanced with machine learning algorithms for irrigation management using sensor data",
+      "volume": "253",
+      "author": "Tancredi",
+      "year": "2025",
+      "journal-title": "Procedia Comput. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0018",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compind.2022.103750",
+      "article-title": "Anomaly detection in smart agriculture systems",
+      "volume": "143",
+      "author": "Catalano",
+      "year": "2022",
+      "journal-title": "Computers in Industry"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0019",
+      "article-title": "IoT In greenhouse automation: controlling climate with smart sensors",
+      "author": "Filchenkova",
+      "year": "2025",
+      "journal-title": "Fordewind.io"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.atech.2026.101872_bib0020",
+      "first-page": "2137",
+      "article-title": "An Artificial Intelligence-Powered Environmental Control System for Resilient and Efficient Greenhouse Farming",
+      "volume": "13",
+      "author": "Lee",
+      "year": "2023",
+      "journal-title": "Agriculture"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0021",
+      "first-page": "2111",
+      "article-title": "Development of IoT smart greenhouse system for hydroponic gardens",
+      "volume": "7",
+      "author": "Austria",
+      "year": "2023",
+      "journal-title": "Int. J. Comput. Sci. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0022",
+      "series-title": "Scientific Journal of Artificial Intelligence and Blockchain Technologies",
+      "article-title": "AI-Driven Predictive Analytics in Precision Agriculture",
+      "author": "Renuka",
+      "year": "2025"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.atech.2026.101872_bib0023",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.55041/IJSREM41160",
+      "article-title": "Low-Code BPM meets IoT: A Framework for Real-Time Industrial Automation",
+      "volume": "8",
+      "author": "Kartheek",
+      "year": "2024",
+      "journal-title": "International Journal of Scientific Research in Engineering and Management"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0024",
+      "series-title": "Chatbot for Promoting Best Crop Management Practices to Rice Farmers in Odisha, India",
+      "author": "Cabrera",
+      "year": "2024"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.atech.2026.101872_bib0025",
+      "first-page": "1",
+      "article-title": "Development of Smart Hydroponics System using AI-based Sensing",
+      "volume": "18",
+      "author": "Putra",
+      "year": "2024",
+      "journal-title": "Jurnal Infotel"
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0026",
+      "article-title": "A comprehensive survey on IoT and AI based applications in different pre-harvest, during-harvest and post-harvest activities of smart agriculture",
+      "volume": "216",
+      "author": "Kasera",
+      "year": "2024",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0027",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.atech.2025.100848",
+      "article-title": "Advancing agriculture through IoT, big data, and AI: a review of smart technologies enabling sustainability",
+      "author": "Ahmed",
+      "year": "2025",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0028",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2025.110603",
+      "article-title": "Prediction and control of greenhouse temperature: methods, applications, and future directions",
+      "volume": "237",
+      "author": "Yu",
+      "year": "2025",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0029",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2023.108537",
+      "article-title": "A multi-model deep learning approach to address prediction imbalances in smart greenhouses",
+      "volume": "216",
+      "author": "Morales-Garcia",
+      "year": "2024",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0030",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3233/ATDE77",
+      "article-title": "A machine learning-based irrigation prediction model for cherry tomatoes in greenhouses: leveraging optimal growth data for precision irrigation",
+      "volume": "237",
+      "author": "Wang",
+      "year": "2025",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0031",
+      "unstructured": "PURECIRCLES Consortium, PURECIRCLES Project (European Project), 2025, (https://purecircles.uni-hohenheim.de/en). Accessed: Aug. 20, 2025."
+    },
+    {
+      "key": "10.1016/j.atech.2026.101872_bib0032",
+      "unstructured": "Solar Cloth, Solar Cloth - Photovoltaic Shading Mesh (Company Website), 2025, (https://www.solar-cloth.com). Accessed: Aug. 20, 2025."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.atech.2026.101872_bib0033",
+      "doi-asserted-by": "crossref",
+      "first-page": "818",
+      "DOI": "10.21273/HORTSCI.18.6.818",
+      "article-title": "Photometric, radiometric, and quantum light units of measure: a review of procedures for interconversion",
+      "volume": "18",
+      "author": "Thimijan",
+      "year": "1983",
+      "journal-title": "HortScience"
+    }
+  ],
+  "container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375526000961?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375526000961?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        13
+      ]
+    ],
+    "date-time": "2026-07-13T20:26:19Z",
+    "timestamp": 1783974379000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375526000961"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        3
+      ]
+    ]
+  },
+  "references-count": 33,
+  "alternative-id": [
+    "S2772375526000961"
+  ],
+  "URL": "https://doi.org/10.1016/j.atech.2026.101872",
+  "relation": {},
+  "ISSN": [
+    "2772-3755"
+  ],
+  "issn-type": [
+    {
+      "value": "2772-3755",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        3
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "An agent-Based service architecture for smart greenhouses: Telemetry analytics and decision support with RAG-grounded LLM agents",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Smart Agricultural Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.atech.2026.101872",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "101872"
+}

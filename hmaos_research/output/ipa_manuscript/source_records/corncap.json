@@ -1,0 +1,379 @@
+{
+  "doi": "10.15482/USDA.ADC/1411953",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.15482%2FUSDA.ADC%2F1411953",
+  "record": {
+    "data": {
+      "id": "10.15482/usda.adc/1411953",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.15482/usda.adc/1411953",
+        "prefix": "10.15482",
+        "suffix": "usda.adc/1411953",
+        "identifiers": [
+          {
+            "identifier": "1411953",
+            "identifierType": "OSTI ID"
+          }
+        ],
+        "alternateIdentifiers": [
+          {
+            "alternateIdentifierType": "OSTI ID",
+            "alternateIdentifier": "1411953"
+          }
+        ],
+        "creators": [
+          {
+            "name": "Abendroth, Lori J.",
+            "nameType": "Personal",
+            "givenName": "Lori J.",
+            "familyName": "Abendroth",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Herzmann, Daryl E.",
+            "nameType": "Personal",
+            "givenName": "Daryl E.",
+            "familyName": "Herzmann",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Chighladze, Giorgi",
+            "nameType": "Personal",
+            "givenName": "Giorgi",
+            "familyName": "Chighladze",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Kladivko, Eileen J.",
+            "nameType": "Personal",
+            "givenName": "Eileen J.",
+            "familyName": "Kladivko",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Helmers, Matthew J.",
+            "nameType": "Personal",
+            "givenName": "Matthew J.",
+            "familyName": "Helmers",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Bowling, Laura",
+            "nameType": "Personal",
+            "givenName": "Laura",
+            "familyName": "Bowling",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Castellano, Michael",
+            "nameType": "Personal",
+            "givenName": "Michael",
+            "familyName": "Castellano",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Cruse, Richard M.",
+            "nameType": "Personal",
+            "givenName": "Richard M.",
+            "familyName": "Cruse",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Dick, Warren A.",
+            "nameType": "Personal",
+            "givenName": "Warren A.",
+            "familyName": "Dick",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Fausey, Norman R.",
+            "nameType": "Personal",
+            "givenName": "Norman R.",
+            "familyName": "Fausey",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Frankenberger, Jane",
+            "nameType": "Personal",
+            "givenName": "Jane",
+            "familyName": "Frankenberger",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Gassmann, Aaron J.",
+            "nameType": "Personal",
+            "givenName": "Aaron J.",
+            "familyName": "Gassmann",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Kravchenko, Alexandra",
+            "nameType": "Personal",
+            "givenName": "Alexandra",
+            "familyName": "Kravchenko",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Lal, Rattan",
+            "nameType": "Personal",
+            "givenName": "Rattan",
+            "familyName": "Lal",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Lauer, Joseph G.",
+            "nameType": "Personal",
+            "givenName": "Joseph G.",
+            "familyName": "Lauer",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Mueller, Daren S.",
+            "nameType": "Personal",
+            "givenName": "Daren S.",
+            "familyName": "Mueller",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Nafziger, Emerson D.",
+            "nameType": "Personal",
+            "givenName": "Emerson D.",
+            "familyName": "Nafziger",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Nkongolo, Nsalambi",
+            "nameType": "Personal",
+            "givenName": "Nsalambi",
+            "familyName": "Nkongolo",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "O'Neal, Matthew",
+            "nameType": "Personal",
+            "givenName": "Matthew",
+            "familyName": "O'Neal",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Sawyer, John E.",
+            "nameType": "Personal",
+            "givenName": "John E.",
+            "familyName": "Sawyer",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Scharf, Peter",
+            "nameType": "Personal",
+            "givenName": "Peter",
+            "familyName": "Scharf",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Strock, Jeffrey S.",
+            "nameType": "Personal",
+            "givenName": "Jeffrey S.",
+            "familyName": "Strock",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Villamil, Maria B.",
+            "nameType": "Personal",
+            "givenName": "Maria B.",
+            "familyName": "Villamil",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Sustainable Corn CAP Research Data (USDA-NIFA Award No. 2011-68002-30190)"
+          }
+        ],
+        "publisher": "National Agricultural Library - ARS - USDA",
+        "container": {},
+        "publicationYear": 2016,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2016",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Dataset",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [],
+        "descriptions": [
+          {
+            "description": "The Sustainable Corn CAP (Cropping Systems Coordinated Agricultural Project: Climate Change, Mitigation, and Adaptation in Corn-based Cropping Systems) was a multi-state transdisciplinary project supported by the USDA National Institute of Food and Agriculture (Award No. 2011-68002-30190). The field research experiments examined corn-based cropping systems in the U.S. Corn Belt region and potential farm-level adaptation practices to increase resilience to current and predicted impacts of climate change. Research data were collected from 2011 to 2015 at research sites in 8 states: Illinois, Indiana, Iowa, Michigan, Minnesota, Missouri, Ohio, and Wisconsin. The research coverage area spanned 95.3\u00b0W to 81.9\u00b0W and 38.5\u00b0N to 44.7\u00b0N. Research sites encompassed a varying set of management practices including crop rotation, cover crop, tillage, drainage, and nitrogen management, with several sites having landscape position incorporated as an additional treatment. These treatments were typically arranged in a randomized complete block design as a complete factorial or main-split plot block with 3 to 4 replications per site. It should be noted that none of the sites were identical in terms of treatment structure and data collected as sites were a combination of previously and newly established experiments that aligned with project research goals. The dataset contain agronomic, soil, water, greenhouse gas, crop disease, and pest data collected from 30 sites. Standardized protocols were developed and followed by the project team for estimating C, N, and water footprints of corn production in the region and performing baseline monitoring. Variables measured during the five-year period include: grain and biomass yield, C and N content in crop grain and vegetation, soil water moisture and temperature, C and N concentration in soil, greenhouse gas fluxes, drainage water quality and quantity, groundwater table and others. Hourly or sub-hourly weather data are also provided for each location. In addition, the dataset includes site description (e.g. site location, plot area, soil type), field management information (e.g. planting, harvesting, tillage and fertilizer application dates, seeding rate, fertilizer and pesticide type and application rate), and experimental design (e.g. plot layouts, experimental treatments, variables measured). Users can query and download data from the Sustainable Corn CAP research web-accessible application. In addition to the data, the web tool also provides a list of over 100 referred journal articles as well as theses and dissertations related to the dataset. Other project-related materials such as fact sheets, videos, and extension publications are available for free download through the Iowa State University Extension and Outreach website.",
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48cmVzb3VyY2UgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeG1sbnM9Imh0dHA6Ly9kYXRhY2l0ZS5vcmcvc2NoZW1hL2tlcm5lbC00IiB4c2k6c2NoZW1hTG9jYXRpb249Imh0dHA6Ly9kYXRhY2l0ZS5vcmcvc2NoZW1hL2tlcm5lbC00IGh0dHA6Ly9zY2hlbWEuZGF0YWNpdGUub3JnL21ldGEva2VybmVsLTQvbWV0YWRhdGEueHNkIj48aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNTQ4Mi9VU0RBLkFEQy8xNDExOTUzPC9pZGVudGlmaWVyPjxjcmVhdG9ycz48Y3JlYXRvcj48Y3JlYXRvck5hbWU+QWJlbmRyb3RoLCBMb3JpIEouPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkhlcnptYW5uLCBEYXJ5bCBFLjwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5DaGlnaGxhZHplLCBHaW9yZ2k8L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+S2xhZGl2a28sIEVpbGVlbiBKLjwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5IZWxtZXJzLCBNYXR0aGV3IEouPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkJvd2xpbmcsIExhdXJhPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkNhc3RlbGxhbm8sIE1pY2hhZWw8L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+Q3J1c2UsIFJpY2hhcmQgTS48L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+RGljaywgV2FycmVuIEEuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkZhdXNleSwgTm9ybWFuIFIuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkZyYW5rZW5iZXJnZXIsIEphbmU8L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+R2Fzc21hbm4sIEFhcm9uIEouPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPktyYXZjaGVua28sIEFsZXhhbmRyYTwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5MYWwsIFJhdHRhbjwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5MYXVlciwgSm9zZXBoIEcuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPk11ZWxsZXIsIERhcmVuIFMuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPk5hZnppZ2VyLCBFbWVyc29uIEQuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPk5rb25nb2xvLCBOc2FsYW1iaTwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5PJmFwb3M7TmVhbCwgTWF0dGhldzwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5TYXd5ZXIsIEpvaG4gRS48L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+U2NoYXJmLCBQZXRlcjwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5TdHJvY2ssIEplZmZyZXkgUy48L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+VmlsbGFtaWwsIE1hcmlhIEIuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PC9jcmVhdG9ycz48dGl0bGVzPjx0aXRsZT5TdXN0YWluYWJsZSBDb3JuIENBUCBSZXNlYXJjaCBEYXRhIChVU0RBLU5JRkEgQXdhcmQgTm8uIDIwMTEtNjgwMDItMzAxOTApPC90aXRsZT48L3RpdGxlcz48cHVibGlzaGVyPk5hdGlvbmFsIEFncmljdWx0dXJhbCBMaWJyYXJ5IC0gQVJTIC0gVVNEQTwvcHVibGlzaGVyPjxwdWJsaWNhdGlvblllYXI+MjAxNjwvcHVibGljYXRpb25ZZWFyPjxsYW5ndWFnZT5lbjwvbGFuZ3VhZ2U+PHN1YmplY3RzPjxzdWJqZWN0Pjwvc3ViamVjdD48L3N1YmplY3RzPjxhbHRlcm5hdGVJZGVudGlmaWVycz48YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iT1NUSSBJRCI+MTQxMTk1MzwvYWx0ZXJuYXRlSWRlbnRpZmllcj48L2FsdGVybmF0ZUlkZW50aWZpZXJzPjxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+RGF0YXNldDwvcmVzb3VyY2VUeXBlPjxkZXNjcmlwdGlvbnM+PGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoZSBTdXN0YWluYWJsZSBDb3JuIENBUCAoQ3JvcHBpbmcgU3lzdGVtcyBDb29yZGluYXRlZCBBZ3JpY3VsdHVyYWwgUHJvamVjdDogQ2xpbWF0ZSBDaGFuZ2UsIE1pdGlnYXRpb24sIGFuZCBBZGFwdGF0aW9uIGluIENvcm4tYmFzZWQgQ3JvcHBpbmcgU3lzdGVtcykgd2FzIGEgbXVsdGktc3RhdGUgdHJhbnNkaXNjaXBsaW5hcnkgcHJvamVjdCBzdXBwb3J0ZWQgYnkgdGhlIFVTREEgTmF0aW9uYWwgSW5zdGl0dXRlIG9mIEZvb2QgYW5kIEFncmljdWx0dXJlIChBd2FyZCBOby4gMjAxMS02ODAwMi0zMDE5MCkuIFRoZSBmaWVsZCByZXNlYXJjaCBleHBlcmltZW50cyBleGFtaW5lZCBjb3JuLWJhc2VkIGNyb3BwaW5nIHN5c3RlbXMgaW4gdGhlIFUuUy4gQ29ybiBCZWx0IHJlZ2lvbiBhbmQgcG90ZW50aWFsIGZhcm0tbGV2ZWwgYWRhcHRhdGlvbiBwcmFjdGljZXMgdG8gaW5jcmVhc2UgcmVzaWxpZW5jZSB0byBjdXJyZW50IGFuZCBwcmVkaWN0ZWQgaW1wYWN0cyBvZiBjbGltYXRlIGNoYW5nZS4gUmVzZWFyY2ggZGF0YSB3ZXJlIGNvbGxlY3RlZCBmcm9tIDIwMTEgdG8gMjAxNSBhdCByZXNlYXJjaCBzaXRlcyBpbiA4IHN0YXRlczogSWxsaW5vaXMsIEluZGlhbmEsIElvd2EsIE1pY2hpZ2FuLCBNaW5uZXNvdGEsIE1pc3NvdXJpLCBPaGlvLCBhbmQgV2lzY29uc2luLiBUaGUgcmVzZWFyY2ggY292ZXJhZ2UgYXJlYSBzcGFubmVkIDk1LjPCsFcgdG8gODEuOcKwVyBhbmQgMzguNcKwTiB0byA0NC43wrBOLiBSZXNlYXJjaCBzaXRlcyBlbmNvbXBhc3NlZCBhIHZhcnlpbmcgc2V0IG9mIG1hbmFnZW1lbnQgcHJhY3RpY2VzIGluY2x1ZGluZyBjcm9wIHJvdGF0aW9uLCBjb3ZlciBjcm9wLCB0aWxsYWdlLCBkcmFpbmFnZSwgYW5kIG5pdHJvZ2VuIG1hbmFnZW1lbnQsIHdpdGggc2V2ZXJhbCBzaXRlcyBoYXZpbmcgbGFuZHNjYXBlIHBvc2l0aW9uIGluY29ycG9yYXRlZCBhcyBhbiBhZGRpdGlvbmFsIHRyZWF0bWVudC4gVGhlc2UgdHJlYXRtZW50cyB3ZXJlIHR5cGljYWxseSBhcnJhbmdlZCBpbiBhIHJhbmRvbWl6ZWQgY29tcGxldGUgYmxvY2sgZGVzaWduIGFzIGEgY29tcGxldGUgZmFjdG9yaWFsIG9yIG1haW4tc3BsaXQgcGxvdCBibG9jayB3aXRoIDMgdG8gNCByZXBsaWNhdGlvbnMgcGVyIHNpdGUuIEl0IHNob3VsZCBiZSBub3RlZCB0aGF0IG5vbmUgb2YgdGhlIHNpdGVzIHdlcmUgaWRlbnRpY2FsIGluIHRlcm1zIG9mIHRyZWF0bWVudCBzdHJ1Y3R1cmUgYW5kIGRhdGEgY29sbGVjdGVkIGFzIHNpdGVzIHdlcmUgYSBjb21iaW5hdGlvbiBvZiBwcmV2aW91c2x5IGFuZCBuZXdseSBlc3RhYmxpc2hlZCBleHBlcmltZW50cyB0aGF0IGFsaWduZWQgd2l0aCBwcm9qZWN0IHJlc2VhcmNoIGdvYWxzLiBUaGUgZGF0YXNldCBjb250YWluIGFncm9ub21pYywgc29pbCwgd2F0ZXIsIGdyZWVuaG91c2UgZ2FzLCBjcm9wIGRpc2Vhc2UsIGFuZCBwZXN0IGRhdGEgY29sbGVjdGVkIGZyb20gMzAgc2l0ZXMuIFN0YW5kYXJkaXplZCBwcm90b2NvbHMgd2VyZSBkZXZlbG9wZWQgYW5kIGZvbGxvd2VkIGJ5IHRoZSBwcm9qZWN0IHRlYW0gZm9yIGVzdGltYXRpbmcgQywgTiwgYW5kIHdhdGVyIGZvb3RwcmludHMgb2YgY29ybiBwcm9kdWN0aW9uIGluIHRoZSByZWdpb24gYW5kIHBlcmZvcm1pbmcgYmFzZWxpbmUgbW9uaXRvcmluZy4gVmFyaWFibGVzIG1lYXN1cmVkIGR1cmluZyB0aGUgZml2ZS15ZWFyIHBlcmlvZCBpbmNsdWRlOiBncmFpbiBhbmQgYmlvbWFzcyB5aWVsZCwgQyBhbmQgTiBjb250ZW50IGluIGNyb3AgZ3JhaW4gYW5kIHZlZ2V0YXRpb24sIHNvaWwgd2F0ZXIgbW9pc3R1cmUgYW5kIHRlbXBlcmF0dXJlLCBDIGFuZCBOIGNvbmNlbnRyYXRpb24gaW4gc29pbCwgZ3JlZW5ob3VzZSBnYXMgZmx1eGVzLCBkcmFpbmFnZSB3YXRlciBxdWFsaXR5IGFuZCBxdWFudGl0eSwgZ3JvdW5kd2F0ZXIgdGFibGUgYW5kIG90aGVycy4gSG91cmx5IG9yIHN1Yi1ob3VybHkgd2VhdGhlciBkYXRhIGFyZSBhbHNvIHByb3ZpZGVkIGZvciBlYWNoIGxvY2F0aW9uLiBJbiBhZGRpdGlvbiwgdGhlIGRhdGFzZXQgaW5jbHVkZXMgc2l0ZSBkZXNjcmlwdGlvbiAoZS5nLiBzaXRlIGxvY2F0aW9uLCBwbG90IGFyZWEsIHNvaWwgdHlwZSksIGZpZWxkIG1hbmFnZW1lbnQgaW5mb3JtYXRpb24gKGUuZy4gcGxhbnRpbmcsIGhhcnZlc3RpbmcsIHRpbGxhZ2UgYW5kIGZlcnRpbGl6ZXIgYXBwbGljYXRpb24gZGF0ZXMsIHNlZWRpbmcgcmF0ZSwgZmVydGlsaXplciBhbmQgcGVzdGljaWRlIHR5cGUgYW5kIGFwcGxpY2F0aW9uIHJhdGUpLCBhbmQgZXhwZXJpbWVudGFsIGRlc2lnbiAoZS5nLiBwbG90IGxheW91dHMsIGV4cGVyaW1lbnRhbCB0cmVhdG1lbnRzLCB2YXJpYWJsZXMgbWVhc3VyZWQpLiBVc2VycyBjYW4gcXVlcnkgYW5kIGRvd25sb2FkIGRhdGEgZnJvbSB0aGUgU3VzdGFpbmFibGUgQ29ybiBDQVAgcmVzZWFyY2ggd2ViLWFjY2Vzc2libGUgYXBwbGljYXRpb24uIEluIGFkZGl0aW9uIHRvIHRoZSBkYXRhLCB0aGUgd2ViIHRvb2wgYWxzbyBwcm92aWRlcyBhIGxpc3Qgb2Ygb3ZlciAxMDAgcmVmZXJyZWQgam91cm5hbCBhcnRpY2xlcyBhcyB3ZWxsIGFzIHRoZXNlcyBhbmQgZGlzc2VydGF0aW9ucyByZWxhdGVkIHRvIHRoZSBkYXRhc2V0LiBPdGhlciBwcm9qZWN0LXJlbGF0ZWQgbWF0ZXJpYWxzIHN1Y2ggYXMgZmFjdCBzaGVldHMsIHZpZGVvcywgYW5kIGV4dGVuc2lvbiBwdWJsaWNhdGlvbnMgYXJlIGF2YWlsYWJsZSBmb3IgZnJlZSBkb3dubG9hZCB0aHJvdWdoIHRoZSBJb3dhIFN0YXRlIFVuaXZlcnNpdHkgRXh0ZW5zaW9uIGFuZCBPdXRyZWFjaCB3ZWJzaXRlLjwvZGVzY3JpcHRpb24+PC9kZXNjcmlwdGlvbnM+PC9yZXNvdXJjZT4=",
+        "url": "https://data.nal.usda.gov/dataset/sustainable-corn-cap-research-data-usda-nifa-award-no-2011-68002-30190",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": null,
+        "source": null,
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 9,
+        "viewsOverTime": [
+          {
+            "yearMonth": "2025-06",
+            "total": 4
+          },
+          {
+            "yearMonth": "2025-08",
+            "total": 1
+          },
+          {
+            "yearMonth": "2025-10",
+            "total": 1
+          },
+          {
+            "yearMonth": "2026-07",
+            "total": 1
+          },
+          {
+            "yearMonth": "2026-08",
+            "total": 2
+          }
+        ],
+        "downloadCount": 2,
+        "downloadsOverTime": [
+          {
+            "yearMonth": "2025-06",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-08",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-10",
+            "total": 0
+          },
+          {
+            "yearMonth": "2026-07",
+            "total": 0
+          },
+          {
+            "yearMonth": "2026-08",
+            "total": 2
+          }
+        ],
+        "referenceCount": 0,
+        "citationCount": 3,
+        "citationsOverTime": [
+          {
+            "year": "2022",
+            "total": 2
+          },
+          {
+            "year": "2024",
+            "total": 1
+          }
+        ],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2017-12-08T21:03:13.000Z",
+        "registered": "2017-12-08T21:03:13.000Z",
+        "published": "2016",
+        "updated": "2024-12-04T08:55:12.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "usda.usda",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "usdag",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.15482/usda.adc/1411953",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": [
+            {
+              "id": "10.1111/gcb.17556",
+              "type": "dois"
+            },
+            {
+              "id": "10.1038/s41597-022-01358-7",
+              "type": "dois"
+            },
+            {
+              "id": "10.1088/1748-9326/ac6083",
+              "type": "dois"
+            }
+          ]
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

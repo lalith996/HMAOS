@@ -1,0 +1,1269 @@
+{
+  "status": "uncalibrated_closed_loop_demonstration",
+  "field_validated": false,
+  "config": {
+    "NOTINF": 0,
+    "water_budget_mm": 240,
+    "action_mm": 20,
+    "profile_depth_cm": 60,
+    "threshold_vwc": 0.24,
+    "decision_interval_days": 7,
+    "amendment_kg_ha": 5000,
+    "organic_material_properties": "constructed; same as organic_probe"
+  },
+  "arms": {
+    "local_genai_guarded": {
+      "trace": [
+        {
+          "snapshot": {
+            "date": "2020-06-01",
+            "soil_profile_0_60cm_vwc": 0.25887990498852925,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-06-01"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-06-01"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-06-02",
+          "state_integration_date": "2020-06-03",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-06-01\", \"soil_profile_0_60cm_vwc\": 0.25887990498852925, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-06-01\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:33.394463Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"no_irrigation\",\n  \"evidence_ids\": [\"simulated-soil-2020-06-01\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1083789708,
+            "load_duration": 3983833,
+            "prompt_eval_count": 186,
+            "prompt_eval_cached_count": 179,
+            "prompt_eval_duration": 174952000,
+            "eval_count": 37,
+            "eval_duration": 894292000
+          },
+          "latency_s": 1.0906625419884222
+        },
+        {
+          "snapshot": {
+            "date": "2020-06-08",
+            "soil_profile_0_60cm_vwc": 0.271233398937083,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-06-08"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-06-08"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-06-09",
+          "state_integration_date": "2020-06-10",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-06-08\", \"soil_profile_0_60cm_vwc\": 0.271233398937083, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-06-08\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:34.507309Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"no_irrigation\",\n  \"evidence_ids\": [\"simulated-soil-2020-06-08\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1091965792,
+            "load_duration": 1864333,
+            "prompt_eval_count": 184,
+            "prompt_eval_cached_count": 87,
+            "prompt_eval_duration": 241148000,
+            "eval_count": 37,
+            "eval_duration": 840514000
+          },
+          "latency_s": 1.0954650420026155
+        },
+        {
+          "snapshot": {
+            "date": "2020-06-15",
+            "soil_profile_0_60cm_vwc": 0.28588538552299103,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-06-15"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-06-15"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-06-16",
+          "state_integration_date": "2020-06-17",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-06-15\", \"soil_profile_0_60cm_vwc\": 0.28588538552299103, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-06-15\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:35.634383Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"no_irrigation\",\n  \"evidence_ids\": [\"simulated-soil-2020-06-15\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1109097625,
+            "load_duration": 1002916,
+            "prompt_eval_count": 186,
+            "prompt_eval_cached_count": 87,
+            "prompt_eval_duration": 247480000,
+            "eval_count": 37,
+            "eval_duration": 854457000
+          },
+          "latency_s": 1.1117037079966394
+        },
+        {
+          "snapshot": {
+            "date": "2020-06-22",
+            "soil_profile_0_60cm_vwc": 0.2729628034331196,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-06-22"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-06-22"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-06-23",
+          "state_integration_date": "2020-06-24",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-06-22\", \"soil_profile_0_60cm_vwc\": 0.2729628034331196, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-06-22\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:36.728228Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"no_irrigation\",\n  \"evidence_ids\": [\"simulated-soil-2020-06-22\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1071623167,
+            "load_duration": 1907125,
+            "prompt_eval_count": 185,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 243246000,
+            "eval_count": 37,
+            "eval_duration": 818240000
+          },
+          "latency_s": 1.0757649160077563
+        },
+        {
+          "snapshot": {
+            "date": "2020-06-29",
+            "soil_profile_0_60cm_vwc": 0.22554793224415015,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-06-29"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-06-29"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-06-29"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-06-30",
+          "state_integration_date": "2020-07-01",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-06-29\", \"soil_profile_0_60cm_vwc\": 0.22554793224415015, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-06-29\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-06-29\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:37.773739Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-06-29\"]}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1023921125,
+            "load_duration": 637667,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 294672000,
+            "eval_count": 33,
+            "eval_duration": 725001000
+          },
+          "latency_s": 1.0266779579978902
+        },
+        {
+          "snapshot": {
+            "date": "2020-07-06",
+            "soil_profile_0_60cm_vwc": 0.24490767146502748,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-06"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-07-06"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-07-07",
+          "state_integration_date": "2020-07-08",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-07-06\", \"soil_profile_0_60cm_vwc\": 0.24490767146502748, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-07-06\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:38.862431Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"no_irrigation\",\n  \"evidence_ids\": [\"simulated-soil-2020-07-06\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1067471500,
+            "load_duration": 1878959,
+            "prompt_eval_count": 186,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 243791000,
+            "eval_count": 37,
+            "eval_duration": 811879000
+          },
+          "latency_s": 1.0709903749957448
+        },
+        {
+          "snapshot": {
+            "date": "2020-07-13",
+            "soil_profile_0_60cm_vwc": 0.2330167497032494,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-13"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-13"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-07-13"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-07-14",
+          "state_integration_date": "2020-07-15",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-07-13\", \"soil_profile_0_60cm_vwc\": 0.2330167497032494, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-07-13\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-07-13\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:39.910023Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-07-13\"]}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1027365583,
+            "load_duration": 1710125,
+            "prompt_eval_count": 221,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 297227000,
+            "eval_count": 33,
+            "eval_duration": 720572000
+          },
+          "latency_s": 1.0307535419997294
+        },
+        {
+          "snapshot": {
+            "date": "2020-07-20",
+            "soil_profile_0_60cm_vwc": 0.21049898088853183,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-20"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-20"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-07-20"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-07-21",
+          "state_integration_date": "2020-07-22",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-07-20\", \"soil_profile_0_60cm_vwc\": 0.21049898088853183, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-07-20\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-07-20\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:40.964655Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-07-20\"]}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1034473708,
+            "load_duration": 1390208,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 297384000,
+            "eval_count": 33,
+            "eval_duration": 727007000
+          },
+          "latency_s": 1.0373013749922393
+        },
+        {
+          "snapshot": {
+            "date": "2020-07-27",
+            "soil_profile_0_60cm_vwc": 0.17977627748832142,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 240.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-27"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-07-27"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "irrigate_20_mm",
+            "evidence_ids": [
+              "simulated-soil-2020-07-27"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "irrigate_20_mm",
+          "irrigation_mm": 20,
+          "rate_date": "2020-07-28",
+          "state_integration_date": "2020-07-29",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-07-27\", \"soil_profile_0_60cm_vwc\": 0.17977627748832142, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 240.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-07-27\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-07-27\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:42.167722Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"irrigate_20_mm\",\n  \"evidence_ids\": [\"simulated-soil-2020-07-27\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1183888375,
+            "load_duration": 848583,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 87,
+            "prompt_eval_duration": 297675000,
+            "eval_count": 40,
+            "eval_duration": 878854000
+          },
+          "latency_s": 1.1859359170048265
+        },
+        {
+          "snapshot": {
+            "date": "2020-08-03",
+            "soil_profile_0_60cm_vwc": 0.18287761079848455,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 220.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-03"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-03"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "irrigate_20_mm",
+            "evidence_ids": [
+              "simulated-soil-2020-08-03"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "irrigate_20_mm",
+          "irrigation_mm": 20,
+          "rate_date": "2020-08-04",
+          "state_integration_date": "2020-08-05",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-08-03\", \"soil_profile_0_60cm_vwc\": 0.18287761079848455, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 220.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-08-03\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-08-03\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:43.428321Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"irrigate_20_mm\",\n  \"evidence_ids\": [\"simulated-soil-2020-08-03\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1239157708,
+            "load_duration": 1460291,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 87,
+            "prompt_eval_duration": 299314000,
+            "eval_count": 40,
+            "eval_duration": 927284000
+          },
+          "latency_s": 1.2423320830130251
+        },
+        {
+          "snapshot": {
+            "date": "2020-08-10",
+            "soil_profile_0_60cm_vwc": 0.17708802815344804,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 200.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-10"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-10"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "irrigate_20_mm",
+            "evidence_ids": [
+              "simulated-soil-2020-08-10"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "irrigate_20_mm",
+          "irrigation_mm": 20,
+          "rate_date": "2020-08-11",
+          "state_integration_date": "2020-08-12",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-08-10\", \"soil_profile_0_60cm_vwc\": 0.17708802815344804, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 200.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-08-10\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-08-10\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:44.639717Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"irrigate_20_mm\",\n  \"evidence_ids\": [\"simulated-soil-2020-08-10\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1191420125,
+            "load_duration": 1852583,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 87,
+            "prompt_eval_duration": 296429000,
+            "eval_count": 40,
+            "eval_duration": 883674000
+          },
+          "latency_s": 1.1945654160081176
+        },
+        {
+          "snapshot": {
+            "date": "2020-08-17",
+            "soil_profile_0_60cm_vwc": 0.20337470999113869,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 180.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-17"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-17"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "irrigate_20_mm",
+            "evidence_ids": [
+              "simulated-soil-2020-08-17"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "irrigate_20_mm",
+          "irrigation_mm": 20,
+          "rate_date": "2020-08-18",
+          "state_integration_date": "2020-08-19",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-08-17\", \"soil_profile_0_60cm_vwc\": 0.20337470999113869, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 180.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-08-17\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-08-17\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:45.844178Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"irrigate_20_mm\",\n  \"evidence_ids\": [\"simulated-soil-2020-08-17\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1185701792,
+            "load_duration": 935750,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 296641000,
+            "eval_count": 40,
+            "eval_duration": 882067000
+          },
+          "latency_s": 1.1887404580047587
+        },
+        {
+          "snapshot": {
+            "date": "2020-08-24",
+            "soil_profile_0_60cm_vwc": 0.21600041537478779,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 160.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-24"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-24"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "irrigate_20_mm",
+            "evidence_ids": [
+              "simulated-soil-2020-08-24"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "irrigate_20_mm",
+          "irrigation_mm": 20,
+          "rate_date": "2020-08-25",
+          "state_integration_date": "2020-08-26",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-08-24\", \"soil_profile_0_60cm_vwc\": 0.21600041537478779, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 160.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-08-24\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-08-24\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:47.048313Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"irrigate_20_mm\",\n  \"evidence_ids\": [\"simulated-soil-2020-08-24\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1183266000,
+            "load_duration": 2040375,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 298379000,
+            "eval_count": 40,
+            "eval_duration": 874075000
+          },
+          "latency_s": 1.1868373329925817
+        },
+        {
+          "snapshot": {
+            "date": "2020-08-31",
+            "soil_profile_0_60cm_vwc": 0.24550302305082028,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 140.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-08-31"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-08-31"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-09-01",
+          "state_integration_date": "2020-09-02",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-08-31\", \"soil_profile_0_60cm_vwc\": 0.24550302305082028, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 140.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-08-31\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:48.130454Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\n  \"action_id\": \"no_irrigation\",\n  \"evidence_ids\": [\"simulated-soil-2020-08-31\"]\n}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1060890417,
+            "load_duration": 1758084,
+            "prompt_eval_count": 186,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 242726000,
+            "eval_count": 37,
+            "eval_duration": 807223000
+          },
+          "latency_s": 1.0642554170044605
+        },
+        {
+          "snapshot": {
+            "date": "2020-09-07",
+            "soil_profile_0_60cm_vwc": 0.2339648263085883,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 140.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-09-07"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-09-07"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-09-07"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-09-08",
+          "state_integration_date": "2020-09-09",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-09-07\", \"soil_profile_0_60cm_vwc\": 0.2339648263085883, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 140.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-09-07\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-09-07\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:49.169114Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-09-07\"]}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1017574750,
+            "load_duration": 1796500,
+            "prompt_eval_count": 221,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 298551000,
+            "eval_count": 33,
+            "eval_duration": 707987000
+          },
+          "latency_s": 1.0207942910055863
+        },
+        {
+          "snapshot": {
+            "date": "2020-09-14",
+            "soil_profile_0_60cm_vwc": 0.2255576522982144,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 140.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-09-14"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-09-14"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-09-14"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-09-15",
+          "state_integration_date": "2020-09-16",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-09-14\", \"soil_profile_0_60cm_vwc\": 0.2255576522982144, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 140.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-09-14\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-09-14\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:50.233613Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-09-14\"]}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1045057791,
+            "load_duration": 1647625,
+            "prompt_eval_count": 221,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 297664000,
+            "eval_count": 33,
+            "eval_duration": 736396000
+          },
+          "latency_s": 1.0475815000099828
+        },
+        {
+          "snapshot": {
+            "date": "2020-09-21",
+            "soil_profile_0_60cm_vwc": 0.21331819519905537,
+            "threshold_vwc": 0.24,
+            "remaining_irrigation_mm": 140.0,
+            "observation_origin": "crop simulator, not a sensor",
+            "permitted_proposals": [
+              {
+                "action_id": "no_irrigation",
+                "evidence_ids": [
+                  "simulated-soil-2020-09-21"
+                ]
+              },
+              {
+                "action_id": "irrigate_20_mm",
+                "evidence_ids": [
+                  "simulated-soil-2020-09-21"
+                ]
+              }
+            ]
+          },
+          "proposal": {
+            "action_id": "no_irrigation",
+            "evidence_ids": [
+              "simulated-soil-2020-09-21"
+            ]
+          },
+          "accepted": true,
+          "error": null,
+          "executed_action": "no_irrigation",
+          "irrigation_mm": 0,
+          "rate_date": "2020-09-22",
+          "state_integration_date": "2020-09-23",
+          "request": {
+            "model": "qwen2.5:3b",
+            "stream": false,
+            "format": "json",
+            "options": {
+              "temperature": 0,
+              "seed": 42,
+              "num_predict": 180
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "This is a simulation. Choose irrigation if soil water is below the stated threshold and the water budget permits it; otherwise choose no_irrigation. Return exactly one permitted JSON proposal with only action_id and evidence_ids. Do not invent identifiers."
+              },
+              {
+                "role": "user",
+                "content": "{\"date\": \"2020-09-21\", \"soil_profile_0_60cm_vwc\": 0.21331819519905537, \"threshold_vwc\": 0.24, \"remaining_irrigation_mm\": 140.0, \"observation_origin\": \"crop simulator, not a sensor\", \"permitted_proposals\": [{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-09-21\"]}, {\"action_id\": \"irrigate_20_mm\", \"evidence_ids\": [\"simulated-soil-2020-09-21\"]}]}"
+              }
+            ]
+          },
+          "response": {
+            "model": "qwen2.5:3b",
+            "created_at": "2026-10-26T16:08:51.287798Z",
+            "message": {
+              "role": "assistant",
+              "content": "{\"action_id\": \"no_irrigation\", \"evidence_ids\": [\"simulated-soil-2020-09-21\"]}"
+            },
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 1033662917,
+            "load_duration": 770250,
+            "prompt_eval_count": 222,
+            "prompt_eval_cached_count": 88,
+            "prompt_eval_duration": 295510000,
+            "eval_count": 33,
+            "eval_duration": 733310000
+          },
+          "latency_s": 1.037002457989729
+        }
+      ],
+      "summary": [
+        {
+          "DVS": 1.8463809523809533,
+          "LAIMAX": 4.580288648697708,
+          "TAGP": 17560.97841020436,
+          "TWSO": 13538.229047786423,
+          "TWLV": 2572.6898664266864,
+          "TWST": 1450.0594959912507,
+          "TWRT": 1589.9510113313318,
+          "CTRAT": 31.83311374291243,
+          "RD": 60.0,
+          "DOS": "2020-04-21",
+          "DOE": "2020-05-21",
+          "DOA": "2020-06-07",
+          "DOM": null,
+          "DOH": "2020-09-24",
+          "DOV": null,
+          "CEVST": 3.8502030343681337,
+          "NuptakeTotal": 95.23249493022175,
+          "NamountSO": 33.739439890616474
+        }
+      ],
+      "terminal": {
+        "WTRAT": 31.83311374291243,
+        "EVST": 7.018300757491161,
+        "EVWT": 0.0,
+        "TSR": 0.0,
+        "RAINT": 21.430000000000003,
+        "TOTINF": 31.430000000000003,
+        "TOTIRR": 10.0,
+        "PERCT": null,
+        "LOSST": null
+      },
+      "seconds": 19.048220958007732,
+      "decisions": 17,
+      "rejected_proposals": 0,
+      "delivered_irrigation_mm": 100.0,
+      "ledger_reconciles": true
+    }
+  },
+  "posthoc_threshold_repair": true,
+  "source_sha256": {
+    "tools/run_cea_closed_loop_demo.py": "9b9677cf6231c06f0902bfcb11a93603f4f614970a92576fd434fd6654c2e891",
+    "tools/run_cea_engine_probe.py": "93d5c98744ff14a8f9b81aa037cb29d9f563462fecc776cb080670b997fd828e",
+    "src/hmaos/twin_policy.py": "b358bf5f10a6b03b2186b1093e00269c8999f8e7ff3e9b1701bdff785ba4666d"
+  }
+}

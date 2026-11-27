@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_hashes_unchanged": true,
+  "citation_numbers_contiguous": true,
+  "all_citation_occurrences_mapped": true,
+  "reference_count": 24,
+  "citation_occurrences": 25,
+  "embedded_figures": 18,
+  "editable_tables": 15,
+  "algorithm_blocks": 5,
+  "contract_counts_recomputed": true,
+  "retrieval_case_metrics_recomputed": true,
+  "external_retrieval_prior_audit": "Saved ranks and bootstrap already independently recomputed in results/external_retrieval/audit.json",
+  "no_placeholder_tokens": true,
+  "reserved_numeric_labels_read": false,
+  "limits": "Source support is a bounded citation audit, not expert peer review or complete systematic novelty verification. No farm efficacy or current journal-guide compliance is certified."
+}

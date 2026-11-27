@@ -1,0 +1,1033 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          29
+        ]
+      ],
+      "date-time": "2026-09-29T18:36:02Z",
+      "timestamp": 1790706962633,
+      "version": "4.1.0"
+    },
+    "reference-count": 58,
+    "publisher": "Elsevier BV",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              14
+            ]
+          ],
+          "date-time": "2026-03-14T00:00:00Z",
+          "timestamp": 1773446400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key Research and Development Program of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2023YFD2000200"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2023YFD2000200"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100018925",
+        "name": "Overseas Expertise Introduction Center for Discipline Innovation of Food Nutrition and Human Health",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "D18019"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "D18019"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100018925",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100012601",
+        "name": "South China Agricultural University",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100012601",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "32501765"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "32501765"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "CARS-15-22"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "CARS-15-22"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aiia.2026.03.004",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ],
+      "date-time": "2026-03-17T14:21:40Z",
+      "timestamp": 1773757300000
+    },
+    "page": "764-787",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 2,
+    "title": [
+      "Optimized modular transfer learning framework integrating PROSAIL and UAV-based hyperspectral reconstruction for cotton canopy water and nitrogen content retrieval"
+    ],
+    "prefix": "10.1016",
+    "volume": "16",
+    "author": [
+      {
+        "given": "Weiguang",
+        "family": "Yang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Huaiyuan",
+        "family": "Fu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Weicheng",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jinhao",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shiyuan",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jiangtao",
+        "family": "Tan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chaofeng",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tingting",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yubin",
+        "family": "Lan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lei",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0005",
+        "article-title": "Modular meta-learning in abstract graph networks for combinatorial generalization",
+        "author": "Alet",
+        "year": "2018",
+        "journal-title": "Arxiv Preprint Arxiv:1812.07768"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "234",
+        "DOI": "10.1016/S0034-4257(98)00014-5",
+        "article-title": "Biophysical and biochemical sources of variability in canopy reflectance",
+        "volume": "64",
+        "author": "Asner",
+        "year": "1998",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0015",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rse.2020.111758",
+        "article-title": "Crop nitrogen monitoring: recent progress and principal developments in the context of imaging spectroscopy missions",
+        "volume": "242",
+        "author": "Berger",
+        "year": "2020",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0020",
+        "first-page": "00046",
+        "article-title": "Edit at your own risk: evaluating the robustness of edited models to distribution shifts",
+        "volume": "2303",
+        "author": "Brown",
+        "year": "2023",
+        "journal-title": "Arxiv"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0025",
+        "series-title": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
+        "first-page": "745",
+        "article-title": "Mst++: Multi-stage spectral-wise transformer for efficient spectral reconstruction",
+        "author": "Cai",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "4764",
+        "DOI": "10.1109/TGRS.2016.2551326",
+        "article-title": "A novel hybrid method for the correction of the theoretical model inversion in bio/geophysical parameter estimation",
+        "volume": "54",
+        "author": "Castelletti",
+        "year": "2016",
+        "journal-title": "IEEE Trans. Geosci. Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "22",
+        "DOI": "10.1016/S0034-4257(01)00191-2",
+        "article-title": "Detecting vegetation leaf water content using reflectance in the optical domain",
+        "volume": "77",
+        "author": "Ceccato",
+        "year": "2001",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0040",
+        "article-title": "Accurate characterization of soil moisture in wheat fields with an improved drought index from unmanned aerial vehicle observations",
+        "volume": "14",
+        "author": "Cheng",
+        "year": "2024",
+        "journal-title": "Agronomy-Basel"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "98",
+        "DOI": "10.1016/j.fcr.2015.07.017",
+        "article-title": "The yield potential of cotton (gossypium hirsutum l.)",
+        "volume": "182",
+        "author": "Constable",
+        "year": "2015",
+        "journal-title": "Field Crop Res"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0050",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108434",
+        "article-title": "Pixel-level regression for uav hyperspectral images: deep learning-based quantitative inverse of wheat stripe rust disease index",
+        "volume": "215",
+        "author": "Deng",
+        "year": "2023",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "36022",
+        "DOI": "10.1117/1.JRS.10.036022",
+        "article-title": "Comparison of fractional vegetation cover estimations using dimidiate pixel models and look-up table inversions of the prosail model from landsat 8 oli data",
+        "volume": "10",
+        "author": "Ding",
+        "year": "2016",
+        "journal-title": "J. Appl. Remote. Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0060",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109240",
+        "article-title": "In-season dynamic diagnosis of maize nitrogen status across the growing season by integrating proximal sensing and crop growth modeling",
+        "volume": "224",
+        "author": "Dong",
+        "year": "2024",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "12",
+        "DOI": "10.1016/j.jag.2013.05.007",
+        "article-title": "Inversion of the prosail model to estimate leaf area index of maize, potato, and sunflower fields from unmanned aerial vehicle hyperspectral data",
+        "volume": "26",
+        "author": "Duan",
+        "year": "2014",
+        "journal-title": "Int. J. Appl. Earth Observ. Geoinform."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "200",
+        "DOI": "10.1177/00037028221139871",
+        "article-title": "Spectral reflectance reconstruction from red-green-blue (rgb) images for chlorophyll content detection",
+        "volume": "77",
+        "author": "Gong",
+        "year": "2023",
+        "journal-title": "Appl. Spectrosc."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "287",
+        "DOI": "10.5589/m08-022",
+        "article-title": "The importance of a band at 709 nm for interpreting water-leaving spectral radiance",
+        "volume": "34",
+        "author": "Gower",
+        "year": "2008",
+        "journal-title": "Can. J. Remote. Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0080",
+        "article-title": "Hyperspectral reconstruction method for optically complex inland waters based on bio-optical model and sparse representing",
+        "volume": "276",
+        "author": "Guo",
+        "year": "2022",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0085",
+        "article-title": "Conditional generative adversarial network for synthesizing hyperspectral images of breast cancer cells from digitized histology",
+        "author": "Halicek",
+        "year": "2020",
+        "journal-title": "Proc. SPIE, Medical Imaging: Digital Pathology"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "428",
+        "DOI": "10.1016/j.tics.2007.09.004",
+        "article-title": "Learning multiple layers of representation",
+        "volume": "11",
+        "author": "Hinton",
+        "year": "2007",
+        "journal-title": "Trends Cogn. Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0095",
+        "article-title": "Exploring the potential of multi-source satellite remote sensing in monitoring crop nutrient status: a multi-year case study of cranberries in Wisconsin, Usa",
+        "volume": "132",
+        "author": "Huang",
+        "year": "2024",
+        "journal-title": "Int. J. Appl. Earth Obs. Geoinf."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "5801",
+        "DOI": "10.3390/rs14225801",
+        "article-title": "Comparison of prosail model inversion methods for estimating leaf chlorophyll content and lai using uav imagery for hemp phenotyping",
+        "volume": "14",
+        "author": "Impollonia",
+        "year": "2022",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "S56",
+        "DOI": "10.1016/j.rse.2008.01.026",
+        "article-title": "Prospect+sail models: a review of use for vegetation characterization",
+        "volume": "113",
+        "author": "Jacquemoud",
+        "year": "2009",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "34504",
+        "DOI": "10.1117/1.JRS.14.034504",
+        "article-title": "Atmospherically resistant vegetation water indices using the 970-nm water absorption feature",
+        "volume": "14",
+        "author": "Jiao",
+        "year": "2020",
+        "journal-title": "J. Appl. Rem. Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "4589",
+        "DOI": "10.1109/JSTARS.2014.2360069",
+        "article-title": "Newly combined spectral indices to improve estimation of total leaf chlorophyll content in cotton",
+        "volume": "7",
+        "author": "Jin",
+        "year": "2014",
+        "journal-title": "IEEE J. Select. Top. Appl. Earth Observ. Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0120",
+        "doi-asserted-by": "crossref",
+        "first-page": "589",
+        "DOI": "10.1007/s11258-008-9508-9",
+        "article-title": "Ecophysiological responses of nine floodplain meadow species to changing hydrological conditions",
+        "volume": "201",
+        "author": "Jung",
+        "year": "2009",
+        "journal-title": "Plant Ecol."
+      },
+      {
+        "issue": "185",
+        "key": "10.1016/j.aiia.2026.03.004_bb0125",
+        "first-page": "1",
+        "article-title": "Hyperband: a novel bandit-based approach to hyperparameter optimization",
+        "volume": "18",
+        "author": "Li",
+        "year": "2018",
+        "journal-title": "J. Mach. Learn. Res."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "2634",
+        "DOI": "10.1080/01431161.2015.1041176",
+        "article-title": "Estimating winter wheat (triticum aestivum) lai and leaf chlorophyll content from canopy reflectance data by integrating agronomic prior knowledge with the prosail model",
+        "volume": "36",
+        "author": "Li",
+        "year": "2015",
+        "journal-title": "Int. J. Rem. Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0135",
+        "series-title": "2021 IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
+        "first-page": "1833",
+        "article-title": "Swinir: Image restoration using swin transformer",
+        "author": "Liang",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "315",
+        "DOI": "10.1016/S1570-7946(01)80048-1",
+        "article-title": "A structured and selective framework for hybrid mechanistic-empirical model building",
+        "volume": "9",
+        "author": "Lima",
+        "year": "2001",
+        "journal-title": "Computer-Aided Chem. Eng."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0145",
+        "first-page": "1",
+        "article-title": "Physics-informed hyperspectral remote sensing image synthesis with deep conditional generative adversarial networks",
+        "volume": "60",
+        "author": "Liu",
+        "year": "2022",
+        "journal-title": "IEEE Trans. Geosci. Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0150",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rse.2022.113348",
+        "article-title": "Remote estimation of leaf nitrogen concentration in winter oilseed rape across growth stages and seasons by correcting for the canopy structural effect",
+        "volume": "284",
+        "author": "Liu",
+        "year": "2023",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "384",
+        "DOI": "10.1109/TMECH.2018.2870056",
+        "article-title": "Efficient blind signal reconstruction with wavelet transforms regularization for educational robot infrared vision sensing",
+        "volume": "24",
+        "author": "Liu",
+        "year": "2019",
+        "journal-title": "IEEE/ASME Trans. Mechatron."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "3071",
+        "DOI": "10.3390/agronomy13123071",
+        "article-title": "Potato leaf chlorophyll content estimation through radiative transfer modeling and active learning",
+        "volume": "13",
+        "author": "Ma",
+        "year": "2023",
+        "journal-title": "Agronomy-Basel"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0165",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rse.2023.113924",
+        "article-title": "Transfer learning in environmental remote sensing",
+        "volume": "301",
+        "author": "Ma",
+        "year": "2024",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "5193",
+        "DOI": "10.1080/01431160802036524",
+        "article-title": "Comparison of measurements and fluormod simulations for solar - induced chlorophyll fluorescence and reflectance of a corn crop under nitrogen treatments",
+        "volume": "29",
+        "author": "Middleton",
+        "year": "2008",
+        "journal-title": "Int. J. Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "1329",
+        "DOI": "10.1366/0003702934067694",
+        "article-title": "Generalized two-dimensional correlation method applicable to infrared, raman, and other types of spectroscopy",
+        "volume": "47",
+        "author": "Noda",
+        "year": "1993",
+        "journal-title": "Appl. Spectrosc."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0180",
+        "series-title": "Frontiers of Molecular Spectroscopy",
+        "first-page": "367",
+        "article-title": "Chapter 13 - generalized two-dimensional correlation spectroscopy",
+        "author": "Noda",
+        "year": "2009"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0185",
+        "doi-asserted-by": "crossref",
+        "first-page": "31",
+        "DOI": "10.1016/j.ymben.2021.03.016",
+        "article-title": "A hybrid mechanistic-empirical model for in silico mammalian cell bioprocess simulation",
+        "volume": "66",
+        "author": "O\u2019Brien",
+        "year": "2021",
+        "journal-title": "Metab. Eng."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "54",
+        "DOI": "10.1016/j.neunet.2019.01.012",
+        "article-title": "Continual lifelong learning with neural networks: a review",
+        "volume": "113",
+        "author": "Parisi",
+        "year": "2019",
+        "journal-title": "Neural Netw."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0195",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109176",
+        "article-title": "Improved estimation of canopy water status in cotton using vegetation indices along with textural information from uav-based multispectral images",
+        "volume": "224",
+        "author": "Pei",
+        "year": "2024",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0200",
+        "article-title": "Modular deep learning",
+        "author": "Pfeiffer",
+        "year": "2023",
+        "journal-title": "Arxiv:2302.11529"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0205",
+        "series-title": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: System Demonstrations",
+        "first-page": "149",
+        "article-title": "Adapters: a unified library for parameter-efficient and modular transfer learning",
+        "author": "Poth",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0210",
+        "series-title": "2018 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+        "first-page": "1052",
+        "article-title": "Hscnn+: Advanced cnn-based hyperspectral recovery from rgb images",
+        "author": "Shi",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "6574",
+        "DOI": "10.3390/s22176574",
+        "article-title": "Uav-based hyperspectral monitoring using push-broom and snapshot sensors: a multisite assessment for precision viticulture applications",
+        "volume": "22",
+        "author": "Sousa",
+        "year": "2022",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "2324",
+        "DOI": "10.3390/rs11192324",
+        "article-title": "Generating high spatio-temporal resolution fractional vegetation cover by fusing gf-1 wfv and modis data",
+        "volume": "11",
+        "author": "Tao",
+        "year": "2019",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0225",
+        "doi-asserted-by": "crossref",
+        "first-page": "273",
+        "DOI": "10.1016/j.isprsjprs.2015.05.005",
+        "article-title": "Optical remote sensing and the retrieval of terrestrial vegetation bio-geophysical properties \u2013 a review",
+        "volume": "108",
+        "author": "Verrelst",
+        "year": "2015",
+        "journal-title": "ISPRS J. Photogramm. Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0230",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108308",
+        "article-title": "Prior knowledge and active learning enable hybrid method for estimating leaf chlorophyll content from multi-scale canopy reflectance",
+        "volume": "214",
+        "author": "Wan",
+        "year": "2023",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0235",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2021.106390",
+        "article-title": "Estimating cotton leaf nitrogen by combining the bands sensitive to nitrogen concentration and oxidase activities using hyperspectral imaging",
+        "volume": "189",
+        "author": "Wang",
+        "year": "2021",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "350",
+        "DOI": "10.1016/j.compag.2018.07.023",
+        "article-title": "A tpe based inversion of prosail for estimating canopy biophysical and biochemical variables of oilseed rape",
+        "volume": "152",
+        "author": "Wang",
+        "year": "2018",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0245",
+        "series-title": "IJCNN'01. International Joint Conference on Neural Networks",
+        "first-page": "115",
+        "article-title": "The need for small learning rates on large problems",
+        "author": "Wilson",
+        "year": "2001"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "586",
+        "DOI": "10.3390/rs15030586",
+        "article-title": "Cotton fiber quality estimation based on machine learning using time series uav remote sensing data",
+        "volume": "15",
+        "author": "Xu",
+        "year": "2023",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "1907",
+        "DOI": "10.1080/17538947.2023.2218119",
+        "article-title": "Gee-based monitoring method of key management nodes in cotton production",
+        "volume": "16",
+        "author": "Yang",
+        "year": "2023",
+        "journal-title": "Int. J. Digital Earth"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "2540",
+        "DOI": "10.1016/j.jia.2024.03.082",
+        "article-title": "Impact of hyperspectral reconstruction techniques on the quantitative inversion of rice physiological parameters: a case study using the mst++ model",
+        "volume": "24",
+        "author": "Yang",
+        "year": "2025",
+        "journal-title": "J. Integr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0265",
+        "doi-asserted-by": "crossref",
+        "first-page": "114",
+        "DOI": "10.1016/j.jag.2014.03.014",
+        "article-title": "Detecting leaf nitrogen content in wheat with canopy hyperspectrum under different soil backgrounds",
+        "volume": "32",
+        "author": "Yao",
+        "year": "2014",
+        "journal-title": "Int. J. Appl. Earth Observ. Geoinform."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0270",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rse.2024.114309",
+        "article-title": "Physics-constrained deep learning for biophysical parameter retrieval from sentinel-2 images: inversion of the prosail model",
+        "volume": "312",
+        "author": "Z\u00e9rah",
+        "year": "2024",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0275",
+        "first-page": "517",
+        "article-title": "Research progress on monitoring vegetation water content by using hyperspectral remote sensing",
+        "volume": "5",
+        "author": "Zhang",
+        "year": "2018",
+        "journal-title": "Chin. J. Plant Ecol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0280",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rse.2021.112724",
+        "article-title": "Transfer-learning-based approach for leaf chlorophyll content estimation of winter wheat from hyperspectral data",
+        "volume": "267",
+        "author": "Zhang",
+        "year": "2021",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0285",
+        "doi-asserted-by": "crossref",
+        "first-page": "1107",
+        "DOI": "10.1080/01904169909365699",
+        "article-title": "Dynamics of mineral nutrient element concentrations in developing cotton leaves, bracts, and floral buds in relation to position in the canopy",
+        "volume": "22",
+        "author": "Zhao",
+        "year": "2008",
+        "journal-title": "J. Plant Nutr."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.004_bb0290",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.fcr.2023.109077",
+        "article-title": "Estimation of canopy water content for wheat through combining radiative transfer model and machine learning",
+        "volume": "302",
+        "author": "Zhu",
+        "year": "2023",
+        "journal-title": "Field Crop Res"
+      }
+    ],
+    "container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000218?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000218?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          23
+        ]
+      ],
+      "date-time": "2026-07-23T08:31:29Z",
+      "timestamp": 1784795489000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2589721726000218"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "references-count": 58,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2589721726000218"
+    ],
+    "URL": "https://doi.org/10.1016/j.aiia.2026.03.004",
+    "relation": {},
+    "ISSN": [
+      "2589-7217"
+    ],
+    "issn-type": [
+      {
+        "value": "2589-7217",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Optimized modular transfer learning framework integrating PROSAIL and UAV-based hyperspectral reconstruction for cotton canopy water and nitrogen content retrieval",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Artificial Intelligence in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.aiia.2026.03.004",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Publishing services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

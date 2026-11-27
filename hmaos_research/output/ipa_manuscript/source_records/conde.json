@@ -1,0 +1,733 @@
+{
+  "doi": "10.1016/j.compag.2024.108640",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.compag.2024.108640",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            18
+          ]
+        ],
+        "date-time": "2026-09-18T23:38:03Z",
+        "timestamp": 1789774683773,
+        "version": "4.0.1"
+      },
+      "reference-count": 44,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                1,
+                20
+              ]
+            ],
+            "date-time": "2025-01-20T00:00:00Z",
+            "timestamp": 1737331200000
+          },
+          "content-version": "am",
+          "delay-in-days": 354,
+          "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100000199",
+          "name": "USDA",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100000199",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100007698",
+          "name": "University of Florida",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/100007698",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/100009171",
+          "name": "Natural Resources Conservation Service",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "NR21-13G018"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "NR21-13G018"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100009171",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Computers and Electronics in Agriculture"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.compag.2024.108640",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            21
+          ]
+        ],
+        "date-time": "2024-01-21T00:29:40Z",
+        "timestamp": 1705796980000
+      },
+      "page": "108640",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 39,
+      "special_numbering": "C",
+      "title": [
+        "Adaptive and predictive decision support system for irrigation scheduling: An approach integrating humans in the control loop"
+      ],
+      "prefix": "10.1016",
+      "volume": "217",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-8155-5889",
+          "authenticated-orcid": false,
+          "given": "Gregory",
+          "family": "Conde",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0735-7179",
+          "authenticated-orcid": false,
+          "given": "Sandra M.",
+          "family": "Guzm\u00e1n",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4263-6280",
+          "authenticated-orcid": false,
+          "given": "Akshara",
+          "family": "Athelly",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.compag.2024.108640_b1",
+          "series-title": "Adaptive Control",
+          "first-page": "573",
+          "author": "\u00c5str\u00f6m",
+          "year": "2008"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b2",
+          "doi-asserted-by": "crossref",
+          "first-page": "16",
+          "DOI": "10.21273/HORTTECH05114-22",
+          "article-title": "Evapotranspiration rates of three sweet corn cultivars under different irrigation levels",
+          "volume": "33",
+          "author": "Bayabil",
+          "year": "2023",
+          "journal-title": "HortTechnology"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b3",
+          "series-title": "Positive Definite Matrices",
+          "author": "Bhatia",
+          "year": "2015"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b4",
+          "doi-asserted-by": "crossref",
+          "first-page": "1602",
+          "DOI": "10.1016/j.jclepro.2017.09.224",
+          "article-title": "Potential impacts of climate change on vegetable production and product quality \u2013 A review",
+          "volume": "170",
+          "author": "Bisbis",
+          "year": "2018",
+          "journal-title": "J. Clean. Prod."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b5",
+          "series-title": "Data loggers, CR1000X model",
+          "author": "Campbell",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b6",
+          "article-title": "An ICT-based decision support system for precision irrigation management in outdoor orange and greenhouse tomato crops",
+          "volume": "269",
+          "author": "Cayuela",
+          "year": "2022",
+          "journal-title": "Agricult. Water Manag."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b7",
+          "series-title": "Irrigation and Drainage",
+          "first-page": "1",
+          "article-title": "Sustainability and modernization of agricultural irrigation: A comparative assessment of two irrigation schemes",
+          "author": "\u00c7etin",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b8",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.3390/agronomy9110686",
+          "article-title": "A model-based real-time decision support system for irrigation scheduling to improve water productivity",
+          "volume": "9",
+          "author": "Chen",
+          "year": "2019",
+          "journal-title": "Agronomy"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b9",
+          "doi-asserted-by": "crossref",
+          "first-page": "1047",
+          "DOI": "10.1016/j.agwat.2018.09.052",
+          "article-title": "Using agrometeorological data to assist irrigation management in oil palm crops: A decision support method and results from crop model simulation",
+          "volume": "213",
+          "author": "Culman",
+          "year": "2019",
+          "journal-title": "Agricult. Water Manag."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b10",
+          "series-title": "Vantage pro2\u2122, weather station",
+          "author": "Davis",
+          "year": "2023"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b11",
+          "doi-asserted-by": "crossref",
+          "first-page": "40",
+          "DOI": "10.1016/j.envsoft.2015.12.012",
+          "article-title": "Irrigation control based on model predictive control (MPC): Formulation of theory and validation using weather forecast data and AQUACROP model",
+          "volume": "78",
+          "author": "Delgoda",
+          "year": "2016",
+          "journal-title": "Environ. Model. Softw."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b12",
+          "doi-asserted-by": "crossref",
+          "first-page": "104",
+          "DOI": "10.1016/j.compag.2018.06.004",
+          "article-title": "Model predictive control and its application in agriculture: A review",
+          "volume": "151",
+          "author": "Ding",
+          "year": "2018",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b13",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.agwat.2019.105880",
+          "article-title": "Differential irrigation scheduling by an automated algorithm of water balance tuned by capacitance-type soil moisture sensors",
+          "volume": "228",
+          "author": "Dom\u00ednguez-Ni\u00f1o",
+          "year": "2020",
+          "journal-title": "Agricult. Water Manag."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b14",
+          "series-title": "EDIS 2009",
+          "article-title": "Smart irrigation controllers: How do Soil Moisture Sensor (SMS) irrigation controllers work?",
+          "author": "Dukes",
+          "year": "2009"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b15",
+          "doi-asserted-by": "crossref",
+          "first-page": "133",
+          "DOI": "10.21273/HORTTECH.20.1.133",
+          "article-title": "Use of irrigation technologies for vegetable crops in florida",
+          "volume": "20",
+          "author": "Dukes",
+          "year": "2010",
+          "journal-title": "HortTechnology Hortte"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b16",
+          "series-title": "Irrigation Systems Management",
+          "first-page": "347",
+          "author": "Eisenhauer",
+          "year": "2021"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b17",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.agwat.2019.105901",
+          "article-title": "Soil sensing technology improves application of irrigation water",
+          "volume": "228",
+          "author": "El-Naggar",
+          "year": "2020",
+          "journal-title": "Agricult. Water Manag."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b18",
+          "doi-asserted-by": "crossref",
+          "first-page": "791",
+          "DOI": "10.1111/1752-1688.12530",
+          "article-title": "Evaluation of reference evapotranspiration methods in arid, semiarid, and humid regions",
+          "volume": "53",
+          "author": "Gao",
+          "year": "2017",
+          "journal-title": "JAWRA J. Am. Water Resour. Assoc."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b19",
+          "doi-asserted-by": "crossref",
+          "first-page": "160",
+          "DOI": "10.1257/000282802320189177",
+          "article-title": "The role of agriculture in development",
+          "volume": "92",
+          "author": "Gollin",
+          "year": "2002",
+          "journal-title": "Amer. Econ. Rev."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b20",
+          "doi-asserted-by": "crossref",
+          "first-page": "208",
+          "DOI": "10.1016/j.compag.2017.10.023",
+          "article-title": "Development of an irrigation scheduling software based on model predicted crop water stress",
+          "volume": "143",
+          "author": "Gu",
+          "year": "2017",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b21",
+          "doi-asserted-by": "crossref",
+          "first-page": "925",
+          "DOI": "10.1007/s00271-022-00802-1",
+          "article-title": "Use of a crop model and soil moisture sensors for estimating soil moisture and irrigation applications in a production soybean field",
+          "volume": "40",
+          "author": "Hodges",
+          "year": "2022",
+          "journal-title": "Irrigation Sci."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b22",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.rse.2019.111226",
+          "article-title": "Quantification of irrigation water using remote sensing of soil moisture in a semi-arid region",
+          "volume": "231",
+          "author": "Jalilvand",
+          "year": "2019",
+          "journal-title": "Remote Sens. Environ."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b23",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.compag.2023.107777",
+          "article-title": "Decision-support system for precision regulated deficit irrigation management for wine grapes",
+          "volume": "208",
+          "author": "Kang",
+          "year": "2023",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b24",
+          "article-title": "Evaluation of artificial intelligence algorithms with sensor data assimilation in estimating crop evapotranspiration and crop water stress index for irrigation water management",
+          "volume": "4",
+          "author": "Katimbo",
+          "year": "2023",
+          "journal-title": "Smart Agric. Technol."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b25",
+          "doi-asserted-by": "crossref",
+          "first-page": "23",
+          "DOI": "10.1080/21553769.2014.933716",
+          "article-title": "Influences of natural and anthropogenic factors on surface and groundwater quality in rural and urban areas",
+          "volume": "8",
+          "author": "Khatri",
+          "year": "2015",
+          "journal-title": "Front. Life Sci."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b26",
+          "doi-asserted-by": "crossref",
+          "first-page": "279",
+          "DOI": "10.1016/j.agwat.2018.08.025",
+          "article-title": "Web-based irrigation decision support system with limited inputs for farmers",
+          "volume": "210",
+          "author": "Li",
+          "year": "2018",
+          "journal-title": "Agricult. Water Manag."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b27",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.compag.2019.104870",
+          "article-title": "A real-time fuzzy decision support system for alfalfa irrigation",
+          "volume": "163",
+          "author": "Li",
+          "year": "2019",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b28",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.3390/w14060889",
+          "article-title": "Dynamic modeling of crop-soil systems to design monitoring and automatic irrigation processes: A review with worked examples",
+          "volume": "14",
+          "author": "Lopez-Jimenez",
+          "year": "2022",
+          "journal-title": "Water"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b29",
+          "doi-asserted-by": "crossref",
+          "first-page": "1425",
+          "DOI": "10.13031/2013.42252",
+          "article-title": "Root zone water quality model (RZWQM2): Model use, calibration and validation",
+          "volume": "55",
+          "author": "Ma",
+          "year": "2012",
+          "journal-title": "Trans. ASABE"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b30",
+          "series-title": "Version R2022a",
+          "author": "Matlab",
+          "year": "2022"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b31",
+          "doi-asserted-by": "crossref",
+          "first-page": "254",
+          "DOI": "10.1038/nature11420",
+          "article-title": "Closing yield gaps through nutrient and water management",
+          "volume": "490",
+          "author": "Mueller",
+          "year": "2012",
+          "journal-title": "Nature"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b32",
+          "doi-asserted-by": "crossref",
+          "first-page": "1619",
+          "DOI": "10.1016/S0005-1098(01)00115-7",
+          "article-title": "Constrained linear state estimation\u2014a moving horizon approach",
+          "volume": "37",
+          "author": "Rao",
+          "year": "2001",
+          "journal-title": "Automatica"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b33",
+          "doi-asserted-by": "crossref",
+          "first-page": "59",
+          "DOI": "10.1016/j.agwat.2012.06.026",
+          "article-title": "Research on automatic irrigation control: State of the art and recent results",
+          "volume": "114",
+          "author": "Romero",
+          "year": "2012",
+          "journal-title": "Agricult. Water Manag."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b34",
+          "doi-asserted-by": "crossref",
+          "first-page": "299",
+          "DOI": "10.3182/20130828-2-SF-3019.00062",
+          "article-title": "Model predictive control for real-time irrigation scheduling",
+          "volume": "46",
+          "author": "Saleem",
+          "year": "2013",
+          "journal-title": "IFAC Proc. Vol."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b35",
+          "doi-asserted-by": "crossref",
+          "first-page": "1569",
+          "DOI": "10.2136/sssaj2005.0117",
+          "article-title": "Soil water characteristic estimates by texture and organic matter for hydrologic solutions",
+          "volume": "70",
+          "author": "Saxton",
+          "year": "2006",
+          "journal-title": "Soil Sci. Am. J."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b36",
+          "series-title": "Sentek drill & drop probe manual, soil moisture sensor",
+          "author": "Sentek",
+          "year": "2018"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b37",
+          "doi-asserted-by": "crossref",
+          "first-page": "1493",
+          "DOI": "10.1109/TCST.2019.2916753",
+          "article-title": "Robust model predictive control of irrigation systems with active uncertainty learning and data analytics",
+          "volume": "28",
+          "author": "Shang",
+          "year": "2020",
+          "journal-title": "IEEE Trans. Control Syst. Technol."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b38",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.compag.2020.105822",
+          "article-title": "IrrigaSys: A web-based irrigation decision support system based on open source data and technology",
+          "volume": "178",
+          "author": "Simionesei",
+          "year": "2020",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b39",
+          "doi-asserted-by": "crossref",
+          "first-page": "1295",
+          "DOI": "10.13031/trans.13965",
+          "article-title": "A variable-rate irrigation decision support system for corn in the U.S. Eastern Coastal plain",
+          "volume": "65",
+          "author": "Stone",
+          "year": "2020",
+          "journal-title": "Trans. ASABE"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b40",
+          "doi-asserted-by": "crossref",
+          "first-page": "1603",
+          "DOI": "10.13031/trans.14110",
+          "article-title": "Irrigation scheduling for agriculture in the United States: The progress made and the path forward",
+          "volume": "63",
+          "author": "Taghvaeian",
+          "year": "2020",
+          "journal-title": "Trans. ASABE"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b41",
+          "doi-asserted-by": "crossref",
+          "first-page": "50",
+          "DOI": "10.1016/j.biosystemseng.2019.01.016",
+          "article-title": "Irrigation decision support based on leaf relative water content determination in olive grove using near infrared spectroscopy",
+          "volume": "180",
+          "author": "Torres",
+          "year": "2019",
+          "journal-title": "Biosyst. Eng."
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b42",
+          "series-title": "Irrigation and water management survey",
+          "author": "USDA",
+          "year": "2018"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b43",
+          "article-title": "Monitoring citrus soil moisture and nutrients using an IoT based system",
+          "volume": "17",
+          "author": "Zhang",
+          "year": "2017",
+          "journal-title": "Sensors (Switzerland)"
+        },
+        {
+          "key": "10.1016/j.compag.2024.108640_b44",
+          "series-title": "EDIS 2010",
+          "article-title": "Interpretation of soil moisture content to determine soil field capacity and avoid over-irrigating sandy soils using soil moisture sensors",
+          "author": "Zotarelli",
+          "year": "2010"
+        }
+      ],
+      "container-title": [
+        "Computers and Electronics in Agriculture"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0168169924000310?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0168169924000310?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            29
+          ]
+        ],
+        "date-time": "2025-09-29T13:59:21Z",
+        "timestamp": 1759154361000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168169924000310"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "references-count": 44,
+      "alternative-id": [
+        "S0168169924000310"
+      ],
+      "URL": "https://doi.org/10.1016/j.compag.2024.108640",
+      "relation": {},
+      "ISSN": [
+        "0168-1699"
+      ],
+      "issn-type": [
+        {
+          "value": "0168-1699",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Adaptive and predictive decision support system for irrigation scheduling: An approach integrating humans in the control loop",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Computers and Electronics in Agriculture",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.compag.2024.108640",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "Published by Elsevier B.V.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ],
+      "article-number": "108640"
+    }
+  }
+}

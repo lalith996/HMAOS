@@ -1,0 +1,1109 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ],
+      "date-time": "2026-09-22T11:08:31Z",
+      "timestamp": 1790075311818,
+      "version": "4.0.1"
+    },
+    "reference-count": 81,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T00:00:00Z",
+          "timestamp": 1782864000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              1
+            ]
+          ],
+          "date-time": "2026-07-01T00:00:00Z",
+          "timestamp": 1782864000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              30
+            ]
+          ],
+          "date-time": "2026-07-30T00:00:00Z",
+          "timestamp": 1785369600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 29,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          7
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aiia.2026.07.004",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          31
+        ]
+      ],
+      "date-time": "2026-07-31T15:51:30Z",
+      "timestamp": 1785513090000
+    },
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Integrating machine learning and large language models to enhance risk assessment and priority management for plant biosecurity"
+    ],
+    "prefix": "10.1016",
+    "author": [
+      {
+        "given": "Haoxiang",
+        "family": "Zhao",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shanqing",
+        "family": "Yi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andy",
+        "family": "Sheppard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rieks",
+        "family": "van Klinken",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nianwan",
+        "family": "Yang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jue",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiaoqing",
+        "family": "Xian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fanghao",
+        "family": "Wan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wanxue",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0005",
+        "series-title": "Integrated Pest Management: Emerging Technologies and Sustainable Approaches",
+        "author": "Ali",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0010",
+        "series-title": "Climate Change and Insect Biodiversity: Challenges and Implications",
+        "author": "Ali",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "42",
+        "DOI": "10.1016/j.tree.2006.09.010",
+        "article-title": "Ensemble forecasting of species distributions",
+        "volume": "22",
+        "author": "Ara\u00fajo",
+        "year": "2007",
+        "journal-title": "Trends Ecol. Evol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0020",
+        "author": "BAAI"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "985",
+        "DOI": "10.1038/nclimate1990",
+        "article-title": "Crop pests and pathogens move polewards in a warming world",
+        "volume": "3",
+        "author": "Bebber",
+        "year": "2013",
+        "journal-title": "Nat. Clim. Chang."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "90",
+        "DOI": "10.1038/s44358-025-00016-1",
+        "article-title": "Temporal dynamics and global flows of insect invasions in an era of globalization",
+        "volume": "1",
+        "author": "Bertelsmeier",
+        "year": "2025",
+        "journal-title": "Nat. Rev. Biodivers."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0035",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1742-5468/2008/10/P10008",
+        "article-title": "Fast unfolding of communities in large networks",
+        "volume": "2008",
+        "author": "Blondel",
+        "year": "2008",
+        "journal-title": "J. Stat. Mech. Theory Exp."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "555",
+        "DOI": "10.1016/j.socnet.2007.04.002",
+        "article-title": "Some unique properties of eigenvector centrality",
+        "volume": "29",
+        "author": "Bonacich",
+        "year": "2007",
+        "journal-title": "Soc. Networks"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "2418",
+        "DOI": "10.1111/ele.13863",
+        "article-title": "Insect and plant invasions follow two waves of globalisation",
+        "volume": "24",
+        "author": "Bonnamour",
+        "year": "2021",
+        "journal-title": "Ecol. Lett."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "5",
+        "DOI": "10.1023/A:1010933404324",
+        "article-title": "Random forests",
+        "volume": "45",
+        "author": "Breiman",
+        "year": "2001",
+        "journal-title": "Mach. Learn."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0055",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1073/pnas.2201911120",
+        "article-title": "The worldwide networks of spread of recorded alien species",
+        "volume": "120",
+        "author": "Capinha",
+        "year": "2023",
+        "journal-title": "Proc. Natl. Acad. Sci. USA"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "907",
+        "DOI": "10.1111/geb.12599",
+        "article-title": "Global trade networks determine the distribution of invasive non-native species",
+        "volume": "26",
+        "author": "Chapman",
+        "year": "2017",
+        "journal-title": "Glob. Ecol. Biogeogr."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0065",
+        "series-title": "Evaluating Large Language Models Trained on Code",
+        "author": "Chen",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "163",
+        "DOI": "10.1007/s40858-020-00384-3",
+        "article-title": "Special issue on bacterial citrus diseases: part I",
+        "volume": "45",
+        "author": "De Souza",
+        "year": "2020",
+        "journal-title": "Trop. Plant Pathol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "916",
+        "DOI": "10.1126/science.aat3466",
+        "article-title": "Increase in crop losses to insect pests in a warming climate",
+        "volume": "361",
+        "author": "Deutsch",
+        "year": "2018",
+        "journal-title": "Science"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0080",
+        "series-title": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies",
+        "first-page": "4171",
+        "article-title": "Bert: pre-training of deep bidirectional transformers for language understanding",
+        "author": "Devlin",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "568",
+        "DOI": "10.3390/math12040568",
+        "article-title": "Leveraging chain-of-thought to enhance stance detection with prompt-tuning",
+        "volume": "12",
+        "author": "Ding",
+        "year": "2024",
+        "journal-title": "Mathematics"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "1478",
+        "DOI": "10.1111/ddi.13772",
+        "article-title": "Global flows of insect transport and establishment: the role of biogeography, trade and regulations",
+        "volume": "29",
+        "author": "Fenn-Moltu",
+        "year": "2023",
+        "journal-title": "Divers. Distrib."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0095",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/eap.2721",
+        "article-title": "Alien insect dispersal mediated by the global movement of commodities",
+        "volume": "33",
+        "author": "Fenn-Moltu",
+        "year": "2023",
+        "journal-title": "Ecol. Appl."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "35",
+        "DOI": "10.2307/3033543",
+        "article-title": "A set of measures of centrality based on betweenness",
+        "volume": "40",
+        "author": "Freeman",
+        "year": "1977",
+        "journal-title": "Sociometry"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0105",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.cropro.2023.106484",
+        "article-title": "The pest risk reduction scenario tool (PRReSTo) for quantifying trade-related plant pest risks and benefits of risk-reducing measures",
+        "volume": "176",
+        "author": "Froese",
+        "year": "2024",
+        "journal-title": "Crop Prot."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "7188",
+        "DOI": "10.1002/ps.70068",
+        "article-title": "Influence of overflooding ratios on fruit damage and population growth of Thaumatotibia leucotreta (Meyrick): implications for the sterile insect technique program",
+        "volume": "81",
+        "author": "Githae",
+        "year": "2025",
+        "journal-title": "Pest Manag. Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0115",
+        "first-page": "81",
+        "article-title": "Pest interception from imported ASEAN fruit",
+        "volume": "35",
+        "author": "Gu",
+        "year": "2021",
+        "journal-title": "Plant Quar."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0120",
+        "series-title": "Scientific Review of the Impact of Climate Change on Plant Pests\u2014A Global Challenge to Prevent and Mitigate Plant Pest Risks in Agriculture, Forestry and Ecosystems",
+        "author": "Gullino",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "1141",
+        "DOI": "10.1038/s42003-021-02599-9",
+        "article-title": "Invasive potential of tropical fruit flies in temperate regions under climate change",
+        "volume": "4",
+        "author": "Gutierrez",
+        "year": "2021",
+        "journal-title": "Commun. Biol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "157",
+        "DOI": "10.1080/09670874.2024.2334230",
+        "article-title": "Mediterranean fruit fly Ceratitis capitata (Wiedemann) management strategies and recent advances: a review",
+        "volume": "72",
+        "author": "Hallouti",
+        "year": "2024",
+        "journal-title": "Int. J. Pest Manag."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0135",
+        "author": "IPPC"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "1325",
+        "DOI": "10.1111/risa.13861",
+        "article-title": "An integrated biosecurity risk assessment model (IBRAM) for evaluating the risk of import pathways for the establishment of invasive species",
+        "volume": "42",
+        "author": "Jamieson",
+        "year": "2022",
+        "journal-title": "Risk Anal."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0145",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/sdata.2017.122",
+        "article-title": "Climatologies at high resolution for the earth\u2019s land surface areas",
+        "volume": "4",
+        "author": "Karger",
+        "year": "2017",
+        "journal-title": "Sci. Data"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0150",
+        "series-title": "Climatologies at High Resolution for the Earth\u2019s Land Surface Areas",
+        "author": "Karger",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0155",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1103/PhysRevLett.87.198701",
+        "article-title": "Efficient behavior of small-world networks",
+        "volume": "87",
+        "author": "Latora",
+        "year": "2001",
+        "journal-title": "Phys. Rev. Lett."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "1994",
+        "DOI": "10.1111/jbi.13402",
+        "article-title": "Without quality presence\u2013absence data, discrimination metrics such as TSS can be misleading measures of model performance",
+        "volume": "45",
+        "author": "Leroy",
+        "year": "2018",
+        "journal-title": "J. Biogeogr."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0165",
+        "first-page": "9459",
+        "article-title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+        "volume": "33",
+        "author": "Lewis",
+        "year": "2021",
+        "journal-title": "Adv. Neural Inf. Proces. Syst."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0170",
+        "first-page": "671",
+        "article-title": "A review on enhancing agricultural intelligence with large language models",
+        "volume": "15",
+        "author": "Li",
+        "year": "2025",
+        "journal-title": "Artif. Intell. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "232",
+        "DOI": "10.1111/j.1600-0587.2010.06354.x",
+        "article-title": "Measuring and comparing the accuracy of species distribution models with presence-absence data",
+        "volume": "34",
+        "author": "Liu",
+        "year": "2011",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "2074",
+        "DOI": "10.1111/ecog.04665",
+        "article-title": "Current and projected future risks of freshwater fish invasions in China",
+        "volume": "42",
+        "author": "Liu",
+        "year": "2019",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0185",
+        "doi-asserted-by": "crossref",
+        "first-page": "535",
+        "DOI": "10.1111/ecog.03188",
+        "article-title": "The effect of sample size on the accuracy of species distribution models: considering both presences and pseudo-absences or background sites",
+        "volume": "42",
+        "author": "Liu",
+        "year": "2019",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "264",
+        "DOI": "10.1038/s43017-025-00652-3",
+        "article-title": "Crop pest responses to global changes in climate and land management",
+        "volume": "6",
+        "author": "Ma",
+        "year": "2025",
+        "journal-title": "Nat. Rev. Earth Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0195",
+        "series-title": "Mealybugs and their Management in Agricultural and Horticultural Crops",
+        "first-page": "113",
+        "article-title": "Mode of spread of mealybugs",
+        "author": "Mani",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "83",
+        "DOI": "10.1111/j.1365-2338.1984.tb01840.x",
+        "article-title": "Regional and global plant quarantine strategies with special references to developments within EPPO",
+        "volume": "14",
+        "author": "Mathys",
+        "year": "1984",
+        "journal-title": "EPPO Bull."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "S15",
+        "DOI": "10.1038/501S15a",
+        "article-title": "Crop pests: under attack",
+        "volume": "501",
+        "author": "Maxmen",
+        "year": "2013",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0210",
+        "article-title": "End-to-end framework for agricultural entity extraction \u2013 a hybrid model with transformer",
+        "volume": "225",
+        "author": "Mol",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0215",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/ecs2.4740",
+        "article-title": "Forecasting global spread of invasive pests and pathogens through international trade",
+        "volume": "14",
+        "author": "Montgomery",
+        "year": "2023",
+        "journal-title": "Ecosphere"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0220",
+        "doi-asserted-by": "crossref",
+        "first-page": "6931",
+        "DOI": "10.1111/gcb.16979",
+        "article-title": "Climate change should drive mammal defaunation in tropical dry forests",
+        "volume": "29",
+        "author": "Moura",
+        "year": "2023",
+        "journal-title": "Glob. Chang. Biol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0225",
+        "doi-asserted-by": "crossref",
+        "first-page": "176",
+        "DOI": "10.1038/s41597-022-01284-8",
+        "article-title": "A global record of annual terrestrial human footprint dataset from 2000 to 2018",
+        "volume": "9",
+        "author": "Mu",
+        "year": "2022",
+        "journal-title": "Sci. Data"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0230",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1111/ddi.13963",
+        "article-title": "Trade network dynamics and alien plant pest introductions: a global analysis",
+        "volume": "31",
+        "author": "Nardi",
+        "year": "2025",
+        "journal-title": "Divers. Distrib."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0235",
+        "doi-asserted-by": "crossref",
+        "first-page": "15",
+        "DOI": "10.1016/j.biocontrol.2013.06.005",
+        "article-title": "Biological control of arthropod pests in citrus orchards in China",
+        "volume": "68",
+        "author": "Niu",
+        "year": "2014",
+        "journal-title": "Biol. Control"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0240",
+        "author": "OpenAI"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0245",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/ecy.2709",
+        "article-title": "Resolving misaligned spatial data with integrated species distribution models",
+        "volume": "100",
+        "author": "Pacifici",
+        "year": "2019",
+        "journal-title": "Ecology"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "275",
+        "DOI": "10.1111/geb.12530",
+        "article-title": "Selecting predictors to maximize the transferability of species distribution models: lessons from cross-continental plant invasions",
+        "volume": "26",
+        "author": "Petitpierre",
+        "year": "2017",
+        "journal-title": "Glob. Ecol. Biogeogr."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "887",
+        "DOI": "10.1111/ecog.03049",
+        "article-title": "Opening the black box: an open-source release of Maxent",
+        "volume": "40",
+        "author": "Phillips",
+        "year": "2017",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "378",
+        "DOI": "10.1038/s41559-024-02623-1",
+        "article-title": "Generative AI as a tool to accelerate the field of ecology",
+        "volume": "9",
+        "author": "Rafiq",
+        "year": "2025",
+        "journal-title": "Nat. Ecol. Evol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0265",
+        "doi-asserted-by": "crossref",
+        "first-page": "913",
+        "DOI": "10.1111/ecog.02881",
+        "article-title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+        "volume": "40",
+        "author": "Roberts",
+        "year": "2017",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0270",
+        "first-page": "333",
+        "article-title": "The probabilistic relevance framework: BM25 and beyond",
+        "volume": "3",
+        "author": "Robertson",
+        "year": "2009",
+        "journal-title": "Found. Trends Inf. Retr."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0275",
+        "doi-asserted-by": "crossref",
+        "first-page": "18",
+        "DOI": "10.1007/s10530-024-03461-9",
+        "article-title": "Hotspot mapping of pest introductions in the EU: a regional analysis of environmental, anthropogenic and spatial effects",
+        "volume": "27",
+        "author": "Rosace",
+        "year": "2025",
+        "journal-title": "Biol. Invasions"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0280",
+        "doi-asserted-by": "crossref",
+        "first-page": "430",
+        "DOI": "10.1038/s41559-018-0793-y",
+        "article-title": "The global burden of pathogens and pests on major food crops",
+        "volume": "3",
+        "author": "Savary",
+        "year": "2019",
+        "journal-title": "Nat. Ecol. Evol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0285",
+        "first-page": "15",
+        "article-title": "Study on interrelation of plant quarantine pest lists",
+        "volume": "31",
+        "author": "Sun",
+        "year": "2017",
+        "journal-title": "Plant Quar."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0290",
+        "doi-asserted-by": "crossref",
+        "first-page": "1790",
+        "DOI": "10.1111/1744-7917.13035",
+        "article-title": "Context-dependent integrated stress resistance promotes a global invasive pest",
+        "volume": "29",
+        "author": "Tarusikirwa",
+        "year": "2022",
+        "journal-title": "Insect Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0295",
+        "doi-asserted-by": "crossref",
+        "first-page": "R225",
+        "DOI": "10.1016/j.cub.2024.02.018",
+        "article-title": "Ecological niche modelling",
+        "volume": "34",
+        "author": "Thuiller",
+        "year": "2024",
+        "journal-title": "Curr. Biol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0300",
+        "doi-asserted-by": "crossref",
+        "first-page": "369",
+        "DOI": "10.1111/j.1600-0587.2008.05742.x",
+        "article-title": "BIOMOD \u2013 a platform for ensemble forecasting of species distributions",
+        "volume": "32",
+        "author": "Thuiller",
+        "year": "2009",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0305",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1002/eap.2412",
+        "article-title": "Worldwide border interceptions provide a window into human-mediated global insect movement",
+        "volume": "31",
+        "author": "Turner",
+        "year": "2021",
+        "journal-title": "Ecol. Appl."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0310",
+        "doi-asserted-by": "crossref",
+        "first-page": "941",
+        "DOI": "10.1038/s43016-023-00867-x",
+        "article-title": "Large language models and agricultural extension services",
+        "volume": "4",
+        "author": "Tzachor",
+        "year": "2023",
+        "journal-title": "Nat. Food"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0315",
+        "author": "UN Comtrade"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0320",
+        "doi-asserted-by": "crossref",
+        "first-page": "589",
+        "DOI": "10.1016/j.ecolmodel.2008.11.010",
+        "article-title": "Selecting pseudo-absence data for presence-only distribution modeling: how far should you stray from what you know?",
+        "volume": "220",
+        "author": "Van Der Wal",
+        "year": "2009",
+        "journal-title": "Ecol. Model."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0325",
+        "doi-asserted-by": "crossref",
+        "first-page": "1227",
+        "DOI": "10.1007/s10530-022-02977-2",
+        "article-title": "A menu of measures to manage trade-related plant pest risks, and a review of methods for demonstrating measure efficacy",
+        "volume": "25",
+        "author": "Van Klinken",
+        "year": "2023",
+        "journal-title": "Biol. Invasions"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0330",
+        "article-title": "Attention is all you need",
+        "volume": "30",
+        "author": "Vaswani",
+        "year": "2017",
+        "journal-title": "Adv. Neural Inf. Proces. Syst."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0335",
+        "doi-asserted-by": "crossref",
+        "first-page": "57",
+        "DOI": "10.1038/s43016-021-00428-0",
+        "article-title": "Occurrence of crop pests and diseases has largely increased in China since 1970",
+        "volume": "3",
+        "author": "Wang",
+        "year": "2022",
+        "journal-title": "Nat. Food"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0340",
+        "series-title": "Agri-llava: Knowledge-Infused Large Multimodal Assistant on Agricultural Pests and Diseases",
+        "author": "Wang",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0345",
+        "doi-asserted-by": "crossref",
+        "first-page": "504",
+        "DOI": "10.1111/ecog.05485",
+        "article-title": "ENMTools 1.0: an R package for comparative ecological biogeography",
+        "volume": "44",
+        "author": "Warren",
+        "year": "2021",
+        "journal-title": "Ecography"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0350",
+        "first-page": "422",
+        "article-title": "Theories and practices for integrated management of major citrus diseases and insect pests in China",
+        "volume": "51",
+        "author": "Wei",
+        "year": "2025",
+        "journal-title": "Plant Prot."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0355",
+        "series-title": "The WTO Agreement on the Application of Sanitary and Phytosanitary Measures (SPS Agreement)",
+        "author": "World Trade Organization",
+        "year": "1994"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0360",
+        "doi-asserted-by": "crossref",
+        "first-page": "311",
+        "DOI": "10.1038/nature25447",
+        "article-title": "Genomics of the origin and evolution of citrus",
+        "volume": "554",
+        "author": "Wu",
+        "year": "2018",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0365",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1007/s10340-016-0769-0",
+        "article-title": "Exposure to mild temperatures decreases overwintering larval survival and post-diapause reproductive potential in the rice stem borer Chilo suppressalis",
+        "volume": "90",
+        "author": "Xiao",
+        "year": "2017",
+        "journal-title": "J. Pest. Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0370",
+        "first-page": "126",
+        "article-title": "Information analysis of quarantine scales from import products",
+        "volume": "32",
+        "author": "Xu",
+        "year": "2023",
+        "journal-title": "J. Biosaf."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0375",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.110442",
+        "article-title": "CDIP-ChatGLM3: a dual-model approach integrating computer vision and language modeling for crop disease identification and prescription",
+        "volume": "236",
+        "author": "Yan",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0380",
+        "first-page": "81",
+        "article-title": "Situation analysis of the pest intercepted and countermeasures for the imported fruits in Guangdong during 2011-2016",
+        "volume": "31",
+        "author": "Ye",
+        "year": "2017",
+        "journal-title": "Plant Quar."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0385",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1093/nsr/nwae403",
+        "article-title": "A survey on multimodal large language models",
+        "volume": "11",
+        "author": "Yin",
+        "year": "2024",
+        "journal-title": "Natl. Sci. Rev."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0390",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109587",
+        "article-title": "Visual large language model for wheat disease diagnosis in the wild",
+        "volume": "227",
+        "author": "Zhang",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0395",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1111/gcb.17583",
+        "article-title": "A proposed coupling framework of biological invasions: quantifying the management prioritization in mealybugs invasion",
+        "volume": "30",
+        "author": "Zhao",
+        "year": "2024",
+        "journal-title": "Glob. Chang. Biol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0400",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.chieco.2024.102284",
+        "article-title": "Who gains, who loses? \u2013 the impact of the belt and road initiative on bilateral agricultural trade",
+        "volume": "88",
+        "author": "Zhao",
+        "year": "2024",
+        "journal-title": "China Econ. Rev."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.07.004_bb0405",
+        "doi-asserted-by": "crossref",
+        "first-page": "219",
+        "DOI": "10.1146/annurev-ento-012723-102658",
+        "article-title": "The global epidemic of bactrocera pests: mixed-species invasions and risk assessment",
+        "volume": "69",
+        "author": "Zhao",
+        "year": "2024",
+        "journal-title": "Annu. Rev. Entomol."
+      }
+    ],
+    "container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000760?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000760?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ],
+      "date-time": "2026-09-22T10:49:04Z",
+      "timestamp": 1790074144000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2589721726000760"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7
+        ]
+      ]
+    },
+    "references-count": 81,
+    "alternative-id": [
+      "S2589721726000760"
+    ],
+    "URL": "https://doi.org/10.1016/j.aiia.2026.07.004",
+    "relation": {},
+    "ISSN": [
+      "2589-7217"
+    ],
+    "issn-type": [
+      {
+        "value": "2589-7217",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          7
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Integrating machine learning and large language models to enhance risk assessment and priority management for plant biosecurity",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Artificial Intelligence in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.aiia.2026.07.004",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Publishing services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

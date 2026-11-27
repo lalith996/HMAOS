@@ -1,0 +1,63 @@
+{
+  "stage": "opaque acquisition and metadata only; numeric outcomes uninspected",
+  "zenodo_record": "https://zenodo.org/api/records/22115379",
+  "zenodo_doi": "10.5281/zenodo.22115379",
+  "zenodo_files": [
+    {
+      "name": "2022_V1.csv",
+      "bytes": 2417847,
+      "md5": "5a46359610c0a6fc1d9e7b4648fb5387",
+      "sha256": "298c83577f9f60ebcd444c5c28a29a330db084ee5d2001073612542186174112",
+      "url": "https://zenodo.org/api/records/22115379/files/2022_V1.csv/content"
+    },
+    {
+      "name": "2023_V1.csv",
+      "bytes": 2483393,
+      "md5": "77fe0a065ac9ccaa1396b2c3161d2c11",
+      "sha256": "b9227eb41a5bc9940a775dcaddb7ce6d9c3a8442106a1fbb36d93c5925f4dfec",
+      "url": "https://zenodo.org/api/records/22115379/files/2023_V1.csv/content"
+    },
+    {
+      "name": "2024_V1.csv",
+      "bytes": 2579928,
+      "md5": "17255bc61ddbb39c8fe6e71f9797957c",
+      "sha256": "8a760cf8f93febd9c08b5d552e38e7e599f8294db1a2bbef98b1d35baa8c1146",
+      "url": "https://zenodo.org/api/records/22115379/files/2024_V1.csv/content"
+    },
+    {
+      "name": "2025_V1.csv",
+      "bytes": 1286261,
+      "md5": "fa64a4dd45afd63efdcb35dc520f5d05",
+      "sha256": "63116ba243d18f373ca762fbf32ed2c3a1588faee157236313ac2d9ca6704b79",
+      "url": "https://zenodo.org/api/records/22115379/files/2025_V1.csv/content"
+    },
+    {
+      "name": "README.md",
+      "bytes": 11555,
+      "md5": "f1aa31363428ce4d329ff245a08cd847",
+      "sha256": "a01db7648e364b2eb8492146d9ed2ece92dd8969a1f562b5f2b24287db3da58c",
+      "url": "https://zenodo.org/api/records/22115379/files/README.md/content"
+    }
+  ],
+  "germany_record": "https://zenodo.org/api/records/19134016",
+  "germany_doi": "10.5281/zenodo.19134016",
+  "germany_files": [
+    {
+      "name": "SoilMoisture.zip",
+      "bytes": 526704,
+      "md5": "9735e85454c4dc403537b9e67dffd77d",
+      "sha256": "14e97fe79345d5262609ab6d4b74907bbf46cee82ca6b479aab802b0da897627",
+      "url": "https://zenodo.org/api/records/19134016/files/SoilMoisture.zip/content"
+    }
+  ],
+  "superseded_candidate": {
+    "doi": "10.5061/dryad.0k6djhbgw",
+    "reason": "Dryad API and direct file downloads returned 401/403 before numeric outcomes were read",
+    "outcomes_inspected": false
+  },
+  "superseded_large_germany_candidate": {
+    "doi": "10.5281/zenodo.17054266",
+    "reason": "Large high-frequency transfer repeatedly incomplete; no numeric outcomes read",
+    "outcomes_inspected": false
+  }
+}

@@ -1,0 +1,4023 @@
+{
+  "by_experiment": {
+    "2023_F013B4_CO_IRATE": {
+      "calibration": {
+        "cost": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.04190632251032405,
+              "n": 179,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.13942418232120973,
+              "n": 65,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.23723738898644464,
+              "n": 26,
+              "observed_frequency": 0.15384615384615385,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35437674494990967,
+              "n": 5,
+              "observed_frequency": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457217933979307,
+              "n": 8,
+              "observed_frequency": 0.375,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5578208948220444,
+              "n": 7,
+              "observed_frequency": 0.5714285714285714,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6586056823780588,
+              "n": 4,
+              "observed_frequency": 1.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7643291180817867,
+              "n": 12,
+              "observed_frequency": 0.8333333333333334,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8529837710327117,
+              "n": 33,
+              "observed_frequency": 0.9696969696969697,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9127798762796299,
+              "n": 12,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.03741295721699931,
+          "ece": 0.07765439429095203,
+          "mean_probability": 0.23613269269370435,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "online_forced": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.018390651392429368,
+              "n": 207,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.1348407709879216,
+              "n": 22,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.255929897003965,
+              "n": 14,
+              "observed_frequency": 0.07142857142857142,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3482235725625445,
+              "n": 12,
+              "observed_frequency": 0.16666666666666666,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.43901571139212786,
+              "n": 12,
+              "observed_frequency": 0.25,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.545929818798927,
+              "n": 6,
+              "observed_frequency": 0.5,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.643311709640335,
+              "n": 16,
+              "observed_frequency": 0.5,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7667179265142806,
+              "n": 11,
+              "observed_frequency": 0.45454545454545453,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8646945311216949,
+              "n": 16,
+              "observed_frequency": 0.8125,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9387044553410131,
+              "n": 35,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.0544343006855806,
+          "ece": 0.0649178683338644,
+          "mean_probability": 0.25212388506853933,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "online_selective": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.018390651392429368,
+              "n": 207,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.1348407709879216,
+              "n": 22,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.255929897003965,
+              "n": 14,
+              "observed_frequency": 0.07142857142857142,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3482235725625445,
+              "n": 12,
+              "observed_frequency": 0.16666666666666666,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.43901571139212786,
+              "n": 12,
+              "observed_frequency": 0.25,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.545929818798927,
+              "n": 6,
+              "observed_frequency": 0.5,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.643311709640335,
+              "n": 16,
+              "observed_frequency": 0.5,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7667179265142806,
+              "n": 11,
+              "observed_frequency": 0.45454545454545453,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8646945311216949,
+              "n": 16,
+              "observed_frequency": 0.8125,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9387044553410131,
+              "n": 35,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.0544343006855806,
+          "ece": 0.0649178683338644,
+          "mean_probability": 0.25212388506853933,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "persistence": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.04190632251032405,
+              "n": 179,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.13942418232120973,
+              "n": 65,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.23723738898644464,
+              "n": 26,
+              "observed_frequency": 0.15384615384615385,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35437674494990967,
+              "n": 5,
+              "observed_frequency": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457217933979307,
+              "n": 8,
+              "observed_frequency": 0.375,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5578208948220444,
+              "n": 7,
+              "observed_frequency": 0.5714285714285714,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6586056823780588,
+              "n": 4,
+              "observed_frequency": 1.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7643291180817867,
+              "n": 12,
+              "observed_frequency": 0.8333333333333334,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8529837710327117,
+              "n": 33,
+              "observed_frequency": 0.9696969696969697,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9127798762796299,
+              "n": 12,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.03741295721699931,
+          "ece": 0.07765439429095203,
+          "mean_probability": 0.23613269269370435,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "query_abstain": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.04205028722204428,
+              "n": 181,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.13675975673019522,
+              "n": 63,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.2325231291399792,
+              "n": 24,
+              "observed_frequency": 0.16666666666666666,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3526969007343453,
+              "n": 7,
+              "observed_frequency": 0.14285714285714285,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457217933979307,
+              "n": 8,
+              "observed_frequency": 0.375,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5506651338479225,
+              "n": 5,
+              "observed_frequency": 0.4,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6586467400229923,
+              "n": 4,
+              "observed_frequency": 1.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7661482875803782,
+              "n": 13,
+              "observed_frequency": 0.8461538461538461,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8519751142368591,
+              "n": 34,
+              "observed_frequency": 0.9705882352941176,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9127798762796299,
+              "n": 12,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.036585695885218074,
+          "ece": 0.08000134753296191,
+          "mean_probability": 0.23678212871840726,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "query_all": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.03805457147549445,
+              "n": 189,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.14202959136445753,
+              "n": 55,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.2325231291399792,
+              "n": 24,
+              "observed_frequency": 0.16666666666666666,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3526969007343453,
+              "n": 7,
+              "observed_frequency": 0.14285714285714285,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457217933979307,
+              "n": 8,
+              "observed_frequency": 0.375,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5506651338479225,
+              "n": 5,
+              "observed_frequency": 0.4,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6586467400229923,
+              "n": 4,
+              "observed_frequency": 1.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7679750369518804,
+              "n": 10,
+              "observed_frequency": 0.8,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8520813810825693,
+              "n": 34,
+              "observed_frequency": 0.9705882352941176,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9167460447802047,
+              "n": 15,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.03581649137073101,
+          "ece": 0.075031851842494,
+          "mean_probability": 0.23478282026483702,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "uncorrected_forced": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.02057685216459003,
+              "n": 212,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.15042739053249812,
+              "n": 21,
+              "observed_frequency": 0.047619047619047616,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.25765314501560194,
+              "n": 20,
+              "observed_frequency": 0.1,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3475529643619642,
+              "n": 8,
+              "observed_frequency": 0.25,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.46453792553316287,
+              "n": 7,
+              "observed_frequency": 0.2857142857142857,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5465867411178628,
+              "n": 12,
+              "observed_frequency": 0.3333333333333333,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6523089326505322,
+              "n": 11,
+              "observed_frequency": 0.45454545454545453,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7534625280560574,
+              "n": 6,
+              "observed_frequency": 0.5,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.860755929897004,
+              "n": 21,
+              "observed_frequency": 0.8571428571428571,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9355270557438401,
+              "n": 33,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.05055095099396359,
+          "ece": 0.057450757729949724,
+          "mean_probability": 0.24475783943676865,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "uncorrected_selective": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.02057685216459003,
+              "n": 212,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.15042739053249812,
+              "n": 21,
+              "observed_frequency": 0.047619047619047616,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.25765314501560194,
+              "n": 20,
+              "observed_frequency": 0.1,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3475529643619642,
+              "n": 8,
+              "observed_frequency": 0.25,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.46453792553316287,
+              "n": 7,
+              "observed_frequency": 0.2857142857142857,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5465867411178628,
+              "n": 12,
+              "observed_frequency": 0.3333333333333333,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6523089326505322,
+              "n": 11,
+              "observed_frequency": 0.45454545454545453,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7534625280560574,
+              "n": 6,
+              "observed_frequency": 0.5,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.860755929897004,
+              "n": 21,
+              "observed_frequency": 0.8571428571428571,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9355270557438401,
+              "n": 33,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.05055095099396359,
+          "ece": 0.057450757729949724,
+          "mean_probability": 0.24475783943676865,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        },
+        "value_of_record": {
+          "available": 351,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.04290038267490998,
+              "n": 186,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.1394176043855228,
+              "n": 58,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.23723738898644464,
+              "n": 26,
+              "observed_frequency": 0.15384615384615385,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35437674494990967,
+              "n": 5,
+              "observed_frequency": 0.2,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457217933979307,
+              "n": 8,
+              "observed_frequency": 0.375,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5506651338479225,
+              "n": 5,
+              "observed_frequency": 0.4,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6586467400229923,
+              "n": 4,
+              "observed_frequency": 1.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7709804565610116,
+              "n": 12,
+              "observed_frequency": 0.8333333333333334,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8518311709640335,
+              "n": 35,
+              "observed_frequency": 0.9714285714285714,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": 0.9127798762796299,
+              "n": 12,
+              "observed_frequency": 1.0,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.036132966959607785,
+          "ece": 0.0788348893128003,
+          "mean_probability": 0.23640641032659426,
+          "missing": 32,
+          "prevalence": 0.19943019943019943
+        }
+      },
+      "factorial_effects": {
+        "correction_with_selection": {
+          "after": "online_selective",
+          "before": "uncorrected_selective",
+          "loss_reduction": -0.009399477806788431
+        },
+        "correction_without_selection": {
+          "after": "online_forced",
+          "before": "uncorrected_forced",
+          "loss_reduction": 0.01044386422976501
+        },
+        "selection_with_correction": {
+          "after": "online_selective",
+          "before": "online_forced",
+          "loss_reduction": 0.042819843342036534
+        },
+        "selection_without_correction": {
+          "after": "uncorrected_selective",
+          "before": "uncorrected_forced",
+          "loss_reduction": 0.06266318537858998
+        }
+      },
+      "metrics": {
+        "cost": {
+          "abstained_positive_targets": 21,
+          "abstentions": 106,
+          "brier_on_available": 0.03741295721699931,
+          "correct": 274,
+          "coverage": 0.7232375979112271,
+          "decisions": 383,
+          "error_rate_on_issued": 0.010830324909747292,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.1817232375979113,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.0544343006855806,
+          "correct": 315,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.10256410256410256,
+          "false_alarms": 35,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2433420365535247,
+          "missed_alerts": 1,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 22,
+          "abstentions": 98,
+          "brier_on_available": 0.0544343006855806,
+          "correct": 276,
+          "coverage": 0.7441253263707572,
+          "decisions": 383,
+          "error_rate_on_issued": 0.031578947368421054,
+          "false_alarms": 9,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.20052219321148818,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.03741295721699931,
+          "correct": 336,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.042735042735042736,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.19112271540469977,
+          "missed_alerts": 12,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 19,
+          "abstentions": 99,
+          "brier_on_available": 0.036585695885218074,
+          "correct": 281,
+          "coverage": 0.741514360313316,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01056338028169014,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.17451697127937352,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 12
+        },
+        "query_all": {
+          "abstained_positive_targets": 19,
+          "abstentions": 101,
+          "brier_on_available": 0.03581649137073101,
+          "correct": 279,
+          "coverage": 0.7362924281984334,
+          "decisions": 383,
+          "error_rate_on_issued": 0.010638297872340425,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.1986422976501304,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 79
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.05055095099396359,
+          "correct": 317,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.09686609686609686,
+          "false_alarms": 29,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2537859007832897,
+          "missed_alerts": 5,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 21,
+          "abstentions": 102,
+          "brier_on_available": 0.05055095099396359,
+          "correct": 275,
+          "coverage": 0.7336814621409922,
+          "decisions": 383,
+          "error_rate_on_issued": 0.021352313167259787,
+          "false_alarms": 6,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.19112271540469974,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 19,
+          "abstentions": 100,
+          "brier_on_available": 0.036132966959607785,
+          "correct": 280,
+          "coverage": 0.7389033942558747,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01060070671378092,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.17827676240208884,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 19
+        }
+      },
+      "retrospective_risk_envelope": {
+        "cost": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.825065274151436,
+              "cutoff": 0.8421744128756774,
+              "empirical_risk_limit": 0.01,
+              "errors": 3,
+              "issued": 316,
+              "positive_issued": 61,
+              "risk": 0.00949367088607595
+            },
+            {
+              "coverage_all_dates": 0.8772845953002611,
+              "cutoff": 1.0701264575463951,
+              "empirical_risk_limit": 0.03,
+              "errors": 10,
+              "issued": 336,
+              "positive_issued": 65,
+              "risk": 0.02976190476190476
+            },
+            {
+              "coverage_all_dates": 0.9138381201044387,
+              "cutoff": 1.3072754146822139,
+              "empirical_risk_limit": 0.05,
+              "errors": 17,
+              "issued": 350,
+              "positive_issued": 70,
+              "risk": 0.04857142857142857
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3148300213499753,
+              "empirical_risk_limit": 0.1,
+              "errors": 18,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.05128205128205128
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "online_forced": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6684073107049608,
+              "cutoff": 0.3665626539661685,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 256,
+              "positive_issued": 48,
+              "risk": 0.0078125
+            },
+            {
+              "coverage_all_dates": 0.7362924281984334,
+              "cutoff": 0.5452455247167023,
+              "empirical_risk_limit": 0.03,
+              "errors": 8,
+              "issued": 282,
+              "positive_issued": 53,
+              "risk": 0.028368794326241134
+            },
+            {
+              "coverage_all_dates": 0.7728459530026109,
+              "cutoff": 0.711446871407456,
+              "empirical_risk_limit": 0.05,
+              "errors": 14,
+              "issued": 296,
+              "positive_issued": 56,
+              "risk": 0.0472972972972973
+            },
+            {
+              "coverage_all_dates": 0.9138381201044387,
+              "cutoff": 1.3151584825094433,
+              "empirical_risk_limit": 0.1,
+              "errors": 35,
+              "issued": 350,
+              "positive_issued": 70,
+              "risk": 0.1
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "online_selective": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6684073107049608,
+              "cutoff": 0.3665626539661685,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 256,
+              "positive_issued": 48,
+              "risk": 0.0078125
+            },
+            {
+              "coverage_all_dates": 0.7362924281984334,
+              "cutoff": 0.5452455247167023,
+              "empirical_risk_limit": 0.03,
+              "errors": 8,
+              "issued": 282,
+              "positive_issued": 53,
+              "risk": 0.028368794326241134
+            },
+            {
+              "coverage_all_dates": 0.7728459530026109,
+              "cutoff": 0.711446871407456,
+              "empirical_risk_limit": 0.05,
+              "errors": 14,
+              "issued": 296,
+              "positive_issued": 56,
+              "risk": 0.0472972972972973
+            },
+            {
+              "coverage_all_dates": 0.9138381201044387,
+              "cutoff": 1.3151584825094433,
+              "empirical_risk_limit": 0.1,
+              "errors": 35,
+              "issued": 350,
+              "positive_issued": 70,
+              "risk": 0.1
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "persistence": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.825065274151436,
+              "cutoff": 0.8421744128756774,
+              "empirical_risk_limit": 0.01,
+              "errors": 3,
+              "issued": 316,
+              "positive_issued": 61,
+              "risk": 0.00949367088607595
+            },
+            {
+              "coverage_all_dates": 0.8772845953002611,
+              "cutoff": 1.0701264575463951,
+              "empirical_risk_limit": 0.03,
+              "errors": 10,
+              "issued": 336,
+              "positive_issued": 65,
+              "risk": 0.02976190476190476
+            },
+            {
+              "coverage_all_dates": 0.9138381201044387,
+              "cutoff": 1.3072754146822139,
+              "empirical_risk_limit": 0.05,
+              "errors": 17,
+              "issued": 350,
+              "positive_issued": 70,
+              "risk": 0.04857142857142857
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3148300213499753,
+              "empirical_risk_limit": 0.1,
+              "errors": 18,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.05128205128205128
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "query_abstain": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8276762402088773,
+              "cutoff": 0.8421744128756774,
+              "empirical_risk_limit": 0.01,
+              "errors": 3,
+              "issued": 317,
+              "positive_issued": 62,
+              "risk": 0.00946372239747634
+            },
+            {
+              "coverage_all_dates": 0.8772845953002611,
+              "cutoff": 1.0701264575463951,
+              "empirical_risk_limit": 0.03,
+              "errors": 10,
+              "issued": 336,
+              "positive_issued": 65,
+              "risk": 0.02976190476190476
+            },
+            {
+              "coverage_all_dates": 0.9086161879895561,
+              "cutoff": 1.2665462309081952,
+              "empirical_risk_limit": 0.05,
+              "errors": 17,
+              "issued": 348,
+              "positive_issued": 70,
+              "risk": 0.04885057471264368
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3072754146822139,
+              "empirical_risk_limit": 0.1,
+              "errors": 19,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.05413105413105413
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "query_all": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8276762402088773,
+              "cutoff": 0.8421744128756774,
+              "empirical_risk_limit": 0.01,
+              "errors": 3,
+              "issued": 317,
+              "positive_issued": 62,
+              "risk": 0.00946372239747634
+            },
+            {
+              "coverage_all_dates": 0.8772845953002611,
+              "cutoff": 1.0701264575463951,
+              "empirical_risk_limit": 0.03,
+              "errors": 10,
+              "issued": 336,
+              "positive_issued": 65,
+              "risk": 0.02976190476190476
+            },
+            {
+              "coverage_all_dates": 0.9086161879895561,
+              "cutoff": 1.2665462309081952,
+              "empirical_risk_limit": 0.05,
+              "errors": 17,
+              "issued": 348,
+              "positive_issued": 70,
+              "risk": 0.04885057471264368
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3072754146822139,
+              "empirical_risk_limit": 0.1,
+              "errors": 19,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.05413105413105413
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "uncorrected_forced": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6710182767624021,
+              "cutoff": 0.30711118410247984,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 257,
+              "positive_issued": 48,
+              "risk": 0.007782101167315175
+            },
+            {
+              "coverage_all_dates": 0.7676240208877284,
+              "cutoff": 0.6864838232878963,
+              "empirical_risk_limit": 0.03,
+              "errors": 8,
+              "issued": 294,
+              "positive_issued": 57,
+              "risk": 0.027210884353741496
+            },
+            {
+              "coverage_all_dates": 0.8015665796344648,
+              "cutoff": 0.8237805879454754,
+              "empirical_risk_limit": 0.05,
+              "errors": 15,
+              "issued": 307,
+              "positive_issued": 60,
+              "risk": 0.048859934853420196
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3168007883067827,
+              "empirical_risk_limit": 0.1,
+              "errors": 34,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.09686609686609686
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "uncorrected_selective": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6710182767624021,
+              "cutoff": 0.30711118410247984,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 257,
+              "positive_issued": 48,
+              "risk": 0.007782101167315175
+            },
+            {
+              "coverage_all_dates": 0.7676240208877284,
+              "cutoff": 0.6864838232878963,
+              "empirical_risk_limit": 0.03,
+              "errors": 8,
+              "issued": 294,
+              "positive_issued": 57,
+              "risk": 0.027210884353741496
+            },
+            {
+              "coverage_all_dates": 0.8015665796344648,
+              "cutoff": 0.8237805879454754,
+              "empirical_risk_limit": 0.05,
+              "errors": 15,
+              "issued": 307,
+              "positive_issued": 60,
+              "risk": 0.048859934853420196
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3168007883067827,
+              "empirical_risk_limit": 0.1,
+              "errors": 34,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.09686609686609686
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "value_of_record": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8276762402088773,
+              "cutoff": 0.8421744128756774,
+              "empirical_risk_limit": 0.01,
+              "errors": 3,
+              "issued": 317,
+              "positive_issued": 62,
+              "risk": 0.00946372239747634
+            },
+            {
+              "coverage_all_dates": 0.8772845953002611,
+              "cutoff": 1.0701264575463951,
+              "empirical_risk_limit": 0.03,
+              "errors": 10,
+              "issued": 336,
+              "positive_issued": 65,
+              "risk": 0.02976190476190476
+            },
+            {
+              "coverage_all_dates": 0.9138381201044387,
+              "cutoff": 1.3072754146822139,
+              "empirical_risk_limit": 0.05,
+              "errors": 17,
+              "issued": 350,
+              "positive_issued": 70,
+              "risk": 0.04857142857142857
+            },
+            {
+              "coverage_all_dates": 0.9164490861618799,
+              "cutoff": 1.3148300213499753,
+              "empirical_risk_limit": 0.1,
+              "errors": 18,
+              "issued": 351,
+              "positive_issued": 70,
+              "risk": 0.05128205128205128
+            }
+          ],
+          "tie_groups_kept_intact": true
+        }
+      }
+    },
+    "2023_F013B4_CO_TILL": {
+      "calibration": {
+        "cost": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.06386373445061051,
+              "n": 172,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.14083738274419638,
+              "n": 68,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24111101987190015,
+              "n": 16,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35409605995909166,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.44605025455739855,
+              "n": 6,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5333114359227021,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.02382938527129512,
+          "ece": 0.11808178682870749,
+          "mean_probability": 0.11808178682870751,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "online_forced": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.022401373096454874,
+              "n": 204,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.14412529928862228,
+              "n": 19,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24164476925603548,
+              "n": 8,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3571311263871618,
+              "n": 21,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457582890823161,
+              "n": 9,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5536212842831335,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6673345376909181,
+              "n": 5,
+              "observed_frequency": 0.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7640417145672525,
+              "n": 4,
+              "observed_frequency": 0.0,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8212623857228882,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.04740472386650757,
+          "ece": 0.11329886871312249,
+          "mean_probability": 0.11329886871312249,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "online_selective": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.022401373096454874,
+              "n": 204,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.14412529928862228,
+              "n": 19,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24164476925603548,
+              "n": 8,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.3571311263871618,
+              "n": 21,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4457582890823161,
+              "n": 9,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5536212842831335,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6673345376909181,
+              "n": 5,
+              "observed_frequency": 0.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7640417145672525,
+              "n": 4,
+              "observed_frequency": 0.0,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8212623857228882,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.04740472386650757,
+          "ece": 0.11329886871312249,
+          "mean_probability": 0.11329886871312249,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "persistence": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.06386373445061051,
+              "n": 172,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.14083738274419638,
+              "n": 68,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24111101987190015,
+              "n": 16,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35409605995909166,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.44605025455739855,
+              "n": 6,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5333114359227021,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.02382938527129512,
+          "ece": 0.11808178682870749,
+          "mean_probability": 0.11808178682870751,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "query_abstain": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.0641255094880485,
+              "n": 176,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.135520088385912,
+              "n": 66,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24483260211622834,
+              "n": 14,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35409605995909166,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.44605025455739855,
+              "n": 6,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5333114359227021,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.023074956505942323,
+          "ece": 0.11532378415817547,
+          "mean_probability": 0.11532378415817547,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "query_all": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.052507118902042293,
+              "n": 183,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.13728563038098712,
+              "n": 59,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24483260211622834,
+              "n": 14,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35409605995909166,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.44605025455739855,
+              "n": 6,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5333114359227021,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.02211093333032251,
+          "ece": 0.10618697056464378,
+          "mean_probability": 0.10618697056464378,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "uncorrected_forced": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.024522973944738805,
+              "n": 206,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.15353095746427986,
+              "n": 20,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24086056823780588,
+              "n": 15,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35070693799549113,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4594467775614105,
+              "n": 7,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5683199211693217,
+              "n": 4,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6399408769912958,
+              "n": 5,
+              "observed_frequency": 0.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7450672172301339,
+              "n": 7,
+              "observed_frequency": 0.0,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8232878962062736,
+              "n": 1,
+              "observed_frequency": 0.0,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.04482934968860873,
+          "ece": 0.1098583570753628,
+          "mean_probability": 0.1098583570753628,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "uncorrected_selective": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.024522973944738805,
+              "n": 206,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.15353095746427986,
+              "n": 20,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24086056823780588,
+              "n": 15,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35070693799549113,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.4594467775614105,
+              "n": 7,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5683199211693217,
+              "n": 4,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": 0.6399408769912958,
+              "n": 5,
+              "observed_frequency": 0.0,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": 0.7450672172301339,
+              "n": 7,
+              "observed_frequency": 0.0,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": 0.8232878962062736,
+              "n": 1,
+              "observed_frequency": 0.0,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.04482934968860873,
+          "ece": 0.1098583570753628,
+          "mean_probability": 0.1098583570753628,
+          "missing": 24,
+          "prevalence": 0.0
+        },
+        "value_of_record": {
+          "available": 276,
+          "bins": [
+            {
+              "lower": 0.0,
+              "mean_probability": 0.06407638546741848,
+              "n": 180,
+              "observed_frequency": 0.0,
+              "upper": 0.1
+            },
+            {
+              "lower": 0.1,
+              "mean_probability": 0.13583458272188345,
+              "n": 62,
+              "observed_frequency": 0.0,
+              "upper": 0.2
+            },
+            {
+              "lower": 0.2,
+              "mean_probability": 0.24483260211622834,
+              "n": 14,
+              "observed_frequency": 0.0,
+              "upper": 0.3
+            },
+            {
+              "lower": 0.3,
+              "mean_probability": 0.35409605995909166,
+              "n": 11,
+              "observed_frequency": 0.0,
+              "upper": 0.4
+            },
+            {
+              "lower": 0.4,
+              "mean_probability": 0.44605025455739855,
+              "n": 6,
+              "observed_frequency": 0.0,
+              "upper": 0.5
+            },
+            {
+              "lower": 0.5,
+              "mean_probability": 0.5333114359227021,
+              "n": 3,
+              "observed_frequency": 0.0,
+              "upper": 0.6
+            },
+            {
+              "lower": 0.6,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.7
+            },
+            {
+              "lower": 0.7,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.8
+            },
+            {
+              "lower": 0.8,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 0.9
+            },
+            {
+              "lower": 0.9,
+              "mean_probability": null,
+              "n": 0,
+              "observed_frequency": null,
+              "upper": 1.0
+            }
+          ],
+          "brier": 0.02288660170994867,
+          "ece": 0.11432768998978915,
+          "mean_probability": 0.11432768998978914,
+          "missing": 24,
+          "prevalence": 0.0
+        }
+      },
+      "factorial_effects": {
+        "correction_with_selection": {
+          "after": "online_selective",
+          "before": "uncorrected_selective",
+          "loss_reduction": 0.00666666666666671
+        },
+        "correction_without_selection": {
+          "after": "online_forced",
+          "before": "uncorrected_forced",
+          "loss_reduction": -0.05333333333333329
+        },
+        "selection_with_correction": {
+          "after": "online_selective",
+          "before": "online_forced",
+          "loss_reduction": 0.10533333333333311
+        },
+        "selection_without_correction": {
+          "after": "uncorrected_selective",
+          "before": "uncorrected_forced",
+          "loss_reduction": 0.045333333333333115
+        }
+      },
+      "metrics": {
+        "cost": {
+          "abstained_positive_targets": 0,
+          "abstentions": 89,
+          "brier_on_available": 0.02382938527129512,
+          "correct": 211,
+          "coverage": 0.7033333333333334,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.17800000000000027,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.04740472386650757,
+          "correct": 237,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.14130434782608695,
+          "false_alarms": 39,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.308,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 78,
+          "brier_on_available": 0.04740472386650757,
+          "correct": 215,
+          "coverage": 0.74,
+          "decisions": 300,
+          "error_rate_on_issued": 0.03153153153153153,
+          "false_alarms": 7,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.20266666666666688,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.02382938527129512,
+          "correct": 276,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.04799999999999998,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.023074956505942323,
+          "correct": 219,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.16560000000000022,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 9
+        },
+        "query_all": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.02211093333032251,
+          "correct": 219,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.1860000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 60
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.04482934968860873,
+          "correct": 245,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.11231884057971014,
+          "false_alarms": 31,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.2546666666666667,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 78,
+          "brier_on_available": 0.04482934968860873,
+          "correct": 214,
+          "coverage": 0.74,
+          "decisions": 300,
+          "error_rate_on_issued": 0.036036036036036036,
+          "false_alarms": 8,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.2093333333333336,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.02288660170994867,
+          "correct": 219,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.1672000000000002,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 13
+        }
+      },
+      "retrospective_risk_envelope": {
+        "cost": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8333333333333334,
+              "cutoff": 0.9459681392675316,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 250,
+              "positive_issued": 0,
+              "risk": 0.008
+            },
+            {
+              "coverage_all_dates": 0.8733333333333333,
+              "cutoff": 1.1285925439316802,
+              "empirical_risk_limit": 0.03,
+              "errors": 7,
+              "issued": 262,
+              "positive_issued": 0,
+              "risk": 0.026717557251908396
+            },
+            {
+              "coverage_all_dates": 0.9066666666666666,
+              "cutoff": 1.2468385613401216,
+              "empirical_risk_limit": 0.05,
+              "errors": 13,
+              "issued": 272,
+              "positive_issued": 0,
+              "risk": 0.04779411764705882
+            },
+            {
+              "coverage_all_dates": 0.92,
+              "cutoff": 1.2987354245360487,
+              "empirical_risk_limit": 0.1,
+              "errors": 17,
+              "issued": 276,
+              "positive_issued": 0,
+              "risk": 0.06159420289855073
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "online_forced": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6833333333333333,
+              "cutoff": 0.38627032353424207,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 205,
+              "positive_issued": 0,
+              "risk": 0.00975609756097561
+            },
+            {
+              "coverage_all_dates": 0.72,
+              "cutoff": 0.5038594186237477,
+              "empirical_risk_limit": 0.03,
+              "errors": 6,
+              "issued": 216,
+              "positive_issued": 0,
+              "risk": 0.027777777777777776
+            },
+            {
+              "coverage_all_dates": 0.7766666666666666,
+              "cutoff": 0.696337658071933,
+              "empirical_risk_limit": 0.05,
+              "errors": 11,
+              "issued": 233,
+              "positive_issued": 0,
+              "risk": 0.04721030042918455
+            },
+            {
+              "coverage_all_dates": 0.8566666666666667,
+              "cutoff": 1.2047955329282312,
+              "empirical_risk_limit": 0.1,
+              "errors": 25,
+              "issued": 257,
+              "positive_issued": 0,
+              "risk": 0.09727626459143969
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "online_selective": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6833333333333333,
+              "cutoff": 0.38627032353424207,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 205,
+              "positive_issued": 0,
+              "risk": 0.00975609756097561
+            },
+            {
+              "coverage_all_dates": 0.72,
+              "cutoff": 0.5038594186237477,
+              "empirical_risk_limit": 0.03,
+              "errors": 6,
+              "issued": 216,
+              "positive_issued": 0,
+              "risk": 0.027777777777777776
+            },
+            {
+              "coverage_all_dates": 0.7766666666666666,
+              "cutoff": 0.696337658071933,
+              "empirical_risk_limit": 0.05,
+              "errors": 11,
+              "issued": 233,
+              "positive_issued": 0,
+              "risk": 0.04721030042918455
+            },
+            {
+              "coverage_all_dates": 0.8566666666666667,
+              "cutoff": 1.2047955329282312,
+              "empirical_risk_limit": 0.1,
+              "errors": 25,
+              "issued": 257,
+              "positive_issued": 0,
+              "risk": 0.09727626459143969
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "persistence": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8333333333333334,
+              "cutoff": 0.9459681392675316,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 250,
+              "positive_issued": 0,
+              "risk": 0.008
+            },
+            {
+              "coverage_all_dates": 0.8733333333333333,
+              "cutoff": 1.1285925439316802,
+              "empirical_risk_limit": 0.03,
+              "errors": 7,
+              "issued": 262,
+              "positive_issued": 0,
+              "risk": 0.026717557251908396
+            },
+            {
+              "coverage_all_dates": 0.9066666666666666,
+              "cutoff": 1.2468385613401216,
+              "empirical_risk_limit": 0.05,
+              "errors": 13,
+              "issued": 272,
+              "positive_issued": 0,
+              "risk": 0.04779411764705882
+            },
+            {
+              "coverage_all_dates": 0.92,
+              "cutoff": 1.2987354245360487,
+              "empirical_risk_limit": 0.1,
+              "errors": 17,
+              "issued": 276,
+              "positive_issued": 0,
+              "risk": 0.06159420289855073
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "query_abstain": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8333333333333334,
+              "cutoff": 0.9459681392675316,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 250,
+              "positive_issued": 0,
+              "risk": 0.008
+            },
+            {
+              "coverage_all_dates": 0.8733333333333333,
+              "cutoff": 1.1285925439316802,
+              "empirical_risk_limit": 0.03,
+              "errors": 7,
+              "issued": 262,
+              "positive_issued": 0,
+              "risk": 0.026717557251908396
+            },
+            {
+              "coverage_all_dates": 0.9066666666666666,
+              "cutoff": 1.2468385613401216,
+              "empirical_risk_limit": 0.05,
+              "errors": 13,
+              "issued": 272,
+              "positive_issued": 0,
+              "risk": 0.04779411764705882
+            },
+            {
+              "coverage_all_dates": 0.92,
+              "cutoff": 1.2987354245360487,
+              "empirical_risk_limit": 0.1,
+              "errors": 17,
+              "issued": 276,
+              "positive_issued": 0,
+              "risk": 0.06159420289855073
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "query_all": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8333333333333334,
+              "cutoff": 0.9459681392675316,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 250,
+              "positive_issued": 0,
+              "risk": 0.008
+            },
+            {
+              "coverage_all_dates": 0.8733333333333333,
+              "cutoff": 1.1285925439316802,
+              "empirical_risk_limit": 0.03,
+              "errors": 7,
+              "issued": 262,
+              "positive_issued": 0,
+              "risk": 0.026717557251908396
+            },
+            {
+              "coverage_all_dates": 0.9066666666666666,
+              "cutoff": 1.2468385613401216,
+              "empirical_risk_limit": 0.05,
+              "errors": 13,
+              "issued": 272,
+              "positive_issued": 0,
+              "risk": 0.04779411764705882
+            },
+            {
+              "coverage_all_dates": 0.92,
+              "cutoff": 1.2987354245360487,
+              "empirical_risk_limit": 0.1,
+              "errors": 17,
+              "issued": 276,
+              "positive_issued": 0,
+              "risk": 0.06159420289855073
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "uncorrected_forced": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6933333333333334,
+              "cutoff": 0.41320413861060934,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 208,
+              "positive_issued": 0,
+              "risk": 0.009615384615384616
+            },
+            {
+              "coverage_all_dates": 0.73,
+              "cutoff": 0.5485301363113813,
+              "empirical_risk_limit": 0.03,
+              "errors": 6,
+              "issued": 219,
+              "positive_issued": 0,
+              "risk": 0.0273972602739726
+            },
+            {
+              "coverage_all_dates": 0.79,
+              "cutoff": 0.742322220397438,
+              "empirical_risk_limit": 0.05,
+              "errors": 11,
+              "issued": 237,
+              "positive_issued": 0,
+              "risk": 0.046413502109704644
+            },
+            {
+              "coverage_all_dates": 0.9033333333333333,
+              "cutoff": 1.2599770077188372,
+              "empirical_risk_limit": 0.1,
+              "errors": 27,
+              "issued": 271,
+              "positive_issued": 0,
+              "risk": 0.0996309963099631
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "uncorrected_selective": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.6933333333333334,
+              "cutoff": 0.41320413861060934,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 208,
+              "positive_issued": 0,
+              "risk": 0.009615384615384616
+            },
+            {
+              "coverage_all_dates": 0.73,
+              "cutoff": 0.5485301363113813,
+              "empirical_risk_limit": 0.03,
+              "errors": 6,
+              "issued": 219,
+              "positive_issued": 0,
+              "risk": 0.0273972602739726
+            },
+            {
+              "coverage_all_dates": 0.79,
+              "cutoff": 0.742322220397438,
+              "empirical_risk_limit": 0.05,
+              "errors": 11,
+              "issued": 237,
+              "positive_issued": 0,
+              "risk": 0.046413502109704644
+            },
+            {
+              "coverage_all_dates": 0.9033333333333333,
+              "cutoff": 1.2599770077188372,
+              "empirical_risk_limit": 0.1,
+              "errors": 27,
+              "issued": 271,
+              "positive_issued": 0,
+              "risk": 0.0996309963099631
+            }
+          ],
+          "tie_groups_kept_intact": true
+        },
+        "value_of_record": {
+          "label": "retrospective upper envelope selected using test labels; NOT an operational policy or risk guarantee",
+          "points": [
+            {
+              "coverage_all_dates": 0.8333333333333334,
+              "cutoff": 0.9459681392675316,
+              "empirical_risk_limit": 0.01,
+              "errors": 2,
+              "issued": 250,
+              "positive_issued": 0,
+              "risk": 0.008
+            },
+            {
+              "coverage_all_dates": 0.8733333333333333,
+              "cutoff": 1.1285925439316802,
+              "empirical_risk_limit": 0.03,
+              "errors": 7,
+              "issued": 262,
+              "positive_issued": 0,
+              "risk": 0.026717557251908396
+            },
+            {
+              "coverage_all_dates": 0.9066666666666666,
+              "cutoff": 1.2468385613401216,
+              "empirical_risk_limit": 0.05,
+              "errors": 13,
+              "issued": 272,
+              "positive_issued": 0,
+              "risk": 0.04779411764705882
+            },
+            {
+              "coverage_all_dates": 0.92,
+              "cutoff": 1.2987354245360487,
+              "empirical_risk_limit": 0.1,
+              "errors": 17,
+              "issued": 276,
+              "positive_issued": 0,
+              "risk": 0.06159420289855073
+            }
+          ],
+          "tie_groups_kept_intact": true
+        }
+      }
+    }
+  },
+  "delay_sensitivity": {
+    "2023_F013B4_CO_IRATE": {
+      "1": {
+        "cost": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.03488367390454466,
+          "correct": 343,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.0653950953678474,
+          "false_alarms": 24,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.15039164490861623,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 13,
+          "abstentions": 61,
+          "brier_on_available": 0.03488367390454466,
+          "correct": 316,
+          "coverage": 0.8407310704960835,
+          "decisions": 383,
+          "error_rate_on_issued": 0.018633540372670808,
+          "false_alarms": 6,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.12689295039164505,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 357,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.027247956403269755,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11383812010443868,
+          "missed_alerts": 7,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "query_all": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.035547988302018184,
+          "correct": 341,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.07084468664850137,
+          "false_alarms": 26,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1608355091383812,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 12,
+          "abstentions": 56,
+          "brier_on_available": 0.035547988302018184,
+          "correct": 321,
+          "coverage": 0.8537859007832899,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01834862385321101,
+          "false_alarms": 6,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        }
+      },
+      "10": {
+        "cost": {
+          "abstained_positive_targets": 21,
+          "abstentions": 106,
+          "brier_on_available": 0.03741295721699931,
+          "correct": 274,
+          "coverage": 0.7232375979112271,
+          "decisions": 383,
+          "error_rate_on_issued": 0.010830324909747292,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.1817232375979113,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.0544343006855806,
+          "correct": 315,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.10256410256410256,
+          "false_alarms": 35,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2433420365535247,
+          "missed_alerts": 1,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 22,
+          "abstentions": 98,
+          "brier_on_available": 0.0544343006855806,
+          "correct": 276,
+          "coverage": 0.7441253263707572,
+          "decisions": 383,
+          "error_rate_on_issued": 0.031578947368421054,
+          "false_alarms": 9,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.20052219321148818,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.03741295721699931,
+          "correct": 336,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.042735042735042736,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.19112271540469977,
+          "missed_alerts": 12,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 19,
+          "abstentions": 99,
+          "brier_on_available": 0.036585695885218074,
+          "correct": 281,
+          "coverage": 0.741514360313316,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01056338028169014,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.17451697127937352,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 12
+        },
+        "query_all": {
+          "abstained_positive_targets": 19,
+          "abstentions": 101,
+          "brier_on_available": 0.03581649137073101,
+          "correct": 279,
+          "coverage": 0.7362924281984334,
+          "decisions": 383,
+          "error_rate_on_issued": 0.010638297872340425,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.1986422976501304,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 79
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.05055095099396359,
+          "correct": 317,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.09686609686609686,
+          "false_alarms": 29,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2537859007832897,
+          "missed_alerts": 5,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 21,
+          "abstentions": 102,
+          "brier_on_available": 0.05055095099396359,
+          "correct": 275,
+          "coverage": 0.7336814621409922,
+          "decisions": 383,
+          "error_rate_on_issued": 0.021352313167259787,
+          "false_alarms": 6,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.19112271540469974,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 19,
+          "abstentions": 100,
+          "brier_on_available": 0.036132966959607785,
+          "correct": 280,
+          "coverage": 0.7389033942558747,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01060070671378092,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.17827676240208884,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 19
+        }
+      },
+      "14": {
+        "cost": {
+          "abstained_positive_targets": 22,
+          "abstentions": 113,
+          "brier_on_available": 0.04140992193564104,
+          "correct": 267,
+          "coverage": 0.7049608355091384,
+          "decisions": 383,
+          "error_rate_on_issued": 0.011111111111111112,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.1926892950391645,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.06657544248607732,
+          "correct": 307,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.12535612535612536,
+          "false_alarms": 43,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2851174934725847,
+          "missed_alerts": 1,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 22,
+          "abstentions": 100,
+          "brier_on_available": 0.06657544248607732,
+          "correct": 268,
+          "coverage": 0.7389033942558747,
+          "decisions": 383,
+          "error_rate_on_issued": 0.053003533568904596,
+          "false_alarms": 15,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2349869451697125,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.04140992193564104,
+          "correct": 335,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.045584045584045586,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2015665796344648,
+          "missed_alerts": 13,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 20,
+          "abstentions": 104,
+          "brier_on_available": 0.040369001917064336,
+          "correct": 276,
+          "coverage": 0.7284595300261096,
+          "decisions": 383,
+          "error_rate_on_issued": 0.010752688172043012,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.18328981723237603,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 15
+        },
+        "query_all": {
+          "abstained_positive_targets": 20,
+          "abstentions": 105,
+          "brier_on_available": 0.039281586174352505,
+          "correct": 275,
+          "coverage": 0.7258485639686684,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01079136690647482,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.2049086161879894,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 79
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 5,
+          "abstentions": 32,
+          "brier_on_available": 0.0626431310439403,
+          "correct": 312,
+          "coverage": 0.9164490861618799,
+          "decisions": 383,
+          "error_rate_on_issued": 0.1111111111111111,
+          "false_alarms": 34,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.27989556135770227,
+          "missed_alerts": 5,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 23,
+          "abstentions": 105,
+          "brier_on_available": 0.0626431310439403,
+          "correct": 266,
+          "coverage": 0.7258485639686684,
+          "decisions": 383,
+          "error_rate_on_issued": 0.04316546762589928,
+          "false_alarms": 12,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.22715404699738878,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 20,
+          "abstentions": 105,
+          "brier_on_available": 0.03976670463372169,
+          "correct": 275,
+          "coverage": 0.7258485639686684,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01079136690647482,
+          "false_alarms": 3,
+          "forecast_unavailable": 32,
+          "loss_per_decision": 0.1889295039164491,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 351,
+          "queries": 28
+        }
+      },
+      "3": {
+        "cost": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.03488367390454466,
+          "correct": 343,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.0653950953678474,
+          "false_alarms": 24,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.15039164490861623,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 13,
+          "abstentions": 61,
+          "brier_on_available": 0.03488367390454466,
+          "correct": 316,
+          "coverage": 0.8407310704960835,
+          "decisions": 383,
+          "error_rate_on_issued": 0.018633540372670808,
+          "false_alarms": 6,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.12689295039164505,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 357,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.027247956403269755,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11383812010443868,
+          "missed_alerts": 7,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "query_all": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.035547988302018184,
+          "correct": 341,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.07084468664850137,
+          "false_alarms": 26,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1608355091383812,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 12,
+          "abstentions": 56,
+          "brier_on_available": 0.035547988302018184,
+          "correct": 321,
+          "coverage": 0.8537859007832899,
+          "decisions": 383,
+          "error_rate_on_issued": 0.01834862385321101,
+          "false_alarms": 6,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 15,
+          "abstentions": 66,
+          "brier_on_available": 0.026144120126511978,
+          "correct": 314,
+          "coverage": 0.8276762402088773,
+          "decisions": 383,
+          "error_rate_on_issued": 0.00946372239747634,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.11906005221932128,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        }
+      },
+      "7": {
+        "cost": {
+          "abstained_positive_targets": 15,
+          "abstentions": 70,
+          "brier_on_available": 0.026999227655265242,
+          "correct": 310,
+          "coverage": 0.8172323759791122,
+          "decisions": 383,
+          "error_rate_on_issued": 0.009584664536741214,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1253263707571803,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.037770431269544415,
+          "correct": 338,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.07901907356948229,
+          "false_alarms": 29,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.17650130548302875,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 14,
+          "abstentions": 64,
+          "brier_on_available": 0.037770431269544415,
+          "correct": 313,
+          "coverage": 0.8328981723237598,
+          "decisions": 383,
+          "error_rate_on_issued": 0.018808777429467086,
+          "false_alarms": 6,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1315926892950393,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.026999227655265242,
+          "correct": 356,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.02997275204359673,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.12428198433420369,
+          "missed_alerts": 8,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 15,
+          "abstentions": 69,
+          "brier_on_available": 0.026968285622573106,
+          "correct": 311,
+          "coverage": 0.8198433420365535,
+          "decisions": 383,
+          "error_rate_on_issued": 0.009554140127388535,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1240731070496085,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 1
+        },
+        "query_all": {
+          "abstained_positive_targets": 15,
+          "abstentions": 70,
+          "brier_on_available": 0.026803502160077267,
+          "correct": 310,
+          "coverage": 0.8172323759791122,
+          "decisions": 383,
+          "error_rate_on_issued": 0.009584664536741214,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1350391644908617,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 31
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 4,
+          "abstentions": 16,
+          "brier_on_available": 0.03742731191884631,
+          "correct": 341,
+          "coverage": 0.95822454308094,
+          "decisions": 383,
+          "error_rate_on_issued": 0.07084468664850137,
+          "false_alarms": 26,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.1608355091383812,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 15,
+          "abstentions": 61,
+          "brier_on_available": 0.03742731191884631,
+          "correct": 316,
+          "coverage": 0.8407310704960835,
+          "decisions": 383,
+          "error_rate_on_issued": 0.018633540372670808,
+          "false_alarms": 6,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.12689295039164505,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 15,
+          "abstentions": 70,
+          "brier_on_available": 0.02696931098749321,
+          "correct": 310,
+          "coverage": 0.8172323759791122,
+          "decisions": 383,
+          "error_rate_on_issued": 0.009584664536741214,
+          "false_alarms": 3,
+          "forecast_unavailable": 16,
+          "loss_per_decision": 0.12751958224543095,
+          "missed_alerts": 0,
+          "positive_targets": 75,
+          "probability_count": 367,
+          "queries": 7
+        }
+      }
+    },
+    "2023_F013B4_CO_TILL": {
+      "1": {
+        "cost": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 12,
+          "brier_on_available": 0.030907222776745045,
+          "correct": 263,
+          "coverage": 0.96,
+          "decisions": 300,
+          "error_rate_on_issued": 0.08680555555555555,
+          "false_alarms": 25,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1906666666666667,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 46,
+          "brier_on_available": 0.030907222776745045,
+          "correct": 248,
+          "coverage": 0.8466666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.023622047244094488,
+          "false_alarms": 6,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.13200000000000012,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 0,
+          "abstentions": 12,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 288,
+          "coverage": 0.96,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.023999999999999994,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "query_all": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 12,
+          "brier_on_available": 0.035027601614475816,
+          "correct": 262,
+          "coverage": 0.96,
+          "decisions": 300,
+          "error_rate_on_issued": 0.09027777777777778,
+          "false_alarms": 26,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.19733333333333336,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 41,
+          "brier_on_available": 0.035027601614475816,
+          "correct": 252,
+          "coverage": 0.8633333333333333,
+          "decisions": 300,
+          "error_rate_on_issued": 0.02702702702702703,
+          "false_alarms": 7,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.12866666666666676,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        }
+      },
+      "10": {
+        "cost": {
+          "abstained_positive_targets": 0,
+          "abstentions": 89,
+          "brier_on_available": 0.02382938527129512,
+          "correct": 211,
+          "coverage": 0.7033333333333334,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.17800000000000027,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.04740472386650757,
+          "correct": 237,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.14130434782608695,
+          "false_alarms": 39,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.308,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 78,
+          "brier_on_available": 0.04740472386650757,
+          "correct": 215,
+          "coverage": 0.74,
+          "decisions": 300,
+          "error_rate_on_issued": 0.03153153153153153,
+          "false_alarms": 7,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.20266666666666688,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.02382938527129512,
+          "correct": 276,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.04799999999999998,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.023074956505942323,
+          "correct": 219,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.16560000000000022,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 9
+        },
+        "query_all": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.02211093333032251,
+          "correct": 219,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.1860000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 60
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.04482934968860873,
+          "correct": 245,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.11231884057971014,
+          "false_alarms": 31,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.2546666666666667,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 78,
+          "brier_on_available": 0.04482934968860873,
+          "correct": 214,
+          "coverage": 0.74,
+          "decisions": 300,
+          "error_rate_on_issued": 0.036036036036036036,
+          "false_alarms": 8,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.2093333333333336,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.02288660170994867,
+          "correct": 219,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.1672000000000002,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 13
+        }
+      },
+      "14": {
+        "cost": {
+          "abstained_positive_targets": 0,
+          "abstentions": 96,
+          "brier_on_available": 0.022670329271691245,
+          "correct": 204,
+          "coverage": 0.68,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.1920000000000003,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 36,
+          "brier_on_available": 0.07124910390566623,
+          "correct": 224,
+          "coverage": 0.88,
+          "decisions": 300,
+          "error_rate_on_issued": 0.15151515151515152,
+          "false_alarms": 40,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.33866666666666656,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 79,
+          "brier_on_available": 0.07124910390566623,
+          "correct": 202,
+          "coverage": 0.7366666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.08597285067873303,
+          "false_alarms": 19,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.2846666666666667,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 0,
+          "abstentions": 36,
+          "brier_on_available": 0.022670329271691245,
+          "correct": 264,
+          "coverage": 0.88,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.07200000000000002,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 0,
+          "abstentions": 87,
+          "brier_on_available": 0.02164787638169405,
+          "correct": 213,
+          "coverage": 0.71,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.1824000000000002,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 21
+        },
+        "query_all": {
+          "abstained_positive_targets": 0,
+          "abstentions": 87,
+          "brier_on_available": 0.02034706182533353,
+          "correct": 213,
+          "coverage": 0.71,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.2028000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 72
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 36,
+          "brier_on_available": 0.06164618332009265,
+          "correct": 233,
+          "coverage": 0.88,
+          "decisions": 300,
+          "error_rate_on_issued": 0.11742424242424243,
+          "false_alarms": 31,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.2786666666666667,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 81,
+          "brier_on_available": 0.06164618332009265,
+          "correct": 202,
+          "coverage": 0.73,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0776255707762557,
+          "false_alarms": 17,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.2753333333333332,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 0,
+          "abstentions": 87,
+          "brier_on_available": 0.020955805157615682,
+          "correct": 213,
+          "coverage": 0.71,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 36,
+          "loss_per_decision": 0.18800000000000017,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 264,
+          "queries": 35
+        }
+      },
+      "3": {
+        "cost": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 12,
+          "brier_on_available": 0.030907222776745045,
+          "correct": 263,
+          "coverage": 0.96,
+          "decisions": 300,
+          "error_rate_on_issued": 0.08680555555555555,
+          "false_alarms": 25,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1906666666666667,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 46,
+          "brier_on_available": 0.030907222776745045,
+          "correct": 248,
+          "coverage": 0.8466666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.023622047244094488,
+          "false_alarms": 6,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.13200000000000012,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 0,
+          "abstentions": 12,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 288,
+          "coverage": 0.96,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.023999999999999994,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "query_all": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 12,
+          "brier_on_available": 0.035027601614475816,
+          "correct": 262,
+          "coverage": 0.96,
+          "decisions": 300,
+          "error_rate_on_issued": 0.09027777777777778,
+          "false_alarms": 26,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.19733333333333336,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 41,
+          "brier_on_available": 0.035027601614475816,
+          "correct": 252,
+          "coverage": 0.8633333333333333,
+          "decisions": 300,
+          "error_rate_on_issued": 0.02702702702702703,
+          "false_alarms": 7,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.12866666666666676,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.01590894547314295,
+          "correct": 248,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 12,
+          "loss_per_decision": 0.1040000000000001,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 288,
+          "queries": 0
+        }
+      },
+      "7": {
+        "cost": {
+          "abstained_positive_targets": 0,
+          "abstentions": 62,
+          "brier_on_available": 0.015021763124874249,
+          "correct": 238,
+          "coverage": 0.7933333333333333,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.12400000000000015,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "online_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.032002712777509636,
+          "correct": 253,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.08333333333333333,
+          "false_alarms": 23,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.2013333333333334,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "online_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 55,
+          "brier_on_available": 0.032002712777509636,
+          "correct": 239,
+          "coverage": 0.8166666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.024489795918367346,
+          "false_alarms": 6,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.15000000000000013,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "persistence": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.015021763124874249,
+          "correct": 276,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.04799999999999998,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "query_abstain": {
+          "abstained_positive_targets": 0,
+          "abstentions": 60,
+          "brier_on_available": 0.014863496121135182,
+          "correct": 240,
+          "coverage": 0.8,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.12080000000000013,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 2
+        },
+        "query_all": {
+          "abstained_positive_targets": 0,
+          "abstentions": 60,
+          "brier_on_available": 0.014670103972387605,
+          "correct": 240,
+          "coverage": 0.8,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.12480000000000013,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 12
+        },
+        "uncorrected_forced": {
+          "abstained_positive_targets": 0,
+          "abstentions": 24,
+          "brier_on_available": 0.03520271185625075,
+          "correct": 252,
+          "coverage": 0.92,
+          "decisions": 300,
+          "error_rate_on_issued": 0.08695652173913043,
+          "false_alarms": 24,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.20800000000000007,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "uncorrected_selective": {
+          "abstained_positive_targets": 0,
+          "abstentions": 52,
+          "brier_on_available": 0.03520271185625075,
+          "correct": 241,
+          "coverage": 0.8266666666666667,
+          "decisions": 300,
+          "error_rate_on_issued": 0.028225806451612902,
+          "false_alarms": 7,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.1506666666666668,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 0
+        },
+        "value_of_record": {
+          "abstained_positive_targets": 0,
+          "abstentions": 60,
+          "brier_on_available": 0.014863496121135182,
+          "correct": 240,
+          "coverage": 0.8,
+          "decisions": 300,
+          "error_rate_on_issued": 0.0,
+          "false_alarms": 0,
+          "forecast_unavailable": 24,
+          "loss_per_decision": 0.12080000000000013,
+          "missed_alerts": 0,
+          "positive_targets": 0,
+          "probability_count": 276,
+          "queries": 2
+        }
+      }
+    }
+  },
+  "equivalence_discrepancies": [],
+  "primary_unchanged": true,
+  "source_sha256": {
+    "output/sat_flux_20261022/fitted_model.json": "42da361bbaaf95540320b9e6fc81c8e51fa5c88891ece6448528680e7f6dfdac",
+    "output/sat_flux_20261022/reserved_report.json": "d7276d65617199c8ee08d91e5f6352f08fd86dc5fb14a859c2d64b41a357474e",
+    "src/hmaos/cotton_diagnostics.py": "dcda012c0eb5e5f9b8d86767efa541564a6300f2957c3365d47fdaa052670055",
+    "tools/run_sat_diagnostics.py": "6301f2f33b2673a8bba4eee94e9699d1726980f3e9ef9d535b1652613462767f"
+  },
+  "status": "post_hoc_diagnostics_on_consumed_2023_targets"
+}

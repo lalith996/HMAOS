@@ -1,0 +1,9 @@
+{
+  "advice_sha256": "1eba4e0908e4f6343c259c9e7e1df76a0c5bfaa7ad1cc957fdc2200340a035ed",
+  "comparison": "engineering equivalence on already consumed 2023 records; not new validation",
+  "decisions_checked": 683,
+  "mismatches": [],
+  "service_sha256": "f6a4d2edd045bab6e62dce416de4d43aeb88e1fe88d5e0c22e076dccb67da784",
+  "status": "PASS",
+  "verifier_sha256": "bb309bc8bf8b62a089370246cd372d265c07e9d7b4e598690fd6226cb1358c66"
+}

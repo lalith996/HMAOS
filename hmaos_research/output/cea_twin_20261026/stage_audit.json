@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "Artifact hash output/cea_twin_20261026/engine_probe.json",
+      "passed": true
+    },
+    {
+      "check": "Artifact hash output/cea_twin_20261026/iowa_input_audit.json",
+      "passed": true
+    },
+    {
+      "check": "Artifact hash output/cea_twin_20261026/local_genai_probe.json",
+      "passed": true
+    },
+    {
+      "check": "Artifact hash output/cea_twin_20261026/closed_loop_demo.json",
+      "passed": true
+    },
+    {
+      "check": "Artifact hash output/cea_twin_20261026/closed_loop_guarded_development.json",
+      "passed": true
+    },
+    {
+      "check": "Artifact hash output/cea_twin_20261026/test_suite.log",
+      "passed": true
+    },
+    {
+      "check": "Artifact hash output/sat_flux_20261022/tables/reserved_metrics.csv",
+      "passed": true
+    },
+    {
+      "check": "Run source engine_probe.json tools/run_cea_engine_probe.py",
+      "passed": true
+    },
+    {
+      "check": "Run source engine_probe.json data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml",
+      "passed": true
+    },
+    {
+      "check": "Run source engine_probe.json data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml",
+      "passed": true
+    },
+    {
+      "check": "Run source engine_probe.json data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx",
+      "passed": true
+    },
+    {
+      "check": "Run source local_genai_probe.json tools/run_cea_local_genai_probe.py",
+      "passed": true
+    },
+    {
+      "check": "Run source local_genai_probe.json src/hmaos/twin_policy.py",
+      "passed": true
+    },
+    {
+      "check": "Run source closed_loop_demo.json tools/run_cea_closed_loop_demo.py",
+      "passed": true
+    },
+    {
+      "check": "Run source closed_loop_demo.json tools/run_cea_engine_probe.py",
+      "passed": true
+    },
+    {
+      "check": "Run source closed_loop_demo.json src/hmaos/twin_policy.py",
+      "passed": true
+    },
+    {
+      "check": "Run source closed_loop_guarded_development.json tools/run_cea_closed_loop_demo.py",
+      "passed": true
+    },
+    {
+      "check": "Run source closed_loop_guarded_development.json tools/run_cea_engine_probe.py",
+      "passed": true
+    },
+    {
+      "check": "Run source closed_loop_guarded_development.json src/hmaos/twin_policy.py",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/iowa/Field_Operations.xlsx",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/iowa/Metadata_Yield.csv",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/iowa/Metadata_Nitrate.csv",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/pcse_example/input/crop/crops.yaml",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx",
+      "passed": true
+    },
+    {
+      "check": "Input hash data/raw/cea_twin_20261026/pcse_example/vangenuchten.py",
+      "passed": true
+    },
+    {
+      "check": "No raw Iowa targets acquired",
+      "passed": true
+    },
+    {
+      "check": "Tests passed",
+      "passed": true
+    },
+    {
+      "check": "Water ledgers reconcile",
+      "passed": true
+    },
+    {
+      "check": "No budget exceedance",
+      "passed": true
+    },
+    {
+      "check": "Failure retained",
+      "passed": true
+    },
+    {
+      "check": "Repair limit retained",
+      "passed": true
+    },
+    {
+      "check": "Seven figures",
+      "passed": true
+    },
+    {
+      "check": "All closed-loop harvests in report",
+      "passed": true
+    },
+    {
+      "check": "All engine harvests in report",
+      "passed": true
+    },
+    {
+      "check": "Four implemented algorithms",
+      "passed": true
+    },
+    {
+      "check": "All references present",
+      "passed": true
+    },
+    {
+      "check": "No service citation tokens",
+      "passed": true
+    },
+    {
+      "check": "Seven images embedded",
+      "passed": true
+    }
+  ],
+  "scope": "artifact consistency, not independent agronomic validation"
+}

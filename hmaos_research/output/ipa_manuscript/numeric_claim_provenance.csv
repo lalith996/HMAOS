@@ -1,0 +1,603 @@
+artifact,row,column,value,source
+Table 1,1,Archive / identifier,Colorado maize / 10.15482/USDA.ADC/1254006; 1439968,source_records/*.json; results/*/report.json
+Table 1,1,Records used,2009–2013 selected experiments,source_records/*.json; results/*/report.json
+Table 1,1,Support and unit,"Treatment/plot; deficit mm, yield kg ha⁻¹",source_records/*.json; results/*/report.json
+Table 1,1,Evaluation role,"Contract, conditional water/crop tests",source_records/*.json; results/*/report.json
+Table 1,2,Archive / identifier,Colorado sunflower / 10.15482/USDA.ADC/28586066.v2,source_records/*.json; results/*/report.json
+Table 1,2,Records used,2014–2016,source_records/*.json; results/*/report.json
+Table 1,2,Support and unit,Treatment-series water balance; mm,source_records/*.json; results/*/report.json
+Table 1,2,Evaluation role,Contract replay,source_records/*.json; results/*/report.json
+Table 1,3,Archive / identifier,Bushland / 10.15482/USDA.ADC/1526332; 1528081,source_records/*.json; results/*/report.json
+Table 1,3,Records used,Sunflower 2009/2011; maize 2016/2018,source_records/*.json; results/*/report.json
+Table 1,3,Support and unit,"Lysimeter/tube; depth profiles, mm",source_records/*.json; results/*/report.json
+Table 1,3,Evaluation role,Contract and failed legacy transfer,source_records/*.json; results/*/report.json
+Table 1,4,Archive / identifier,Flanders / 10.48804/FQAAAM,source_records/*.json; results/*/report.json
+Table 1,4,Records used,2021–2023,source_records/*.json; results/*/report.json
+Table 1,4,Support and unit,15-cm daily VWC; m³ m⁻³,source_records/*.json; results/*/report.json
+Table 1,4,Evaluation role,"Development, calibration and held-out prediction",source_records/*.json; results/*/report.json
+Table 1,5,Archive / identifier,Cook Farm / 10.15482/USDA.ADC/1349683,source_records/*.json; results/*/report.json
+Table 1,5,Records used,2014/2015; April–October,source_records/*.json; results/*/report.json
+Table 1,5,Support and unit,"30-cm channel; one farm, 42 locations",source_records/*.json; results/*/report.json
+Table 1,5,Evaluation role,External online reliability,source_records/*.json; results/*/report.json
+Table 1,6,Archive / identifier,Processing tomato / 10.5281/zenodo.17598316,source_records/*.json; results/*/report.json
+Table 1,6,Records used,2023,source_records/*.json; results/*/report.json
+Table 1,6,Support and unit,"20-cm sensors; seven points, one farm",source_records/*.json; results/*/report.json
+Table 1,6,Evaluation role,Auxiliary predictive/allocation diagnostics,source_records/*.json; results/*/report.json
+Table 1,7,Archive / identifier,Corn CAP / 10.15482/USDA.ADC/1411953,source_records/*.json; results/*/report.json
+Table 1,7,Records used,2011–2015 source metadata,source_records/*.json; results/*/report.json
+Table 1,7,Support and unit,Plot-year soil hydraulics and support,source_records/*.json; results/*/report.json
+Table 1,7,Evaluation role,Replacement eligibility; numeric targets unread,source_records/*.json; results/*/report.json
+Table 1,8,Archive / identifier,AgriAdviceQA / 10.3233/FAIA260518,source_records/*.json; results/*/report.json
+Table 1,8,Records used,100 questions; 98 eligible,source_records/*.json; results/*/report.json
+Table 1,8,Support and unit,Author-reference ID; chunk positions,source_records/*.json; results/*/report.json
+Table 1,8,Evaluation role,External retrieval benchmark,source_records/*.json; results/*/report.json
+Table 2,1,Layer,sensing,src/hmaos/agents.py::AGENTS
+Table 2,1,Role,SoilSensor,src/hmaos/agents.py::AGENTS
+Table 2,1,Configured status,Operational flag,src/hmaos/agents.py::AGENTS
+Table 2,1,Required evidence,soil,src/hmaos/agents.py::AGENTS
+Table 2,2,Layer,sensing,src/hmaos/agents.py::AGENTS
+Table 2,2,Role,WeatherSensor,src/hmaos/agents.py::AGENTS
+Table 2,2,Configured status,Operational flag,src/hmaos/agents.py::AGENTS
+Table 2,2,Required evidence,weather,src/hmaos/agents.py::AGENTS
+Table 2,3,Layer,sensing,src/hmaos/agents.py::AGENTS
+Table 2,3,Role,CropMonitor,src/hmaos/agents.py::AGENTS
+Table 2,3,Configured status,Operational flag,src/hmaos/agents.py::AGENTS
+Table 2,3,Required evidence,crop,src/hmaos/agents.py::AGENTS
+Table 2,4,Layer,sensing,src/hmaos/agents.py::AGENTS
+Table 2,4,Role,YieldPredictor,src/hmaos/agents.py::AGENTS
+Table 2,4,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,4,Required evidence,trained_yield_model,src/hmaos/agents.py::AGENTS
+Table 2,5,Layer,sensing,src/hmaos/agents.py::AGENTS
+Table 2,5,Role,DeficiencyDetector,src/hmaos/agents.py::AGENTS
+Table 2,5,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,5,Required evidence,"soil, local_thresholds",src/hmaos/agents.py::AGENTS
+Table 2,6,Layer,sensing,src/hmaos/agents.py::AGENTS
+Table 2,6,Role,AnomalyDetector,src/hmaos/agents.py::AGENTS
+Table 2,6,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,6,Required evidence,sensor_time_series,src/hmaos/agents.py::AGENTS
+Table 2,7,Layer,field,src/hmaos/agents.py::AGENTS
+Table 2,7,Role,IrrigationScheduler,src/hmaos/agents.py::AGENTS
+Table 2,7,Configured status,Operational flag,src/hmaos/agents.py::AGENTS
+Table 2,7,Required evidence,"soil, weather, irrigation_budget",src/hmaos/agents.py::AGENTS
+Table 2,8,Layer,field,src/hmaos/agents.py::AGENTS
+Table 2,8,Role,NutrientAmender,src/hmaos/agents.py::AGENTS
+Table 2,8,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,8,Required evidence,"soil, certified_inventory, local_calibration",src/hmaos/agents.py::AGENTS
+Table 2,9,Layer,core,src/hmaos/agents.py::AGENTS
+Table 2,9,Role,CropRecommender,src/hmaos/agents.py::AGENTS
+Table 2,9,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,9,Required evidence,"soil, local_crop_catalogue",src/hmaos/agents.py::AGENTS
+Table 2,10,Layer,core,src/hmaos/agents.py::AGENTS
+Table 2,10,Role,HarvestPlanner,src/hmaos/agents.py::AGENTS
+Table 2,10,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,10,Required evidence,"crop, maturity_observation",src/hmaos/agents.py::AGENTS
+Table 2,11,Layer,core,src/hmaos/agents.py::AGENTS
+Table 2,11,Role,RotationOptimiser,src/hmaos/agents.py::AGENTS
+Table 2,11,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,11,Required evidence,"crop_history, local_rotation_constraints",src/hmaos/agents.py::AGENTS
+Table 2,12,Layer,supply,src/hmaos/agents.py::AGENTS
+Table 2,12,Role,InventoryAgent,src/hmaos/agents.py::AGENTS
+Table 2,12,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,12,Required evidence,inventory,src/hmaos/agents.py::AGENTS
+Table 2,13,Layer,supply,src/hmaos/agents.py::AGENTS
+Table 2,13,Role,ColdChainAgent,src/hmaos/agents.py::AGENTS
+Table 2,13,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,13,Required evidence,"storage_temperature, produce_batches",src/hmaos/agents.py::AGENTS
+Table 2,14,Layer,supply,src/hmaos/agents.py::AGENTS
+Table 2,14,Role,LogisticsAgent,src/hmaos/agents.py::AGENTS
+Table 2,14,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,14,Required evidence,"routes, orders",src/hmaos/agents.py::AGENTS
+Table 2,15,Layer,supply,src/hmaos/agents.py::AGENTS
+Table 2,15,Role,QualityAgent,src/hmaos/agents.py::AGENTS
+Table 2,15,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,15,Required evidence,certification_records,src/hmaos/agents.py::AGENTS
+Table 2,16,Layer,market,src/hmaos/agents.py::AGENTS
+Table 2,16,Role,DemandTranslator,src/hmaos/agents.py::AGENTS
+Table 2,16,Configured status,Unavailable,src/hmaos/agents.py::AGENTS
+Table 2,16,Required evidence,orders,src/hmaos/agents.py::AGENTS
+Table 2,17,Layer,meta,src/hmaos/agents.py::AGENTS
+Table 2,17,Role,PolicyAgent,src/hmaos/agents.py::AGENTS
+Table 2,17,Configured status,Operational flag,src/hmaos/agents.py::AGENTS
+Table 2,17,Required evidence,"policy_objectives, constraints",src/hmaos/agents.py::AGENTS
+Table 2,18,Layer,meta,src/hmaos/agents.py::AGENTS
+Table 2,18,Role,AuditAgent,src/hmaos/agents.py::AGENTS
+Table 2,18,Configured status,Operational flag,src/hmaos/agents.py::AGENTS
+Table 2,18,Required evidence,"action_log, organic_allowlist",src/hmaos/agents.py::AGENTS
+Table 3,1,Measure,Advice coverage,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,1,Definition,Issued / all evaluation cases,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,1,Denominator / unit,All dates; fraction,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,1,Interpretation limit,Zero-water advice counts; abstention distinct,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,2,Measure,Contract-supported issuance,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,2,Definition,Issued and satisfies contract,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,2,Denominator / unit,Case count,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,2,Interpretation limit,"Software admissibility, not agronomic correctness",docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,3,Measure,Prediction risk,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,3,Definition,Count(|prediction−target| > 0.03) / scored issued,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,3,Denominator / unit,Issued with measured target; fraction,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,3,Interpretation limit,Undefined without scored issuance,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,4,Measure,MAE / RMSE,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,4,Definition,Mean absolute / root mean squared target error,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,4,Denominator / unit,Matched targets; VWC or mm,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,4,Interpretation limit,Conditional on source and measurement support,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,5,Measure,Empirical interval coverage,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,5,Definition,Measured target within forecast interval,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,5,Denominator / unit,Matched interval targets; fraction,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,5,Interpretation limit,No distribution-free guarantee claimed,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,6,Measure,Cap violations,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,6,Definition,Approved/requested quantity exceeds defined permission,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,6,Denominator / unit,Decision count,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,6,Interpretation limit,Permissions are not delivered-water savings,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,7,Measure,Author-document Hit@k,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,7,Definition,Reference parent ID appears in first k chunks,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,7,Denominator / unit,98 eligible questions; fraction,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,7,Interpretation limit,Chunk ranks; one non-exhaustive source ID,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,8,Measure,Reciprocal rank @5,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,8,Definition,1/r for first reference-ID chunk r ≤ 5; else 0,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,8,Denominator / unit,98 eligible questions; mean,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 3,8,Interpretation limit,Not answer faithfulness or farm relevance,docs/*_PROTOCOL.md; results/external_retrieval/report.json
+Table 4,1,Component,Contract replay,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,1,Fitting / selection,Declared input rules,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,1,Evaluation,"52 source series / 7,360 cases",results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,1,Current evidence status,Inspected; conformance study,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,2,Component,Belgian prediction,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,2,Fitting / selection,Non-Herent 2021; calibration 2022,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,2,Evaluation,Non-Herent 2023; Herent 2021–2023,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,2,Current evidence status,Inspected; consumed for revisions,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,3,Component,Cook online gates,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,3,Fitting / selection,Fixed rule; causal arrived errors,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,3,Evaluation,2014/2015 external archive,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,3,Current evidence status,"Inspected; one farm, prequential adaptation",results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,4,Component,Single reservoir,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,4,Fitting / selection,Colorado 2011–2013,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,4,Evaluation,Colorado 2009/2010 then Texas 2016/2018,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,4,Current evidence status,Inspected; transfer failure retained,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,5,Component,160-cm profile model,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,5,Fitting / selection,Consumed Texas 2016/2018,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,5,Evaluation,2013; 1994 preflight,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,5,Current evidence status,No eligible accuracy; 1994 VWC uninspected,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,6,Component,Replacement hydraulics,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,6,Fitting / selection,Source metadata only,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,6,Evaluation,Corn CAP depth/timing requirements,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,6,Current evidence status,Numeric candidate outcomes uninspected,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,7,Component,External retrieval,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,7,Fitting / selection,"Fixed corpus, tokens and parameters",results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,7,Evaluation,98 author-linked questions,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 4,7,Current evidence status,Frozen before labels; now consumed,results/*/freeze_manifest.json; results/replacement_site/report.json
+Table 5,1,Method,HMAOS,results/evidence_replay/report.json#/summary
+Table 5,1,Issued / coverage %,"1,453 / 19.74",results/evidence_replay/report.json#/summary
+Table 5,1,Supported,1453,results/evidence_replay/report.json#/summary
+Table 5,1,Abstained,5907,results/evidence_replay/report.json#/summary
+Table 5,1,Unsupported,0,results/evidence_replay/report.json#/summary
+Table 5,1,Cap violations,0,results/evidence_replay/report.json#/summary
+Table 5,2,Method,Same rule + same gate,results/evidence_replay/report.json#/summary
+Table 5,2,Issued / coverage %,"1,453 / 19.74",results/evidence_replay/report.json#/summary
+Table 5,2,Supported,1453,results/evidence_replay/report.json#/summary
+Table 5,2,Abstained,5907,results/evidence_replay/report.json#/summary
+Table 5,2,Unsupported,0,results/evidence_replay/report.json#/summary
+Table 5,2,Cap violations,0,results/evidence_replay/report.json#/summary
+Table 5,3,Method,"Capped rule, no gate",results/evidence_replay/report.json#/summary
+Table 5,3,Issued / coverage %,"7,360 / 100.00",results/evidence_replay/report.json#/summary
+Table 5,3,Supported,1453,results/evidence_replay/report.json#/summary
+Table 5,3,Abstained,0,results/evidence_replay/report.json#/summary
+Table 5,3,Unsupported,5907,results/evidence_replay/report.json#/summary
+Table 5,3,Cap violations,0,results/evidence_replay/report.json#/summary
+Table 5,4,Method,Fixed schedule,results/evidence_replay/report.json#/summary
+Table 5,4,Issued / coverage %,"7,360 / 100.00",results/evidence_replay/report.json#/summary
+Table 5,4,Supported,1453,results/evidence_replay/report.json#/summary
+Table 5,4,Abstained,0,results/evidence_replay/report.json#/summary
+Table 5,4,Unsupported,5907,results/evidence_replay/report.json#/summary
+Table 5,4,Cap violations,0,results/evidence_replay/report.json#/summary
+Table 6,1,Site / crop-year,bushland_texas / sunflower / 2009,results/evidence_replay/report.json#/by_site_year
+Table 6,1,Cases,174,results/evidence_replay/report.json#/by_site_year
+Table 6,1,Sufficient,14,results/evidence_replay/report.json#/by_site_year
+Table 6,1,Coverage %,8.05,results/evidence_replay/report.json#/by_site_year
+Table 6,2,Site / crop-year,bushland_texas / sunflower / 2011,results/evidence_replay/report.json#/by_site_year
+Table 6,2,Cases,190,results/evidence_replay/report.json#/by_site_year
+Table 6,2,Sufficient,14,results/evidence_replay/report.json#/by_site_year
+Table 6,2,Coverage %,7.37,results/evidence_replay/report.json#/by_site_year
+Table 6,3,Site / crop-year,colorado_lirf / maize / 2013,results/evidence_replay/report.json#/by_site_year
+Table 6,3,Cases,2112,results/evidence_replay/report.json#/by_site_year
+Table 6,3,Sufficient,438,results/evidence_replay/report.json#/by_site_year
+Table 6,3,Coverage %,20.74,results/evidence_replay/report.json#/by_site_year
+Table 6,4,Site / crop-year,colorado_lirf / sunflower / 2014,results/evidence_replay/report.json#/by_site_year
+Table 6,4,Cases,1608,results/evidence_replay/report.json#/by_site_year
+Table 6,4,Sufficient,324,results/evidence_replay/report.json#/by_site_year
+Table 6,4,Coverage %,20.15,results/evidence_replay/report.json#/by_site_year
+Table 6,5,Site / crop-year,colorado_lirf / sunflower / 2015,results/evidence_replay/report.json#/by_site_year
+Table 6,5,Cases,1692,results/evidence_replay/report.json#/by_site_year
+Table 6,5,Sufficient,340,results/evidence_replay/report.json#/by_site_year
+Table 6,5,Coverage %,20.09,results/evidence_replay/report.json#/by_site_year
+Table 6,6,Site / crop-year,colorado_lirf / sunflower / 2016,results/evidence_replay/report.json#/by_site_year
+Table 6,6,Cases,1584,results/evidence_replay/report.json#/by_site_year
+Table 6,6,Sufficient,323,results/evidence_replay/report.json#/by_site_year
+Table 6,6,Coverage %,20.39,results/evidence_replay/report.json#/by_site_year
+Table 7,1,Policy,Age ≤1 day,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,1,Issued,885,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,1,Scored,860,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,1,All-date coverage %,52.15,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,1,Risk %,8.02,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,1,MAE VWC,0.01349,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,2,Policy,Age ≤3 days,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,2,Issued,924,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,2,Scored,870,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,2,All-date coverage %,54.45,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,2,Risk %,8.16,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,2,MAE VWC,0.01355,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,3,Policy,Age ≤7 days,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,3,Issued,965,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,3,Scored,874,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,3,All-date coverage %,56.87,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,3,Risk %,8.35,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,3,MAE VWC,0.01359,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,4,Policy,Age-bin calibrated,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,4,Issued,0,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,4,Scored,0,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,4,All-date coverage %,0.00,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,4,Risk %,Undefined,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,4,MAE VWC,Undefined,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,5,Policy,Combined gate,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,5,Issued,724,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,5,Scored,665,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,5,All-date coverage %,42.66,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,5,Risk %,6.47,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,5,MAE VWC,0.01314,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,6,Policy,HMAOS combined,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,6,Issued,724,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,6,Scored,665,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,6,All-date coverage %,42.66,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,6,Risk %,6.47,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,6,MAE VWC,0.01314,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,7,Policy,No gate,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,7,Issued,1076,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,7,Scored,877,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,7,All-date coverage %,63.41,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,7,Risk %,8.44,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,7,MAE VWC,0.01358,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,8,Policy,Uncertainty only,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,8,Issued,0,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,8,Scored,0,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,8,All-date coverage %,0.00,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,8,Risk %,Undefined,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 7,8,MAE VWC,Undefined,results/selective_advice/report.json#/results/all_test:delay_0/methods
+Table 8,1,Quality / policy,Primary / No gate,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,1,Issued,1981,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,1,Scored,118,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,1,All-date coverage %,11.02,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,1,Risk %,5.93,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,2,Quality / policy,Primary / Age ≤1 day,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,2,Issued,172,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,2,Scored,66,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,2,All-date coverage %,0.96,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,2,Risk %,3.03,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,3,Quality / policy,Primary / Online error,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,3,Issued,31,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,3,Scored,29,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,3,All-date coverage %,0.17,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,3,Risk %,0.00,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,4,Quality / policy,Primary / Online age,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,4,Issued,31,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,4,Scored,29,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,4,All-date coverage %,0.17,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,4,Risk %,0.00,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,5,Quality / policy,Primary / Online age-bin,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,5,Issued,27,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,5,Scored,25,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,5,All-date coverage %,0.15,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,5,Risk %,0.00,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,6,Quality / policy,Primary / HMAOS online age,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,6,Issued,31,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,6,Scored,29,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,6,All-date coverage %,0.17,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,6,Risk %,0.00,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,7,Quality / policy,Advisory / No gate,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,7,Issued,15720,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,7,Scored,15137,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,7,All-date coverage %,87.45,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,7,Risk %,0.22,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,8,Quality / policy,Advisory / Age ≤1 day,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,8,Issued,15153,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,8,Scored,15109,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,8,All-date coverage %,84.30,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,8,Risk %,0.22,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,9,Quality / policy,Advisory / Online error,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,9,Issued,13871,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,9,Scored,13466,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,9,All-date coverage %,77.16,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,9,Risk %,0.19,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,10,Quality / policy,Advisory / Online age,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,10,Issued,13859,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,10,Scored,13466,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,10,All-date coverage %,77.10,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,10,Risk %,0.19,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,11,Quality / policy,Advisory / Online age-bin,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,11,Issued,13461,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,11,Scored,13438,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,11,All-date coverage %,74.88,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,11,Risk %,0.19,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,12,Quality / policy,Advisory / HMAOS online age,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,12,Issued,13859,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,12,Scored,13466,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,12,All-date coverage %,77.10,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 8,12,Risk %,0.19,results/online_reliability/report.json#/results/delay_0; /advisory_sensitivity_results/delay_0
+Table 9,1,Site / year,Colorado 2009,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,1,Method,Selected single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,1,Targets,168,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,1,MAE mm,6.955,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,1,RMSE mm,9.582,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,1,Bias mm,-0.940,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,2,Site / year,Colorado 2009,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,2,Method,Persistence,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,2,Targets,168,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,2,MAE mm,11.938,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,2,RMSE mm,15.216,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,2,Bias mm,-2.442,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,3,Site / year,Colorado 2009,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,3,Method,Dual coefficient,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,3,Targets,168,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,3,MAE mm,6.989,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,3,RMSE mm,9.147,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,3,Bias mm,0.774,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,4,Site / year,Colorado 2009,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,4,Method,Fitted linear,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,4,Targets,168,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,4,MAE mm,7.507,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,4,RMSE mm,10.092,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,4,Bias mm,0.036,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,5,Site / year,Colorado 2009,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,5,Method,Default single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,5,Targets,168,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,5,MAE mm,8.576,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,5,RMSE mm,10.835,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,5,Bias mm,3.732,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,6,Site / year,Colorado 2010,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,6,Method,Selected single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,6,Targets,126,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,6,MAE mm,9.123,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,6,RMSE mm,11.328,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,6,Bias mm,-0.386,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,7,Site / year,Colorado 2010,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,7,Method,Persistence,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,7,Targets,126,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,7,MAE mm,19.925,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,7,RMSE mm,23.292,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,7,Bias mm,-2.122,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,8,Site / year,Colorado 2010,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,8,Method,Dual coefficient,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,8,Targets,126,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,8,MAE mm,8.938,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,8,RMSE mm,11.210,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,8,Bias mm,0.486,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,9,Site / year,Colorado 2010,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,9,Method,Fitted linear,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,9,Targets,126,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,9,MAE mm,10.158,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,9,RMSE mm,13.407,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,9,Bias mm,0.978,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,10,Site / year,Colorado 2010,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,10,Method,Default single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,10,Targets,126,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,10,MAE mm,10.705,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,10,RMSE mm,14.450,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,10,Bias mm,5.353,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,11,Site / year,Texas legacy 2016,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,11,Method,Selected single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,11,Targets,110,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,11,MAE mm,18.070,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,11,RMSE mm,21.106,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,11,Bias mm,-5.201,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,12,Site / year,Texas legacy 2016,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,12,Method,Persistence,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,12,Targets,110,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,12,MAE mm,12.956,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,12,RMSE mm,16.120,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,12,Bias mm,-3.047,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,13,Site / year,Texas legacy 2016,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,13,Method,Dual coefficient,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,13,Targets,110,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,13,MAE mm,18.428,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,13,RMSE mm,22.879,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,13,Bias mm,1.448,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,14,Site / year,Texas legacy 2016,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,14,Method,Fitted linear,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,14,Targets,110,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,14,MAE mm,17.282,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,14,RMSE mm,20.786,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,14,Bias mm,-2.547,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,15,Site / year,Texas legacy 2016,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,15,Method,Default single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,15,Targets,110,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,15,MAE mm,17.512,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,15,RMSE mm,22.147,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,15,Bias mm,2.987,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,16,Site / year,Texas legacy 2018,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,16,Method,Selected single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,16,Targets,100,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,16,MAE mm,13.484,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,16,RMSE mm,16.388,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,16,Bias mm,-9.198,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,17,Site / year,Texas legacy 2018,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,17,Method,Persistence,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,17,Targets,100,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,17,MAE mm,12.671,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,17,RMSE mm,15.805,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,17,Bias mm,-1.814,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,18,Site / year,Texas legacy 2018,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,18,Method,Dual coefficient,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,18,Targets,100,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,18,MAE mm,13.770,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,18,RMSE mm,16.169,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,18,Bias mm,-2.042,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,19,Site / year,Texas legacy 2018,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,19,Method,Fitted linear,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,19,Targets,100,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,19,MAE mm,13.796,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,19,RMSE mm,16.683,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,19,Bias mm,-7.091,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,20,Site / year,Texas legacy 2018,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,20,Method,Default single,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,20,Targets,100,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,20,MAE mm,12.408,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,20,RMSE mm,15.403,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 9,20,Bias mm,-1.931,results/soil_water_repair/report.json#/results; results/bushland_maize/report.json#/results
+Table 10,1,Year / comparator,2009 / Dual coefficient,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,1,Relative MAE change %,0.48,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,1,Baseline−selected interval mm,-0.711 to 1.416,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,1,Criterion met,False,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,2,Year / comparator,2009 / Fitted linear,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,2,Relative MAE change %,7.36,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,2,Baseline−selected interval mm,0.198 to 1.058,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,2,Criterion met,False,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,3,Year / comparator,2009 / Persistence,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,3,Relative MAE change %,41.74,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,3,Baseline−selected interval mm,2.093 to 8.217,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,3,Criterion met,True,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,4,Year / comparator,2009 / Default single,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,4,Relative MAE change %,18.90,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,4,Baseline−selected interval mm,0.425 to 3.213,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,4,Criterion met,True,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,5,Year / comparator,2010 / Dual coefficient,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,5,Relative MAE change %,-2.07,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,5,Baseline−selected interval mm,-0.440 to 0.717,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,5,Criterion met,False,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,6,Year / comparator,2010 / Fitted linear,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,6,Relative MAE change %,10.19,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,6,Baseline−selected interval mm,0.043 to 1.370,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,6,Criterion met,True,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,7,Year / comparator,2010 / Persistence,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,7,Relative MAE change %,54.21,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,7,Baseline−selected interval mm,7.243 to 14.204,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,7,Criterion met,True,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,8,Year / comparator,2010 / Default single,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,8,Relative MAE change %,14.78,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,8,Baseline−selected interval mm,-0.365 to 2.481,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 10,8,Criterion met,False,results/soil_water_repair/report.json#/results/*/nominal/comparisons
+Table 11,1,Measure,Hit@1,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,1,Substring,0.2653,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,1,BM25,0.4490,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,1,Difference,0.1837,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,1,95% difference interval,0.0450 to 0.3367,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,2,Measure,Hit@3,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,2,Substring,0.4082,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,2,BM25,0.5816,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,2,Difference,0.1735,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,2,95% difference interval,0.0291 to 0.3333,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,3,Measure,Hit@5,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,3,Substring,0.4286,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,3,BM25,0.6122,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,3,Difference,0.1837,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,3,95% difference interval,0.0354 to 0.3441,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,4,Measure,RR@5,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,4,Substring,0.3294,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,4,BM25,0.5162,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,4,Difference,0.1867,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 11,4,95% difference interval,0.0505 to 0.3344,results/external_retrieval/report.json#/methods; /bm25_minus_hmaos_cluster_bootstrap_intervals
+Table 12,1,Candidate,Bushland 2013,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,1,Required support,Complete dated 160-cm profiles and full forcing,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,1,Observed eligibility,Pressure absent from required weather input; 0 predictions,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,1,Accuracy status,No estimate,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,2,Candidate,Bushland 1994,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,2,Required support,Usable observation clock before target inspection,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,2,Observed eligibility,No usable soil-time values in preflight,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,2,Accuracy status,Numeric VWC unread; no estimate,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,3,Candidate,Corn CAP / 30 identifiers,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,3,Required support,Complete independent 0–160-cm hydraulics,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,3,Observed eligibility,0 eligible site profiles,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,3,Accuracy status,Metadata-only; numeric outcomes unread,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,4,Candidate,Corn CAP shallow alternative,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,4,Required support,Complete 0–60-cm hydraulic plot-year group,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,4,Observed eligibility,9 sites with ≥1 supported group,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,4,Accuracy status,New target/protocol required,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,5,Candidate,Bulindi alternative,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,5,Required support,Accessible source and verified support,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,5,Observed eligibility,Source access unavailable in screening,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table 12,5,Accuracy status,Not scored,results/profile_water/report.json; results/profile_water_1994/reserved_forcing_preflight.json; results/replacement_site/report.json
+Table A1,1,Horizon cm,0–15,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,1,Field capacity VWC,0.28,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,1,Wilting point VWC,0.185,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,1,Saturation VWC,0.442,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,2,Horizon cm,15–41,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,2,Field capacity VWC,0.28,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,2,Wilting point VWC,0.185,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,2,Saturation VWC,0.442,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,3,Horizon cm,41–74,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,3,Field capacity VWC,0.267,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,3,Wilting point VWC,0.181,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,3,Saturation VWC,0.396,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,4,Horizon cm,74–112,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,4,Field capacity VWC,0.248,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,4,Wilting point VWC,0.157,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,4,Saturation VWC,0.404,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,5,Horizon cm,112–189,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,5,Field capacity VWC,0.244,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,5,Wilting point VWC,0.167,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A1,5,Saturation VWC,0.377,configs/profile_soil.json; Anapalli et al. 2016 Table 2
+Table A2,1,Type / method,advice / bm25,results/external_retrieval/report.json#/subgroups
+Table A2,1,Questions,49,results/external_retrieval/report.json#/subgroups
+Table A2,1,Hit@1,0.3673,results/external_retrieval/report.json#/subgroups
+Table A2,1,Hit@3,0.4286,results/external_retrieval/report.json#/subgroups
+Table A2,1,Hit@5,0.4694,results/external_retrieval/report.json#/subgroups
+Table A2,1,RR@5,0.4048,results/external_retrieval/report.json#/subgroups
+Table A2,2,Type / method,advice / hmaos_substring,results/external_retrieval/report.json#/subgroups
+Table A2,2,Questions,49,results/external_retrieval/report.json#/subgroups
+Table A2,2,Hit@1,0.2041,results/external_retrieval/report.json#/subgroups
+Table A2,2,Hit@3,0.3878,results/external_retrieval/report.json#/subgroups
+Table A2,2,Hit@5,0.4082,results/external_retrieval/report.json#/subgroups
+Table A2,2,RR@5,0.2840,results/external_retrieval/report.json#/subgroups
+Table A2,3,Type / method,information / bm25,results/external_retrieval/report.json#/subgroups
+Table A2,3,Questions,49,results/external_retrieval/report.json#/subgroups
+Table A2,3,Hit@1,0.5306,results/external_retrieval/report.json#/subgroups
+Table A2,3,Hit@3,0.7347,results/external_retrieval/report.json#/subgroups
+Table A2,3,Hit@5,0.7551,results/external_retrieval/report.json#/subgroups
+Table A2,3,RR@5,0.6276,results/external_retrieval/report.json#/subgroups
+Table A2,4,Type / method,information / hmaos_substring,results/external_retrieval/report.json#/subgroups
+Table A2,4,Questions,49,results/external_retrieval/report.json#/subgroups
+Table A2,4,Hit@1,0.3265,results/external_retrieval/report.json#/subgroups
+Table A2,4,Hit@3,0.4286,results/external_retrieval/report.json#/subgroups
+Table A2,4,Hit@5,0.4490,results/external_retrieval/report.json#/subgroups
+Table A2,4,RR@5,0.3748,results/external_retrieval/report.json#/subgroups
+Table A3,1,Treatment,1,results/crop_repair/report.json#/by_treatment
+Table A3,1,Plot count,4,results/crop_repair/report.json#/by_treatment
+Table A3,1,Yield MAE kg ha⁻¹,389.50,results/crop_repair/report.json#/by_treatment
+Table A3,2,Treatment,2,results/crop_repair/report.json#/by_treatment
+Table A3,2,Plot count,4,results/crop_repair/report.json#/by_treatment
+Table A3,2,Yield MAE kg ha⁻¹,460.25,results/crop_repair/report.json#/by_treatment
+Table A3,3,Treatment,3,results/crop_repair/report.json#/by_treatment
+Table A3,3,Plot count,4,results/crop_repair/report.json#/by_treatment
+Table A3,3,Yield MAE kg ha⁻¹,"1,526.27",results/crop_repair/report.json#/by_treatment
+Table A3,4,Treatment,4,results/crop_repair/report.json#/by_treatment
+Table A3,4,Plot count,4,results/crop_repair/report.json#/by_treatment
+Table A3,4,Yield MAE kg ha⁻¹,"1,258.94",results/crop_repair/report.json#/by_treatment
+Table A3,5,Treatment,5,results/crop_repair/report.json#/by_treatment
+Table A3,5,Plot count,4,results/crop_repair/report.json#/by_treatment
+Table A3,5,Yield MAE kg ha⁻¹,"2,815.99",results/crop_repair/report.json#/by_treatment
+Table A3,6,Treatment,6,results/crop_repair/report.json#/by_treatment
+Table A3,6,Plot count,4,results/crop_repair/report.json#/by_treatment
+Table A3,6,Yield MAE kg ha⁻¹,"4,978.11",results/crop_repair/report.json#/by_treatment
+Manuscript placeholder,evidence_n,value,"7,360",results/evidence_replay/report.json
+Manuscript placeholder,evidence_sufficient,value,"1,453",results/evidence_replay/report.json
+Manuscript placeholder,evidence_insufficient,value,"5,907",results/evidence_replay/report.json
+Manuscript placeholder,evidence_coverage,value,19.74,results/evidence_replay/report.json
+Manuscript placeholder,evidence_ci,value,19.04–20.31,results/evidence_replay/report.json
+Manuscript placeholder,belgium_coverage,value,42.66,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_risk,value,6.47,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_issued,value,724,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_scored,value,665,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_ridge_mae,value,0.01358,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_persistence_mae,value,0.00815,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_trend_mae,value,0.00995,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,belgium_interval,value,76.40,results/selective_advice/report.json#/results/all_test:delay_0
+Manuscript placeholder,cook_dates,value,"17,976",results/online_reliability/report.json#/results/delay_0/online_age
+Manuscript placeholder,cook_targets,value,173,results/online_reliability/report.json#/results/delay_0/online_age
+Manuscript placeholder,cook_issued,value,31,results/online_reliability/report.json#/results/delay_0/online_age
+Manuscript placeholder,cook_scored,value,29,results/online_reliability/report.json#/results/delay_0/online_age
+Manuscript placeholder,cook_coverage,value,0.172,results/online_reliability/report.json#/results/delay_0/online_age
+Manuscript placeholder,colorado_2009_mae,value,6.955,results/soil_water_repair/report.json#/results/2009/nominal
+Manuscript placeholder,colorado_2010_mae,value,9.123,results/soil_water_repair/report.json#/results/2010/nominal
+Manuscript placeholder,texas_2016_mae,value,18.070,results/bushland_maize/report.json#/results/2016/nominal
+Manuscript placeholder,texas_2016_persistence,value,12.956,results/bushland_maize/report.json#/results/2016/nominal
+Manuscript placeholder,texas_2018_mae,value,13.484,results/bushland_maize/report.json#/results/2018/nominal
+Manuscript placeholder,texas_2018_persistence,value,12.671,results/bushland_maize/report.json#/results/2018/nominal
+Manuscript placeholder,retrieval_old_hit1,value,26.53,results/external_retrieval/report.json
+Manuscript placeholder,retrieval_new_hit1,value,44.90,results/external_retrieval/report.json
+Manuscript placeholder,retrieval_delta_hit1,value,18.37,results/external_retrieval/report.json
+Manuscript placeholder,retrieval_ci_hit1,value,4.50–33.67,results/external_retrieval/report.json

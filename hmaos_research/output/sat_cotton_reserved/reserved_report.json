@@ -1,0 +1,408 @@
+{
+  "by_experiment": {
+    "2002_F105_CO_FISE": {
+      "cost": {
+        "abstentions": 213,
+        "correct": 717,
+        "coverage": 0.7899408284023669,
+        "decisions": 1014,
+        "false_alarms": 28,
+        "loss_per_decision": 0.40216962524654964,
+        "missed_alerts": 56,
+        "positive_targets": 496,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 187,
+        "correct": 729,
+        "coverage": 0.8155818540433925,
+        "decisions": 1014,
+        "false_alarms": 32,
+        "loss_per_decision": 0.43921104536489297,
+        "missed_alerts": 66,
+        "positive_targets": 496,
+        "queries": 43
+      },
+      "persistence": {
+        "abstentions": 64,
+        "correct": 789,
+        "coverage": 0.9368836291913215,
+        "decisions": 1014,
+        "false_alarms": 37,
+        "loss_per_decision": 0.6000000000000006,
+        "missed_alerts": 124,
+        "positive_targets": 496,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 184,
+        "correct": 735,
+        "coverage": 0.8185404339250493,
+        "decisions": 1014,
+        "false_alarms": 34,
+        "loss_per_decision": 0.4204733727810664,
+        "missed_alerts": 61,
+        "positive_targets": 496,
+        "queries": 33
+      },
+      "query_all": {
+        "abstentions": 203,
+        "correct": 697,
+        "coverage": 0.7998027613412229,
+        "decisions": 1014,
+        "false_alarms": 49,
+        "loss_per_decision": 0.5000394477317579,
+        "missed_alerts": 65,
+        "positive_targets": 496,
+        "queries": 227
+      },
+      "value_of_record": {
+        "abstentions": 197,
+        "correct": 728,
+        "coverage": 0.8057199211045365,
+        "decisions": 1014,
+        "false_alarms": 35,
+        "loss_per_decision": 0.40394477317554395,
+        "missed_alerts": 54,
+        "positive_targets": 496,
+        "queries": 45
+      }
+    },
+    "2003_F105_CO_FISE": {
+      "cost": {
+        "abstentions": 167,
+        "correct": 885,
+        "coverage": 0.8625514403292182,
+        "decisions": 1215,
+        "false_alarms": 85,
+        "loss_per_decision": 0.47917695473251154,
+        "missed_alerts": 78,
+        "positive_targets": 503,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 150,
+        "correct": 895,
+        "coverage": 0.8765432098765432,
+        "decisions": 1215,
+        "false_alarms": 84,
+        "loss_per_decision": 0.4995226337448572,
+        "missed_alerts": 86,
+        "positive_targets": 503,
+        "queries": 41
+      },
+      "persistence": {
+        "abstentions": 32,
+        "correct": 974,
+        "coverage": 0.9736625514403292,
+        "decisions": 1215,
+        "false_alarms": 93,
+        "loss_per_decision": 0.5507818930041155,
+        "missed_alerts": 116,
+        "positive_targets": 503,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 140,
+        "correct": 900,
+        "coverage": 0.8847736625514403,
+        "decisions": 1215,
+        "false_alarms": 91,
+        "loss_per_decision": 0.4985349794238695,
+        "missed_alerts": 84,
+        "positive_targets": 503,
+        "queries": 31
+      },
+      "query_all": {
+        "abstentions": 156,
+        "correct": 896,
+        "coverage": 0.8716049382716049,
+        "decisions": 1215,
+        "false_alarms": 91,
+        "loss_per_decision": 0.49191769547325326,
+        "missed_alerts": 72,
+        "positive_targets": 503,
+        "queries": 284
+      },
+      "value_of_record": {
+        "abstentions": 141,
+        "correct": 903,
+        "coverage": 0.8839506172839506,
+        "decisions": 1215,
+        "false_alarms": 89,
+        "loss_per_decision": 0.4907325102880671,
+        "missed_alerts": 82,
+        "positive_targets": 503,
+        "queries": 47
+      }
+    },
+    "2009_F033_CO_RSIS": {
+      "cost": {
+        "abstentions": 75,
+        "correct": 243,
+        "coverage": 0.7819767441860465,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.4098837209302319,
+        "missed_alerts": 22,
+        "positive_targets": 51,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 68,
+        "correct": 250,
+        "coverage": 0.8023255813953488,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.40081395348837157,
+        "missed_alerts": 22,
+        "positive_targets": 51,
+        "queries": 9
+      },
+      "persistence": {
+        "abstentions": 32,
+        "correct": 267,
+        "coverage": 0.9069767441860465,
+        "decisions": 344,
+        "false_alarms": 7,
+        "loss_per_decision": 0.5383720930232556,
+        "missed_alerts": 38,
+        "positive_targets": 51,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 66,
+        "correct": 252,
+        "coverage": 0.8081395348837209,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.3976744186046507,
+        "missed_alerts": 22,
+        "positive_targets": 51,
+        "queries": 10
+      },
+      "query_all": {
+        "abstentions": 75,
+        "correct": 249,
+        "coverage": 0.7819767441860465,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.36383720930232527,
+        "missed_alerts": 16,
+        "positive_targets": 51,
+        "queries": 68
+      },
+      "value_of_record": {
+        "abstentions": 69,
+        "correct": 251,
+        "coverage": 0.7994186046511628,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.3799999999999995,
+        "missed_alerts": 20,
+        "positive_targets": 51,
+        "queries": 11
+      }
+    }
+  },
+  "by_site": {
+    "F033": {
+      "cost": {
+        "abstentions": 75,
+        "correct": 243,
+        "coverage": 0.7819767441860465,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.4098837209302319,
+        "missed_alerts": 22,
+        "positive_targets": 51,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 68,
+        "correct": 250,
+        "coverage": 0.8023255813953488,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.40081395348837157,
+        "missed_alerts": 22,
+        "positive_targets": 51,
+        "queries": 9
+      },
+      "persistence": {
+        "abstentions": 32,
+        "correct": 267,
+        "coverage": 0.9069767441860465,
+        "decisions": 344,
+        "false_alarms": 7,
+        "loss_per_decision": 0.5383720930232556,
+        "missed_alerts": 38,
+        "positive_targets": 51,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 66,
+        "correct": 252,
+        "coverage": 0.8081395348837209,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.3976744186046507,
+        "missed_alerts": 22,
+        "positive_targets": 51,
+        "queries": 10
+      },
+      "query_all": {
+        "abstentions": 75,
+        "correct": 249,
+        "coverage": 0.7819767441860465,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.36383720930232527,
+        "missed_alerts": 16,
+        "positive_targets": 51,
+        "queries": 68
+      },
+      "value_of_record": {
+        "abstentions": 69,
+        "correct": 251,
+        "coverage": 0.7994186046511628,
+        "decisions": 344,
+        "false_alarms": 4,
+        "loss_per_decision": 0.3799999999999995,
+        "missed_alerts": 20,
+        "positive_targets": 51,
+        "queries": 11
+      }
+    },
+    "F105": {
+      "cost": {
+        "abstentions": 380,
+        "correct": 1602,
+        "coverage": 0.8295199641094662,
+        "decisions": 2229,
+        "false_alarms": 113,
+        "loss_per_decision": 0.44414535666218263,
+        "missed_alerts": 134,
+        "positive_targets": 999,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstentions": 337,
+        "correct": 1624,
+        "coverage": 0.8488111260655002,
+        "decisions": 2229,
+        "false_alarms": 116,
+        "loss_per_decision": 0.472086137281294,
+        "missed_alerts": 152,
+        "positive_targets": 999,
+        "queries": 84
+      },
+      "persistence": {
+        "abstentions": 96,
+        "correct": 1763,
+        "coverage": 0.9569313593539704,
+        "decisions": 2229,
+        "false_alarms": 130,
+        "loss_per_decision": 0.5731718259309107,
+        "missed_alerts": 240,
+        "positive_targets": 999,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstentions": 324,
+        "correct": 1635,
+        "coverage": 0.8546433378196501,
+        "decisions": 2229,
+        "false_alarms": 125,
+        "loss_per_decision": 0.463023777478692,
+        "missed_alerts": 145,
+        "positive_targets": 999,
+        "queries": 64
+      },
+      "query_all": {
+        "abstentions": 359,
+        "correct": 1593,
+        "coverage": 0.8389412292507851,
+        "decisions": 2229,
+        "false_alarms": 140,
+        "loss_per_decision": 0.49561238223418586,
+        "missed_alerts": 137,
+        "positive_targets": 999,
+        "queries": 511
+      },
+      "value_of_record": {
+        "abstentions": 338,
+        "correct": 1631,
+        "coverage": 0.8483624943921041,
+        "decisions": 2229,
+        "false_alarms": 124,
+        "loss_per_decision": 0.45125168236877744,
+        "missed_alerts": 136,
+        "positive_targets": 999,
+        "queries": 92
+      }
+    }
+  },
+  "development_transitions": 3594,
+  "parser": {
+    "2002_F105_CO_FISE": {
+      "exclusions": {
+        "incomplete_or_invalid_profile": 1,
+        "missing_plot_or_season": 4
+      },
+      "plots": 40,
+      "tubes": 32,
+      "valid_plot_dates": 1014
+    },
+    "2003_F105_CO_FISE": {
+      "exclusions": {
+        "incomplete_or_invalid_profile": 1,
+        "missing_plot_or_season": 4
+      },
+      "plots": 40,
+      "tubes": 32,
+      "valid_plot_dates": 1215
+    },
+    "2009_F033_CO_RSIS": {
+      "exclusions": {},
+      "plots": 16,
+      "tubes": 112,
+      "valid_plot_dates": 344
+    }
+  },
+  "prespecified_success": false,
+  "primary_comparison": {
+    "2002_F105_CO_FISE": {
+      "advantage": -0.0017751479289943028,
+      "best_baseline": "cost",
+      "best_baseline_loss": 0.40216962524654964,
+      "candidate_loss": 0.40394477317554395,
+      "passes_0_02_margin": false
+    },
+    "2003_F105_CO_FISE": {
+      "advantage": -0.011555555555555541,
+      "best_baseline": "cost",
+      "best_baseline_loss": 0.47917695473251154,
+      "candidate_loss": 0.4907325102880671,
+      "passes_0_02_margin": false
+    },
+    "2009_F033_CO_RSIS": {
+      "advantage": -0.016162790697674234,
+      "best_baseline": "query_all",
+      "best_baseline_loss": 0.36383720930232527,
+      "candidate_loss": 0.3799999999999995,
+      "passes_0_02_margin": false
+    }
+  },
+  "source_doi": "10.15482/USDA.ADC/33213621.v1",
+  "source_sha256": {
+    "data/raw/sat_next_candidate/maricopa/geojson/2002_F105_CO_FISE/2002_F105_CO_FISE_Plot.geojson": "f5facb5c1067c123e508c0e11499ee711f3da2f3ea562618a868196dd8a59490",
+    "data/raw/sat_next_candidate/maricopa/geojson/2002_F105_CO_FISE/2002_F105_CO_FISE_SoilWaterContent.geojson": "b2386a4aedd56cf6f5bc3235d1e273442d04c9a3194742cd7a09b4996cbb9de2",
+    "data/raw/sat_next_candidate/maricopa/geojson/2003_F105_CO_FISE/2003_F105_CO_FISE_Plot.geojson": "a0235739e0ed38183cc5c6416b2a60961c46bc2e4fd239d079c741ac13c857a5",
+    "data/raw/sat_next_candidate/maricopa/geojson/2003_F105_CO_FISE/2003_F105_CO_FISE_SoilWaterContent.geojson": "1bf2e8ee31e4ad49fd763aa2e19c0829204b24bc0674be03efe710192847a72e",
+    "data/raw/sat_next_candidate/maricopa/geojson/2009_F033_CO_RSIS/2009_F033_CO_RSIS_Plot.geojson": "b57e4943c109fbf007d9138c0df3ecd02b71084955cb74ab477bec2bbc12beb9",
+    "data/raw/sat_next_candidate/maricopa/geojson/2009_F033_CO_RSIS/2009_F033_CO_RSIS_SoilWaterContent.geojson": "7570a8266b6ed1cb97534b6351e4a5387b7d9c3de012cd4b841a46fe5c4fee5c"
+  },
+  "status": "single_reserved_evaluation",
+  "threshold": 0.65
+}

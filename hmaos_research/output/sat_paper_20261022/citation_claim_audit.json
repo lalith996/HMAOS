@@ -1,0 +1,86 @@
+{
+  "status": "manual_claim_scope_check_with_verified_primary_sources",
+  "limitations": "Not a systematic review. Abstract-only sources support only the bounded statements identified. Every citation-bearing prose paragraph is mapped below.",
+  "paragraphs": [
+    {
+      "paragraph": "Agricultural decision systems increasingly combine observations, predictive models and software services. Recent work describes a greenhouse service architecture joining telemetry with retrieval-grounded language-model agents [1]. Other work connects crop models, interoperable digital twins and reinforcement learning [2]. Cotton soil-moisture forecasting has also been investigated using a minimal-input recurrent model [3]. These studies motivate careful evaluation of the link between prediction and issued advice. Their existence does not establish that a larger architecture will make better decisions in a different crop, measurement profile or information regime.",
+      "references": [
+        {
+          "id": 1,
+          "url": "https://doi.org/10.1016/j.atech.2026.101872",
+          "supported_scope": "Publisher abstract supports layered greenhouse telemetry, agents and RAG. No claim of superiority over that system."
+        },
+        {
+          "id": 2,
+          "url": "https://doi.org/10.1016/j.atech.2025.101412",
+          "supported_scope": "Author institutional abstract supports interoperability, crop models and reinforcement learning."
+        },
+        {
+          "id": 3,
+          "url": "https://doi.org/10.1016/j.atech.2026.102178",
+          "supported_scope": "Publisher article supports cotton soil-moisture prediction; its shallow target differs from this subprofile."
+        }
+      ]
+    },
+    {
+      "paragraph": "A useful prediction may still be unsuitable for advice if its inputs arrive late. Conversely, a system can obtain a low error rate by issuing very little advice. Selective prediction treats refusal to predict as an explicit choice and studies the relationship between risk and coverage [4]. For agricultural applications, that relationship must be accompanied by the number of withheld positive cases and the cost assumptions that make abstention preferable. Probabilistic confidence also needs checking: calibration concerns agreement between probabilities and observed frequencies [5], while proper scoring rules evaluate probabilistic predictions [6]. A single low error rate or Brier score does not settle all these questions.",
+      "references": [
+        {
+          "id": 4,
+          "url": "https://papers.neurips.cc/paper_files/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html",
+          "supported_scope": "Selective prediction and risk–coverage trade-off; no guarantee transferred to this benchmark."
+        },
+        {
+          "id": 5,
+          "url": "https://proceedings.mlr.press/v70/guo17a.html",
+          "supported_scope": "Probability calibration and bin-based diagnostic context; not evidence that HMAOS is calibrated."
+        },
+        {
+          "id": 6,
+          "url": "https://doi.org/10.1198/016214506000001437",
+          "supported_scope": "Proper probabilistic scoring; Brier score does not alone demonstrate a risk bound."
+        }
+      ]
+    },
+    {
+      "paragraph": "The source is version 1 of the Maricopa Precision Cotton Irrigation Research Data, 2002–2023, released through the USDA Agricultural Data Commons under CC0 [7]. Plot files supply crop-season dates, soil properties and dated irrigation records; soil-water files supply measurements; the associated AZMET file supplies rainfall and reference evapotranspiration. Source files, checksums, parser decisions and individual method outputs accompany the local reproducibility package.",
+      "references": [
+        {
+          "id": 7,
+          "url": "https://doi.org/10.15482/USDA.ADC/33213621.v1",
+          "supported_scope": "Archive identity, authors, version, CC0 licence and source records; not operational receipt times."
+        }
+      ]
+    },
+    {
+      "paragraph": "Let F and W denote the supported field-capacity and wilting-point averages, and theta the measured volumetric water content. The dimensionless depletion proxy is D = (F − theta)/(F − W). Its binary target is y = 1 when D is at least 0.65, and y = 0 otherwise. FAO-56 provides a cotton depletion fraction within a root-zone irrigation framework [8]. Applying that fraction to the available 40–120 cm interval is an explicit heuristic in this benchmark. The interval omits upper soil and may omit deeper active roots; the label is not a validated crop-stress diagnosis. Soil-property uncertainty is not propagated. No alert is converted into an irrigation dose.",
+      "references": [
+        {
+          "id": 8,
+          "url": "https://www.fao.org/4/X0490E/x0490e0e.htm",
+          "supported_scope": "Cotton depletion fraction and root-zone framework; does not validate the present partial-profile threshold."
+        }
+      ]
+    },
+    {
+      "paragraph": "The recent greenhouse-agent and interoperable digital-twin studies concern richer software and domain settings [1] [2]. The cotton forecasting study concerns a different measurement target and evaluation design [3]. Our results are not head-to-head comparisons with those systems. They contribute an explicit replay of evidence availability and abstention consequences for one cotton subprofile benchmark. Neither the number of software roles nor the presence of a language model is treated as an explanation of improved outcomes.",
+      "references": [
+        {
+          "id": 1,
+          "url": "https://doi.org/10.1016/j.atech.2026.101872",
+          "supported_scope": "Publisher abstract supports layered greenhouse telemetry, agents and RAG. No claim of superiority over that system."
+        },
+        {
+          "id": 2,
+          "url": "https://doi.org/10.1016/j.atech.2025.101412",
+          "supported_scope": "Author institutional abstract supports interoperability, crop models and reinforcement learning."
+        },
+        {
+          "id": 3,
+          "url": "https://doi.org/10.1016/j.atech.2026.102178",
+          "supported_scope": "Publisher article supports cotton soil-moisture prediction; its shallow target differs from this subprofile."
+        }
+      ]
+    }
+  ]
+}

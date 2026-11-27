@@ -1,0 +1,2780 @@
+{
+  "status": "NOT_READY_FOR_CALIBRATION",
+  "scope": "input and metadata only; no yield or nitrate target files read",
+  "recorded_operations": 191,
+  "excel_year_conflicts": 140,
+  "interpretation_note": "The observed m/d;@ format omits the year. Header-year interpretation is transparent and provisional, not proof of source corruption.",
+  "single_date_interpretations": 140,
+  "unresolved_strings": 51,
+  "systems": {
+    "Conventional Corn and Soybean": 41,
+    "Organic Corn": 58,
+    "Organic Soybean": 40,
+    "Organic Oat/Alfalfa": 39,
+    "Organic Alfalfa": 13
+  },
+  "conflicts": [
+    {
+      "cell": "I5",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "d-mmm"
+    },
+    {
+      "cell": "G6",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H6",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I7",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C8",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D8",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F8",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I8",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C9",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D9",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E9",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F9",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H9",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I9",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C11",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D11",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E11",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F11",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G11",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H11",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I11",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C14",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D14",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E14",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F14",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G14",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H14",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I14",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C15",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D15",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E15",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F15",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G15",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H15",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I15",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G16",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H16",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C17",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D17",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E17",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G17",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H17",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I17",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C18",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D18",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E18",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F18",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H18",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I18",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D19",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E19",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C20",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D20",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E20",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H20",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I20",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F21",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H22",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I22",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H23",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G24",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C25",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D25",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E25",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F25",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G25",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H25",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I25",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G26",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H26",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C27",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E27",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F27",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G27",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H27",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I27",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D28",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E28",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G28",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I28",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C29",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D29",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E29",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F29",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G29",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H29",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I29",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F30",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G30",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H31",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I31",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D32",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E32",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F32",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C34",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E34",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F34",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G34",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H34",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I34",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C36",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D36",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E36",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F36",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G36",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H36",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I36",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G37",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C38",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G38",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I38",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D39",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E39",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F39",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G39",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H39",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I39",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C40",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D40",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F40",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G40",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H40",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I40",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F41",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C42",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D42",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E42",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F42",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G42",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H42",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I42",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "C43",
+      "column_year": 2014,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "D43",
+      "column_year": 2015,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "E43",
+      "column_year": 2016,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "F43",
+      "column_year": 2017,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G43",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "H43",
+      "column_year": 2019,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "I43",
+      "column_year": 2020,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G44",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    },
+    {
+      "cell": "G45",
+      "column_year": 2018,
+      "encoded_year": 2025,
+      "number_format": "m/d;@"
+    }
+  ],
+  "operations": [
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Chisel",
+      "column_year": 2020,
+      "cell": "I5",
+      "raw_value": "2025-04-02T00:00:00",
+      "excel_number_format": "d-mmm",
+      "interpreted_date": "2020-04-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Disk",
+      "column_year": 2015,
+      "cell": "D6",
+      "raw_value": "4/1, 4/13",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Disk",
+      "column_year": 2016,
+      "cell": "E6",
+      "raw_value": "4/14 S, 5/11",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Disk",
+      "column_year": 2017,
+      "cell": "F6",
+      "raw_value": "5/8 C",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Disk",
+      "column_year": 2018,
+      "cell": "G6",
+      "raw_value": "2025-04-26T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-26",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Disk",
+      "column_year": 2019,
+      "cell": "H6",
+      "raw_value": "2025-05-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-05-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Cultipac",
+      "column_year": 2020,
+      "cell": "I7",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2014,
+      "cell": "C8",
+      "raw_value": "2025-04-20T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-20",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2015,
+      "cell": "D8",
+      "raw_value": "2025-04-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2016,
+      "cell": "E8",
+      "raw_value": "4/15 S, 5/11, 5/18",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2017,
+      "cell": "F8",
+      "raw_value": "2025-05-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-05-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2018,
+      "cell": "G8",
+      "raw_value": "4/26, 5/16, 6/1 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2019,
+      "cell": "H8",
+      "raw_value": "4/17 S 6/3",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2020,
+      "cell": "I8",
+      "raw_value": "2025-05-08T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-08",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2014,
+      "cell": "C9",
+      "raw_value": "2025-04-29T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-29",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2015,
+      "cell": "D9",
+      "raw_value": "2025-04-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2016,
+      "cell": "E9",
+      "raw_value": "2025-05-18T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-18",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2017,
+      "cell": "F9",
+      "raw_value": "2025-05-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-05-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2018,
+      "cell": "G9",
+      "raw_value": "5/17, 6/1 (R)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2019,
+      "cell": "H9",
+      "raw_value": "2025-06-03T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-03",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Plant",
+      "column_year": 2020,
+      "cell": "I9",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Rotary Hoe",
+      "column_year": 2017,
+      "cell": "F10",
+      "raw_value": "6/5 C",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2014,
+      "cell": "C11",
+      "raw_value": "2025-06-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-06-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2015,
+      "cell": "D11",
+      "raw_value": "2025-06-05T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-06-05",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2016,
+      "cell": "E11",
+      "raw_value": "2025-06-08T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-06-08",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2017,
+      "cell": "F11",
+      "raw_value": "2025-06-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-06-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2018,
+      "cell": "G11",
+      "raw_value": "2025-06-06T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-06-06",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2019,
+      "cell": "H11",
+      "raw_value": "2025-06-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize N (corn only) 168kg N/ha",
+      "column_year": 2020,
+      "cell": "I11",
+      "raw_value": "2025-06-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-06-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2014,
+      "cell": "C12",
+      "raw_value": "10/28 C&S ",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2015,
+      "cell": "D12",
+      "raw_value": "10/16 C, 10/15 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2016,
+      "cell": "E12",
+      "raw_value": "10/13 C, 10/18 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2017,
+      "cell": "F12",
+      "raw_value": "10/25 C, 10/18 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2018,
+      "cell": "G12",
+      "raw_value": "10/17 C, 10/23 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2019,
+      "cell": "H12",
+      "raw_value": "10/25 C, 10/25 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Harvest",
+      "column_year": 2020,
+      "cell": "I12",
+      "raw_value": "9/30 C,10/1 S",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize P and K Soybean only",
+      "column_year": 2016,
+      "cell": "E13",
+      "raw_value": "11/7 (19-90-269 from 11-52-0 and 0-0-60)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize P and K Soybean only",
+      "column_year": 2017,
+      "cell": "F13",
+      "raw_value": "7/14 \u00a0(19-90-269 from 11-52-0 and 0-0-60)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize P and K Soybean only",
+      "column_year": 2018,
+      "cell": "G13",
+      "raw_value": "11/14 (19-90-269 from 11-52-0 and 0-0-60)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize P and K Soybean only",
+      "column_year": 2019,
+      "cell": "H13",
+      "raw_value": "12/3 (168 kg ha-1 of 0-0-60)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Conventional Corn and Soybean",
+      "operation": "Fertilize P and K Soybean only",
+      "column_year": 2020,
+      "cell": "I13",
+      "raw_value": "11/4 (168 kg ha-1 of 0-0-60)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2014,
+      "cell": "C14",
+      "raw_value": "2025-04-10T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-10",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2015,
+      "cell": "D14",
+      "raw_value": "2025-04-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2016,
+      "cell": "E14",
+      "raw_value": "2025-04-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-04-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2017,
+      "cell": "F14",
+      "raw_value": "2025-04-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-04-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2018,
+      "cell": "G14",
+      "raw_value": "2025-04-26T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-26",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2019,
+      "cell": "H14",
+      "raw_value": "2025-04-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-04-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2020,
+      "cell": "I14",
+      "raw_value": "2025-04-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2014,
+      "cell": "C15",
+      "raw_value": "2025-04-10T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-10",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2015,
+      "cell": "D15",
+      "raw_value": "2025-04-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2016,
+      "cell": "E15",
+      "raw_value": "2025-04-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-04-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2017,
+      "cell": "F15",
+      "raw_value": "2025-04-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-04-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2018,
+      "cell": "G15",
+      "raw_value": "2025-04-26T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-26",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2019,
+      "cell": "H15",
+      "raw_value": "2025-04-18T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-04-18",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Moldboard Plow",
+      "column_year": 2020,
+      "cell": "I15",
+      "raw_value": "2025-04-06T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-06",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Chisel",
+      "column_year": 2018,
+      "cell": "G16",
+      "raw_value": "2025-04-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Chisel",
+      "column_year": 2019,
+      "cell": "H16",
+      "raw_value": "2025-06-03T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-03",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2014,
+      "cell": "C17",
+      "raw_value": "2025-05-05T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-05-05",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2015,
+      "cell": "D17",
+      "raw_value": "2025-05-13T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-05-13",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2016,
+      "cell": "E17",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2017,
+      "cell": "F17",
+      "raw_value": "5/8, 5/12",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2018,
+      "cell": "G17",
+      "raw_value": "2025-04-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2019,
+      "cell": "H17",
+      "raw_value": "2025-05-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-05-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Disk",
+      "column_year": 2020,
+      "cell": "I17",
+      "raw_value": "2025-04-06T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-06",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2014,
+      "cell": "C18",
+      "raw_value": "2025-05-20T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-05-20",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2015,
+      "cell": "D18",
+      "raw_value": "2025-05-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-05-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2016,
+      "cell": "E18",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2017,
+      "cell": "F18",
+      "raw_value": "2025-05-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-05-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2018,
+      "cell": "G18",
+      "raw_value": "5/16, 5/31",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2019,
+      "cell": "H18",
+      "raw_value": "2025-06-26T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-26",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Field Cultivate",
+      "column_year": 2020,
+      "cell": "I18",
+      "raw_value": "2025-04-20T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-20",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Rotary Hoe",
+      "column_year": 2015,
+      "cell": "D19",
+      "raw_value": "2025-06-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-06-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Rotary Hoe",
+      "column_year": 2016,
+      "cell": "E19",
+      "raw_value": "2025-06-03T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-06-03",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Rotary Hoe",
+      "column_year": 2017,
+      "cell": "F19",
+      "raw_value": "6/5, 6/15",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2014,
+      "cell": "C20",
+      "raw_value": "2025-05-20T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-05-20",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2015,
+      "cell": "D20",
+      "raw_value": "2025-05-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-05-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2016,
+      "cell": "E20",
+      "raw_value": "2025-05-19T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-19",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2017,
+      "cell": "F20",
+      "raw_value": "5/16, 6/10 (R)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2018,
+      "cell": "G20",
+      "raw_value": "5/17, 6/1 (R)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2019,
+      "cell": "H20",
+      "raw_value": "2025-06-03T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-03",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Plant",
+      "column_year": 2020,
+      "cell": "I20",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Row Cultivate",
+      "column_year": 2014,
+      "cell": "C21",
+      "raw_value": "6/25, 7/7, 7/8",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Row Cultivate",
+      "column_year": 2015,
+      "cell": "D21",
+      "raw_value": "6/2, 7/2",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Row Cultivate",
+      "column_year": 2016,
+      "cell": "E21",
+      "raw_value": "5/18, 6/9, 7/5",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Row Cultivate",
+      "column_year": 2017,
+      "cell": "F21",
+      "raw_value": "2025-06-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-06-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Row Cultivate",
+      "column_year": 2018,
+      "cell": "G21",
+      "raw_value": "6/13, 7/10",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Row Cultivate",
+      "column_year": 2020,
+      "cell": "I21",
+      "raw_value": "6/3, 6/18",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Cultipac",
+      "column_year": 2019,
+      "cell": "H22",
+      "raw_value": "2025-06-05T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-05",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Cultipac",
+      "column_year": 2020,
+      "cell": "I22",
+      "raw_value": "2025-05-08T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-08",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Flame Weed",
+      "column_year": 2019,
+      "cell": "H23",
+      "raw_value": "2025-07-09T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-07-09",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Flame Weed",
+      "column_year": 2020,
+      "cell": "I23",
+      "raw_value": "5/22, 6/18",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Fertilize (4-4-4, 146 kg N ha-1)",
+      "column_year": 2018,
+      "cell": "G24",
+      "raw_value": "2025-07-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-07-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2014,
+      "cell": "C25",
+      "raw_value": "2025-10-28T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-10-28",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2015,
+      "cell": "D25",
+      "raw_value": "2025-10-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-10-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2016,
+      "cell": "E25",
+      "raw_value": "2025-10-13T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-10-13",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2017,
+      "cell": "F25",
+      "raw_value": "2025-10-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-10-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2018,
+      "cell": "G25",
+      "raw_value": "2025-10-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-10-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2019,
+      "cell": "H25",
+      "raw_value": "2025-10-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-10-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Corn",
+      "operation": "Harvest",
+      "column_year": 2020,
+      "cell": "I25",
+      "raw_value": "2025-09-30T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-09-30",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Chisel",
+      "column_year": 2018,
+      "cell": "G26",
+      "raw_value": "2025-04-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Chisel",
+      "column_year": 2019,
+      "cell": "H26",
+      "raw_value": "2025-04-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-04-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2014,
+      "cell": "C27",
+      "raw_value": "2025-05-05T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-05-05",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2015,
+      "cell": "D27",
+      "raw_value": "4/1, 5/13",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2016,
+      "cell": "E27",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2017,
+      "cell": "F27",
+      "raw_value": "2025-05-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-05-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2018,
+      "cell": "G27",
+      "raw_value": "2025-04-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2019,
+      "cell": "H27",
+      "raw_value": "2025-05-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-05-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Disk",
+      "column_year": 2020,
+      "cell": "I27",
+      "raw_value": "2025-04-20T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-20",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2015,
+      "cell": "D28",
+      "raw_value": "2025-05-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-05-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2016,
+      "cell": "E28",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2018,
+      "cell": "G28",
+      "raw_value": "2025-05-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-05-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2019,
+      "cell": "H28",
+      "raw_value": "4/18, 6/3",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Field Cultivate",
+      "column_year": 2020,
+      "cell": "I28",
+      "raw_value": "2025-05-08T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-08",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2014,
+      "cell": "C29",
+      "raw_value": "2025-05-29T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-05-29",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2015,
+      "cell": "D29",
+      "raw_value": "2025-05-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-05-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2016,
+      "cell": "E29",
+      "raw_value": "2025-05-19T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-05-19",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2017,
+      "cell": "F29",
+      "raw_value": "2025-05-16T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-05-16",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2018,
+      "cell": "G29",
+      "raw_value": "2025-05-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-05-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2019,
+      "cell": "H29",
+      "raw_value": "2025-06-03T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-03",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Plant",
+      "column_year": 2020,
+      "cell": "I29",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2014,
+      "cell": "C30",
+      "raw_value": "6/25, 7/7, 7/8, 8/4",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2015,
+      "cell": "D30",
+      "raw_value": "6/2, 7/8",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2016,
+      "cell": "E30",
+      "raw_value": "5/18, 6/9, 7/5",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2017,
+      "cell": "F30",
+      "raw_value": "2025-06-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-06-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2018,
+      "cell": "G30",
+      "raw_value": "2025-06-01T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-06-01",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2019,
+      "cell": "H30",
+      "raw_value": "6/26, 7/9",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Row Cultivate",
+      "column_year": 2020,
+      "cell": "I30",
+      "raw_value": "6/3, 6/24, 6/25, 7/29",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Cultipac",
+      "column_year": 2019,
+      "cell": "H31",
+      "raw_value": "2025-06-05T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-06-05",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Cultipac",
+      "column_year": 2020,
+      "cell": "I31",
+      "raw_value": "2025-05-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-05-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Rotary Hoe",
+      "column_year": 2015,
+      "cell": "D32",
+      "raw_value": "2025-06-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-06-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Rotary Hoe",
+      "column_year": 2016,
+      "cell": "E32",
+      "raw_value": "2025-06-03T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-06-03",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Rotary Hoe",
+      "column_year": 2017,
+      "cell": "F32",
+      "raw_value": "2025-06-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-06-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Flame Weed",
+      "column_year": 2020,
+      "cell": "I33",
+      "raw_value": "5/25, 6/24",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Harvest",
+      "column_year": 2014,
+      "cell": "C34",
+      "raw_value": "2025-10-21T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-10-21",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Harvest",
+      "column_year": 2016,
+      "cell": "E34",
+      "raw_value": "2025-10-18T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-10-18",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Harvest",
+      "column_year": 2017,
+      "cell": "F34",
+      "raw_value": "2025-10-18T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-10-18",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Harvest",
+      "column_year": 2018,
+      "cell": "G34",
+      "raw_value": "2025-10-23T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-10-23",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Harvest",
+      "column_year": 2019,
+      "cell": "H34",
+      "raw_value": "2025-10-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-10-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Soybean",
+      "operation": "Harvest",
+      "column_year": 2020,
+      "cell": "I34",
+      "raw_value": "2025-10-01T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-10-01",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2014,
+      "cell": "C36",
+      "raw_value": "2025-04-10T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-10",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2015,
+      "cell": "D36",
+      "raw_value": "2025-04-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2016,
+      "cell": "E36",
+      "raw_value": "2025-04-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-04-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2017,
+      "cell": "F36",
+      "raw_value": "2025-04-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-04-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2018,
+      "cell": "G36",
+      "raw_value": "2025-04-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2019,
+      "cell": "H36",
+      "raw_value": "2025-04-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-04-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Compost (2014) Chicken Manure (2015-2020)",
+      "column_year": 2020,
+      "cell": "I36",
+      "raw_value": "2025-04-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Chisel",
+      "column_year": 2018,
+      "cell": "G37",
+      "raw_value": "2025-04-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Disk",
+      "column_year": 2014,
+      "cell": "C38",
+      "raw_value": "2025-04-10T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-10",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Disk",
+      "column_year": 2018,
+      "cell": "G38",
+      "raw_value": "2025-04-12T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-12",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Disk",
+      "column_year": 2020,
+      "cell": "I38",
+      "raw_value": "2025-04-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Field Cultivate",
+      "column_year": 2015,
+      "cell": "D39",
+      "raw_value": "2025-04-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Field Cultivate",
+      "column_year": 2016,
+      "cell": "E39",
+      "raw_value": "2025-04-14T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-04-14",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Field Cultivate",
+      "column_year": 2017,
+      "cell": "F39",
+      "raw_value": "2025-04-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-04-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Field Cultivate",
+      "column_year": 2018,
+      "cell": "G39",
+      "raw_value": "2025-04-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Field Cultivate",
+      "column_year": 2019,
+      "cell": "H39",
+      "raw_value": "2025-04-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-04-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Field Cultivate",
+      "column_year": 2020,
+      "cell": "I39",
+      "raw_value": "2025-04-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2014,
+      "cell": "C40",
+      "raw_value": "2025-04-10T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-04-10",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2015,
+      "cell": "D40",
+      "raw_value": "2025-04-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-04-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2016,
+      "cell": "E40",
+      "raw_value": "4/15, 8/9 (R)",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2017,
+      "cell": "F40",
+      "raw_value": "2025-04-25T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-04-25",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2018,
+      "cell": "G40",
+      "raw_value": "2025-04-26T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-04-26",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2019,
+      "cell": "H40",
+      "raw_value": "2025-04-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-04-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Plant",
+      "column_year": 2020,
+      "cell": "I40",
+      "raw_value": "2025-04-02T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-04-02",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Cultipac",
+      "column_year": 2017,
+      "cell": "F41",
+      "raw_value": "2025-04-27T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-04-27",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2014,
+      "cell": "C42",
+      "raw_value": "2025-07-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-07-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2015,
+      "cell": "D42",
+      "raw_value": "2025-07-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-07-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2016,
+      "cell": "E42",
+      "raw_value": "2025-07-15T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-07-15",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2017,
+      "cell": "F42",
+      "raw_value": "2025-07-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-07-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2018,
+      "cell": "G42",
+      "raw_value": "2025-07-24T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-07-24",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2019,
+      "cell": "H42",
+      "raw_value": "2025-07-30T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-07-30",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Harvest",
+      "column_year": 2020,
+      "cell": "I42",
+      "raw_value": "2025-07-17T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-07-17",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2014,
+      "cell": "C43",
+      "raw_value": "2025-07-29T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2014-07-29",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2015,
+      "cell": "D43",
+      "raw_value": "2025-08-04T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2015-08-04",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2016,
+      "cell": "E43",
+      "raw_value": "2025-07-22T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2016-07-22",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2017,
+      "cell": "F43",
+      "raw_value": "2025-07-31T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2017-07-31",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2018,
+      "cell": "G43",
+      "raw_value": "2025-07-27T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-07-27",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2019,
+      "cell": "H43",
+      "raw_value": "2025-08-05T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2019-08-05",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Oat/Alfalfa",
+      "operation": "Straw Rake and Bale",
+      "column_year": 2020,
+      "cell": "I43",
+      "raw_value": "2025-07-20T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2020-07-20",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2014,
+      "cell": "C44",
+      "raw_value": "6/11, 7/21, 9/19",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2015,
+      "cell": "D44",
+      "raw_value": "6/8, 7/22, 9/11",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2016,
+      "cell": "E44",
+      "raw_value": "6/6, 7/1, 8/16",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2017,
+      "cell": "F44",
+      "raw_value": "6/5, 7/7. 8/14, 9/8",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2018,
+      "cell": "G44",
+      "raw_value": "2025-09-11T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-09-11",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2019,
+      "cell": "H44",
+      "raw_value": "6/6, 7/17, 8/28",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Mow",
+      "column_year": 2020,
+      "cell": "I44",
+      "raw_value": "6/5, 7/6, 8/18",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Rake and Bale",
+      "column_year": 2015,
+      "cell": "D45",
+      "raw_value": "6/10, 7/24, 9/15",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Rake and Bale",
+      "column_year": 2016,
+      "cell": "E45",
+      "raw_value": "6/8, 7/5, 8/19",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Rake and Bale",
+      "column_year": 2017,
+      "cell": "F45",
+      "raw_value": "6/7, 7/10, 8/16, 9/11",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Rake and Bale",
+      "column_year": 2018,
+      "cell": "G45",
+      "raw_value": "2025-09-13T00:00:00",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": "2018-09-13",
+      "interpretation": "header year plus displayed month and day; raw date retained"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Rake and Bale",
+      "column_year": 2019,
+      "cell": "H45",
+      "raw_value": "6/10, 7/19, 8/30",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    },
+    {
+      "system": "Organic Alfalfa",
+      "operation": "Rake and Bale",
+      "column_year": 2020,
+      "cell": "I45",
+      "raw_value": "6/8, 7/8, 8/20",
+      "excel_number_format": "m/d;@",
+      "interpreted_date": null,
+      "interpretation": "unresolved string; may encode multiple operations or crop qualifiers"
+    }
+  ],
+  "missing_or_unresolved": [
+    "independent soil hydraulic profile and initial water/mineral N",
+    "crop/cultivar parameters and harvest moisture basis",
+    "daily meteorological forcing with provenance",
+    "manure composition, mineral fractions and decomposition age",
+    "plot-level treatment mapping and replanting semantics",
+    "tile drainage versus simulated profile-loss observation operator",
+    "weed/pest effects not represented by the selected crop model"
+  ],
+  "source_sha256": "7fb71f6f3f6deb7dfbd9bff5db65d9e5b170825035a4be948dbbe9fe44a4f7f8"
+}

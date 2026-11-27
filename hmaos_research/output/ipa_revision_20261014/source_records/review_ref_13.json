@@ -1,0 +1,1460 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          25
+        ]
+      ],
+      "date-time": "2026-09-25T21:04:11Z",
+      "timestamp": 1790370251316,
+      "version": "4.1.0"
+    },
+    "reference-count": 78,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2026-09-01T00:00:00Z",
+          "timestamp": 1788220800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              1
+            ]
+          ],
+          "date-time": "2026-09-01T00:00:00Z",
+          "timestamp": 1788220800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              3
+            ]
+          ],
+          "date-time": "2026-09-03T00:00:00Z",
+          "timestamp": 1788393600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 2,
+        "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Commission",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "funding ID for Germany: 031B1610A"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "funding ID for Germany: 031B1610A"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000780",
+        "name": "European Commission",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "\\u201CAGROECOLOGY Call 1- AGRECO4CAST (ID132)\\u201D"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "\\u201CAGROECOLOGY Call 1- AGRECO4CAST (ID132)\\u201D"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000780",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100018761",
+        "name": "Indo-German Science and Technology Centre",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "PARAM-VC project (funding ID for Germany: 01DQ25001A)"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "PARAM-VC project (funding ID for Germany: 01DQ25001A)"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100018761",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001664",
+        "name": "Leibniz-Gemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "LL-SYSTAIN (Grant Labs-2024-IOR)"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "LL-SYSTAIN (Grant Labs-2024-IOR)"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001664",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "\\u201CFAIRagro\\u201D project number 501899475"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "\\u201CFAIRagro\\u201D project number 501899475"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000268",
+        "name": "Biotechnology and Biological Sciences Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "BB/Y513763/1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "BB/Y513763/1"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000268",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100000268",
+        "name": "Biotechnology and Biological Sciences Research Council",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "BB/S020969"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "BB/S020969"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100000268",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100018693",
+        "name": "HORIZON EUROPE Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "\\u201CSUSTAINCrop\\u201D (funding ID: 0672EMSM)"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "\\u201CSUSTAINCrop\\u201D (funding ID: 0672EMSM)"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100018693",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100007605",
+        "name": "Aarhus Universitet",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100007605",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001409",
+        "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100001409",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002347",
+        "name": "Bundesministerium f\u00fcr Forschung, Technologie und Raumfahrt",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100002347",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aiia.2026.08.016",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          5
+        ]
+      ],
+      "date-time": "2026-09-05T14:59:28Z",
+      "timestamp": 1788620368000
+    },
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+      "CropFusionNet: an interpretable deep learning framework for uncertainty-aware crop yield forecasting across Germany"
+    ],
+    "prefix": "10.1016",
+    "author": [
+      {
+        "given": "Amit Kumar",
+        "family": "Srivastava",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Krishnagopal",
+        "family": "Halder",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gina",
+        "family": "Lopez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kaushik",
+        "family": "Muduchuru",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luis Alfredo Pires",
+        "family": "Barbosa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kazi Jahidur",
+        "family": "Rahaman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dominik",
+        "family": "Behrend",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Liangxiu",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claas",
+        "family": "Nendel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gang",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Gaiser",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manmeet",
+        "family": "Singh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Karthikeyan",
+        "family": "Lanka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jingye",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ioannis N.",
+        "family": "Athanasiadis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Maerker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wenzhi",
+        "family": "Zeng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Karam",
+        "family": "Alsafadi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jaber",
+        "family": "Rahimi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Ewert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0005",
+        "first-page": "14927",
+        "article-title": "Deep evidential regression",
+        "volume": "33",
+        "author": "Amini",
+        "year": "2020",
+        "journal-title": "Adv. Neural Inf. Proces. Syst."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.aiia.2026.08.016_bb0010",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0130140",
+        "article-title": "On pixel-wise explanations for non-linear classifier decisions by layer-wise relevance propagation",
+        "volume": "10",
+        "author": "Bach",
+        "year": "2015",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bib353",
+        "series-title": "CGMS version 9.2-user manual and technical documentation",
+        "author": "BARUTH",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0015",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agrformet.2024.110322",
+        "article-title": "The vulnerability of winter wheat in Germany to air temperature, precipitation or compound extremes is shaped by soil-climate zones",
+        "volume": "361",
+        "author": "Becker",
+        "year": "2025",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0020",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.rse.2021.112831",
+        "article-title": "Mapping of crop types and crop sequences with combined time series of Sentinel-1, Sentinel-2 and Landsat 8 data for Germany",
+        "volume": "269",
+        "author": "Blickensd\u00f6rfer",
+        "year": "2022",
+        "journal-title": "Remote Sens. Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0025",
+        "series-title": "The Model AMBETI. (A Detailed Description)",
+        "author": "Braden",
+        "year": "1995"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0030",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108201",
+        "article-title": "Improving yield prediction based on spatio-temporal deep learning approaches for winter wheat: a case study in Jiangsu Province, China",
+        "volume": "213",
+        "author": "Chen",
+        "year": "2023",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0035",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agsy.2024.103870",
+        "article-title": "Soil buffering capacity enhances maize yield resilience amidst climate perturbations",
+        "volume": "215",
+        "author": "Chen",
+        "year": "2024",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.016_bb0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "2287",
+        "DOI": "10.1007/s00484-022-02356-5",
+        "article-title": "Choosing multiple linear regressions for weather-based crop yield prediction with ABSOLUT v1. 2 applied to the districts of Germany",
+        "volume": "66",
+        "author": "Conradt",
+        "year": "2022",
+        "journal-title": "Int. J. Biometeorol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0045",
+        "doi-asserted-by": "crossref",
+        "first-page": "1630087",
+        "DOI": "10.3389/fpls.2025.1630087",
+        "article-title": "Landscape structure, climate variability, and soil quality shape crop biomass patterns in agricultural ecosystems of Bavaria",
+        "volume": "16",
+        "author": "Dhillon",
+        "year": "2025",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0050",
+        "series-title": "Modeling extreme events in time series prediction",
+        "first-page": "1114",
+        "author": "Ding",
+        "year": "2019"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "95",
+        "DOI": "10.1038/s41597-024-02951-8",
+        "article-title": "German yield and area data for 11 crops from 1979 to 2021 at a harmonized spatial resolution of 397 districts",
+        "volume": "11",
+        "author": "Duden",
+        "year": "2024",
+        "journal-title": "Sci. Data"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0060",
+        "series-title": "Modeling processes and their interactions in cropping systems: challenges for the 21st century",
+        "first-page": "251",
+        "article-title": "Coupling machine learning with APSIM model improves the evaluation of climate extremes impact on wheat yield in Australia",
+        "author": "Feng",
+        "year": "2022"
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.aiia.2026.08.016_bb0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "2318",
+        "DOI": "10.3390/agriculture14122318",
+        "article-title": "Explainable machine learning to map the impact of weather and soil on wheat yield and revenue across the eastern Australian grain belt",
+        "volume": "14",
+        "author": "Filippi",
+        "year": "2024",
+        "journal-title": "Agriculture"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "8",
+        "DOI": "10.1007/s11119-024-10212-2",
+        "article-title": "On crop yield modelling, predicting, and forecasting and addressing the common issues in published studies",
+        "volume": "26",
+        "author": "Filippi",
+        "year": "2025",
+        "journal-title": "Precis. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0075",
+        "series-title": "Modelling Water and Nutrient Dynamics in Soil\u2013Crop Systems: Proceedings of the Workshop on \u201cModelling Water and Nutrient Dynamics in Soil\u2013Crop Systems\u201d Held on 14\u201316 June 2004 in M\u00fcncheberg, Germany",
+        "first-page": "19",
+        "article-title": "The performance of the model AMBAV for evapotranspiration and soil moisture on M\u00fcncheberg data",
+        "author": "Friesland",
+        "year": "2007"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bib361",
+        "doi-asserted-by": "crossref",
+        "first-page": "258",
+        "DOI": "10.1016/j.agsy.2018.05.010",
+        "article-title": "A comparison of global agricultural monitoring systems and current gaps",
+        "volume": "168",
+        "author": "Fritz",
+        "year": "2019",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "45",
+        "DOI": "10.1007/s12559-023-10179-8",
+        "article-title": "Interpreting black-box models: a review on explainable artificial intelligence",
+        "volume": "16",
+        "author": "Hassija",
+        "year": "2024",
+        "journal-title": "Cogn. Comput."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "276",
+        "DOI": "10.1016/j.envsoft.2014.12.013",
+        "article-title": "Agricultural production systems modelling and software: current status and future prospects",
+        "volume": "72",
+        "author": "Holzworth",
+        "year": "2015",
+        "journal-title": "Environ. Model Softw."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0090",
+        "series-title": "The Penman-Monteith Method",
+        "volume": "14",
+        "author": "Howell",
+        "year": "2004"
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.016_bb0095",
+        "doi-asserted-by": "crossref",
+        "first-page": "879",
+        "DOI": "10.1175/WAF-D-20-0149.1",
+        "article-title": "Evaluating the 2019 NARO-APCC joint crop forecasting service yield forecasts for northern hemisphere countries",
+        "volume": "36",
+        "author": "Iizumi",
+        "year": "2021",
+        "journal-title": "Weather Forecast."
+      },
+      {
+        "issue": "14",
+        "key": "10.1016/j.aiia.2026.08.016_bb0100",
+        "doi-asserted-by": "crossref",
+        "first-page": "2500",
+        "DOI": "10.3390/rs17142500",
+        "article-title": "Kolmogorov\u2013Arnold networks for interpretable crop yield prediction across the US corn belt",
+        "volume": "17",
+        "author": "Isik",
+        "year": "2025",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.08.016_bib354",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0156571",
+        "article-title": "Random forests for global and regional crop yield predictions",
+        "volume": "11",
+        "author": "Jeong",
+        "year": "2016",
+        "journal-title": "PloS one"
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.aiia.2026.08.016_bb0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "833",
+        "DOI": "10.1016/j.cageo.2004.05.006",
+        "article-title": "TIMESAT\u2014a program for analyzing time-series of satellite sensor data",
+        "volume": "30",
+        "author": "J\u00f6nsson",
+        "year": "2004",
+        "journal-title": "Comput. Geosci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0110",
+        "series-title": "Integrating Processed-based Models and Machine Learning for Crop Yield Prediction",
+        "author": "Kallenberg",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bib355",
+        "doi-asserted-by": "crossref",
+        "first-page": "70",
+        "DOI": "10.1016/j.compag.2018.02.016",
+        "article-title": "Deep learning in agriculture: A survey",
+        "volume": "147",
+        "author": "Kamilaris",
+        "year": "2018",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.aiia.2026.08.016_bb0120",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1748-9326/acd8d1",
+        "article-title": "A probabilistic framework for forecasting maize yield response to agricultural inputs with sub-seasonal climate predictions",
+        "volume": "18",
+        "author": "Lacasa",
+        "year": "2023",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.aiia.2026.08.016_bb0125",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1748-9326/ab7b24",
+        "article-title": "Predicting spatial and temporal variability in crop yields: an inter-comparison of machine learning, regression and process-based models",
+        "volume": "15",
+        "author": "Leng",
+        "year": "2020",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.aiia.2026.08.016_bib358",
+        "doi-asserted-by": "crossref",
+        "first-page": "2674",
+        "DOI": "10.3390/s18082674",
+        "article-title": "Machine learning in agriculture: a review",
+        "volume": "18",
+        "author": "Liakos",
+        "year": "2018",
+        "journal-title": "Sensors"
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.aiia.2026.08.016_bb0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "1748",
+        "DOI": "10.1016/j.ijforecast.2021.03.012",
+        "article-title": "Temporal fusion transformers for interpretable multi-horizon time series forecasting",
+        "volume": "37",
+        "author": "Lim",
+        "year": "2021",
+        "journal-title": "Int. J. Forecast."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0135",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agrformet.2021.108698",
+        "article-title": "Machine learning in crop yield modelling: a powerful tool, but no surrogate for science",
+        "volume": "312",
+        "author": "Lischeid",
+        "year": "2022",
+        "journal-title": "Agric. For. Meteorol."
+      },
+      {
+        "issue": "20",
+        "key": "10.1016/j.aiia.2026.08.016_bb0140",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/rs11202419",
+        "article-title": "Crop yield estimation using time-series MODIS data and the effects of cropland masks in Ontario, Canada",
+        "volume": "11",
+        "author": "Liu",
+        "year": "2019",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bib359",
+        "article-title": "A unified approach to interpreting model predictions",
+        "volume": "30",
+        "author": "Lundberg",
+        "year": "2017",
+        "journal-title": "Advances in neural information processing systems"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0145",
+        "doi-asserted-by": "crossref",
+        "first-page": "106",
+        "DOI": "10.1016/j.fcr.2018.01.028",
+        "article-title": "Predicting spatial patterns of within-field crop yield variability",
+        "volume": "219",
+        "author": "Maestrini",
+        "year": "2018",
+        "journal-title": "Field Crop Res."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.08.016_bb0150",
+        "article-title": "Interpretable and explainable machine learning: a methods-centric overview with concrete examples",
+        "volume": "13",
+        "author": "Marcinkevi\u010ds",
+        "year": "2023",
+        "journal-title": "Wiley Interdiscip. Rev. Data Min. Knowledge Discove."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0155",
+        "series-title": "Novel Measurement and Assessment Tools for Monitoring and Management of Land and Water Resources in Agricultural Landscapes of Central Asia",
+        "first-page": "235",
+        "article-title": "The Muencheberg soil quality rating for assessing the quality of global farmland",
+        "author": "Mueller",
+        "year": "2013"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.08.016_bb0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "1340",
+        "DOI": "10.1111/gcb.16562",
+        "article-title": "Future area expansion outweighs increasing drought risk for soybean in Europe",
+        "volume": "29",
+        "author": "Nendel",
+        "year": "2023",
+        "journal-title": "Glob. Chang. Biol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0165",
+        "first-page": "483",
+        "article-title": "Challenging the Black Box: A Comprehensive Evaluation of Attribution Maps of CNN Applications in Agriculture and Forestry. In Proceedings of the 19th International Joint Conference on Computer Vision",
+        "volume": "2",
+        "author": "Nieradzik",
+        "year": "2024",
+        "journal-title": "Imaging and Computer Graphics Theory and Applications"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.08.016_bb0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "2347",
+        "DOI": "10.5194/gmd-17-2347-2024",
+        "article-title": "Advances and prospects of deep learning for medium-range extreme weather forecasting",
+        "volume": "17",
+        "author": "Olivetti",
+        "year": "2024",
+        "journal-title": "Geosci. Model Dev."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.08.016_bb0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "479",
+        "DOI": "10.5194/esd-9-479-2018",
+        "article-title": "Changes in crop yields and their variability at different levels of global warming",
+        "volume": "9",
+        "author": "Ostberg",
+        "year": "2018",
+        "journal-title": "Earth Syst. Dynam."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0180",
+        "article-title": "Cropgym: a reinforcement learning environment for crop management",
+        "author": "Overweg",
+        "year": "2021",
+        "journal-title": "arXiv preprint"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0185",
+        "doi-asserted-by": "crossref",
+        "first-page": "181",
+        "DOI": "10.1016/j.agsy.2018.05.007",
+        "article-title": "A high-resolution, integrated system for rice yield forecasting at district level",
+        "author": "Pagani",
+        "year": "2019",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "issue": "541",
+        "key": "10.1016/j.aiia.2026.08.016_bb0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "70",
+        "DOI": "10.1080/01621459.2022.2123333",
+        "article-title": "Crop yield prediction using bayesian spatially varying coefficient models with functional predictors",
+        "volume": "118",
+        "author": "Park",
+        "year": "2023",
+        "journal-title": "J. Am. Stat. Assoc."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0195",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agriculture12111948",
+        "article-title": "Effects of high temperature and drought stresses on growth and yield of summer maize during grain filling in North China",
+        "author": "Qi",
+        "year": "2022",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0200",
+        "series-title": "Deep Learning Struggles to Forecast Yields in Food-insecure, Low-production Regions",
+        "author": "Qiao",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bib356",
+        "doi-asserted-by": "crossref",
+        "first-page": "63406",
+        "DOI": "10.1109/ACCESS.2021.3075159",
+        "article-title": "A comprehensive review of crop yield prediction using machine learning approaches with special emphasis on palm oil yield prediction",
+        "volume": "9",
+        "author": "Rashid",
+        "year": "2021",
+        "journal-title": "IEEE access"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0205",
+        "first-page": "1",
+        "article-title": "Risk of crop failure due to compound dry and hot extremes estimated with nested copulas",
+        "volume": "2020",
+        "author": "Ribeiro",
+        "year": "2020",
+        "journal-title": "Biogeosci. Discuss."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bib360",
+        "series-title": "Proceedings of the 22nd ACM SIGKDD international conference on knowledge discovery and data mining",
+        "first-page": "1135",
+        "article-title": "\u201cWhy should i trust you?\u201d Explaining the predictions of any classifier",
+        "author": "Ribeiro",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0210",
+        "doi-asserted-by": "crossref",
+        "first-page": "1613432",
+        "DOI": "10.3389/fpls.2025.1613432",
+        "article-title": "Challenges in modelling the impact of frost and heat stress on the yield of cool-season annual grain crops",
+        "volume": "16",
+        "author": "Richetti",
+        "year": "2025",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0215",
+        "article-title": "The effect of climate change on crop yield anomaly in Europe",
+        "volume": "3",
+        "author": "Schmidt",
+        "year": "2024",
+        "journal-title": "Clim. Resilience Sustain."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0220",
+        "series-title": "Deep residual networks with exponential linear unit",
+        "first-page": "59",
+        "author": "Shah",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0225",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.physd.2019.132306",
+        "article-title": "Fundamentals of recurrent neural network (RNN) and long short-term memory (LSTM) network",
+        "volume": "404",
+        "author": "Sherstinsky",
+        "year": "2020",
+        "journal-title": "Phys. d Nonlinear Phenomena"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.08.016_bb0230",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0252402",
+        "article-title": "Crop yield prediction integrating genotype and weather variables using deep learning",
+        "volume": "16",
+        "author": "Shook",
+        "year": "2021",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0235",
+        "doi-asserted-by": "crossref",
+        "first-page": "1299208",
+        "DOI": "10.3389/fpls.2023.1299208",
+        "article-title": "Plant science in the age of simulation intelligence",
+        "volume": "14",
+        "author": "Stock",
+        "year": "2024",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "10",
+        "DOI": "10.1186/s12302-018-0138-0",
+        "article-title": "Abundance of adverse environmental conditions during critical stages of crop production in northern Germany",
+        "volume": "30",
+        "author": "Strer",
+        "year": "2018",
+        "journal-title": "Environ. Sci. Eur."
+      },
+      {
+        "issue": "20",
+        "key": "10.1016/j.aiia.2026.08.016_bib357",
+        "doi-asserted-by": "crossref",
+        "first-page": "4363",
+        "DOI": "10.3390/s19204363",
+        "article-title": "County-level soybean yield prediction using deep CNN-LSTM model",
+        "volume": "19",
+        "author": "Sun",
+        "year": "2019",
+        "journal-title": "Sensors"
+      },
+      {
+        "issue": "9",
+        "key": "10.1016/j.aiia.2026.08.016_bb0245",
+        "doi-asserted-by": "crossref",
+        "first-page": "198",
+        "DOI": "10.1007/s12665-023-10882-7",
+        "article-title": "Global digital elevation models for terrain morphology analysis in mountain environments: insights on Copernicus GLO-30 and ALOS AW3D30 for a large Alpine area",
+        "volume": "82",
+        "author": "Trevisani",
+        "year": "2023",
+        "journal-title": "Environ. Earth Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0250",
+        "doi-asserted-by": "crossref",
+        "first-page": "203",
+        "DOI": "10.1016/j.agsy.2018.06.009",
+        "article-title": "Performance of the MARS-crop yield forecasting system for the European Union: assessing accuracy, in-season, and year-to-year improvements from 1993 to 2015",
+        "volume": "168",
+        "author": "van der Velde",
+        "year": "2019",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0255",
+        "doi-asserted-by": "crossref",
+        "first-page": "15420",
+        "DOI": "10.1038/s41598-018-33688-1",
+        "article-title": "In-season performance of European Union wheat forecasts during extreme impacts",
+        "volume": "8",
+        "author": "van der Velde",
+        "year": "2018",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "56",
+        "DOI": "10.1016/j.agsy.2018.10.003",
+        "article-title": "The European crop monitoring and yield forecasting system: celebrating 25 years of JRC MARS bulletins",
+        "volume": "168",
+        "author": "van der Velde",
+        "year": "2019",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0265",
+        "doi-asserted-by": "crossref",
+        "first-page": "557",
+        "DOI": "10.1007/s00704-018-2613-3",
+        "article-title": "Intercomparison of machine learning methods for statistical downscaling: the case of daily and extreme precipitation",
+        "volume": "137",
+        "author": "Vandal",
+        "year": "2019",
+        "journal-title": "Theor. Appl. Climatol."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0270",
+        "series-title": "Ia-Mstm: Improved adaptive moment estimation enabled mixed attention-based long short-term memory for crop yield prediction",
+        "first-page": "1",
+        "author": "Vani",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0275",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/agronomy13041104",
+        "article-title": "Adverse weather impacts on winter wheat, maize and potato yield gaps in northern Belgium",
+        "author": "Vanongeval",
+        "year": "2023",
+        "journal-title": "Agronomy"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0280",
+        "article-title": "Attention is all you need",
+        "volume": "30",
+        "author": "Vaswani",
+        "year": "2017",
+        "journal-title": "Adv. Neural Inf. Proces. Syst."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.08.016_bb0285",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1748-9326/ab154b",
+        "article-title": "The effects of climate extremes on global agricultural yields",
+        "volume": "14",
+        "author": "Vogel",
+        "year": "2019",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0290",
+        "series-title": "Analyzing multi-head self-attention: specialized heads do the heavy lifting, the rest can be pruned",
+        "first-page": "5797",
+        "author": "Voita",
+        "year": "2019"
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.016_bb0295",
+        "doi-asserted-by": "crossref",
+        "first-page": "1181",
+        "DOI": "10.1016/j.tplants.2024.05.008",
+        "article-title": "Understanding plant\u2013soil interactions underpins enhanced sustainability of crop production",
+        "volume": "29",
+        "author": "Wang",
+        "year": "2024",
+        "journal-title": "Trends Plant Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0300",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1748-9326/aba2a4",
+        "article-title": "No perfect storm for crop yield failure in Germany",
+        "volume": "15",
+        "author": "Webber",
+        "year": "2020",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0305",
+        "doi-asserted-by": "crossref",
+        "first-page": "249",
+        "DOI": "10.1016/j.isprsjprs.2024.02.008",
+        "article-title": "Daily DeepCropNet: a hierarchical deep learning approach with daily time series of vegetation indices and climatic variables for corn yield estimation",
+        "volume": "209",
+        "author": "Xiong",
+        "year": "2024",
+        "journal-title": "ISPRS J. Photogramm. Remote Sens."
+      },
+      {
+        "issue": "11",
+        "key": "10.1016/j.aiia.2026.08.016_bb0310",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0259180",
+        "article-title": "Considering uncertainties expands the lower tail of maize yield projections",
+        "volume": "16",
+        "author": "Ye",
+        "year": "2021",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0315",
+        "series-title": "Deep Gaussian Processes for Crop Yield Prediction",
+        "author": "You",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0320",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.110965",
+        "article-title": "Wheat yield forecasts with seasonal climate models and long short-term memory networks",
+        "volume": "239",
+        "author": "Zachow",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.08.016_bb0325",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1748-9326/aaa00d",
+        "article-title": "Understanding and reproducing regional diversity of climate impacts on wheat yields: current approaches, challenges and data driven limitations",
+        "volume": "13",
+        "author": "Zampieri",
+        "year": "2018",
+        "journal-title": "Environ. Res. Lett."
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.aiia.2026.08.016_bb0330",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/rs17183192",
+        "article-title": "An interpretable wheat yield estimation model using time series remote sensing data and considering meteorological and soil influences",
+        "volume": "17",
+        "author": "Zeng",
+        "year": "2025",
+        "journal-title": "Remote Sens."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0335",
+        "doi-asserted-by": "crossref",
+        "first-page": "5549",
+        "DOI": "10.1038/s41467-021-25254-7",
+        "article-title": "Sustainable irrigation based on co-regulation of soil water supply and atmospheric evaporative demand",
+        "volume": "12",
+        "author": "Zhang",
+        "year": "2021",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "issue": "21",
+        "key": "10.1016/j.aiia.2026.08.016_bb0340",
+        "doi-asserted-by": "crossref",
+        "first-page": "8379",
+        "DOI": "10.5194/gmd-18-8379-2025",
+        "article-title": "Modeling wheat development under extreme weather with WOFOST-EW v1",
+        "volume": "18",
+        "author": "Zheng",
+        "year": "2025",
+        "journal-title": "Geosci. Model Dev."
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.08.016_bb0345",
+        "doi-asserted-by": "crossref",
+        "first-page": "1349",
+        "DOI": "10.1038/s41597-025-05628-y",
+        "article-title": "ECIRA-European crop-specific irrigated area at 1 km resolution annually from 2010 to 2020",
+        "volume": "12",
+        "author": "Zhu",
+        "year": "2025",
+        "journal-title": "Sci. Data"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.08.016_bb0350",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agrformet.2021.108736",
+        "article-title": "Early season prediction of within-field crop yield variability by assimilating CubeSat data into a crop model",
+        "volume": "313",
+        "author": "Ziliani",
+        "year": "2022",
+        "journal-title": "Agric. For. Meteorol."
+      }
+    ],
+    "container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726001029?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726001029?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          25
+        ]
+      ],
+      "date-time": "2026-09-25T20:37:05Z",
+      "timestamp": 1790368625000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2589721726001029"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "references-count": 78,
+    "alternative-id": [
+      "S2589721726001029"
+    ],
+    "URL": "https://doi.org/10.1016/j.aiia.2026.08.016",
+    "relation": {},
+    "ISSN": [
+      "2589-7217"
+    ],
+    "issn-type": [
+      {
+        "value": "2589-7217",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "CropFusionNet: an interpretable deep learning framework for uncertainty-aware crop yield forecasting across Germany",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Artificial Intelligence in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.aiia.2026.08.016",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Publishing services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "doi": "10.1021/acs.jafc.4c01934",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.1021%2Facs.jafc.4c01934",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T20:26:42Z",
+        "timestamp": 1790886402562,
+        "version": "4.1.0"
+      },
+      "reference-count": 119,
+      "publisher": "American Chemical Society (ACS)",
+      "issue": "19",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                5,
+                6
+              ]
+            ],
+            "date-time": "2024-05-06T00:00:00Z",
+            "timestamp": 1714953600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/100010665",
+          "name": "H2020 Marie Sklodowska-Curie Actions",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "801370"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "801370"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/100010665",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100015894",
+          "name": "Australian Research Council Centre of Excellence for Mathematical and Statistical Frontiers",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "CE230100015"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "CE230100015"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100015894",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        },
+        {
+          "DOI": "10.13039/501100000268",
+          "name": "Biotechnology and Biological Sciences Research Council",
+          "doi-asserted-by": "publisher",
+          "award": [
+            "BB/V018108/1"
+          ],
+          "award-info": [
+            {
+              "award-number": [
+                "BB/V018108/1"
+              ]
+            }
+          ],
+          "id": [
+            {
+              "id": "10.13039/501100000268",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "J. Agric. Food Chem."
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            15
+          ]
+        ]
+      },
+      "DOI": "10.1021/acs.jafc.4c01934",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            6
+          ]
+        ],
+        "date-time": "2024-05-06T08:43:15Z",
+        "timestamp": 1714984995000
+      },
+      "page": "10737-10752",
+      "source": "Crossref",
+      "is-referenced-by-count": 171,
+      "title": [
+        "Digital Twins in Agriculture: Orchestration and Applications"
+      ],
+      "prefix": "10.1021",
+      "volume": "72",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0003-0540-7232",
+          "authenticated-orcid": true,
+          "given": "Marc",
+          "family": "Escrib\u00e0-Gelonch",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Higher Polytechnic Engineering School, University of Lleida, Lleida 25001, Spain"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shu",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Higher Polytechnic Engineering School, University of Lleida, Lleida 25001, Spain"
+            },
+            {
+              "name": "ARC Centre of Excellence Plants for Space, University of Adelaide, Urrbrae, SA 5064, Australia"
+            },
+            {
+              "name": "School of Chemical Engineering, University of Adelaide, Adelaide, South Australia 5005, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0009-3982-9346",
+          "authenticated-orcid": true,
+          "given": "Pieter",
+          "family": "van Schalkwyk",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "XMPro, North Sydney, NSW 2060, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ian",
+          "family": "Fisk",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "International Flavour Research Centre, Division of Food, Nutrition and Dietetics, University of Nottingham, Sutton Bonington Campus, Loughborough LE12 5RD, United Kingdom"
+            },
+            {
+              "name": "International Flavour Research Centre (Adelaide), School of Agriculture, Food and Wine and Waite Research Institute, The University of Adelaide, PMB 1, Glen Osmond, South Australia 5064, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nguyen Van Duc",
+          "family": "Long",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ARC Centre of Excellence Plants for Space, University of Adelaide, Urrbrae, SA 5064, Australia"
+            },
+            {
+              "name": "School of Chemical Engineering, University of Adelaide, Adelaide, South Australia 5005, Australia"
+            },
+            {
+              "name": "School of Engineering, University of Warwick, Coventry CV4 7AL, United Kingdom"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9494-1519",
+          "authenticated-orcid": true,
+          "given": "Volker",
+          "family": "Hessel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "ARC Centre of Excellence Plants for Space, University of Adelaide, Urrbrae, SA 5064, Australia"
+            },
+            {
+              "name": "School of Chemical Engineering, University of Adelaide, Adelaide, South Australia 5005, Australia"
+            },
+            {
+              "name": "School of Engineering, University of Warwick, Coventry CV4 7AL, United Kingdom"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "316",
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            6
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "ref1/cit1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1021/acsfoodscitech.3c00396"
+        },
+        {
+          "key": "ref2/cit2",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/MMUL.2018.023121167"
+        },
+        {
+          "key": "ref3/cit3",
+          "unstructured": "Digital\nTwin Consortium. 2020, https://www.digitaltwinconsortium.org/initiatives/the-definition-of-a-digital-twin/."
+        },
+        {
+          "key": "ref4/cit4",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/rs14061335"
+        },
+        {
+          "key": "ref5/cit5",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s23115074"
+        },
+        {
+          "key": "ref6/cit6",
+          "unstructured": "IoT Global Market.\n                      Transforma Insights\n                      . https://transformainsights.com (accessed on April 26, 2024)."
+        },
+        {
+          "key": "ref7/cit7",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/ACCESS.2017.2778504"
+        },
+        {
+          "key": "ref8/cit8",
+          "doi-asserted-by": "crossref",
+          "first-page": "224",
+          "DOI": "10.1109/METROI4.2018.8428346",
+          "volume-title": "2018 Workshop on Metrology for Industry 4.0 and IoT",
+          "author": "Ferrari P.",
+          "year": "2018"
+        },
+        {
+          "key": "ref9/cit9",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/5.58356"
+        },
+        {
+          "key": "ref10/cit10",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Gerstner, W.; Kistler, W. M.\n                      Spiking Neuron Models: Single Neurons, Populations, Plasticity\n                      . Cambridge University Press, 2002; Vol. 140, pp 2654\u20132662.",
+          "DOI": "10.1017/CBO9780511815706"
+        },
+        {
+          "key": "ref11/cit11",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/MMUL.2018.023121167"
+        },
+        {
+          "key": "ref12/cit12",
+          "unstructured": "Digital\nTwin Consortium\n                      Capabilities Periodic\nTable\n                      ; 2022, https://www.digitaltwinconsortium.org/initiatives/capabilities-periodic-table/."
+        },
+        {
+          "key": "ref13/cit13",
+          "unstructured": "Digital\nTwin Consortium.\n                      Platform Stack Architectural\nFramework:\nAn Introductory Guide Form\n                      , 2023, https://www.digitaltwinconsortium.org/platform-stack-architectural-fram-formework-an-introductory-guide-form/."
+        },
+        {
+          "key": "ref14/cit14",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cirp.2017.04.040"
+        },
+        {
+          "key": "ref15/cit15",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/ACCESS.2017.2657006"
+        },
+        {
+          "key": "ref16/cit16",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.2166/hydro.2022.142"
+        },
+        {
+          "key": "ref17/cit17",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48550/arXiv.1910.01719"
+        },
+        {
+          "key": "ref18/cit18",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5281/zenodo.893661"
+        },
+        {
+          "key": "ref19/cit19",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/COMST.2022.3208773"
+        },
+        {
+          "key": "ref20/cit20",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s22020498"
+        },
+        {
+          "key": "ref21/cit21",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s23167128"
+        },
+        {
+          "key": "ref22/cit22",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/MIM.2021.9436094"
+        },
+        {
+          "key": "ref23/cit23",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.icte.2017.03.004"
+        },
+        {
+          "key": "ref24/cit24",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1145/3532720.3535663"
+        },
+        {
+          "key": "ref25/cit25",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.landurbplan.2023.104716"
+        },
+        {
+          "key": "ref26/cit26",
+          "unstructured": "Industry IoT Consortium. Digital Twin Consortium. iiconsortium.org."
+        },
+        {
+          "key": "ref27/cit27",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1049/cim2.12070"
+        },
+        {
+          "key": "ref28/cit28",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.55730/1300-011X.3033"
+        },
+        {
+          "key": "ref29/cit29",
+          "first-page": "1",
+          "volume-title": "Encyclopedia of Information Science and Technology",
+          "author": "Attaran M.",
+          "year": "2023",
+          "edition": "6"
+        },
+        {
+          "key": "ref30/cit30",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-319-38756-7_4"
+        },
+        {
+          "key": "ref31/cit31",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.ijin.2022.09.004"
+        },
+        {
+          "key": "ref32/cit32",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.agsy.2020.103046"
+        },
+        {
+          "key": "ref33/cit33",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compag.2020.105942"
+        },
+        {
+          "key": "ref34/cit34",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s22020498"
+        },
+        {
+          "key": "ref35/cit35",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.atech.2022.100079"
+        },
+        {
+          "key": "ref36/cit36",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/d41586-023-00640-x"
+        },
+        {
+          "key": "ref37/cit37",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1088/1742-6596/1357/1/012009"
+        },
+        {
+          "key": "ref38/cit38",
+          "unstructured": "Guy, R.; Zhao, H.\n                      The World\u2019s e-Waste Is a Huge Problem. It\u2019s Also a Golden Opportunity\n                      . World Economic Forum, 2019, https://www.weforum.org/agenda/2019/01/how-a-circular-approach-can-turn-e-waste-into-a-golden-opportunity/."
+        },
+        {
+          "key": "ref39/cit39",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/978-3-031-54712-6_8"
+        },
+        {
+          "key": "ref40/cit40",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.48084/etasr.2756"
+        },
+        {
+          "key": "ref41/cit41",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.aac.2022.10.001"
+        },
+        {
+          "key": "ref42/cit42",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/soilsystems7040088"
+        },
+        {
+          "key": "ref43/cit43",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/adma.202007764"
+        },
+        {
+          "key": "ref44/cit44",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/saj2.20296"
+        },
+        {
+          "key": "ref45/cit45",
+          "first-page": "1",
+          "volume-title": "2019 IEEE Global Humanitarian Technology Conference (GHTC)",
+          "author": "Alves R. G.",
+          "year": "2019"
+        },
+        {
+          "key": "ref46/cit46",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jclepro.2023.135920"
+        },
+        {
+          "key": "ref47/cit47",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.scs.2021.103520"
+        },
+        {
+          "key": "ref48/cit48",
+          "first-page": "785",
+          "volume-title": "International Conference on Water Energy Food and Sustainability",
+          "author": "Moreira M.",
+          "year": "2021"
+        },
+        {
+          "key": "ref49/cit49",
+          "doi-asserted-by": "publisher",
+          "unstructured": "National\nAcademies of Sciences, Engineering, and Medicine  Opportunities and Challenges for Digital\nTwins in Atmospheric and Climate Sciences: Proceedings of a Workshop\u2500in\nBrief.\n                      Proceedings\n                      ; The National Academies Press, 2023; 10.17226/26921.",
+          "DOI": "10.17226/26921"
+        },
+        {
+          "key": "ref50/cit50",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1175/AIES-D-23-0023.1"
+        },
+        {
+          "key": "ref51/cit51",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cliser.2023.100394"
+        },
+        {
+          "key": "ref52/cit52",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/w15010025"
+        },
+        {
+          "key": "ref53/cit53",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1038/s41558-021-00986-y"
+        },
+        {
+          "key": "ref54/cit54",
+          "first-page": "617",
+          "volume-title": "International Conference on Technological Imagination in the Green and Digital Transition",
+          "author": "Ricciardi G.",
+          "year": "2022"
+        },
+        {
+          "key": "ref55/cit55",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jii.2023.100445"
+        },
+        {
+          "key": "ref56/cit56",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.patter.2021.100359"
+        },
+        {
+          "key": "ref57/cit57",
+          "volume-title": "Randon Use the Digital Twin of Cost from Siemens to Optimize Product Costs",
+          "year": "2017"
+        },
+        {
+          "key": "ref58/cit58",
+          "unstructured": "Kambale, B. Cost Optimization in Manufacturing with Digital Twin.\n                      Manufacturing Report\n                      2022, https://manufacturing.report/articles/cost-optimization-in-manufacturing-with-digital-twin."
+        },
+        {
+          "key": "ref59/cit59",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.procir.2021.05.111"
+        },
+        {
+          "key": "ref60/cit60",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compind.2022.103813"
+        },
+        {
+          "key": "ref61/cit61",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.autcon.2023.105064"
+        },
+        {
+          "key": "ref62/cit62",
+          "unstructured": "CEMA. Digital Farming:\nWhat Does It Really Mean? 2017, https://www.cema-agri.org/images/publications/position-papers/CEMA_Digital_Farming_-_Agriculture_4.0__13_02_2017_0.pdf (accessed on 24 November 2023)."
+        },
+        {
+          "key": "ref63/cit63",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.jrurstud.2019.01.023"
+        },
+        {
+          "key": "ref65/cit65",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/agronomy9070403"
+        },
+        {
+          "key": "ref66/cit66",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/su131810336"
+        },
+        {
+          "key": "ref67/cit67",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compind.2020.103187"
+        },
+        {
+          "key": "ref68/cit68",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s22020498"
+        },
+        {
+          "key": "ref69/cit69",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.cofs.2020.03.002"
+        },
+        {
+          "key": "ref70/cit70",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.resconrec.2019.06.002"
+        },
+        {
+          "key": "ref71/cit71",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.tre.2021.102412"
+        },
+        {
+          "key": "ref72/cit72",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/pr8111431"
+        },
+        {
+          "key": "ref73/cit73",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.resconrec.2021.105914"
+        },
+        {
+          "key": "ref74/cit74",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s22010115"
+        },
+        {
+          "key": "ref75/cit75",
+          "first-page": "1",
+          "volume-title": "2020 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC)",
+          "author": "Bottani E.",
+          "year": "2020"
+        },
+        {
+          "key": "ref76/cit76",
+          "unstructured": "Siemens, A. G.\n                      Customization in the Food and Beverage Industry. Spotlight on the Digital Twin\n                      . White Paper. 2018, https://www.foodengineeringmag.com/ext/resources/WhitePapers/FE_Whitepaper_Customization-Food-and-Beverage.pdf (accessed on 20 November 2023)."
+        },
+        {
+          "key": "ref77/cit77",
+          "doi-asserted-by": "crossref",
+          "first-page": "5204",
+          "DOI": "10.1109/IECON.2019.8926880",
+          "volume-title": "IECON 2019\u201345th Annual Conference of the IEEE Industrial Electronics Society",
+          "volume": "1",
+          "author": "Gericke G. A.",
+          "year": "2019"
+        },
+        {
+          "issue": "5",
+          "key": "ref78/cit78",
+          "first-page": "22",
+          "author": "Werner R.",
+          "year": "2020",
+          "journal-title": "International Dairy Magazine"
+        },
+        {
+          "key": "ref79/cit79",
+          "doi-asserted-by": "crossref",
+          "first-page": "384",
+          "DOI": "10.1109/COMPSAC.2017.157",
+          "volume-title": "2017 IEEE 41st Annual Computer Software and Applications Conference (COMPSAC)",
+          "volume": "2",
+          "author": "Dolci R.",
+          "year": "2017"
+        },
+        {
+          "key": "ref80/cit80",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3303/CET2187007"
+        },
+        {
+          "key": "ref81/cit81",
+          "first-page": "1",
+          "volume-title": "2019 IEEE International Symposium on Circuits and Systems (ISCAS)",
+          "author": "Karadeniz A. M.",
+          "year": "2019"
+        },
+        {
+          "key": "ref82/cit82",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.5219/1312"
+        },
+        {
+          "key": "ref83/cit83",
+          "doi-asserted-by": "crossref",
+          "first-page": "706",
+          "DOI": "10.1109/IS.2018.8710554",
+          "volume-title": "2018 International conference on intelligent systems (IS)",
+          "author": "Barni A.",
+          "year": "2018"
+        },
+        {
+          "key": "ref84/cit84",
+          "unstructured": "Commission Regulation (EC) On Active and Intelligent Materials\nand Articles Intended to Come\ninto Contact with Food.\n                      Commission Regulation\n(EC) No 450/2009\n                      . 2009, https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2009:135:0003:0011:EN:PDF (accessed on 23 November 2023)."
+        },
+        {
+          "key": "ref85/cit85",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/foods8010016"
+        },
+        {
+          "key": "ref86/cit86",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/JIOT.2019.2907658"
+        },
+        {
+          "key": "ref87/cit87",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1007/s12599-021-00689-w"
+        },
+        {
+          "key": "ref88/cit88",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.35470/2226-4116-2019-8-4-257-261"
+        },
+        {
+          "key": "ref89/cit89",
+          "doi-asserted-by": "crossref",
+          "first-page": "268",
+          "DOI": "10.1109/SMARTCOMP50058.2020.00062",
+          "volume-title": "2020 IEEE international conference on smart computing (SMARTCOMP)",
+          "author": "Skobelev P.",
+          "year": "2020"
+        },
+        {
+          "key": "ref90/cit90",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/proceedings2019036092"
+        },
+        {
+          "key": "ref91/cit91",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.14627/537663034"
+        },
+        {
+          "key": "ref92/cit92",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.22667/JOWUA.2020.12.31.77"
+        },
+        {
+          "key": "ref93/cit93",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s16111884"
+        },
+        {
+          "key": "ref94/cit94",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3844/ajeassp.2022.230.238"
+        },
+        {
+          "key": "ref95/cit95",
+          "unstructured": "Energyplus\n                      . https://energyplus.net/."
+        },
+        {
+          "key": "ref96/cit96",
+          "unstructured": "Openstudio\n                      . https://openstudio.net/."
+        },
+        {
+          "key": "ref97/cit97",
+          "unstructured": "Digital\nFarming Decisions and Insights to Maximize Every Acre.\n                      Climate Fieldview\n                      . https://climate.com/."
+        },
+        {
+          "key": "ref98/cit98",
+          "unstructured": "Trnsys\n                      . https://www.trnsys.com/index.html."
+        },
+        {
+          "key": "ref99/cit99",
+          "unstructured": "DSSAT\n                      . https://dssat.net/."
+        },
+        {
+          "key": "ref100/cit100",
+          "unstructured": "APSIM\n                      . https://www.apsim.info."
+        },
+        {
+          "key": "ref101/cit101",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.envsoft.2014.07.009"
+        },
+        {
+          "key": "ref102/cit102",
+          "unstructured": "CropX\n                      . https://cropx.com/."
+        },
+        {
+          "key": "ref103/cit103",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/app11198875"
+        },
+        {
+          "key": "ref104/cit104",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s22020498"
+        },
+        {
+          "key": "ref105/cit105",
+          "doi-asserted-by": "crossref",
+          "first-page": "234",
+          "DOI": "10.1109/ICDIM.2018.8847169",
+          "volume-title": "2018 Thirteenth International Conference on Digital Information Management (ICDIM)",
+          "author": "Monteiro J.",
+          "year": "2018"
+        },
+        {
+          "key": "ref106/cit106",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s20226430"
+        },
+        {
+          "key": "ref107/cit107",
+          "first-page": "1",
+          "volume-title": "2021 27th International Workshop on Thermal Investigations of ICs and Systems (THERMINIC)",
+          "author": "Martin G.",
+          "year": "2021"
+        },
+        {
+          "key": "ref108/cit108",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compag.2022.106712"
+        },
+        {
+          "key": "ref109/cit109",
+          "unstructured": "Evers, J. WUR is working on Digital Twins for tomatoes, food and farming. 2020, https://www.npec.nl/news/wur-is-working-on-digital-twins-for-tomatoes-food-and-farming/."
+        },
+        {
+          "key": "ref110/cit110",
+          "doi-asserted-by": "crossref",
+          "first-page": "3095",
+          "DOI": "10.1109/IECON43393.2020.9254303",
+          "volume-title": "IECON 2020 The 46th Annual Conference of the IEEE Industrial Electronics Society",
+          "author": "Pattanaik S.",
+          "year": "2020"
+        },
+        {
+          "key": "ref111/cit111",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.procir.2019.04.114"
+        },
+        {
+          "key": "ref112/cit112",
+          "first-page": "1",
+          "volume-title": "2020 RIVF International Conference on Computing and Communication Technologies (RIVF)",
+          "author": "Howard D. A.",
+          "year": "2020"
+        },
+        {
+          "key": "ref113/cit113",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compag.2022.107183"
+        },
+        {
+          "key": "ref114/cit114",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/ACCTHPA49271.2020.9213235"
+        },
+        {
+          "key": "ref115/cit115",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/s22197393"
+        },
+        {
+          "key": "ref116/cit116",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/ACCESS.2021.3061722"
+        },
+        {
+          "key": "ref117/cit117",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1017/dce.2020.21"
+        },
+        {
+          "key": "ref118/cit118",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1071/AN18522"
+        },
+        {
+          "key": "ref119/cit119",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1016/j.compag.2020.105942"
+        },
+        {
+          "key": "ref120/cit120",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.3390/app12115727"
+        }
+      ],
+      "container-title": [
+        "Journal of Agricultural and Food Chemistry"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.4c01934",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "unspecified"
+        },
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/acs.jafc.4c01934",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            15
+          ]
+        ],
+        "date-time": "2024-05-15T05:19:42Z",
+        "timestamp": 1715750382000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://pubs.acs.org/doi/10.1021/acs.jafc.4c01934"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            6
+          ]
+        ]
+      },
+      "references-count": 119,
+      "journal-issue": {
+        "issue": "19",
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              5,
+              15
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1021/acs.jafc.4c01934"
+      ],
+      "URL": "https://doi.org/10.1021/acs.jafc.4c01934",
+      "relation": {},
+      "ISSN": [
+        "0021-8561",
+        "1520-5118"
+      ],
+      "issn-type": [
+        {
+          "value": "0021-8561",
+          "type": "print"
+        },
+        {
+          "value": "1520-5118",
+          "type": "electronic"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            6
+          ]
+        ]
+      }
+    }
+  }
+}

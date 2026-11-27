@@ -1,0 +1,11 @@
+# External agricultural retrieval reservation
+
+3 October 2026, before acquiring AgriAdviceQA numerical retrieval labels or scoring HMAOS.
+
+Use the public author repository https://github.com/daan-ds/AgriAdviceQA linked by Di Scala and de Boer (2026), DOI 10.3233/FAIA260518. Pin the Git commit and body checksums. This is an external, author-labelled agricultural question/context benchmark; its expert user study does not automatically establish exhaustive expert validation of every retrieval label. No farm intervention outcome is present.
+
+Compare the unchanged HMAOS substring citation retriever with standard BM25 (k1=1.2, b=0.75), on identical question inputs and corpus. No fitting, model selection or retuning against benchmark labels. Preserve source document/chunk order and identifiers. Inspect schema keys only during adaptation; keep answer/context label values out of algorithm inputs. Do not access the repository's already reported retrieval outputs or generated answers. Freeze executable, adapter, configurations and source hashes before producing predictions or scores.
+
+Primary metrics: author-labelled document/context hit at 1, 3 and 5; reciprocal rank at 5; advice/information subgroups if their labels are provided; every individual ranked result and tie/exclusion. Distinguish exact labelled context matching from document matching if the benchmark's identifiers permit both. A finite labelled list is not a complete relevance judgement: do not call unlabelled passages false information. Missing/incompatible label schema stops scoring rather than inventing labels. If a metadata corpus has the same source IDs, a secondary matched metadata experiment may use both algorithms with identical enriched inputs. Report paired bootstrap intervals over question groups sharing a source, with fixed seed 20261003 and 2000 draws; no independent-farm claim.
+
+The existing retriever may be inadequate at this larger scale. Preserve any losses and ties. BM25 is an established baseline; a BM25 improvement is component engineering, not an original algorithm or proven HMAOS/GenAI contribution. This is a citation-retrieval test, not generated-answer correctness, evidence sufficiency, action quality, safety, soil-water validation, yield or Q1 readiness. No paid API, new language model, manuscript or source-results transplantation is involved.

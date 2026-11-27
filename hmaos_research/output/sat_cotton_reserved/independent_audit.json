@@ -1,0 +1,170 @@
+{
+  "experiment_method_groups": 18,
+  "recalculated": {
+    "2002_F105_CO_FISE/cost": {
+      "abstentions": 213,
+      "correct": 717,
+      "decisions": 1014,
+      "false_alarms": 28,
+      "loss": 0.40216962524654964,
+      "missed_alerts": 56,
+      "queries": 0
+    },
+    "2002_F105_CO_FISE/near_threshold": {
+      "abstentions": 187,
+      "correct": 729,
+      "decisions": 1014,
+      "false_alarms": 32,
+      "loss": 0.43921104536489297,
+      "missed_alerts": 66,
+      "queries": 43
+    },
+    "2002_F105_CO_FISE/persistence": {
+      "abstentions": 64,
+      "correct": 789,
+      "decisions": 1014,
+      "false_alarms": 37,
+      "loss": 0.6000000000000006,
+      "missed_alerts": 124,
+      "queries": 0
+    },
+    "2002_F105_CO_FISE/query_abstain": {
+      "abstentions": 184,
+      "correct": 735,
+      "decisions": 1014,
+      "false_alarms": 34,
+      "loss": 0.4204733727810664,
+      "missed_alerts": 61,
+      "queries": 33
+    },
+    "2002_F105_CO_FISE/query_all": {
+      "abstentions": 203,
+      "correct": 697,
+      "decisions": 1014,
+      "false_alarms": 49,
+      "loss": 0.5000394477317579,
+      "missed_alerts": 65,
+      "queries": 227
+    },
+    "2002_F105_CO_FISE/value_of_record": {
+      "abstentions": 197,
+      "correct": 728,
+      "decisions": 1014,
+      "false_alarms": 35,
+      "loss": 0.40394477317554395,
+      "missed_alerts": 54,
+      "queries": 45
+    },
+    "2003_F105_CO_FISE/cost": {
+      "abstentions": 167,
+      "correct": 885,
+      "decisions": 1215,
+      "false_alarms": 85,
+      "loss": 0.47917695473251154,
+      "missed_alerts": 78,
+      "queries": 0
+    },
+    "2003_F105_CO_FISE/near_threshold": {
+      "abstentions": 150,
+      "correct": 895,
+      "decisions": 1215,
+      "false_alarms": 84,
+      "loss": 0.4995226337448572,
+      "missed_alerts": 86,
+      "queries": 41
+    },
+    "2003_F105_CO_FISE/persistence": {
+      "abstentions": 32,
+      "correct": 974,
+      "decisions": 1215,
+      "false_alarms": 93,
+      "loss": 0.5507818930041155,
+      "missed_alerts": 116,
+      "queries": 0
+    },
+    "2003_F105_CO_FISE/query_abstain": {
+      "abstentions": 140,
+      "correct": 900,
+      "decisions": 1215,
+      "false_alarms": 91,
+      "loss": 0.4985349794238695,
+      "missed_alerts": 84,
+      "queries": 31
+    },
+    "2003_F105_CO_FISE/query_all": {
+      "abstentions": 156,
+      "correct": 896,
+      "decisions": 1215,
+      "false_alarms": 91,
+      "loss": 0.49191769547325326,
+      "missed_alerts": 72,
+      "queries": 284
+    },
+    "2003_F105_CO_FISE/value_of_record": {
+      "abstentions": 141,
+      "correct": 903,
+      "decisions": 1215,
+      "false_alarms": 89,
+      "loss": 0.4907325102880671,
+      "missed_alerts": 82,
+      "queries": 47
+    },
+    "2009_F033_CO_RSIS/cost": {
+      "abstentions": 75,
+      "correct": 243,
+      "decisions": 344,
+      "false_alarms": 4,
+      "loss": 0.4098837209302319,
+      "missed_alerts": 22,
+      "queries": 0
+    },
+    "2009_F033_CO_RSIS/near_threshold": {
+      "abstentions": 68,
+      "correct": 250,
+      "decisions": 344,
+      "false_alarms": 4,
+      "loss": 0.40081395348837157,
+      "missed_alerts": 22,
+      "queries": 9
+    },
+    "2009_F033_CO_RSIS/persistence": {
+      "abstentions": 32,
+      "correct": 267,
+      "decisions": 344,
+      "false_alarms": 7,
+      "loss": 0.5383720930232556,
+      "missed_alerts": 38,
+      "queries": 0
+    },
+    "2009_F033_CO_RSIS/query_abstain": {
+      "abstentions": 66,
+      "correct": 252,
+      "decisions": 344,
+      "false_alarms": 4,
+      "loss": 0.3976744186046507,
+      "missed_alerts": 22,
+      "queries": 10
+    },
+    "2009_F033_CO_RSIS/query_all": {
+      "abstentions": 75,
+      "correct": 249,
+      "decisions": 344,
+      "false_alarms": 4,
+      "loss": 0.36383720930232527,
+      "missed_alerts": 16,
+      "queries": 68
+    },
+    "2009_F033_CO_RSIS/value_of_record": {
+      "abstentions": 69,
+      "correct": 251,
+      "decisions": 344,
+      "false_alarms": 4,
+      "loss": 0.3799999999999995,
+      "missed_alerts": 20,
+      "queries": 11
+    }
+  },
+  "rows": 15438,
+  "unique_plot_dates": 2573,
+  "violations": []
+}

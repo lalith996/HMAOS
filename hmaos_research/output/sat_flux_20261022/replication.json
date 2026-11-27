@@ -1,0 +1,5 @@
+{
+  "discrepancies": [],
+  "scope": "Retrained the frozen model on the same development raw data and reproduced all 22 reserved method/experiment metric sets; replication of consumed data, not independent validation",
+  "status": "PASS"
+}

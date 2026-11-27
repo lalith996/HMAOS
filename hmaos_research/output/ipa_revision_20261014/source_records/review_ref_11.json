@@ -1,0 +1,817 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          29
+        ]
+      ],
+      "date-time": "2026-09-29T09:44:22Z",
+      "timestamp": 1790675062096,
+      "version": "4.1.0"
+    },
+    "reference-count": 48,
+    "publisher": "Elsevier BV",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              23
+            ]
+          ],
+          "date-time": "2026-03-23T00:00:00Z",
+          "timestamp": 1774224000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100005825",
+        "name": "National Institute of Food and Agriculture",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2020-68013-32371"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2020-68013-32371"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100005825",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100007917",
+        "name": "Agricultural Research Service",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "58-3042-1-014"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "58-3042-1-014"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100007917",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.aiia.2026.03.008",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          27
+        ]
+      ],
+      "date-time": "2026-03-27T17:02:40Z",
+      "timestamp": 1774630960000
+    },
+    "page": "837-853",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 6,
+    "title": [
+      "Can generative AI make farming decisions? Current status and future pathways \u2013 A case study in row crop production with ChatGPT"
+    ],
+    "prefix": "10.1016",
+    "volume": "16",
+    "author": [
+      {
+        "given": "Nipuna",
+        "family": "Chamara",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yu",
+        "family": "Pan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Saleh",
+        "family": "Taghvaeian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cory",
+        "family": "Walters",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christopher",
+        "family": "Proctor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daran",
+        "family": "Rudnick",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daren",
+        "family": "Redfearn",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joe",
+        "family": "Luck",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yufeng",
+        "family": "Ge",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "issue": "3",
+        "key": "10.1016/j.aiia.2026.03.008_bb0005",
+        "doi-asserted-by": "crossref",
+        "first-page": "1237",
+        "DOI": "10.1002/agj2.21358",
+        "article-title": "Understanding farmers\u2019 engagement and barriers to machine learning-based intelligent agricultural decision support systems",
+        "volume": "116",
+        "author": "Adereti",
+        "year": "2024",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0010",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2021.107161",
+        "article-title": "Application, adoption and opportunities for improving decision support systems in irrigated agriculture: a review",
+        "volume": "257",
+        "author": "Ara",
+        "year": "2021",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.03.008_bb0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "216",
+        "DOI": "10.3390/agronomy9050216",
+        "article-title": "A smart decision system for digital farming",
+        "volume": "9",
+        "author": "Baseca",
+        "year": "2019",
+        "journal-title": "Agronomy"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0020",
+        "author": "Burr"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.aiia.2026.03.008_bb0025",
+        "article-title": "Engaging farmers and the agriculture industry through the testing agricultural performance solutions program",
+        "volume": "58",
+        "author": "Burr",
+        "year": "2020",
+        "journal-title": "J. Ext."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0030",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.107993",
+        "article-title": "Cucumber disease recognition with small samples using image-text-label-based multi-modal language model",
+        "volume": "211",
+        "author": "Cao",
+        "year": "2023",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0035",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108420",
+        "article-title": "AICropCAM: deploying classification, segmentation, detection, and counting deep-learning models for crop monitoring on the edge",
+        "volume": "215",
+        "author": "Chamara",
+        "year": "2023",
+        "journal-title": "Comput. Electr. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0040",
+        "article-title": "Determinants of LLM-assisted decision-making",
+        "author": "Eigner",
+        "year": "2024",
+        "journal-title": "arXiv:2402.17385"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0045",
+        "series-title": "Market-Oriented Farm Management for Trainers of Extension Workers\u2014Africa",
+        "author": "FAO",
+        "year": "2009"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0050",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.1186/s42238-025-00318-3",
+        "article-title": "Assessment of the knowledge landscape, information needs and attitude towards decision support systems among hemp farmers in Florida",
+        "volume": "7",
+        "author": "Hopf",
+        "year": "2025",
+        "journal-title": "J. Cannabis Res."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "3407",
+        "DOI": "10.1038/s41598-024-53916-1",
+        "article-title": "Evaluating responses by ChatGPT to farmers\u2019 questions on irrigated lowland rice cultivation in Nigeria",
+        "volume": "14",
+        "author": "Ibrahim",
+        "year": "2024",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.aiia.2026.03.008_bb0060",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1016/S1161-0301(02)00107-7",
+        "article-title": "The DSSAT cropping system model",
+        "volume": "18",
+        "author": "Jones",
+        "year": "2003",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0065",
+        "doi-asserted-by": "crossref",
+        "first-page": "59800",
+        "DOI": "10.1109/ACCESS.2021.3070212",
+        "article-title": "A review on Explainability in multimodal deep neural nets",
+        "volume": "9",
+        "author": "Joshi",
+        "year": "2021",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.aiia.2026.03.008_bb0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "267",
+        "DOI": "10.1016/S1161-0301(02)00108-9",
+        "article-title": "An overview of APSIM, a model designed for farming systems simulation",
+        "volume": "18",
+        "author": "Keating",
+        "year": "2003",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0075",
+        "doi-asserted-by": "crossref",
+        "first-page": "34",
+        "DOI": "10.1007/s11119-019-09651-z",
+        "article-title": "Experience versus expectation: farmers\u2019 perceptions of smart farming technologies for cropping systems across Europe",
+        "volume": "21",
+        "author": "Kernecker",
+        "year": "2020",
+        "journal-title": "Precision Agric."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.aiia.2026.03.008_bb0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "385",
+        "DOI": "10.2489/jswc.70.6.385",
+        "article-title": "Nitrogen recovery by cover crops in relation to time of planting and growth termination",
+        "volume": "70",
+        "author": "Komatsuzaki",
+        "year": "2015",
+        "journal-title": "J. Soil Water Conserv."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.03.008_bb0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "316",
+        "DOI": "10.2134/agronj2010.0327",
+        "article-title": "Winter rye cover crop management influences on soil water, soil nitrate, and corn development",
+        "volume": "103",
+        "author": "Krueger",
+        "year": "2011",
+        "journal-title": "Agron. J."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0090",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.scitotenv.2020.143602",
+        "article-title": "Increased nitrogen use efficiency in crop production can provide economic and environmental benefits",
+        "volume": "758",
+        "author": "Langholtz",
+        "year": "2021",
+        "journal-title": "Sci. Total Environ."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0095",
+        "series-title": "SIGIR 2024\u2014Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+        "first-page": "365",
+        "article-title": "Data-efficient fine-tuning for LLM-based recommendation",
+        "author": "Lin",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0100",
+        "first-page": "29",
+        "article-title": "Enhancing the evaluation of fault detection models in smart agriculture using LLM agents for rule-based anomaly generation",
+        "volume": "3934",
+        "author": "Lindia",
+        "year": "2025",
+        "journal-title": "CEUR Workshop Proc."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0105",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jclepro.2021.129964",
+        "article-title": "Optimizing nitrogen management diminished reactive nitrogen loss and acquired optimal net ecosystem economic benefit in a wheat-maize rotation system",
+        "volume": "331",
+        "author": "Liu",
+        "year": "2022",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "693",
+        "DOI": "10.1016/j.agwat.2018.11.010",
+        "article-title": "Approaches to evaluating grower irrigation and fertilizer nitrogen amount and timing",
+        "volume": "213",
+        "author": "Lo",
+        "year": "2019",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.aiia.2026.03.008_bb0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "426",
+        "DOI": "10.3390/agronomy15020426",
+        "article-title": "Overcoming barriers to the adoption of decision support Systems in Integrated Pest Management in some European Countries",
+        "volume": "15",
+        "author": "Marinko",
+        "year": "2025",
+        "journal-title": "Agronomy"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0120",
+        "series-title": "Algorithm Aversion in Farmers\u2019 Intention to Use Decision Support Tools in Crop Management",
+        "author": "Massfeller",
+        "year": "2025"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.03.008_bb0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "15",
+        "DOI": "10.3390/safety11010015",
+        "article-title": "Large language models for agricultural injury surveillance",
+        "volume": "11",
+        "author": "Muller",
+        "year": "2025",
+        "journal-title": "Safety"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "202",
+        "DOI": "10.1007/s11119-013-9333-6",
+        "article-title": "Evaluation of the nitrogen sufficiency index for use with high resolution, broadband aerial imagery in a commercial potato field",
+        "volume": "15",
+        "author": "Nigon",
+        "year": "2014",
+        "journal-title": "Precis. Agric."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0135",
+        "author": "Nowatzke"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0140",
+        "author": "NRCS"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0145",
+        "article-title": "Why soil testing is not enough: a mixed methods study of farmer nutrient management decision-making among U.S. producers",
+        "volume": "314",
+        "author": "O\u2019Connell",
+        "year": "2022",
+        "journal-title": "J. Environ. Manage."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0150",
+        "author": "OpenAI"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0155",
+        "author": "Pan"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0160",
+        "article-title": "The ultimate guide to fine-tuning LLMs from basics to breakthroughs: an exhaustive review of technologies, research, best practices",
+        "author": "Parthasarathy",
+        "year": "2024",
+        "journal-title": "Appl. Res. Challenges Opportunities"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0165",
+        "article-title": "Embedding-based retrieval with LLM for effective agriculture information extracting from unstructured data",
+        "author": "Peng",
+        "year": "2023",
+        "journal-title": "arXiv:2308.03107"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.aiia.2026.03.008_bb0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "236",
+        "DOI": "10.3390/agronomy15010236",
+        "article-title": "Digital tools and decision support systems in agroecology: benefits, challenges, and practical implementations",
+        "volume": "15",
+        "author": "Petraki",
+        "year": "2025",
+        "journal-title": "Agronomy"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0175",
+        "series-title": "Prompt Engineering for Generative AI",
+        "author": "Phoenix",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0180",
+        "series-title": "Basic and Advanced Statistical Tests: Writing Results Sections and Creating Tables and Figures",
+        "author": "Ross",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0185",
+        "series-title": "Cover Crops Programs, Termination Methods and Timings, and Suppression Mechanisms on Weed Growth and Competition. PhD Dissertation",
+        "author": "Sias",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0190",
+        "article-title": "Farmer.Chat: scaling AI-powered agricultural services for smallholder farmers",
+        "author": "Singh",
+        "year": "2024",
+        "journal-title": "arXiv:2409.08916"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "1857",
+        "DOI": "10.1007/s10460-024-10582-3",
+        "article-title": "How agricultural producers use local knowledge, climate information, and on-farm \u201cexperiments\u201d to address drought risk",
+        "volume": "41",
+        "author": "Snitker",
+        "year": "2024",
+        "journal-title": "Agric. Hum. Values"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0200",
+        "article-title": "Impact of maize hybrid selection on water productivity under deficit irrigation in semiarid western Nebraska",
+        "volume": "244",
+        "author": "Stepanovic",
+        "year": "2024",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "issue": "3\u20134",
+        "key": "10.1016/j.aiia.2026.03.008_bb0205",
+        "doi-asserted-by": "crossref",
+        "first-page": "289",
+        "DOI": "10.1016/S1161-0301(02)00109-0",
+        "article-title": "CropSyst, a cropping systems simulation model",
+        "volume": "18",
+        "author": "St\u00f6ckle",
+        "year": "2003",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0210",
+        "article-title": "On the promises and challenges of multimodal foundation models for geographical",
+        "author": "Tan",
+        "year": "2023",
+        "journal-title": "Environm. Agric. Urban Plan. Appl."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.aiia.2026.03.008_bb0215",
+        "doi-asserted-by": "crossref",
+        "first-page": "1112",
+        "DOI": "10.1038/s43016-023-00904-9",
+        "article-title": "Large language models and agricultural extension services",
+        "volume": "4",
+        "author": "Tzachor",
+        "year": "2023",
+        "journal-title": "Nat. Food"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0220",
+        "article-title": "Application of AI techniques and robotics in agriculture: a review",
+        "volume": "3",
+        "author": "Wakchaure",
+        "year": "2023",
+        "journal-title": "Art. Intell. Life Sci."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0225",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agsy.2024.104060",
+        "article-title": "Translating theory into practice: a flexible decision-making tool to support the design and implementation of climate-smart agriculture projects",
+        "volume": "219",
+        "author": "Walsh",
+        "year": "2024",
+        "journal-title": "Agr. Syst."
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0230",
+        "series-title": "Nebraska Water Survey (issue 81)",
+        "article-title": "Nebraska Statewide Goundwater-level monitoring report",
+        "author": "Young",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.aiia.2026.03.008_bb0235",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2020.105256",
+        "article-title": "Decision support systems for agriculture 4.0: survey and challenges",
+        "volume": "170",
+        "author": "Zhai",
+        "year": "2020",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "issue": "8",
+        "key": "10.1016/j.aiia.2026.03.008_bb0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "1359",
+        "DOI": "10.3390/agriculture14081359",
+        "article-title": "Implementation of large language models and agricultural knowledge graphs for efficient plant disease detection",
+        "volume": "14",
+        "author": "Zhao",
+        "year": "2024",
+        "journal-title": "Agriculture"
+      }
+    ],
+    "container-title": [
+      "Artificial Intelligence in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000255?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2589721726000255?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          23
+        ]
+      ],
+      "date-time": "2026-07-23T08:32:53Z",
+      "timestamp": 1784795573000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2589721726000255"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "references-count": 48,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "S2589721726000255"
+    ],
+    "URL": "https://doi.org/10.1016/j.aiia.2026.03.008",
+    "relation": {},
+    "ISSN": [
+      "2589-7217"
+    ],
+    "issn-type": [
+      {
+        "value": "2589-7217",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "Can generative AI make farming decisions? Current status and future pathways \u2013 A case study in row crop production with ChatGPT",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Artificial Intelligence in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.aiia.2026.03.008",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Publishing services by Elsevier B.V. on behalf of KeAi Communications Co., Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ]
+  }
+}

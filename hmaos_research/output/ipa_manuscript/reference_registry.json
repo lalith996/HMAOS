@@ -1,0 +1,485 @@
+{
+  "zhai": {
+    "title": "Decision support systems for agriculture 4.0: Survey and challenges",
+    "authors": [
+      "Zhai Z",
+      "Martínez JF",
+      "Beltran V",
+      "Martínez NL"
+    ],
+    "year": 2020,
+    "journal": "Computers and Electronics in Agriculture",
+    "volume": "170",
+    "issue": "",
+    "pages": "105256",
+    "doi": "10.1016/j.compag.2020.105256",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0168169919316497",
+    "kind": "article",
+    "metadata_basis": "Primary publisher/institution page",
+    "verification": "Primary source title/metadata and cited passage checked."
+  },
+  "drury": {
+    "title": "A survey of semantic web technology for agriculture",
+    "authors": [
+      "Drury B",
+      "Fernandes R",
+      "Moura MF",
+      "de Andrade Lopes A"
+    ],
+    "year": 2019,
+    "journal": "Information Processing in Agriculture",
+    "volume": "6",
+    "issue": "4",
+    "pages": "487-501",
+    "doi": "10.1016/j.inpa.2019.02.001",
+    "url": "https://doi.org/10.1016/j.inpa.2019.02.001",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "verdouw": {
+    "title": "Digital twins in smart farming",
+    "authors": [
+      "Verdouw C",
+      "Tekinerdogan B",
+      "Beulens A",
+      "Wolfert S"
+    ],
+    "year": 2021,
+    "journal": "Agricultural Systems",
+    "volume": "189",
+    "issue": "",
+    "pages": "103046",
+    "doi": "10.1016/j.agsy.2020.103046",
+    "url": "https://edepot.wur.nl/541204",
+    "kind": "article",
+    "metadata_basis": "Primary publisher/institution page",
+    "verification": "Primary source title/metadata and cited passage checked."
+  },
+  "orchestration": {
+    "title": "Digital Twins in Agriculture: Orchestration and Applications",
+    "authors": [
+      "Escribà-Gelonch M",
+      "Liang S",
+      "van Schalkwyk P",
+      "Fisk I",
+      "Long NVD",
+      "Hessel V"
+    ],
+    "year": 2024,
+    "journal": "Journal of Agricultural and Food Chemistry",
+    "volume": "72",
+    "issue": "19",
+    "pages": "10737-10752",
+    "doi": "10.1021/acs.jafc.4c01934",
+    "url": "https://doi.org/10.1021/acs.jafc.4c01934",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "conde": {
+    "title": "Adaptive and predictive decision support system for irrigation scheduling: An approach integrating humans in the control loop",
+    "authors": [
+      "Conde G",
+      "Guzmán SM",
+      "Athelly A"
+    ],
+    "year": 2024,
+    "journal": "Computers and Electronics in Agriculture",
+    "volume": "217",
+    "issue": "",
+    "pages": "108640",
+    "doi": "10.1016/j.compag.2024.108640",
+    "url": "https://doi.org/10.1016/j.compag.2024.108640",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "svensen": {
+    "title": "Chance-constrained stochastic MPC of greenhouse production systems with parametric uncertainty",
+    "authors": [
+      "Svensen JL",
+      "Cheng X",
+      "Boersma S",
+      "Sun C"
+    ],
+    "year": 2024,
+    "journal": "Computers and Electronics in Agriculture",
+    "volume": "217",
+    "issue": "",
+    "pages": "108578",
+    "doi": "10.1016/j.compag.2023.108578",
+    "url": "https://doi.org/10.1016/j.compag.2023.108578",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "selectivenet": {
+    "title": "SelectiveNet: A deep neural network with an integrated reject option",
+    "authors": [
+      "Geifman Y",
+      "El-Yaniv R"
+    ],
+    "year": 2019,
+    "journal": "Proceedings of Machine Learning Research",
+    "volume": "97",
+    "issue": "",
+    "pages": "2151–2159",
+    "doi": "",
+    "url": "https://proceedings.mlr.press/v97/geifman19a.html",
+    "kind": "article",
+    "metadata_basis": "Primary publisher/institution page",
+    "verification": "Primary source title/metadata and cited passage checked."
+  },
+  "wang": {
+    "title": "A condition-aware retrieval-augmented decision support framework for tomato cultivation management",
+    "authors": [
+      "Wang Y",
+      "Zhao K",
+      "Li H",
+      "Wang R",
+      "Chen W"
+    ],
+    "year": 2026,
+    "journal": "Frontiers in Plant Science",
+    "volume": "17",
+    "issue": "",
+    "pages": "1802748",
+    "doi": "10.3389/fpls.2026.1802748",
+    "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1802748/full",
+    "kind": "article",
+    "metadata_basis": "Primary publisher/institution page",
+    "verification": "Primary source title/metadata and cited passage checked."
+  },
+  "agriadvice": {
+    "title": "Harvesting Trust Indicators: A Method for Evaluating Trustworthiness of RAG-Driven Advice",
+    "authors": [
+      "di Scala DL",
+      "de Boer MHT"
+    ],
+    "year": 2026,
+    "journal": "Frontiers in Artificial Intelligence and Applications",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.3233/FAIA260518",
+    "url": "https://doi.org/10.3233/FAIA260518",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "lirf2008": {
+    "title": "USDA-ARS Colorado Maize Water Productivity Dataset 2008-2011",
+    "authors": [
+      "Trout T"
+    ],
+    "year": 2016,
+    "journal": "Ag Data Commons",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/1254006",
+    "url": "https://doi.org/10.15482/USDA.ADC/1254006",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "lirf2012": {
+    "title": "USDA-ARS Colorado Maize Water Productivity Dataset 2012-2013",
+    "authors": [
+      "Comas L",
+      "Trout T",
+      "Banks G",
+      "DeJonge K",
+      "Zhang H",
+      "Gleason S"
+    ],
+    "year": 2018,
+    "journal": "Ag Data Commons",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/1439968",
+    "url": "https://doi.org/10.15482/USDA.ADC/1439968",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "sunflower": {
+    "title": "USDA-ARS Colorado Sunflower Water Use and Productivity Dataset",
+    "authors": [
+      "Trout T",
+      "Comas L",
+      "DeJonge K",
+      "Zhang H"
+    ],
+    "year": 2025,
+    "journal": "Ag Data Commons",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/28586066.v2",
+    "url": "https://doi.org/10.15482/USDA.ADC/28586066.v2",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "bush_soil": {
+    "title": "Soil Water Content Data for The Bushland, Texas Large Weighing Lysimeter Experiments",
+    "authors": [
+      "Evett S",
+      "Marek G",
+      "Copeland K",
+      "Howell TAS",
+      "Colaizzi P",
+      "Brauer D",
+      "Ruthardt B"
+    ],
+    "year": 2022,
+    "journal": "Ag Data Commons",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/1526332",
+    "url": "https://doi.org/10.15482/USDA.ADC/1526332",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "bush_balance": {
+    "title": "Evapotranspiration, Irrigation, Dew/frost - Water Balance Data for The Bushland, Texas Sunflower Datasets",
+    "authors": [
+      "Evett S",
+      "Marek G",
+      "Copeland K",
+      "Howell TAS",
+      "Colaizzi P",
+      "Brauer D",
+      "Ruthardt B"
+    ],
+    "year": 2022,
+    "journal": "Ag Data Commons",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/1528081",
+    "url": "https://doi.org/10.15482/USDA.ADC/1528081",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "flanders": {
+    "title": "Soil moisture measurements and field data from agricultural fields in Flanders (2021–2023)",
+    "authors": [
+      "Hendrickx M",
+      "Diels J",
+      "Vanderborght J",
+      "Bombeke S",
+      "Matthyssen E",
+      "Waverijn A",
+      "Janssens P"
+    ],
+    "year": 2025,
+    "journal": "KU Leuven RDR",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.48804/FQAAAM",
+    "url": "https://doi.org/10.48804/FQAAAM",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "hendrickx": {
+    "title": "Pooled error variance and covariance estimation of sparse in situ soil moisture sensor measurements in agricultural fields in Flanders",
+    "authors": [
+      "Hendrickx MGA",
+      "Vanderborght J",
+      "Janssens P",
+      "Bombeke S",
+      "Matthyssen E",
+      "Waverijn A",
+      "Diels J"
+    ],
+    "year": 2025,
+    "journal": "SOIL",
+    "volume": "11",
+    "issue": "1",
+    "pages": "435-456",
+    "doi": "10.5194/soil-11-435-2025",
+    "url": "https://doi.org/10.5194/soil-11-435-2025",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "cook_paper": {
+    "title": "A Field‐Scale Sensor Network Data Set for Monitoring and Modeling the Spatial and Temporal Variation of Soil Water Content in a Dryland Agricultural Field",
+    "authors": [
+      "Gasch CK",
+      "Brown DJ",
+      "Campbell CS",
+      "Cobos DR",
+      "Brooks ES",
+      "Chahal M",
+      "Poggio M"
+    ],
+    "year": 2017,
+    "journal": "Water Resources Research",
+    "volume": "53",
+    "issue": "12",
+    "pages": "10878-10887",
+    "doi": "10.1002/2017WR021307",
+    "url": "https://doi.org/10.1002/2017WR021307",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "cook_data": {
+    "title": "Data from: A field-scale sensor network data set for monitoring and modeling the spatial and temporal variation of soil moisture in a dryland agricultural field",
+    "authors": [
+      "Gasch C",
+      "Brown D"
+    ],
+    "year": 2017,
+    "journal": "Ag Data Commons",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/1349683",
+    "url": "https://doi.org/10.15482/USDA.ADC/1349683",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "tomato": {
+    "title": "Data from \"Use of a digital twin for water efficient management in a processing tomato commercial farm\" from ET4DROUGHT (PID2021- 127345OR-C33) and DigiSPAC (TED2021-131237B-C22) Projects",
+    "authors": [
+      "Campillo Torres C",
+      "Millán Arias S",
+      "MONTESINOS BARRIOS C"
+    ],
+    "year": 2025,
+    "journal": "Zenodo",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.5281/zenodo.17598316",
+    "url": "https://doi.org/10.5281/zenodo.17598316",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "aci": {
+    "title": "Adaptive conformal inference under distribution shift",
+    "authors": [
+      "Gibbs I",
+      "Candès E"
+    ],
+    "year": 2021,
+    "journal": "Advances in Neural Information Processing Systems",
+    "volume": "34",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://papers.neurips.cc/paper_files/paper/2021/hash/0d441de75945e5acbc865406fc9a2559-Abstract.html",
+    "kind": "article",
+    "metadata_basis": "Primary publisher/institution page",
+    "verification": "Primary source title/metadata and cited passage checked."
+  },
+  "fao56": {
+    "title": "Crop evapotranspiration: Guidelines for computing crop water requirements",
+    "authors": [
+      "Allen RG",
+      "Pereira LS",
+      "Raes D",
+      "Smith M"
+    ],
+    "year": 1998,
+    "journal": "FAO Irrigation and Drainage Paper 56. Rome: Food and Agriculture Organization",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "",
+    "url": "https://www.fao.org/4/x0490e/x0490e00.htm",
+    "kind": "book",
+    "metadata_basis": "Primary publisher/institution page",
+    "verification": "Primary source title/metadata and cited passage checked."
+  },
+  "anapalli": {
+    "title": "Simulation of crop evapotranspiration and crop coefficients with data in weighing lysimeters",
+    "authors": [
+      "Anapalli SS",
+      "Ahuja LR",
+      "Gowda PH",
+      "Ma L",
+      "Marek G",
+      "Evett SR",
+      "Howell TA"
+    ],
+    "year": 2016,
+    "journal": "Agricultural Water Management",
+    "volume": "177",
+    "issue": "",
+    "pages": "274-283",
+    "doi": "10.1016/j.agwat.2016.08.009",
+    "url": "https://doi.org/10.1016/j.agwat.2016.08.009",
+    "kind": "article",
+    "metadata_basis": "crossref",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "corncap": {
+    "title": "Sustainable Corn CAP Research Data (USDA-NIFA Award No. 2011-68002-30190)",
+    "authors": [
+      "Abendroth LJ",
+      "Herzmann DE",
+      "Chighladze G",
+      "Kladivko EJ",
+      "Helmers MJ",
+      "Bowling L",
+      "Castellano M",
+      "Cruse RM",
+      "Dick WA",
+      "Fausey NR",
+      "Frankenberger J",
+      "Gassmann AJ",
+      "Kravchenko A",
+      "Lal R",
+      "Lauer JG",
+      "Mueller DS",
+      "Nafziger ED",
+      "Nkongolo N",
+      "O'Neal M",
+      "Sawyer JE",
+      "Scharf P",
+      "Strock JS",
+      "Villamil MB"
+    ],
+    "year": 2016,
+    "journal": "National Agricultural Library - ARS - USDA",
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.15482/USDA.ADC/1411953",
+    "url": "https://doi.org/10.15482/USDA.ADC/1411953",
+    "kind": "dataset",
+    "metadata_basis": "datacite",
+    "verification": "Primary DOI metadata and source description; cited scope checked."
+  },
+  "bm25": {
+    "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+    "authors": [
+      "Robertson S",
+      "Zaragoza H"
+    ],
+    "year": 2009,
+    "journal": "Foundations and Trends® in Information Retrieval",
+    "volume": "3",
+    "issue": "4",
+    "pages": "333–389",
+    "doi": "10.1561/1500000019",
+    "url": "https://www.nowpublishers.com/article/Details/INR-019",
+    "kind": "article",
+    "metadata_basis": "Publisher PDF overrides Crossref 4(1–2):1–174",
+    "verification": "Publisher PDF bibliographic header checked; algorithm is established BM25."
+  }
+}

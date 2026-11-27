@@ -1,0 +1,196 @@
+{
+  "doi": "10.15482/USDA.ADC/1349683",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.15482%2FUSDA.ADC%2F1349683",
+  "record": {
+    "data": {
+      "id": "10.15482/usda.adc/1349683",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.15482/usda.adc/1349683",
+        "prefix": "10.15482",
+        "suffix": "usda.adc/1349683",
+        "identifiers": [
+          {
+            "identifier": "1349683",
+            "identifierType": "OSTI ID"
+          }
+        ],
+        "alternateIdentifiers": [
+          {
+            "alternateIdentifierType": "OSTI ID",
+            "alternateIdentifier": "1349683"
+          }
+        ],
+        "creators": [
+          {
+            "name": "Gasch, Caley",
+            "nameType": "Personal",
+            "givenName": "Caley",
+            "familyName": "Gasch",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Brown, David",
+            "nameType": "Personal",
+            "givenName": "David",
+            "familyName": "Brown",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data from: A field-scale sensor network data set for monitoring and modeling the spatial and temporal variation of soil moisture in a dryland agricultural field"
+          }
+        ],
+        "publisher": "Ag Data Commons",
+        "container": {},
+        "publicationYear": 2017,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2017",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Data Package",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48cmVzb3VyY2UgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeG1sbnM9Imh0dHA6Ly9kYXRhY2l0ZS5vcmcvc2NoZW1hL2tlcm5lbC00IiB4c2k6c2NoZW1hTG9jYXRpb249Imh0dHA6Ly9kYXRhY2l0ZS5vcmcvc2NoZW1hL2tlcm5lbC00IGh0dHA6Ly9zY2hlbWEuZGF0YWNpdGUub3JnL21ldGEva2VybmVsLTQvbWV0YWRhdGEueHNkIj48aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNTQ4Mi9VU0RBLkFEQy8xMzQ5NjgzPC9pZGVudGlmaWVyPjxjcmVhdG9ycz48Y3JlYXRvcj48Y3JlYXRvck5hbWU+R2FzY2gsIENhbGV5PC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkJyb3duLCBEYXZpZDwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjwvY3JlYXRvcnM+PHRpdGxlcz48dGl0bGU+RGF0YSBmcm9tOiBBIGZpZWxkLXNjYWxlIHNlbnNvciBuZXR3b3JrIGRhdGEgc2V0IGZvciBtb25pdG9yaW5nIGFuZCBtb2RlbGluZyB0aGUgc3BhdGlhbCBhbmQgdGVtcG9yYWwgdmFyaWF0aW9uIG9mIHNvaWwgbW9pc3R1cmUgaW4gYSBkcnlsYW5kIGFncmljdWx0dXJhbCBmaWVsZDwvdGl0bGU+PC90aXRsZXM+PHB1Ymxpc2hlcj5BZyBEYXRhIENvbW1vbnM8L3B1Ymxpc2hlcj48cHVibGljYXRpb25ZZWFyPjIwMTc8L3B1YmxpY2F0aW9uWWVhcj48bGFuZ3VhZ2U+ZW48L2xhbmd1YWdlPjxzdWJqZWN0cz48c3ViamVjdD48L3N1YmplY3Q+PC9zdWJqZWN0cz48YWx0ZXJuYXRlSWRlbnRpZmllcnM+PGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9Ik9TVEkgSUQiPjEzNDk2ODM8L2FsdGVybmF0ZUlkZW50aWZpZXI+PC9hbHRlcm5hdGVJZGVudGlmaWVycz48cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGEgUGFja2FnZTwvcmVzb3VyY2VUeXBlPjxkZXNjcmlwdGlvbnM+PGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPjwvZGVzY3JpcHRpb24+PC9kZXNjcmlwdGlvbnM+PC9yZXNvdXJjZT4=",
+        "url": "https://data.nal.usda.gov/dataset/data-field-scale-sensor-network-data-set-monitoring-and-modeling-spatial-and-temporal",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": null,
+        "source": null,
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 11,
+        "viewsOverTime": [
+          {
+            "yearMonth": "2025-03",
+            "total": 1
+          },
+          {
+            "yearMonth": "2025-03",
+            "total": 1
+          },
+          {
+            "yearMonth": "2025-04",
+            "total": 5
+          },
+          {
+            "yearMonth": "2025-06",
+            "total": 1
+          },
+          {
+            "yearMonth": "2025-09",
+            "total": 2
+          },
+          {
+            "yearMonth": "2026-01",
+            "total": 1
+          }
+        ],
+        "downloadCount": 0,
+        "downloadsOverTime": [
+          {
+            "yearMonth": "2025-03",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-03",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-04",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-06",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-09",
+            "total": 0
+          },
+          {
+            "yearMonth": "2026-01",
+            "total": 0
+          }
+        ],
+        "referenceCount": 0,
+        "citationCount": 0,
+        "citationsOverTime": [],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2017-04-04T21:32:35.000Z",
+        "registered": "2017-04-04T21:32:36.000Z",
+        "published": "2017",
+        "updated": "2025-05-01T05:32:18.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "usda.usda",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "usdag",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.15482/usda.adc/1349683",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": []
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

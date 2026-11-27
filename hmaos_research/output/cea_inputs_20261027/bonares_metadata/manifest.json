@@ -1,0 +1,177 @@
+[
+  {
+    "id": "88233c11-a269-48a5-bb87-e4fcc78b626a",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/88233c11-a269-48a5-bb87-e4fcc78b626a",
+    "status": 200,
+    "bytes": 76174,
+    "sha256": "13ca22e3fa67b8f10c7ddc70443b0ad65344f6982b9b6659668abab21b45e5ef"
+  },
+  {
+    "id": "5e0ffb95-6283-45f4-b1da-806d44d916bf",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/5e0ffb95-6283-45f4-b1da-806d44d916bf",
+    "status": 200,
+    "bytes": 97174,
+    "sha256": "2f44d110d418ca36c336592ab4b142234b1b559e9a536e7d2a754368ddb58f4f"
+  },
+  {
+    "id": "51902559-e79e-4a31-aace-64abd85a9e5e",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/51902559-e79e-4a31-aace-64abd85a9e5e",
+    "status": 200,
+    "bytes": 84690,
+    "sha256": "c506cf14d5fe40ef2d8cc527e34cbfc11b3753f17a02d4f0dca93f0dc4c35a0b"
+  },
+  {
+    "id": "f31376f2-54ca-45d2-a063-b054a6df9386",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/f31376f2-54ca-45d2-a063-b054a6df9386",
+    "status": 200,
+    "bytes": 74721,
+    "sha256": "602cfa72bc7bca216f937166a304fb5ea039ddfb23295f55c53e66e77ed2e3aa"
+  },
+  {
+    "id": "f371b76f-c0da-4bd1-b430-935b0dd86a0f",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/f371b76f-c0da-4bd1-b430-935b0dd86a0f",
+    "status": 200,
+    "bytes": 79435,
+    "sha256": "bd3fe9b102840dd0b1f4820a7d4de2fef24172fad4bacab12ae443f730e49abc"
+  },
+  {
+    "id": "05abfa4d-110f-45cc-aabb-b1074b9c4809",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/05abfa4d-110f-45cc-aabb-b1074b9c4809",
+    "status": 200,
+    "bytes": 77965,
+    "sha256": "045423eafe30975210105481e6ffc7c3576f2a4a4759b3883f99a263a2a86529"
+  },
+  {
+    "id": "23fc5638-f569-403d-9e8e-fbca87ae7792",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/23fc5638-f569-403d-9e8e-fbca87ae7792",
+    "status": 200,
+    "bytes": 77965,
+    "sha256": "045423eafe30975210105481e6ffc7c3576f2a4a4759b3883f99a263a2a86529"
+  },
+  {
+    "id": "7b9c9ed5-c15c-4c46-bdea-f5d157213e82",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/7b9c9ed5-c15c-4c46-bdea-f5d157213e82",
+    "status": 200,
+    "bytes": 76929,
+    "sha256": "8bcc5aa90eb70240ec8f028036394b995d34022255218a44111a5e0113cc49ea"
+  },
+  {
+    "id": "cf2d204e-4e32-4209-8cf2-03053947d913",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/cf2d204e-4e32-4209-8cf2-03053947d913",
+    "status": 200,
+    "bytes": 95501,
+    "sha256": "519629f280b094df06c870873f589606f46ac67dfcfa202945f9823d32754071"
+  },
+  {
+    "id": "b3734a61-39d9-4f88-8b86-d4afb46f1566",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/b3734a61-39d9-4f88-8b86-d4afb46f1566",
+    "status": 200,
+    "bytes": 74034,
+    "sha256": "cc8ca54b4ed1225861a0902ad22f200e28dc54f8be33268e123f4db93f541d82"
+  },
+  {
+    "id": "38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6",
+    "status": 200,
+    "bytes": 78894,
+    "sha256": "e57781b2bf30d143fc908a07ee35cc7d7677a43deed25ebe0d23e8f6b3cfcb2e"
+  },
+  {
+    "id": "6b534803-ce1d-48b3-b330-a8b68cf68234",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/6b534803-ce1d-48b3-b330-a8b68cf68234",
+    "status": 200,
+    "bytes": 73319,
+    "sha256": "0f3d87246760e3e022562657f85079d7759e8d426ab2d33a0244b7f8d14542db"
+  },
+  {
+    "id": "85280548-b79d-4ad5-8546-9b03aedc3943",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/85280548-b79d-4ad5-8546-9b03aedc3943",
+    "status": 200,
+    "bytes": 83799,
+    "sha256": "b1b0782939870e3533f817b33d682db87261217c2edd9c9b3cb98ffd2cfcff17"
+  },
+  {
+    "id": "17516ce1-6df0-4297-891d-572a42e221c3",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/17516ce1-6df0-4297-891d-572a42e221c3",
+    "status": 200,
+    "bytes": 77041,
+    "sha256": "6a94c0de259dd4fef79bd22ccf920c72704fd0c1eb2b2285dc75bd2072eb84a8"
+  },
+  {
+    "id": "23c58fdc-0d3c-4e44-a79a-3e98c01767f5",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/23c58fdc-0d3c-4e44-a79a-3e98c01767f5",
+    "status": 200,
+    "bytes": 76698,
+    "sha256": "47356822f6945fd2e3ccdd578f242abc7e1842526b9e873004a374cee1ca33a5"
+  },
+  {
+    "id": "14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415",
+    "status": 200,
+    "bytes": 115419,
+    "sha256": "9ccf48c8803cfdee62ca5a5a3da0bb7a9cc9aecf2cb20b66e0dfe18ca5a0d84c"
+  },
+  {
+    "id": "b3dde24b-7b05-4109-ab36-d0b84558ba03",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/b3dde24b-7b05-4109-ab36-d0b84558ba03",
+    "status": 200,
+    "bytes": 86341,
+    "sha256": "dbde123f5b8778fb44053941226defff6d0bd5c34828672edbc1efdbf8e9f2d9"
+  },
+  {
+    "id": "fd6c0880-37a0-415e-abed-f0c02774c425",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/fd6c0880-37a0-415e-abed-f0c02774c425",
+    "status": 200,
+    "bytes": 75265,
+    "sha256": "47debc0f9814e9765e6130930a4929c2648957d5bd1263d8f53eb8a5abbbd3b1"
+  },
+  {
+    "id": "10c2694a-69f2-4039-b33c-d15155b43e60",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/10c2694a-69f2-4039-b33c-d15155b43e60",
+    "status": 200,
+    "bytes": 74664,
+    "sha256": "21a3b80e089d46406f0e018465bff9d7ed2b399dba26732cfd92322b164a61ab"
+  },
+  {
+    "id": "575e4b95-5eeb-4351-a79f-f67a23260dfb",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/575e4b95-5eeb-4351-a79f-f67a23260dfb",
+    "status": 200,
+    "bytes": 75309,
+    "sha256": "f6fa673250049ab1ffc4291091188d37391a89354d196c667b274a87000096d8"
+  },
+  {
+    "id": "a1151b7e-ce8d-4e01-a8d7-721900509fb2",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/a1151b7e-ce8d-4e01-a8d7-721900509fb2",
+    "status": 200,
+    "bytes": 75540,
+    "sha256": "f6fbab687879f943d62bd7d4999af8a1bd8ca5114277a12b28d3126b5d9d0c4f"
+  },
+  {
+    "id": "a29cd923-9b90-4b7e-b283-8f62fbea08c8",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/a29cd923-9b90-4b7e-b283-8f62fbea08c8",
+    "status": 200,
+    "bytes": 74019,
+    "sha256": "eaaa10fc613da6ac0da30a73856f9d1742126dcc64c897b483de3f90f9271ec5"
+  },
+  {
+    "id": "b19f1f32-b607-48af-b4d0-745c1954285c",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/b19f1f32-b607-48af-b4d0-745c1954285c",
+    "status": 200,
+    "bytes": 77031,
+    "sha256": "58e160dbb3996a45d95f45ee7e6d359ea5ae02b40e703585202bb4aeab499799"
+  },
+  {
+    "id": "6fc63955-5258-4b7f-ab68-618cb73df03a",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/6fc63955-5258-4b7f-ab68-618cb73df03a",
+    "status": 200,
+    "bytes": 73456,
+    "sha256": "a7c0b327e9c7681ca2dc7213975255d551b1f8509d85dbbb37c4a4a050067fdc"
+  },
+  {
+    "id": "f053050e-faeb-42a5-b6ed-4605d005b4b4",
+    "url": "https://maps.bonares.de/finder/resources/dataform/xml/f053050e-faeb-42a5-b6ed-4605d005b4b4",
+    "status": 200,
+    "bytes": 68167,
+    "sha256": "eaed88d7f7a6ac6301b54f6a04d8a5e7b5823ed154693f15195439f1616c277c"
+  }
+]

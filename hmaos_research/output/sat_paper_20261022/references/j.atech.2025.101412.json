@@ -1,0 +1,1182 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        21
+      ]
+    ],
+    "date-time": "2026-10-21T17:17:31Z",
+    "timestamp": 1792603051240,
+    "version": "4.5.0"
+  },
+  "reference-count": 98,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2025-12-01T00:00:00Z",
+        "timestamp": 1764547200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2025-12-01T00:00:00Z",
+        "timestamp": 1764547200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            2
+          ]
+        ],
+        "date-time": "2025-09-02T00:00:00Z",
+        "timestamp": 1756771200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100018699",
+      "name": "HORIZON EUROPE Digital, Industry and Space",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/100018699",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.atech.2025.101412",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        11
+      ]
+    ],
+    "date-time": "2025-09-11T15:59:55Z",
+    "timestamp": 1757606395000
+  },
+  "page": "101412",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 13,
+  "special_numbering": "C",
+  "title": [
+    "Interoperable agricultural digital twins with reinforcement learning intelligence"
+  ],
+  "prefix": "10.1016",
+  "volume": "12",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-4661-6674",
+      "authenticated-orcid": false,
+      "given": "Michiel",
+      "family": "Kallenberg",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6995-3817",
+      "authenticated-orcid": false,
+      "given": "Hilmy",
+      "family": "Baja",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0005-4492-017X",
+      "authenticated-orcid": false,
+      "given": "Mihailo",
+      "family": "Ili\u0107",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3206-7600",
+      "authenticated-orcid": false,
+      "given": "Aleksandar",
+      "family": "Tom\u010di\u0107",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5419-2421",
+      "authenticated-orcid": false,
+      "given": "Milenko",
+      "family": "To\u0161i\u0107",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2764-0078",
+      "authenticated-orcid": false,
+      "given": "Ioannis",
+      "family": "Athanasiadis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.atech.2025.101412_br0010",
+      "series-title": "Engineering Tolerance in Crop Plants Against Abiotic Stress",
+      "first-page": "239",
+      "article-title": "Nutrient deficiency stress and relation with plant growth and development",
+      "author": "Abbas",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0020",
+      "author": "AGROVOC"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0030",
+      "article-title": "Advancing agriculture through iot, big data, and ai: a review of smart technologies enabling sustainability",
+      "volume": "100848",
+      "author": "Ahmed",
+      "year": "2025",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0040",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jclepro.2023.135920",
+      "article-title": "Development of a digital twin for smart farming: irrigation management system for water saving",
+      "volume": "388",
+      "author": "Alves",
+      "year": "2023",
+      "journal-title": "J. Clean. Prod."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0050",
+      "series-title": "Metadata and Semantic Research",
+      "first-page": "282",
+      "article-title": "Ontology for seamless integration of agricultural data and models",
+      "author": "Athanasiadis",
+      "year": "2009"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0060",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2025.110554",
+      "article-title": "Adaptive fertilizer management for optimizing nitrogen use efficiency with constrained reinforcement learning",
+      "volume": "237",
+      "author": "Baja",
+      "year": "2025",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0070",
+      "first-page": "27831",
+      "article-title": "To measure or not: a cost-sensitive, selective measuring environment for agricultural management decisions with reinforcement learning",
+      "volume": "39",
+      "author": "Baja",
+      "year": "2025",
+      "journal-title": "Proc. AAAI Conf. Artif. Intell."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0080",
+      "first-page": "423",
+      "article-title": "Reinforcement learning: an introduction. By Richard's Sutton",
+      "volume": "6",
+      "author": "Barto",
+      "year": "2021",
+      "journal-title": "SIAM Rev."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0090",
+      "first-page": "2",
+      "article-title": "Critical review on apple scab (venturia inaequalis) biology, epidemiology, economic importance, management and defense mechanisms to the causal agent",
+      "volume": "5",
+      "author": "Belete",
+      "year": "2017",
+      "journal-title": "J. Plant Physiol. Pathol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0100",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.eja.2024.127099",
+      "article-title": "Expanding the wofost crop model to explore options for sustainable nitrogen management: a study for winter wheat in the Netherlands",
+      "volume": "154",
+      "author": "Berghuijs",
+      "year": "2024",
+      "journal-title": "Eur. J. Agron."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0110",
+      "series-title": "ICML 2019 Workshop Climate Change: How Can AI Help",
+      "article-title": "Reinforcement learning for sustainable agriculture",
+      "author": "Binas",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0120",
+      "doi-asserted-by": "crossref",
+      "first-page": "614",
+      "DOI": "10.1614/WS-03-104R",
+      "article-title": "Nitrogen fertilizer timing and application method affect weed growth and competition with spring wheat",
+      "volume": "52",
+      "author": "Blackshaw",
+      "year": "2004",
+      "journal-title": "Weed Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0130",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.patter.2021.100359",
+      "article-title": "Digital twins of the natural environment",
+      "volume": "2",
+      "author": "Blair",
+      "year": "2021",
+      "journal-title": "Patterns"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0140",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/env.2789",
+      "article-title": "The role of data science in environmental digital twins: in praise of the arrows",
+      "volume": "34",
+      "author": "Blair",
+      "year": "2023",
+      "journal-title": "Environmetrics"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0150",
+      "series-title": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "first-page": "28458",
+      "article-title": "Hybrid phenology modeling for predicting temperature effects on tree dormancy",
+      "author": "van Bree",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0160",
+      "first-page": "1207",
+      "article-title": "Data sharing in agricultural supply chains: using semantics to enable sustainable food systems",
+      "volume": "15",
+      "author": "Brewster",
+      "year": "2024",
+      "journal-title": "Semant. Web"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0170",
+      "doi-asserted-by": "crossref",
+      "first-page": "1455",
+      "DOI": "10.1017/S0953756202006858",
+      "article-title": "Effect of environmental factors on growth, pycnidial production and spore germination of microsphaeropsis isolates with biocontrol potential against apple scab",
+      "volume": "106",
+      "author": "Carisse",
+      "year": "2002",
+      "journal-title": "Mycol. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0180",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.eja.2023.126809",
+      "article-title": "Smart agriculture and digital twins: applications and challenges in a vision of sustainability",
+      "volume": "146",
+      "author": "Cesco",
+      "year": "2023",
+      "journal-title": "Eur. J. Agron."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0190",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.agwat.2021.106838",
+      "article-title": "A reinforcement learning approach to irrigation decision-making for rice using weather forecasts",
+      "volume": "250",
+      "author": "Chen",
+      "year": "2021",
+      "journal-title": "Agric. Water Manag."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0200",
+      "author": "De Wit"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0210",
+      "doi-asserted-by": "crossref",
+      "first-page": "154",
+      "DOI": "10.1016/j.agsy.2018.06.018",
+      "article-title": "25 years of the wofost cropping systems model",
+      "volume": "168",
+      "author": "De Wit",
+      "year": "2019",
+      "journal-title": "Agric. Syst."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0220",
+      "doi-asserted-by": "crossref",
+      "first-page": "38",
+      "DOI": "10.1016/j.agrformet.2007.05.004",
+      "article-title": "Crop model data assimilation with the ensemble Kalman filter for improving regional crop yield forecasts",
+      "volume": "146",
+      "author": "De Wit",
+      "year": "2007",
+      "journal-title": "Agric. For. Meteorol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0230",
+      "doi-asserted-by": "crossref",
+      "first-page": "1745",
+      "DOI": "10.3390/agriculture12101745",
+      "article-title": "Smart farming: Internet of things (iot)-based sustainable agriculture",
+      "volume": "12",
+      "author": "Dhanaraju",
+      "year": "2022",
+      "journal-title": "Agriculture"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0240",
+      "doi-asserted-by": "crossref",
+      "first-page": "709",
+      "DOI": "10.1002/jsfa.7359",
+      "article-title": "An overview of available crop growth and yield models for studies and assessments in agriculture",
+      "volume": "96",
+      "author": "Di Paola",
+      "year": "2016",
+      "journal-title": "J. Sci. Food Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0250",
+      "article-title": "Main drivers and barriers to the adoption of digital agriculture technologies",
+      "volume": "8",
+      "author": "Dibbern",
+      "year": "2024",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0260",
+      "doi-asserted-by": "crossref",
+      "first-page": "23",
+      "DOI": "10.1038/s41538-018-0032-6",
+      "article-title": "Foodon: a harmonized food ontology to increase global food traceability, quality control and data integration",
+      "volume": "2",
+      "author": "Dooley",
+      "year": "2018",
+      "journal-title": "NPJ Sci. Food"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0270",
+      "series-title": "Wheat Improvement: Food Security in a Changing Climate",
+      "first-page": "47",
+      "article-title": "Global trends in wheat production, consumption and trade",
+      "author": "Erenstein",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0280",
+      "author": "ETSI"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0290",
+      "series-title": "Nitrogen Use Efficiency (Nue) an Indicator for the Utilization of Nitrogen in Food Systems",
+      "author": "Nitrogen",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0300",
+      "series-title": "Implementing a Digital Twin for Flexible Operation of Agricultural Robotics",
+      "author": "van Evert",
+      "year": "2024"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0310",
+      "series-title": "The European green deal",
+      "author": "Fetting",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0320",
+      "author": "FIWARE Foundation"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0330",
+      "series-title": "The Blackwell Guide to the Philosophy of Computing and Information",
+      "author": "Floridi",
+      "year": "2008"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0340",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1016/j.jnca.2016.08.007",
+      "article-title": "Semantic interoperability in the Internet of things: an overview from the inter-iot perspective",
+      "volume": "81",
+      "author": "Ganzha",
+      "year": "2017",
+      "journal-title": "J. Netw. Comput. Appl."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0350",
+      "series-title": "gym-DSSAT: a crop model turned into a Reinforcement Learning environment",
+      "author": "Gautron",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0360",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2022.107182",
+      "article-title": "Reinforcement learning for crop management support: review, prospects and challenges",
+      "volume": "200",
+      "author": "Gautron",
+      "year": "2022",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0370",
+      "series-title": "Canadian Society of Civil Engineering Annual Conference",
+      "first-page": "577",
+      "article-title": "Digital twin: a city-scale flood imitation framework",
+      "author": "Ghaith",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0380",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.atech.2024.100512",
+      "article-title": "Current applications and potential future directions of reinforcement learning-based digital twins in agriculture",
+      "author": "Goldenits",
+      "year": "2024",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0390",
+      "doi-asserted-by": "crossref",
+      "first-page": "57",
+      "DOI": "10.1016/S0167-8809(00)00168-7",
+      "article-title": "Adjustment procedures of a crop model to the site specific characteristics of soil and crop using remote sensing data assimilation",
+      "volume": "81",
+      "author": "Guerif",
+      "year": "2000",
+      "journal-title": "Agric. Ecosyst. Environ."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0400",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.fcr.2025.109912",
+      "article-title": "Knowledge-guided machine learning with multivariate sparse data for crop growth modelling",
+      "volume": "328",
+      "author": "Han",
+      "year": "2025",
+      "journal-title": "Field Crops Res."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0410",
+      "article-title": "Farmingpy: python package for developing digital twins and precision farming data processing",
+      "author": "Hartikainen",
+      "year": "2025",
+      "journal-title": "agriRxiv"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0420",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.cliser.2023.100394",
+      "article-title": "Destination earth\u2013a digital twin in support of climate services, 30",
+      "author": "Hoffmann",
+      "year": "2023",
+      "journal-title": "Climate Services"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0430",
+      "doi-asserted-by": "crossref",
+      "first-page": "327",
+      "DOI": "10.1016/j.envsoft.2014.07.009",
+      "article-title": "Apsim \u2013 evolution towards a new generation of agricultural systems simulation",
+      "volume": "62",
+      "author": "Holzworth",
+      "year": "2014",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0440",
+      "series-title": "Advances in Crop Modelling for a Sustainable Agriculture",
+      "first-page": "173",
+      "article-title": "The dssat crop modeling ecosystem",
+      "author": "Hoogenboom",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0450",
+      "doi-asserted-by": "crossref",
+      "first-page": "106",
+      "DOI": "10.1016/j.agrformet.2015.02.001",
+      "article-title": "Improving winter wheat yield estimation by assimilation of the leaf area index from landsat tm and modis data into the wofost model",
+      "volume": "204",
+      "author": "Huang",
+      "year": "2015",
+      "journal-title": "Agric. For. Meteorol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0460",
+      "author": "Ili\u0107"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0470",
+      "doi-asserted-by": "crossref",
+      "first-page": "141",
+      "DOI": "10.1016/j.eja.2017.11.002",
+      "article-title": "A review of data assimilation of remote sensing and crop models",
+      "volume": "92",
+      "author": "Jin",
+      "year": "2018",
+      "journal-title": "Eur. J. Agron."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0480",
+      "series-title": "Nlopt: Nonlinear Optimization Library",
+      "author": "Johnson",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0490",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envsoft.2023.105634",
+      "article-title": "Comparison of machine learning methods emulating process driven crop models",
+      "volume": "162",
+      "author": "Johnston",
+      "year": "2023",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0500",
+      "doi-asserted-by": "crossref",
+      "first-page": "240",
+      "DOI": "10.1016/j.agsy.2016.05.014",
+      "article-title": "Brief history of agricultural systems modeling",
+      "volume": "155",
+      "author": "Jones",
+      "year": "2017",
+      "journal-title": "Agric. Syst."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0520",
+      "author": "Kallenberg"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0530",
+      "author": "Kallenberg"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0540",
+      "doi-asserted-by": "crossref",
+      "first-page": "e34",
+      "DOI": "10.1017/eds.2023.28",
+      "article-title": "Nitrogen management with reinforcement learning and crop growth models",
+      "volume": "2",
+      "author": "Kallenberg",
+      "year": "2023",
+      "journal-title": "Environ. Data Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0550",
+      "doi-asserted-by": "crossref",
+      "first-page": "1593",
+      "DOI": "10.3390/agriculture13081593",
+      "article-title": "The path to smart farming: innovations and opportunities in precision agriculture",
+      "volume": "13",
+      "author": "Karunathilake",
+      "year": "2023",
+      "journal-title": "Agriculture"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0560",
+      "doi-asserted-by": "crossref",
+      "first-page": "713",
+      "DOI": "10.1109/JSYST.2023.3340422",
+      "article-title": "Digital twins' maturity: the need for interoperability",
+      "volume": "18",
+      "author": "Klar",
+      "year": "2023",
+      "journal-title": "IEEE Syst. J."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0570",
+      "doi-asserted-by": "crossref",
+      "first-page": "916",
+      "DOI": "10.1016/j.tree.2023.04.010",
+      "article-title": "Digital twins: dynamic model-data fusion for ecology",
+      "volume": "38",
+      "author": "de Koning",
+      "year": "2023",
+      "journal-title": "Trends Ecol. Evol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0580",
+      "doi-asserted-by": "crossref",
+      "first-page": "65",
+      "DOI": "10.53098/wir022021/03",
+      "article-title": "Towards a common agricultural data space in the European Union: a sustainable development perspective",
+      "volume": "191",
+      "author": "Kosior",
+      "year": "2021",
+      "journal-title": "Wie\u015b Rol."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0590",
+      "author": "van Laatum"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0600",
+      "doi-asserted-by": "crossref",
+      "first-page": "319",
+      "DOI": "10.1038/s43017-023-00409-w",
+      "article-title": "Big data in Earth system science and progress towards a digital twin",
+      "volume": "4",
+      "author": "Li",
+      "year": "2023",
+      "journal-title": "Nat. Rev., Earth Environ."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0610",
+      "doi-asserted-by": "crossref",
+      "first-page": "2839",
+      "DOI": "10.5194/gmd-15-2839-2022",
+      "article-title": "Kgml-ag: a modeling framework of knowledge-guided machine learning to simulate agroecosystems: a case study of estimating n 2 o emission using data from mesocosm experiments",
+      "volume": "15",
+      "author": "Liu",
+      "year": "2022",
+      "journal-title": "Geosci. Model Dev."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0620",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.agsy.2023.103711",
+      "article-title": "Crop yield estimation based on assimilation of crop models and remote sensing data: a systematic evaluation",
+      "volume": "210",
+      "author": "Luo",
+      "year": "2023",
+      "journal-title": "Agric. Syst."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0630",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.eja.2022.126569",
+      "article-title": "Mixing process-based and data-driven approaches in yield prediction",
+      "volume": "139",
+      "author": "Maestrini",
+      "year": "2022",
+      "journal-title": "Eur. J. Agron."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0640",
+      "series-title": "AIAFS 2023-Artificial Intelligence for Agriculture and Food Systems",
+      "article-title": "Farm-gym: a modular reinforcement learning platform for stochastic agronomic games",
+      "author": "Maillard",
+      "year": "2023"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0650",
+      "series-title": "Growth Stages of Mono- and Dicotyledonous Plants= Entwicklungsstadien Mono-und Dikotyler Pflanzen= Estadios de las Plantas Mono-Y Dicotiled\u00f3neas= Stades Ph\u00e9nologiques des Mono-et Dicotyl\u00e9dones Cultiv\u00e9es",
+      "author": "Meier",
+      "year": "1997"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0660",
+      "doi-asserted-by": "crossref",
+      "first-page": "498",
+      "DOI": "10.3390/s22020498",
+      "article-title": "Toward the next generation of digitalization in agriculture based on digital twin paradigm",
+      "volume": "22",
+      "author": "Nasirahmadi",
+      "year": "2022",
+      "journal-title": "Sensors"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0670",
+      "doi-asserted-by": "crossref",
+      "first-page": "2119",
+      "DOI": "10.3390/rs13112119",
+      "article-title": "Digital ecosystems for developing digital twins of the Earth: the destination Earth case",
+      "volume": "13",
+      "author": "Nativi",
+      "year": "2021",
+      "journal-title": "Remote Sens."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0680",
+      "doi-asserted-by": "crossref",
+      "first-page": "831",
+      "DOI": "10.1080/0951192X.2022.2027014",
+      "article-title": "Digital twin in manufacturing: conceptual framework and case studies",
+      "volume": "35",
+      "author": "Onaji",
+      "year": "2022",
+      "journal-title": "Int. J. Comput. Integr. Manuf."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0690",
+      "series-title": "ICLR Workshop Modeling Oceans and Climate Change",
+      "article-title": "Cropgym: a reinforcement learning environment for crop management",
+      "author": "Overweg",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0700",
+      "series-title": "Information and Communication Technologies for Agriculture\u2014Theme III: Decision",
+      "first-page": "3",
+      "article-title": "Agricultural information model",
+      "author": "Palma",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0710",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compind.2023.103884",
+      "article-title": "Reinforcement learning based trustworthy recommendation model for digital twin-driven decision-support in manufacturing systems",
+      "volume": "148",
+      "author": "Pires",
+      "year": "2023",
+      "journal-title": "Comput. Ind."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0720",
+      "doi-asserted-by": "crossref",
+      "first-page": "217",
+      "DOI": "10.5194/soil-7-217-2021",
+      "article-title": "Soilgrids 2.0: producing soil information for the globe with quantified spatial uncertainty",
+      "volume": "7",
+      "author": "Poggio",
+      "year": "2021",
+      "journal-title": "Soil"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0730",
+      "author": "Poveda-Villalon"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0740",
+      "doi-asserted-by": "crossref",
+      "first-page": "e8",
+      "DOI": "10.1017/eds.2024.6",
+      "article-title": "Domain adaptation with transfer learning for pasture digital twins",
+      "volume": "3",
+      "author": "Pylianidis",
+      "year": "2024",
+      "journal-title": "Environ. Data Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0750",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2020.105942",
+      "article-title": "Introducing digital twins to agriculture",
+      "volume": "184",
+      "author": "Pylianidis",
+      "year": "2021",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0760",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envsoft.2021.105274",
+      "article-title": "Simulation-assisted machine learning for operational digital twins",
+      "volume": "148",
+      "author": "Pylianidis",
+      "year": "2022",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0770",
+      "doi-asserted-by": "crossref",
+      "first-page": "300",
+      "DOI": "10.1111/j.1365-2338.2007.01125.x",
+      "article-title": "A-scab (apple-scab), a simulation model for estimating risk of venturia inaequalis primary infections",
+      "volume": "37",
+      "author": "Rossi",
+      "year": "2007",
+      "journal-title": "EPPO Bull."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0780",
+      "doi-asserted-by": "crossref",
+      "first-page": "183",
+      "DOI": "10.1016/j.dcan.2022.02.004",
+      "article-title": "Building an interoperable space for smart agriculture",
+      "volume": "9",
+      "author": "Roussaki",
+      "year": "2023",
+      "journal-title": "Digit. Commun. Netw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0790",
+      "series-title": "Functional Stability Analysis of Numerical Algorithms",
+      "author": "Rowan",
+      "year": "1990"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0800",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/agronomy10020207",
+      "article-title": "From smart farming towards agriculture 5.0: a review on crop data management",
+      "volume": "10",
+      "author": "Saiz-Rubio",
+      "year": "2020",
+      "journal-title": "Agronomy"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0810",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2019.105171",
+      "article-title": "A semantic approach for timeseries data fusion",
+      "volume": "169",
+      "author": "Samourkasidis",
+      "year": "2020",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0820",
+      "doi-asserted-by": "crossref",
+      "first-page": "237",
+      "DOI": "10.1016/j.envsoft.2018.10.009",
+      "article-title": "A template framework for environmental timeseries data acquisition",
+      "volume": "117",
+      "author": "Samourkasidis",
+      "year": "2019",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0830",
+      "doi-asserted-by": "crossref",
+      "first-page": "25",
+      "DOI": "10.1016/j.eja.2018.01.006",
+      "article-title": "Towards improved calibration of crop models\u2013where are we now and where should we go?",
+      "volume": "94",
+      "author": "Seidel",
+      "year": "2018",
+      "journal-title": "Eur. J. Agron."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0840",
+      "doi-asserted-by": "crossref",
+      "first-page": "96",
+      "DOI": "10.1109/MIS.2006.62",
+      "article-title": "The semantic web revisited",
+      "volume": "21",
+      "author": "Shadbolt",
+      "year": "2006",
+      "journal-title": "IEEE Intell. Syst."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0850",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2022.107217",
+      "article-title": "Technological revolutions in smart farming: current trends, challenges & future directions",
+      "volume": "201",
+      "author": "Sharma",
+      "year": "2022",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0860",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3389/fmars.2023.1058837",
+      "article-title": "Future digital twins: emulating a highly complex marine biogeochemical model with machine learning to predict hypoxia",
+      "volume": "10",
+      "author": "Sk\u00e1kala",
+      "year": "2023",
+      "journal-title": "Front. Mar. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0870",
+      "unstructured": "M. Sporny, D. Longley, G. Kellogg, M. Lanthaler, N. Lindstr\u00f6m, 2014, Json-ld 1.0. W3C recommendation 16, 41."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0880",
+      "series-title": "Compendium of Apple and Pear Diseases and Pests",
+      "author": "Sutton",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0890",
+      "author": "Tao"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0900",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ecoinf.2023.102357",
+      "article-title": "Digital twin challenges in biodiversity modelling",
+      "volume": "78",
+      "author": "Trantas",
+      "year": "2023",
+      "journal-title": "Ecol. Inform."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0910",
+      "first-page": "11396",
+      "article-title": "Learning long-term crop management strategies with cyclesgym",
+      "volume": "35",
+      "author": "Turchetta",
+      "year": "2022",
+      "journal-title": "Adv. Neural Inf. Process. Syst."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0920",
+      "doi-asserted-by": "crossref",
+      "first-page": "16",
+      "DOI": "10.1038/s44183-023-00023-9",
+      "article-title": "Digital twins: a stepping stone to achieve ocean sustainability?",
+      "volume": "2",
+      "author": "Tzachor",
+      "year": "2023",
+      "journal-title": "npj Ocean Sustain."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0930",
+      "doi-asserted-by": "crossref",
+      "first-page": "159",
+      "DOI": "10.1080/13614570109516975",
+      "article-title": "Syntactic and semantic interoperability: new approaches to knowledge and the semantic web",
+      "volume": "7",
+      "author": "Veltman",
+      "year": "2001",
+      "journal-title": "New Rev. Inf. Netw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0940",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.agsy.2020.103046",
+      "article-title": "Digital twins in smart farming",
+      "volume": "189",
+      "author": "Verdouw",
+      "year": "2021",
+      "journal-title": "Agric. Syst."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0950",
+      "doi-asserted-by": "crossref",
+      "first-page": "577",
+      "DOI": "10.1016/j.envsoft.2008.09.009",
+      "article-title": "Modelling with knowledge: a review of emerging semantic approaches to environmental modelling",
+      "volume": "24",
+      "author": "Villa",
+      "year": "2009",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br1000",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1126/science.370.6512.16",
+      "article-title": "Europe builds \u2018digital twin'of earth to hone climate forecasts",
+      "volume": "370",
+      "author": "Voosen",
+      "year": "2020",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0970",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envsoft.2021.105206",
+      "article-title": "The chaos in calibrating crop models: lessons learned from a multi-model calibration exercise",
+      "volume": "145",
+      "author": "Wallach",
+      "year": "2021",
+      "journal-title": "Environ. Model. Softw."
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0980",
+      "doi-asserted-by": "crossref",
+      "first-page": "51",
+      "DOI": "10.1038/nature15743",
+      "article-title": "Managing nitrogen for sustainable development",
+      "volume": "528",
+      "author": "Zhang",
+      "year": "2015",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.atech.2025.101412_br0990",
+      "author": "Zippenfenig"
+    }
+  ],
+  "container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375525006434?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375525006434?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        12,
+        17
+      ]
+    ],
+    "date-time": "2025-12-17T10:23:35Z",
+    "timestamp": 1765967015000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375525006434"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        12
+      ]
+    ]
+  },
+  "references-count": 98,
+  "alternative-id": [
+    "S2772375525006434"
+  ],
+  "URL": "https://doi.org/10.1016/j.atech.2025.101412",
+  "relation": {},
+  "ISSN": [
+    "2772-3755"
+  ],
+  "issn-type": [
+    {
+      "value": "2772-3755",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Interoperable agricultural digital twins with reinforcement learning intelligence",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Smart Agricultural Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.atech.2025.101412",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "\u00a9 2025 The Author(s). Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "101412"
+}

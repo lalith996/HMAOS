@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "new_summary_metrics_recomputed_from_saved_decisions": true,
+  "evaluation_rows": 5091,
+  "methods_per_delay": 27,
+  "source_and_code_hashes_verified": true,
+  "soil_only_added_dates": 168,
+  "soil_only_added_measured_targets": 4,
+  "citation_audit": {
+    "Revised_Manuscript": {
+      "references": 28,
+      "citation_occurrences": 49,
+      "tables": 8,
+      "figures": 8
+    },
+    "Supplementary_Evidence": {
+      "references": 11,
+      "citation_occurrences": 11,
+      "tables": 12,
+      "figures": 11
+    }
+  },
+  "current_target_and_calibration_invariance": {
+    "calibration_only_fitting": true,
+    "current_target_invariance": true,
+    "past_only_used_records": true,
+    "original_input_hashes_unchanged": true,
+    "new_architecture_advantage_tested": false
+  },
+  "independent_new_validation": false,
+  "scope": "Exploratory policy-proxy benchmark; no field efficacy, public release or acceptance certification."
+}

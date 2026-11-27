@@ -1,0 +1,31 @@
+{
+  "source_results": "verified_cea_results.json",
+  "figures": [
+    "fig01_architecture_hierarchy.png",
+    "fig02_toposequence_twin_physics.png",
+    "fig03_overall_benchmark_comparison.png",
+    "fig04_partition_and_regime_transfer.png",
+    "fig05_ablation_and_pareto_regret.png",
+    "fig06_closed_loop_zone_trajectories.png",
+    "fig07_lateral_coupling_and_public_audits.png",
+    "fig08_single_plot_diagnostic_and_guard.png",
+    "fig09_multicultivar_and_pareto_sensitivity.png",
+    "fig10_graphical_abstract.png",
+    "fig11_empirical_validation_and_robustness.png",
+    "fig12_multiyear_lirf_and_factorial.png"
+  ],
+  "figure_hashes": {
+    "fig01_architecture_hierarchy.png": "98336f2711c740335b6d7219b0c4feca5e98fcaa5bf9e7ebb3f80caf1c17ff1c",
+    "fig02_toposequence_twin_physics.png": "3b0b871b9ad8f1a7cfc4f1af8c5ef07ef5b752c62a1dfde0e5b7290d376de3fb",
+    "fig03_overall_benchmark_comparison.png": "b69841a20fdb7449129bfd8df443dd2b8b05f887ded4207f6500eba7cf69448e",
+    "fig04_partition_and_regime_transfer.png": "a0ce1764e7a32074df7c75c7d92236a98d16172fdddafaee85fe3a0ed11cd796",
+    "fig05_ablation_and_pareto_regret.png": "4330cca748e2d239c0a6d7fe70333447985c9a7bf2a79279d4795e9168fd824b",
+    "fig06_closed_loop_zone_trajectories.png": "93f3856036c59ca9af659492d25100c4e5fe3969edd299845bbd462f206a7c60",
+    "fig07_lateral_coupling_and_public_audits.png": "b661a4d7be263f0a97ac5c5f0d01efaf840acec67fed6a2fa364b2a3f0f146ea",
+    "fig08_single_plot_diagnostic_and_guard.png": "0bd3814e38f19e484350fe868b43016f541ed8fa8036c79097a8ec631d2a6a55",
+    "fig09_multicultivar_and_pareto_sensitivity.png": "59c2da65671cd3421a4c128991b72bda04c42a46f3e371d5c5951bf04a3926f6",
+    "fig10_graphical_abstract.png": "9213297886f22ec7caecc37e9ed878ff3f73cb390756aacc6e298b93abde116d",
+    "fig11_empirical_validation_and_robustness.png": "78d1318b0a67bb5744f0794bbb3ae45b999916bd367edaae0707374dd2852ce1",
+    "fig12_multiyear_lirf_and_factorial.png": "da337024679b08d97e20b8582da0e81c3ed9173d0ca16f118d89223cc32e72c4"
+  }
+}

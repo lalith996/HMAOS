@@ -1,0 +1,10 @@
+{
+  "sha256": {
+    "geojson/2023_F013B4_CO_IRATE/2023_F013B4_CO_IRATE_Plot.geojson": "e294b18b45997b6e8df1780a7c0825242a0f38996f085b08005f16d10347a17b",
+    "geojson/2023_F013B4_CO_IRATE/2023_F013B4_CO_IRATE_SoilWaterContent.geojson": "7d2b6bee9eac4ab8d5ff4ce26af9e41181f6e3d2fbcfcad90a41d48dc8d84a40",
+    "geojson/2023_F013B4_CO_TILL/2023_F013B4_CO_TILL_Plot.geojson": "6c6eea6d55d33120d676d8ee487bbd39f81dfc493c168968b0f77ece24f3e1e2",
+    "geojson/2023_F013B4_CO_TILL/2023_F013B4_CO_TILL_SoilWaterContent.geojson": "dc16eb87797b7388425a5185682ec108d03351dde8e75ae7dcdcf6fd76b0952e"
+  },
+  "source_doi": "10.15482/USDA.ADC/33213621.v1",
+  "url": "https://ndownloader.figshare.com/files/67822329"
+}

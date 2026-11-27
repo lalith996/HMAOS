@@ -1,0 +1,13 @@
+{
+  "metrics_file": "verified_results.json",
+  "figures": [
+    "01_architecture.png",
+    "02_soil_profile.png",
+    "03_engine_dynamics.png",
+    "04_closed_loop.png",
+    "05_input_audit.png",
+    "06_legacy_negative_results.png",
+    "07_validation_gates.png"
+  ],
+  "generation_script_sha256": "b2ac39c752eff06b1f310cfbd7a2f04e58eb1989aeb861c3488a7f5b0daffdce"
+}

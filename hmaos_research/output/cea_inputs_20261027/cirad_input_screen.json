@@ -1,0 +1,344 @@
+{
+  "status": "NOT_ELIGIBLE_FOR_FULL_WATER_N_CROP_VALIDATION_YET",
+  "dataset_doi": "10.18167/DVN1/CHZ81W",
+  "management_records": 28,
+  "chemical_characterization_records": 62,
+  "amendment_amount_records": 196,
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "crops": {
+    "Lettuce": 10,
+    "Carrot": 9,
+    "Tomato": 9
+  },
+  "chemical_columns": [
+    "Year",
+    "Cycle",
+    "Crop",
+    "Fertilizer_type",
+    "Date_sampling",
+    "Ref_SN",
+    "DM",
+    "pH_H2O",
+    "N_Kjeld",
+    "N_tot",
+    "C_tot",
+    "P_tot",
+    "K_tot",
+    "Ca_tot",
+    "Mg_tot",
+    "Na_tot"
+  ],
+  "management_columns": [
+    "Year",
+    "Cycle",
+    "Crop",
+    "Date_sowing",
+    "Date_transplanting_or_thinning",
+    "OWP_application_date",
+    "SF_application_date",
+    "Date_chemical_complementation",
+    "Harvest_date",
+    "Cycle_duration",
+    "Tillage_start_date",
+    "Tillage_end_date"
+  ],
+  "missing_chemistry_cycles": [
+    "C4",
+    "C5"
+  ],
+  "blocking_findings": [
+    "No delivered irrigation dates or amounts in the downloaded management table.",
+    "No NH4/NO3 fractions or organic-material age in the downloaded chemistry table.",
+    "Cultivars Mongal tomato, Eden lettuce and Pamela+ carrot need compatible independently supported crop parameters.",
+    "Soil hydraulic profile, initial states and daily weather have not been acquired or aligned.",
+    "Chemical supplementation includes urea; these records are not evidence of certified organic management."
+  ],
+  "exposure": "Only management, fertilizer chemistry and amount tables read. No crop or soil outcome workbooks downloaded.",
+  "input_readme": {
+    "management": [
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "Column names",
+        "Description",
+        "Values / unit"
+      ],
+      [
+        null,
+        "Year",
+        "Year of the cropping cycle. Each cropping cycle is composed of 1) one tomato crop, 2) one lettuce crop, 3) one carrot crop, and ends with a soil sampling. Rem: there was no tomato crop in cycle 1.",
+        "Year"
+      ],
+      [
+        null,
+        "Cycle",
+        "Cropping cycle number.",
+        "List : \nC1; C2; C3; C4; C5; C6; C7; C8; C9; C10"
+      ],
+      [
+        null,
+        "Crop",
+        "The crop whose management is described in the following columns. Rem: the cultivar names for the tomato, lettuce and carrot crops are Mongal, Eden and Pamela +, respectively. ",
+        "List:\nTomato; Lettuce; Carrot"
+      ],
+      [
+        null,
+        "Date_sowing",
+        "Date of the seeds sowing. The lettuce and tomato plants are sown in a nursery before being transplanted to the experimental plots (25 days after sowing). The sowing of carrots is done directly within the plots.",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "Date_transplanting_or_thinning",
+        "Date of transplanting for the lettuce and tomato plants, from the nursery to the experimental plots (25 days after sowing). Date of thinning for the carrot plants, performed one month after direct seeding, to adjust spacing between carrots to 5\u201310 cm. ",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "OWP_application_date",
+        "Date of application of organic waste products (OWP) to provide 100 % of the P needs. The organic treatments are applied three to five days before the lettuce and tomato plantlets were transplanted or the carrot seeds were sown. ",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "SF_application_date",
+        "Date of application of synthetic fertilizer (SF - NPK 10-10-20) to provide 100 % of the P needs. All of the crop P requirements are applied (NPK form) just after the lettuce or tomato plants are transplanted and the carrots are thinned. ",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "Date_chemical_complementation",
+        "The gap between the crop needs in N and K and the N and K provided by OWP and SF is filled by a supplement of N with urea and K with potassium sulphate, applied in the middle of the crop cycle. ",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "Harvest_date",
+        "Date corresponding to the last day of harvest. The harvesting of the lettuces and carrots takes one or two days. The harvesting of tomatoes is spread over 5 harvests (one harvest per week, spread over one to four days). ",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "Cycle_duration",
+        "Duration of the crop cycle.",
+        "Number of days"
+      ],
+      [
+        null,
+        "Tillage_start_date",
+        "Before every crop, a shallow manual tillage (taking 2-3 days)  and levelling of the plots (on average 4 days) is performed.",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "Tillage_end_date",
+        null,
+        "Date (dd/mm/yyyy)"
+      ]
+    ],
+    "fertilization": [
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "SHEET 1 - data_CHEM_PROPERTIES",
+        null,
+        null
+      ],
+      [
+        null,
+        "Column names",
+        "Description",
+        "Values / unit"
+      ],
+      [
+        null,
+        "Year",
+        "Year of the cropping cycle that the organic waste product (OWP) or synthetic fertilizer belongs to. Each cropping cycle is composed of 1) one tomato crop, 2) one lettuce crop, 3) one carrot crop, and ends with a soil sampling. Rem: there was no tomato crop in cycle 1.",
+        "Year"
+      ],
+      [
+        null,
+        "Cycle",
+        "Cropping cycle number corresponding to the OWP sampling. No samples were taken for C4 and C5.",
+        "List : \nC1; C2; C3; C6; C7; C8; C9; C10"
+      ],
+      [
+        null,
+        "Crop",
+        "Crop for which the fertilizer was used. The \"All\" Category is used for the synthetic fertilizer, used on different crops.",
+        "List :\nLettuce; Carrot; Tomato; All"
+      ],
+      [
+        null,
+        "Fertilizer_type",
+        "The fertilizer type. SF - synthetic fertilizer.",
+        "List :\nSewage_Sludge; Poultry_Litter; Digestate; SF_K_Sulfate; SF_NPK_10_10_20; SF_Urea"
+      ],
+      [
+        null,
+        "Date_sampling",
+        "Date of the OWP sampling.",
+        "Date (dd/mm/yyyy)"
+      ],
+      [
+        null,
+        "Ref_SN",
+        "Reference of the OWP sample in the IRD-IESOL lab in  Senegal.",
+        "Code starting with a \"SN\""
+      ],
+      [
+        null,
+        "DM",
+        "Percentage of dry matter, calculated using the ratio between dry weight and fresh weight, after drying to a constant weight at 65\u00b0C is achieved.",
+        "%"
+      ],
+      [
+        null,
+        "pH_H2O",
+        "pH of OWP in a\u00a0 1/2.5 volume [OWP/distilled water] mixture measured by glass electrode.",
+        "Not required"
+      ],
+      [
+        null,
+        "N_Kjeld",
+        "Kjeldal Nitrogen: Mineralization by digestion in concentrated sulfuric acid and salicylic acid, with a selenium-based catalyst. Ammonium ions are measured by colorimetry using an AA3 Seal Analytical AutoAnalyzer (Berthelot reaction).",
+        "g/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "N_tot",
+        "Total nitrogen : determination is based on combustion of the sample under oxygen at 900\u00b0C, with quantitative conversion of the released nitrogen compounds to N\u2082 via oxidation and reduction tubes, using a Thermo elemental analyzer (Dumas method).",
+        "g/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "C_tot",
+        "Total carbon: determination is based on combustion of the sample under oxygen at 900\u00b0C, with quantitative conversion of the released carbon compounds to CO\u2082 via oxidation and reduction tubes, using a Thermo elemental analyzer (Dumas method).",
+        "g/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "P_tot",
+        "Total phosphorus, was determined after a hot digestion at 100\u00b0C, with nitric acid 2%  for three hours in mineralizer, by colorimetry using an AA3 Seal Analytical AutoAnalyzer (Murphy and Riley method).",
+        "mg/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "K_tot",
+        "Total Potassium content, was determined after a hot digestion at 100\u00b0C, with nitric acid 2% for three hours in a mineralizer, using a MP-AES Agilent (microwave plasma atomic emission spectrometer). Rem: <QL = below quantification limit",
+        "mg/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "Ca_tot",
+        "Total Calcium content, was determined after a hot digestion at 100\u00b0C, with nitric acid 2% for three hours in a mineralizer, using a MP-AES Agilent (microwave plasma atomic emission spectrometer). Rem: <QL = below quantification limit",
+        "mg/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "Mg_tot",
+        "Total Magnesium content, was determined after a hot digestion at 100\u00b0C, with nitric acid 2% for three hours in a mineralizer, using a MP-AES Agilent (microwave plasma atomic emission spectrometer). Rem: <QL = below quantification limit",
+        "mg/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        "Na_tot",
+        "Total Sodium content, was determined after a hot digestion at 100\u00b0C, with nitric acid 2% for three hours in a mineralizer, using a MP-AES Agilent (microwave plasma atomic emission spectrometer). Rem: <QL = below quantification limit",
+        "mg/kg of dry matter (60\u00b0C)"
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "SHEET 2 - data_AMOUNT",
+        null,
+        null
+      ],
+      [
+        null,
+        "Column names",
+        "Description",
+        "Values / unit"
+      ],
+      [
+        null,
+        "Year",
+        "Year of the cropping cycle. Each cropping cycle is composed of 1) one tomato crop, 2) one lettuce crop, 3) one carrot crop, and ends with a soil sampling. Rem: there was no tomato crop in cycle 1.",
+        "Year"
+      ],
+      [
+        null,
+        "Cycle",
+        "Cropping cycle number.",
+        "List : \nC1; C2; C3; C4; C5; C6; C7; C8; C9; C10"
+      ],
+      [
+        null,
+        "Crop ",
+        "Crop for which the fertilizer was used.",
+        "List :\nLettuce; Carrot; Tomato;"
+      ],
+      [
+        null,
+        "Fertilizer_type",
+        "The fertilizer type of the treatment.",
+        "List :\nSewage_Sludge; Poultry_Litter; Digestate; Synthetic_fertilizer"
+      ],
+      [
+        null,
+        "Treatment",
+        "Fertilization treatments. Acronyms: SS - Sewage sludge ; PL - Poultry litter; D - Digestate; SF - Synthetic fertilizer;  \"100\" corresponds to the dose required to cover 100% of the crop's needs; \"200\" is double the dose.",
+        "List :\nSS100; SS200; PL100; PL200; D100; D200; \nSF100"
+      ],
+      [
+        null,
+        "Amount_applied_OWP",
+        "Amount of organic waste product applied on the plots. The quantity is applied on the cropping beds (48 m2), and not on the entire plot (64 m2).",
+        "T raw matter / ha"
+      ],
+      [
+        null,
+        "Amount_applied_chem_10_10_20",
+        "Amount of synthetic fertilizer  applied on the plots, in the form of NPK 10-10-20. The quantity is applied on the cropping beds (48 m2), and not on the entire plot (64 m2).",
+        "Kg raw matter / ha"
+      ],
+      [
+        null,
+        "Amount_applied_chem_urea",
+        "Amount of synthetic fertilizer  applied on the plots, in the form of Urea. The quantity is applied on the cropping beds (48 m2), and not on the entire plot (64 m2).",
+        "Kg raw matter / ha"
+      ],
+      [
+        null,
+        "Amount_applied_chem_K2SO4",
+        "Amount of synthetic fertilizer  applied on the plots, in the form of potassium sulfate. The quantity is applied on the cropping beds (48 m2), and not on the entire plot (64 m2).",
+        "Kg raw matter / ha"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,771 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        17
+      ]
+    ],
+    "date-time": "2026-10-17T21:24:39Z",
+    "timestamp": 1792272279455,
+    "version": "4.4.0"
+  },
+  "reference-count": 49,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2026-08-01T00:00:00Z",
+        "timestamp": 1785542400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2026-08-01T00:00:00Z",
+        "timestamp": 1785542400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            2
+          ]
+        ],
+        "date-time": "2026-05-02T00:00:00Z",
+        "timestamp": 1777680000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/100005825",
+      "name": "National Institute of Food and Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "SC- 1700644"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "SC- 1700644"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100005825",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100005825",
+      "name": "National Institute of Food and Agriculture",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2020-67021-32461"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2020-67021-32461"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100005825",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.atech.2026.102178",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        5,
+        2
+      ]
+    ],
+    "date-time": "2026-05-02T23:00:05Z",
+    "timestamp": 1777762805000
+  },
+  "page": "102178",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "special_numbering": "C",
+  "title": [
+    "Transferable field-scale daily soil moisture forecasting in cotton with a minimal-input LSTM for irrigation scheduling"
+  ],
+  "prefix": "10.1016",
+  "volume": "14",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-2420-5898",
+      "authenticated-orcid": false,
+      "given": "Qiong",
+      "family": "Su",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8222-0346",
+      "authenticated-orcid": false,
+      "given": "Yun",
+      "family": "Lin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Glen C.",
+      "family": "Rains",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Javad Mohammadpour",
+      "family": "Velni",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0001",
+      "series-title": "Irrigation Engineering: Principles, Processes, Procedures, Design, and Management",
+      "author": "Singh",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0002",
+      "doi-asserted-by": "crossref",
+      "first-page": "166",
+      "DOI": "10.1109/TIM.2013.2276487",
+      "article-title": "Automated irrigation system using a wireless sensor network and GPRs module",
+      "volume": "63",
+      "author": "Guti\u00e9rrez",
+      "year": "2014",
+      "journal-title": "IEEE Trans. Instrum. Meas."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0003",
+      "series-title": "Irrigate-IQ Precision Irrigation Solution",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0004",
+      "doi-asserted-by": "crossref",
+      "first-page": "122",
+      "DOI": "10.1016/j.advwatres.2016.10.007",
+      "article-title": "Using machine learning to produce near surface soil moisture estimates from deeper in situ records at us climate reference network (USCRN) locations: analysis and applications to AMSR-E satellite validation",
+      "volume": "98",
+      "author": "Coopersmith",
+      "year": "2016",
+      "journal-title": "Adv. Water Resour."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0005",
+      "article-title": "Deepqc: a deep learning system for automatic quality control of in-situ soil moisture sensor time series data",
+      "volume": "8",
+      "author": "Bandaru",
+      "year": "2024",
+      "journal-title": "Smart Agric. Technol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0006",
+      "doi-asserted-by": "crossref",
+      "first-page": "2388",
+      "DOI": "10.3390/w17162388",
+      "article-title": "Approaches for assessment of soil moisture with conventional methods, remote sensing, uav, and machine learning methods-a review",
+      "volume": "17",
+      "author": "Haokip",
+      "year": "2025",
+      "journal-title": "Water"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0007",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1029/2020WR029249",
+      "article-title": "Regionalizing root-zone soil moisture estimates from esa cci soil water index using machine learning and information on soil, vegetation, and climate",
+      "volume": "57",
+      "author": "Grillakis",
+      "year": "2021",
+      "journal-title": "Water Resour. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0008",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compag.2023.107673",
+      "article-title": "A framework for estimating all-weather fine resolution soil moisture from the integration of physics-based and machine learning-based algorithms",
+      "volume": "206",
+      "author": "Leng",
+      "year": "2023",
+      "journal-title": "Comput. Electron. Agric."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0009",
+      "first-page": "14",
+      "article-title": "Global soil moisture data derived through machine learning trained with in-situ measurements",
+      "volume": "8",
+      "author": "Sungmin",
+      "year": "2021",
+      "journal-title": "Sci. Data"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "1638",
+      "DOI": "10.3390/w17111638",
+      "article-title": "An overview of machine-learning methods for soil moisture estimation",
+      "volume": "17",
+      "author": "Taheri",
+      "year": "2025",
+      "journal-title": "Water"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0011",
+      "doi-asserted-by": "crossref",
+      "first-page": "917",
+      "DOI": "10.5194/hess-28-917-2024",
+      "article-title": "A comprehensive study of deep learning for soil moisture prediction",
+      "volume": "28",
+      "author": "Wang",
+      "year": "2024",
+      "journal-title": "Hydrol. Earth Syst. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0012",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1038/s41597-023-02011-7",
+      "article-title": "Global long term daily 1\u2009km surface soil moisture dataset with physics informed machine learning",
+      "volume": "10",
+      "author": "Han",
+      "year": "2023",
+      "journal-title": "Sci. Data"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0013",
+      "first-page": "1",
+      "article-title": "A virtual soil moisture sensor for smart farming using deep learning",
+      "volume": "71",
+      "author": "Patrizi",
+      "year": "2022",
+      "journal-title": "IEEE Trans. Instrum. Meas."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0014",
+      "doi-asserted-by": "crossref",
+      "first-page": "989",
+      "DOI": "10.1002/saj2.20193",
+      "article-title": "Predicting soil moisture content over partially vegetation covered surfaces from hyperspectral data with deep learning",
+      "volume": "85",
+      "author": "Zhang",
+      "year": "2021",
+      "journal-title": "Soil Sci. Soc. Am. J."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "5267",
+      "DOI": "10.5194/essd-14-5267-2022",
+      "article-title": "A 1 km daily soil moisture dataset over china using in situ measurement and machine learning",
+      "volume": "14",
+      "author": "Li",
+      "year": "2022",
+      "journal-title": "Earth Syst. Sci. Data."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0016",
+      "article-title": "High-resolution European daily soil moisture derived with machine learning (2003-2020)",
+      "volume": "9",
+      "author": "Sungmin",
+      "year": "2022",
+      "journal-title": "Sci. Data."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0017",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1029/2024WR038271",
+      "article-title": "Cascaded machine learning of soil moisture and salinity prediction in estuarine wetlands based on in situ internet of things monitoring",
+      "volume": "61",
+      "author": "Song",
+      "year": "2025",
+      "journal-title": "Water Resour. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0018",
+      "first-page": "1",
+      "article-title": "Spatial soil moisture prediction from in situ data upscaled to landsat footprint: assessing area of applicability of machine learning models",
+      "volume": "63",
+      "author": "Yu",
+      "year": "2025",
+      "journal-title": "IEEE Trans. Geosci. Remote Sens."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0019",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.advwatres.2025.104976",
+      "article-title": "Field-scale soil moisture dynamics predicted by deep learning",
+      "volume": "201",
+      "author": "Bakhshian",
+      "year": "2025",
+      "journal-title": "Adv. Water Resour."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0020",
+      "series-title": "Proceedings of the 8th IFAC Conference on Sensing, Control and Automation Technologies for Agriculture, Davis, CA, USA, August 27-29",
+      "first-page": "2025",
+      "article-title": "Soil moisture prediction using LSTM and ensemble learning methods",
+      "author": "Kandamali",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0021",
+      "doi-asserted-by": "crossref",
+      "first-page": "260",
+      "DOI": "10.3390/agriengineering7080260",
+      "article-title": "Hybrid lstm method for multistep soil moisture prediction using historical soil moisture and weather data",
+      "volume": "7",
+      "author": "Kandamali",
+      "year": "2025",
+      "journal-title": "AgriEngineering"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0022",
+      "doi-asserted-by": "crossref",
+      "first-page": "9159",
+      "DOI": "10.3390/app15169159",
+      "article-title": "Long-term cotton node count prediction using feature selection, data augmentation, and multivariate time-series forecasting",
+      "volume": "15",
+      "author": "Thesma",
+      "year": "2025",
+      "journal-title": "Appl. Sci."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0023",
+      "series-title": "Daymet: Daily Surface Weather Data on a 1-km Grid for North America, Version 4 r1 (version 4.1)",
+      "author": "Thornton",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0024",
+      "series-title": "Proceedings of the 2020 28th National Conference with International Participation (TELECOM), 29-30 Oct. 2020",
+      "first-page": "61",
+      "article-title": "Lookback period, epochs and hidden states effect on time series prediction using a LSTM based neural network",
+      "author": "Koparanov",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0025",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1029/2023WR035194",
+      "article-title": "A deep learning approach based on physical constraints for predicting soil moisture in unsaturated zones",
+      "volume": "59",
+      "author": "Wang",
+      "year": "2023",
+      "journal-title": "Water Resour. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0026",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3389/frwa.2022.927113",
+      "article-title": "Training machine learning with physics-based simulations to predict 2d soil moisture fields in a changing climate",
+      "volume": "4",
+      "author": "Leonarduzzi",
+      "year": "2022",
+      "journal-title": "Front. Water."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0027",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jhydrol.2022.128618",
+      "article-title": "Enhancing predictive skills in physically-consistent way: physics informed machine learning for hydrological processes",
+      "volume": "615",
+      "author": "Bhasme",
+      "year": "2022",
+      "journal-title": "J. Hydrol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0028",
+      "article-title": "Optimised extreme gradient boosting model for short term electric load demand forecasting of regional grid system",
+      "volume": "12",
+      "author": "Zhao",
+      "year": "2022",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0029",
+      "article-title": "On the assessment of surface heat flux and evaporation using large-scale parameters",
+      "volume": "100",
+      "author": "Priestley",
+      "year": "1972",
+      "journal-title": "MWRv"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0030",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1029/2022WR033198",
+      "article-title": "Calibration-free priestley-taylor method for reference evapotranspiration estimation",
+      "volume": "59",
+      "author": "Su",
+      "year": "2023",
+      "journal-title": "Water Resour. Res."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0031",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.agwat.2022.107979",
+      "article-title": "Improved reference evapotranspiration methods for regional irrigation water demand estimation",
+      "volume": "274",
+      "author": "Su",
+      "year": "2022",
+      "journal-title": "Agric. Water Manage."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0032",
+      "series-title": "Global Scale Monthly Priestley-Taylor (PT) Coefficients for Reference Evapotranspiration (ETo) Estimation",
+      "author": "Su",
+      "year": "2023"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0033",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jhydrol.2020.125840",
+      "article-title": "Root zone soil moisture estimation with random forest",
+      "volume": "593",
+      "author": "Carranza",
+      "year": "2021",
+      "journal-title": "J. Hydrol."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0034",
+      "doi-asserted-by": "crossref",
+      "first-page": "5",
+      "DOI": "10.1023/A:1010933404324",
+      "article-title": "Random forests",
+      "volume": "45",
+      "author": "Breiman",
+      "year": "2001",
+      "journal-title": "Mach. Learn."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "273",
+      "DOI": "10.1023/A:1022627411411",
+      "article-title": "Support-vector networks",
+      "volume": "20",
+      "author": "Cortes",
+      "year": "1995",
+      "journal-title": "Mach. Learn."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0036",
+      "doi-asserted-by": "crossref",
+      "first-page": "1033",
+      "DOI": "10.1111/j.1752-1688.2006.tb04512.x",
+      "article-title": "Soil moisture prediction using support vector machines",
+      "volume": "42",
+      "author": "Gill",
+      "year": "2006",
+      "journal-title": "JAWRA J. Am. Water Resour. Assoc."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0037",
+      "series-title": "Proceedings of the Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, San Francisco, California, USA",
+      "first-page": "785",
+      "article-title": "Xgboost: a scalable tree boosting system",
+      "author": "Chen",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0038",
+      "series-title": "Proceedings of the 2014 IEEE 3rd International Conference on Cloud Computing and Intelligence Systems, 27-29 Nov. 2014",
+      "first-page": "400",
+      "article-title": "Prediction of soil moisture based on extreme learning machine for an apple orchard",
+      "author": "Yue",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0039",
+      "doi-asserted-by": "crossref",
+      "first-page": "1735",
+      "DOI": "10.1162/neco.1997.9.8.1735",
+      "article-title": "Long short-term memory",
+      "volume": "9",
+      "author": "Hochreiter",
+      "year": "1997",
+      "journal-title": "Neural Comput."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0040",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3389/frai.2021.636234",
+      "article-title": "Assessment of a spatiotemporal deep learning approach for soil moisture prediction and filling the gaps in between soil moisture observations",
+      "volume": "4",
+      "author": "ElSaadani",
+      "year": "2021",
+      "journal-title": "Front. Artif. Intell."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0041",
+      "unstructured": "J.B. Diederik P. Kingma, Adam: a method for stochastic optimization, arXiv. 1412.6980 (2017). https://doi.org/10.48550/arXiv.1412.6980."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0042",
+      "doi-asserted-by": "crossref",
+      "first-page": "1345",
+      "DOI": "10.1109/TKDE.2009.191",
+      "article-title": "A survey on transfer learning",
+      "volume": "22",
+      "author": "Pan",
+      "year": "2010",
+      "journal-title": "IEEE Trans. Knowl. Data Eng."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0043",
+      "doi-asserted-by": "crossref",
+      "first-page": "43",
+      "DOI": "10.1109/JPROC.2020.3004555",
+      "article-title": "A comprehensive survey on transfer learning",
+      "volume": "109",
+      "author": "Zhuang",
+      "year": "2021",
+      "journal-title": "Proc. IEEE"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0044",
+      "first-page": "1997",
+      "article-title": "Evaluating time series forecasting models: an empirical study on performance estimation methods",
+      "volume": "109",
+      "author": "Cerqueira",
+      "year": "2020",
+      "journal-title": "MLear"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "68",
+      "DOI": "10.1080/01621459.1951.10500769",
+      "article-title": "The Kolmogorov-Smirnov test for goodness of fit",
+      "volume": "46",
+      "author": "Massey",
+      "year": "1951",
+      "journal-title": "J. Am. Stat. Assoc."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0046",
+      "series-title": "Proceedings of Osdi'16: 12th Usenix Symposium on Operating Systems Design and Implementation",
+      "first-page": "265",
+      "article-title": "Tensorflow: a system for large-scale machine learning",
+      "author": "Abadi",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0047",
+      "series-title": "Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (ACL). 1",
+      "first-page": "328",
+      "article-title": "Universal language model fine-tuning for text classification",
+      "author": "Howard",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0048",
+      "article-title": "Enhancing soil water prediction in arid climates using multipredictor machine-learning models and shap-based interpretability",
+      "volume": "152",
+      "author": "Alsumaiei",
+      "year": "2026",
+      "journal-title": "J. Irrigat. Drain. Eng."
+    },
+    {
+      "key": "10.1016/j.atech.2026.102178_bib0049",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1061/JCCEE5.CPENG-7139",
+      "article-title": "Quantifying irrigation water demand through optimized daily vapor pressure deficit forecasting using LSTM and metaheuristic algorithms",
+      "volume": "40",
+      "author": "Alsumaiei",
+      "year": "2026",
+      "journal-title": "J. Comput. Civ. Eng."
+    }
+  ],
+  "container-title": [
+    "Smart Agricultural Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375526003989?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2772375526003989?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        2
+      ]
+    ],
+    "date-time": "2026-09-02T16:36:35Z",
+    "timestamp": 1788366995000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375526003989"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "references-count": 49,
+  "alternative-id": [
+    "S2772375526003989"
+  ],
+  "URL": "https://doi.org/10.1016/j.atech.2026.102178",
+  "relation": {},
+  "ISSN": [
+    "2772-3755"
+  ],
+  "issn-type": [
+    {
+      "value": "2772-3755",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Transferable field-scale daily soil moisture forecasting in cotton with a minimal-input LSTM for irrigation scheduling",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Smart Agricultural Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.atech.2026.102178",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "102178"
+}

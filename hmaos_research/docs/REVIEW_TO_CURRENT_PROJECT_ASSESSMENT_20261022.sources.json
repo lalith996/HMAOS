@@ -1,0 +1,19 @@
+{
+  "assessment_date": "2026-10-22",
+  "review_sha256": "d9abe14aa5a203adec027f4a5126e440df1c4922f79b61387de2a256efbeb7c3",
+  "scope": "Read-only code/result assessment; no new scientific experiment, source modification or full-suite rerun",
+  "current_flux_freeze_verified": true,
+  "advisory_service_hash_matches_recorded_verification": true,
+  "source_sha256": {
+    "docs/REVIEW_TO_CURRENT_PROJECT_ASSESSMENT_20261022.md": "a6c6027cf7529dde87765844092eb71eb9e5adebabb15cc6c913c7a952d89908",
+    "src/hmaos/cotton_flux_evaluation.py": "a0d3c0d82a445850c1c9ac360c707e71b76371e817361587e6497085196592e9",
+    "tools/run_sat_flux.py": "4d587ba385176c76c0a340efc7d8c15a68b9c9c2e746c1cf8a8d9761ce0873fb",
+    "src/hmaos/cotton_advisory_service.py": "f6a4d2edd045bab6e62dce416de4d43aeb88e1fe88d5e0c22e076dccb67da784",
+    "src/hmaos/engine.py": "3e3c939aee0bf4b10e76b5ba11de5a7f76673dd491f88ad46dc970231d84cab5",
+    "output/sat_flux_20261022/reserved_report.json": "d7276d65617199c8ee08d91e5f6352f08fd86dc5fb14a859c2d64b41a357474e",
+    "output/sat_flux_20261022/independent_audit.json": "93a80ffbf0856687777a7fba68a5943e97035023187cea9b1871e5ff0905f851",
+    "output/sat_flux_20261022/service_verification.json": "c09b86a360aa8735c9a20e9492229ff0d3302b64869f10e79549a43b7712d8ef",
+    "results/profile_water/report.json": "c50a3ae6f1a249987cbf94aa36b4174f87b74ea614ba946d329a83210b455fa0",
+    "results/adaptive_repair/external_report.json": "dba3475098c5119dc1449957c0e3cd8bb9008e706da0d1bc66a3a838db3a4c48"
+  }
+}

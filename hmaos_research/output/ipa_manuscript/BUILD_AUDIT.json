@@ -1,0 +1,25 @@
+{
+  "reference_count": 24,
+  "citation_occurrences": 25,
+  "main_figures": 12,
+  "supplementary_figures": 6,
+  "main_tables": 12,
+  "appendix_tables": 3,
+  "algorithms": 5,
+  "source_hashes": {
+    "results/evidence_replay/report.json": "e4a2c98f6c0ae6d9317b3ee942e21bccceb49980974e233abf6dea7e5f91887e",
+    "results/selective_advice/report.json": "82da9919abaa4c754f43f39507a4f2c25cc1f37a0ad8161653f1cdb71a189cec",
+    "results/online_reliability/report.json": "2cf4bdee0d8f17729974c655016db895fbd6f7f100a83459db795a3a2d536dfe",
+    "results/soil_water_repair/report.json": "08f208d00a69cc73c65632ea50383f83ba2803ec64cdefaf5020e02ac5a982d7",
+    "results/bushland_maize/report.json": "29479b99ecd2b5412ad40a8964eff5b94f9376ad6f4bc4ea8d93b204b5adb261",
+    "results/external_retrieval/report.json": "b9850307916bc73f379103e741119585105724757e1afc7eddb85e1b378736d6",
+    "results/profile_water/report.json": "c50a3ae6f1a249987cbf94aa36b4174f87b74ea614ba946d329a83210b455fa0",
+    "results/replacement_site/report.json": "b8075be7ca9653f586aea5fb2e2d6b6097755fe57c5d72c1fda4b9738384a061",
+    "results/crop_repair/report.json": "a814747ab4f3c307a682023bd0ffab78732d88802da3aa79da58fe2533a595ff",
+    "results/adaptive_repair/external_report.json": "dba3475098c5119dc1449957c0e3cd8bb9008e706da0d1bc66a3a838db3a4c48",
+    "results/external_retrieval/case_scores.json": "b1e32b1af2fd72f94980f7edd100fbfae93cba96d838e9238983629b33e6bd41"
+  },
+  "manuscript_placeholders_remaining": false,
+  "source_reference_version": "local Git c1ae36e973a3409dba27ece50b914ca9e9f0a248",
+  "text_word_count": 7634
+}

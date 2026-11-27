@@ -1,0 +1,792 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          2
+        ]
+      ],
+      "date-time": "2026-09-02T17:16:33Z",
+      "timestamp": 1788369393347,
+      "version": "build-2803163510"
+    },
+    "reference-count": 49,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              1
+            ]
+          ],
+          "date-time": "2026-08-01T00:00:00Z",
+          "timestamp": 1785542400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              16
+            ]
+          ],
+          "date-time": "2026-07-16T00:00:00Z",
+          "timestamp": 1784160000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100014188",
+        "name": "Ministry of Science and ICT, South Korea",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "RS-2026\\u201325488481"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "RS-2026\\u201325488481"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100014188",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003725",
+        "name": "National Research Foundation of Korea",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100003725",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100003627",
+        "name": "Rural Development Administration",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "RS-2026\\u201325505860"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "RS-2026\\u201325505860"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100003627",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Smart Agricultural Technology"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.atech.2026.102400",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          16
+        ]
+      ],
+      "date-time": "2026-07-16T15:54:35Z",
+      "timestamp": 1784217275000
+    },
+    "page": "102400",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "special_numbering": "C",
+    "title": [
+      "An integrated computer vision and RAG-based decision support system for stage-specific environmental control in strawberry greenhouses"
+    ],
+    "prefix": "10.1016",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0003-6221-1313",
+        "authenticated-orcid": false,
+        "given": "So Jin",
+        "family": "Park",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chi-Won",
+        "family": "Choi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yu-Jin",
+        "family": "Jeon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hyein",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yea-Jin",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Min-Woo",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dae\u2011Hyun",
+        "family": "Jung",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0001",
+        "first-page": "82",
+        "article-title": "Enhanced plant disease detection using computer vision YOLOv11: pre-trained neural network model application",
+        "volume": "7",
+        "author": "Al Husaini",
+        "year": "2025",
+        "journal-title": "J. Comput. Netw. Archit. High Perform. Comput."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0022",
+        "article-title": "Modulating the strigolactone pathway to optimize tomato shoot branching for vertical farming",
+        "author": "Lee",
+        "year": "2025",
+        "journal-title": "J. Integr. Plant Biol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0031",
+        "doi-asserted-by": "crossref",
+        "first-page": "865",
+        "DOI": "10.1111/jipb.13602",
+        "article-title": "Environmentally adaptive reshaping of plant photomorphogenesis by karrikin and strigolactone signaling",
+        "volume": "66",
+        "author": "Park",
+        "year": "2024",
+        "journal-title": "J. Integr. Plant Biol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "611",
+        "DOI": "10.1002/ppp3.10475",
+        "article-title": "Opportunities and challenges for strawberry cultivation in urban food production systems",
+        "volume": "6",
+        "author": "Kouloumprouka Zacharaki",
+        "year": "2024",
+        "journal-title": "Plants People Planet"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0027",
+        "doi-asserted-by": "crossref",
+        "first-page": "135",
+        "DOI": "10.1080/14620316.2020.1808086",
+        "article-title": "A review of productivity in strawberries: marketable yield has a linear, but inconsistent relationship with total yield, and cannot be predicted from total yield",
+        "volume": "96",
+        "author": "Menzel",
+        "year": "2021",
+        "journal-title": "J. Hortic. Sci. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0039",
+        "article-title": "Effects of elevated CO2 and temperature on yield and fruit quality of strawberry (Fragaria\u202f\u00d7\u202fananassa Duch.) at two levels of nitrogen application",
+        "volume": "7",
+        "author": "Sun",
+        "year": "2012",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0041",
+        "doi-asserted-by": "crossref",
+        "first-page": "183",
+        "DOI": "10.1016/S0304-4238(99)00143-0",
+        "article-title": "Temperatures after bloom affect plant growth and fruit quality of strawberry",
+        "volume": "85",
+        "author": "Wang",
+        "year": "2000",
+        "journal-title": "Sci. Hortic."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0033",
+        "series-title": "Rural Development Administration & Chungnam Agricultural Research & Extension Services",
+        "article-title": "Seolhyang: strawberry high-quality high-yield cultivation manual (978-89-480-2016-8)",
+        "year": "2013"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0018",
+        "doi-asserted-by": "crossref",
+        "first-page": "337",
+        "DOI": "10.1007/s13580-023-00559-2",
+        "article-title": "Classification of strawberry ripeness stages using machine learning algorithms and colour spaces",
+        "volume": "65",
+        "author": "Karki",
+        "year": "2024",
+        "journal-title": "Hortic. Environ. Biotechnol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0007",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41598-025-97168-z",
+        "article-title": "SmartBerry for AI-based growth stage classification and precision nutrition management in strawberry cultivation",
+        "volume": "15",
+        "author": "Darlan",
+        "year": "2025",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0024",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fpls.2024.1491706",
+        "article-title": "SGSNet: a lightweight deep learning model for strawberry growth stage detection",
+        "volume": "15",
+        "author": "Li",
+        "year": "2024",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0006",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1145/3386089",
+        "article-title": "Ordinary user experiences at work: a study of greenhouse growers",
+        "volume": "27",
+        "author": "Clemmensen",
+        "year": "2020",
+        "journal-title": "ACM Trans. Comput.-Hum. Interact."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0016",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1371/journal.pone.0292971",
+        "article-title": "Smart greenhouse construction and irrigation control system for optimal Brassica juncea development",
+        "volume": "18",
+        "author": "Huynh",
+        "year": "2023",
+        "journal-title": "PLoS One"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0038",
+        "doi-asserted-by": "crossref",
+        "first-page": "55",
+        "DOI": "10.1007/s44327-025-00096-w",
+        "article-title": "Smart greenhouse farming: a review towards near zero energy consumption",
+        "volume": "2",
+        "author": "Soussi",
+        "year": "2025",
+        "journal-title": "Discov. Cities"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0017",
+        "doi-asserted-by": "crossref",
+        "first-page": "235",
+        "DOI": "10.1016/S1161-0301(02)00107-7",
+        "article-title": "The DSSAT cropping system model",
+        "volume": "18",
+        "author": "Jones",
+        "year": "2003",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0014",
+        "doi-asserted-by": "crossref",
+        "first-page": "133",
+        "DOI": "10.1016/j.compag.2010.05.009",
+        "article-title": "Decision support system for greenhouse seedling production",
+        "volume": "73",
+        "author": "Gupta",
+        "year": "2010",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0036",
+        "doi-asserted-by": "crossref",
+        "first-page": "144",
+        "DOI": "10.1016/j.agsy.2015.06.009",
+        "article-title": "Support system for decision making in the management of the greenhouse environment based on a growth model for sweet pepper",
+        "volume": "139",
+        "author": "S\u00e1nchez-Molina",
+        "year": "2015",
+        "journal-title": "Agric. Syst."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0012",
+        "doi-asserted-by": "crossref",
+        "first-page": "1712",
+        "DOI": "10.3390/agriculture15151712",
+        "article-title": "Cotton leaf disease detection using LLM-synthetic data and DEMM-YOLO model",
+        "volume": "15",
+        "author": "Gao",
+        "year": "2025",
+        "journal-title": "Agriculture"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0013",
+        "series-title": "Third International Conference on Digital Technologies, Optics, and Materials Science (DTIEE 2024)",
+        "article-title": "Decision support in a smart greenhouse using large language model with retrieval augmented generation",
+        "author": "Glukhikh",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0021",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.108924",
+        "article-title": "AI for crop production \u2013 where can large language models (LLMs) provide substantial value?",
+        "volume": "221",
+        "author": "Kuska",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0048",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109824",
+        "article-title": "Potato disease detection and prevention using multimodal AI and large language model",
+        "volume": "229",
+        "author": "Zhu",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0032",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108168",
+        "article-title": "GPT-aided diagnosis on agricultural image based on a new light YOLOPC",
+        "volume": "213",
+        "author": "Qing",
+        "year": "2023",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0042",
+        "article-title": "A large language model for multimodal identification of crop diseases and pests",
+        "volume": "15",
+        "author": "Wang",
+        "year": "2025",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0045",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3389/fpls.2024.1434968",
+        "article-title": "MS-YOLOv8: multi-scale adaptive recognition and counting model for peanut seedlings under salt-alkali stress from remote sensing",
+        "volume": "15",
+        "author": "Zhang",
+        "year": "2024",
+        "journal-title": "Front. Plant Sci."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0034",
+        "series-title": "Roboflow: Computer Vision Dataset Management and Annotation Tool",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0008",
+        "series-title": "2009 IEEE Conference on Computer Vision and Pattern Recognition",
+        "article-title": "ImageNet: a large-scale hierarchical image database",
+        "author": "Deng",
+        "year": "2009"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0025",
+        "series-title": "2021 International Conference on Disruptive Technologies for Multi-disciplinary Research and Applications (CENTCON)",
+        "article-title": "A comparison between VGG16, VGG19 and ResNet50 architecture frameworks for image classification",
+        "author": "Mascarenhas",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0043",
+        "series-title": "2017 2nd International Conference on Image, Vision and Computing (ICIVC)",
+        "article-title": "Inception-v3 for flower classification",
+        "author": "Xia",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0049",
+        "series-title": "2017 IEEE International Conference on Image Processing (ICIP)",
+        "article-title": "DenseNet for dense flow",
+        "author": "Zhu",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0009",
+        "doi-asserted-by": "crossref",
+        "first-page": "2249",
+        "DOI": "10.32604/csse.2023.032231",
+        "article-title": "EfficientNetV2 model for plant disease classification and pest recognition",
+        "volume": "45",
+        "author": "Devi",
+        "year": "2023",
+        "journal-title": "Comput. Syst. Sci. Eng."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0023",
+        "first-page": "9459",
+        "article-title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+        "volume": "33",
+        "author": "Lewis",
+        "year": "2020",
+        "journal-title": "Adv. Neural Inf. Process. Syst."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "346",
+        "DOI": "10.1109/TBDATA.2025.3618474",
+        "article-title": "The Faiss library",
+        "volume": "12",
+        "author": "Douze",
+        "year": "2025",
+        "journal-title": "IEEE Trans. Big Data."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0044",
+        "series-title": "Proceedings of the First Workshop on Evaluation and Comparison of NLP Systems",
+        "article-title": "Probabilistic extension of precision, recall, and F1 score for more thorough evaluation of classification models",
+        "author": "Yacouby",
+        "year": "2020"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0026",
+        "doi-asserted-by": "crossref",
+        "first-page": "276",
+        "DOI": "10.11613/BM.2012.031",
+        "article-title": "Interrater reliability: the kappa statistic",
+        "volume": "22",
+        "author": "McHugh",
+        "year": "2012",
+        "journal-title": "Biochem. Med."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0015",
+        "series-title": "Asian Conference on Computer Vision",
+        "article-title": "End-to-end training of object class detectors for mean average precision",
+        "author": "Henderson",
+        "year": "2016"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0011",
+        "series-title": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics",
+        "article-title": "RAGAS: automated evaluation of retrieval augmented generation",
+        "author": "Es",
+        "year": "2024"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0002",
+        "unstructured": "Anthropic, 2025. Claude 3.7 Sonnet \u2014 model release. https://www.anthropic.com/news/claude-3-7-sonnet."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0028",
+        "unstructured": "MetaAI, 2024. Introducing Llama 3.1. https://ai.meta.com/blog/meta-llama-3-1/."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0030",
+        "unstructured": "OpenAI, 2024. GPT-4o mini: advancing cost-efficient intelligence. https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0037",
+        "series-title": "Proceedings of the IEEE International Conference on Computer Vision",
+        "article-title": "Grad-CAM: visual explanations from deep networks via gradient-based localization",
+        "author": "Selvaraju",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0019",
+        "article-title": "YOLOv11: an overview of the key architectural enhancements",
+        "author": "Khanam",
+        "year": "2024",
+        "journal-title": "arXiv preprintarXiv:2410.17725."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0005",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chia, H., Oliveira, A.I., Azevedo, P., 2024. Implementation of an intelligent virtual assistant based on LLM models for irrigation optimization. In: 2024 8th International Young Engineers Forum on Electrical and Computer Engineering (YEF-ECE).",
+        "DOI": "10.1109/YEF-ECE62614.2024.10624819"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0047",
+        "series-title": "Proceedings of the 31st International Conference on Computational Linguistics: System Demonstrations",
+        "article-title": "BeefBot: harnessing advanced LLM and RAG techniques for providing scientific and technology solutions to beef producers",
+        "author": "Zhang",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0029",
+        "article-title": "Enhancing greenhouse management with interpretable AI: a natural language interface for advanced and optimization-based control",
+        "volume": "11",
+        "author": "Naagarajan",
+        "year": "2025",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0004",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.1016/j.biosystemseng.2023.11.008",
+        "article-title": "An improved YOLO algorithm for detecting flowers and fruits on strawberry seedlings",
+        "volume": "237",
+        "author": "Bai",
+        "year": "2024",
+        "journal-title": "Biosyst. Eng."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "1222",
+        "DOI": "10.3390/s16081222",
+        "article-title": "DeepFruits: a fruit detection system using deep neural networks",
+        "volume": "16",
+        "author": "Sa",
+        "year": "2016",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0040",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.imavis.2020.103910",
+        "article-title": "Recent advances in small object detection based on deep learning: a review",
+        "volume": "97",
+        "author": "Tong",
+        "year": "2020",
+        "journal-title": "Image Vis. Comput."
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0003",
+        "series-title": "2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+        "article-title": "AgroGPT: efficient agricultural vision-language model with expert tuning",
+        "author": "Awais",
+        "year": "2025"
+      },
+      {
+        "key": "10.1016/j.atech.2026.102400_bib0046",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2024.109587",
+        "article-title": "Visual large language model for wheat disease diagnosis in the wild",
+        "volume": "227",
+        "author": "Zhang",
+        "year": "2024",
+        "journal-title": "Comput. Electron. Agric."
+      }
+    ],
+    "container-title": [
+      "Smart Agricultural Technology"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2772375526006258?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2772375526006258?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          2
+        ]
+      ],
+      "date-time": "2026-09-02T16:50:03Z",
+      "timestamp": 1788367803000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2772375526006258"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "references-count": 49,
+    "alternative-id": [
+      "S2772375526006258"
+    ],
+    "URL": "https://doi.org/10.1016/j.atech.2026.102400",
+    "relation": {},
+    "ISSN": [
+      "2772-3755"
+    ],
+    "issn-type": [
+      {
+        "value": "2772-3755",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "An integrated computer vision and RAG-based decision support system for stage-specific environmental control in strawberry greenhouses",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Smart Agricultural Technology",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.atech.2026.102400",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "102400"
+  }
+}

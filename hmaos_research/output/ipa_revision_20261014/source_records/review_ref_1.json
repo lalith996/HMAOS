@@ -1,0 +1,899 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          25
+        ]
+      ],
+      "date-time": "2026-07-25T09:55:55Z",
+      "timestamp": 1784973355547,
+      "version": "3.55.0"
+    },
+    "reference-count": 41,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-017"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-012"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2026-06-01T00:00:00Z",
+          "timestamp": 1780272000000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-004"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100002858",
+        "name": "China Postdoctoral Science Foundation",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2025 M772478"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2025 M772478"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100002858",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100012166",
+        "name": "National Key Research and Development Program of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "2022YFC3703702"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "2022YFC3703702"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100012166",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001809",
+        "name": "National Natural Science Foundation of China",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "52220105007"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "52220105007"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001809",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002797",
+        "name": "Government of Inner Mongolia Autonomous Region",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100002797",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compag.2026.111721",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          2
+        ]
+      ],
+      "date-time": "2026-04-02T06:44:39Z",
+      "timestamp": 1775112279000
+    },
+    "page": "111721",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 1,
+    "special_numbering": "C",
+    "title": [
+      "A two-layer intelligent decision-making framework for optimizing irrigation and fertilization scheduling in irrigated farmland systems"
+    ],
+    "prefix": "10.1016",
+    "volume": "247",
+    "author": [
+      {
+        "given": "Yue",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Min",
+        "family": "Hu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhijun",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yufei",
+        "family": "Han",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dongyang",
+        "family": "Ren",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xu",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yunwu",
+        "family": "Xiong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Quanzhong",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guanhua",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.compag.2026.111721_b0005",
+        "first-page": "1",
+        "article-title": "Nitrate leaching under farmers\u2019 fertilizer and irrigation water use in the central rift valley of Ethiopia",
+        "volume": "21",
+        "author": "Abera",
+        "year": "2018",
+        "journal-title": "Int. J. Phys. Soc. Sci."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0010",
+        "doi-asserted-by": "crossref",
+        "first-page": "215",
+        "DOI": "10.1016/j.future.2021.06.004",
+        "article-title": "Triggerflow: trigger-based orchestration of serverless workflows",
+        "volume": "124",
+        "author": "Arjona",
+        "year": "2021",
+        "journal-title": "Future Gener. Comp. Sy."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111721_b0015",
+        "doi-asserted-by": "crossref",
+        "first-page": "554",
+        "DOI": "10.1080/00103624.2020.1718687",
+        "article-title": "Response of winter wheat yield and soil N2O emission to nitrogen fertilizer reduction and nitrapyrin application in North China Plain",
+        "volume": "51",
+        "author": "Bhandari",
+        "year": "2020",
+        "journal-title": "Commun. Soil Sci. Plant Anal."
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.compag.2026.111721_b0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "2250",
+        "DOI": "10.3390/su17052250",
+        "article-title": "Artificial intelligence in hydrology: advancements in soil, water resource management, and sustainable development",
+        "volume": "17",
+        "author": "Biazar",
+        "year": "2025",
+        "journal-title": "Sustainability"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.compag.2026.111721_b0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "2052",
+        "DOI": "10.3390/w14132052",
+        "article-title": "Searching for sustainable-irrigation issues of clementine orchards in the Syrian Akkar Plain: Effects of irrigation method and canopy size on crop coefficients, transpiration, and water use with SIMDualKc model",
+        "volume": "14",
+        "author": "Darouich",
+        "year": "2022",
+        "journal-title": "Water"
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.compag.2026.111721_b0030",
+        "doi-asserted-by": "crossref",
+        "first-page": "763",
+        "DOI": "10.1016/0305-0548(94)00059-H",
+        "article-title": "Determining objective weights in multiple criteria problems: the CRITIC method",
+        "volume": "22",
+        "author": "Diakoulaki",
+        "year": "1995",
+        "journal-title": "Comput. Oper. Res."
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.compag.2026.111721_b0035",
+        "first-page": "127",
+        "article-title": "Efficient utilization of water and nitrogen for spring wheat high-yield in Hetao Irrigation Region",
+        "volume": "25",
+        "author": "Dong",
+        "year": "2011",
+        "journal-title": "J. Arid. Land"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111721_b0040",
+        "first-page": "57",
+        "article-title": "Effect of different irrigation seasons on the transfer of N in different types farmlands and the no-point pollution production",
+        "volume": "27",
+        "author": "Du",
+        "year": "2011",
+        "journal-title": "Trans. CSAE"
+      },
+      {
+        "issue": "16",
+        "key": "10.1016/j.compag.2026.111721_b0045",
+        "first-page": "4549",
+        "article-title": "Nitrogen balance in the farmland system based on water balance in Hetao Irrigation District, Inner Mongolia",
+        "volume": "31",
+        "author": "Du",
+        "year": "2011",
+        "journal-title": "Acta Ecol. Sin."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0050",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.fcr.2025.109989",
+        "article-title": "An intelligent decision-making framework for optimizing canola irrigation-nitrogen application schedule by DSSAT model and machine learning",
+        "volume": "331",
+        "author": "Du",
+        "year": "2025",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "2668",
+        "DOI": "10.1038/s41467-024-46991-5",
+        "article-title": "Meta-analysis shows the impacts of ecological restoration on greenhouse gas emissions",
+        "volume": "15",
+        "author": "He",
+        "year": "2024",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0060",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.fcr.2022.108510",
+        "article-title": "Modelling the integrated strategies of deficit irrigation, nitrogen fertilization, and biochar addition for winter wheat by AquaCrop based on a two-year field study",
+        "volume": "282",
+        "author": "Huang",
+        "year": "2022",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0065",
+        "unstructured": "IPCC, Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (eds Masson-Delmotte, V.et al.) (Cambridge Univ. Press, 2021)."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0070",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agee.2022.108197",
+        "article-title": "Assessment of greenhouse gases emissions, global warming potential and net ecosystem economic benefits from wheat field with reduced irrigation and nitrogen management in an arid region of China",
+        "volume": "341",
+        "author": "Kamran",
+        "year": "2023",
+        "journal-title": "Agric. Ecosyst. Environ."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0075",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2020.106065",
+        "article-title": "Effect of irrigation and fertilization regimes on grain yield, water and nitrogen productivity of mulching cultivated maize (Zea mays L.) in the Hetao Irrigation District of China",
+        "volume": "232",
+        "author": "Li",
+        "year": "2020",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0080",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jclepro.2020.120873",
+        "article-title": "Impact of irrigation and fertilization regimes on greenhouse gas emissions from soil of mulching cultivated maize (Zea mays L.) field in the upper reaches of Yellow River, China",
+        "volume": "259",
+        "author": "Li",
+        "year": "2020",
+        "journal-title": "J. Clean. Prod."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0085",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jhydrol.2025.133222",
+        "article-title": "Unraveling long-term water consumption changes and agro-ecological responses to agricultural practices in arid irrigation districts of the upper Yellow River basin (2000\u20132021)",
+        "volume": "658",
+        "author": "Li",
+        "year": "2025",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0090",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2021.107277",
+        "article-title": "Effects of irrigation and fertilization on grain yield, water and nitrogen dynamics and their use efficiency of spring wheat farmland in an arid agricultural watershed of Northwest China",
+        "volume": "260",
+        "author": "Li",
+        "year": "2022",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0095",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.jhydrol.2022.129035",
+        "article-title": "A process simulation-based framework for resource, food, and ecology trade-off by optimizing irrigation and N management",
+        "volume": "617",
+        "author": "Li",
+        "year": "2023",
+        "journal-title": "J. Hydrol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0100",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2023.108271",
+        "article-title": "Modeling water\u2212salt\u2212nitrogen dynamics and crop growth of saline maize farmland in Northwest China: searching for appropriate irrigation and N fertilization strategies",
+        "volume": "282",
+        "author": "Li",
+        "year": "2023",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111721_b0105",
+        "doi-asserted-by": "crossref",
+        "first-page": "86",
+        "DOI": "10.1016/j.fcr.2004.11.004",
+        "article-title": "Nitrogen efficiency in wheat under rainfed Mediterranean conditions as affected by split nitrogen application",
+        "volume": "94",
+        "author": "L\u00f3pez-Bellido",
+        "year": "2005",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0110",
+        "doi-asserted-by": "crossref",
+        "first-page": "407",
+        "DOI": "10.1016/j.agwat.2018.08.039",
+        "article-title": "Accumulation and leaching of nitrate in soils in wheat-maize production in China",
+        "volume": "212",
+        "author": "Lu",
+        "year": "2019",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0115",
+        "doi-asserted-by": "crossref",
+        "first-page": "526",
+        "DOI": "10.1016/j.aej.2025.04.022",
+        "article-title": "Refining the analytic hierarchy process: a statistical and methodological exploration of expert judgments",
+        "volume": "125",
+        "author": "Lukinskiy",
+        "year": "2025",
+        "journal-title": "Alex. Eng. J."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0120",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2020.105554",
+        "article-title": "Practices for upscaling crop simulation models from field scale to large regions",
+        "volume": "175",
+        "author": "Manivasagam",
+        "year": "2020",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0125",
+        "doi-asserted-by": "crossref",
+        "first-page": "54",
+        "DOI": "10.1016/j.fcr.2016.02.011",
+        "article-title": "Interactive effects of nitrogen fertilization and irrigation on grain yield, canopy temperature, and nitrogen use efficiency in overhead sprinkler-irrigated durum wheat",
+        "volume": "191",
+        "author": "Mon",
+        "year": "2016",
+        "journal-title": "Field Crops Res."
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111721_b0130",
+        "doi-asserted-by": "crossref",
+        "first-page": "445",
+        "DOI": "10.1016/S0377-2217(03)00020-1",
+        "article-title": "Compromise solution by MCDM methods: a comparative analysis of VIKOR and TOPSIS",
+        "volume": "156",
+        "author": "Opricovic",
+        "year": "2004",
+        "journal-title": "Eur. J. Oper. Res."
+      },
+      {
+        "issue": "12",
+        "key": "10.1016/j.compag.2026.111721_b0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "2627",
+        "DOI": "10.3390/w11122627",
+        "article-title": "Optimization of spring wheat irrigation schedule in shallow groundwater area of Jiefangzha region in Hetao Irrigation District",
+        "volume": "11",
+        "author": "Peng",
+        "year": "2019",
+        "journal-title": "Water"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0140",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2025.110372",
+        "article-title": "AquaCrop-IoT: a smart irrigation platform integrating real-time images and weather forecasting",
+        "volume": "235",
+        "author": "Puig",
+        "year": "2025",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0145",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2024.108771",
+        "article-title": "Assessing water-nitrogen use, crop growth and economic benefits for maize in upper Yellow River basin: feasibility analysis for border and drip irrigation",
+        "volume": "295",
+        "author": "Qi",
+        "year": "2024",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "issue": "2",
+        "key": "10.1016/j.compag.2026.111721_b0150",
+        "doi-asserted-by": "crossref",
+        "first-page": "353",
+        "DOI": "10.1007/s00271-023-00908-0",
+        "article-title": "Fertigation frequency is a useful tool for nitrate management in intensive open-field agriculture",
+        "volume": "42",
+        "author": "Rubio-Asensio",
+        "year": "2024",
+        "journal-title": "Irrig. Sci."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0155",
+        "doi-asserted-by": "crossref",
+        "first-page": "1185",
+        "DOI": "10.1007/s42452-025-07189-6",
+        "article-title": "Implementing multi-criteria decision-making approaches to evaluate and map drought vulnerability with Geospatial Artificial Intelligence (Geo-AI) based investigations",
+        "volume": "7",
+        "author": "Shalwee",
+        "year": "2025",
+        "journal-title": "Discov. Appl. Sci."
+      },
+      {
+        "issue": "3",
+        "key": "10.1016/j.compag.2026.111721_b0160",
+        "first-page": "118",
+        "article-title": "Effect of irrigation times on nitrogen loss, water and nitrogen use efficiencies in oasis spring maize farmland",
+        "volume": "34",
+        "author": "Shi",
+        "year": "2018",
+        "journal-title": "Trans. CSAE"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0165",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Sun, Q., Zhang, Q., Yang, H., Li, B., Wu, Y., 2025. The application of a multimodal analysis system based on the COZE AI Agent in education. 2025 7th International Conference on Computer Science and Technologies in Education (CSTE), pp. 430-437. https://ieeexplore.ieee.org/document/11092055.",
+        "DOI": "10.1109/CSTE64638.2025.11092055"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "124",
+        "DOI": "10.1016/j.agsy.2018.08.011",
+        "article-title": "A review of greenhouse gas emissions from the agriculture sector in Africa",
+        "volume": "166",
+        "author": "Tongwane",
+        "year": "2018",
+        "journal-title": "Agr. Syst."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0175",
+        "doi-asserted-by": "crossref",
+        "first-page": "117",
+        "DOI": "10.1016/j.eja.2016.09.008",
+        "article-title": "Effects of irrigation and nitrogen fertilization on the greenhouse gas emissions of a cropping system on a sandy soil in northeast Germany",
+        "volume": "81",
+        "author": "Trosta",
+        "year": "2016",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "issue": "18",
+        "key": "10.1016/j.compag.2026.111721_b0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "7781",
+        "DOI": "10.3390/su12187781",
+        "article-title": "Basic soil data requirements for process-based crop models as a basis for crop diversification",
+        "volume": "12",
+        "author": "Wimalasiri",
+        "year": "2020",
+        "journal-title": "Sustainability"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0185",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2023.108157",
+        "article-title": "Evaluation of irrigation water saving and salinity control practices of maize and sunflower in the upper Yellow River basin with an agro-hydrological model based method",
+        "volume": "278",
+        "author": "Wu",
+        "year": "2023",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0190",
+        "doi-asserted-by": "crossref",
+        "first-page": "23",
+        "DOI": "10.1016/j.ecolmodel.2018.10.015",
+        "article-title": "AHC: an integrated numerical model for simulating agroecosystem processes\u2014model description and application",
+        "volume": "390",
+        "author": "Xu",
+        "year": "2018",
+        "journal-title": "Ecol. Model."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0195",
+        "doi-asserted-by": "crossref",
+        "first-page": "2775",
+        "DOI": "10.1007/s10479-025-06959-0",
+        "article-title": "Decision-making under uncertainty: a multidisciplinary perspective",
+        "volume": "355",
+        "author": "Ye",
+        "year": "2025",
+        "journal-title": "Ann. Oper. Res."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111721_b0200",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agwat.2021.107063",
+        "article-title": "Assessing the effects of precipitation and irrigation on winter wheat yield and water productivity in North China Plain",
+        "volume": "256",
+        "author": "Zeng",
+        "year": "2021",
+        "journal-title": "Agric Water Manag"
+      },
+      {
+        "issue": "Supp.",
+        "key": "10.1016/j.compag.2026.111721_b0205",
+        "first-page": "47",
+        "article-title": "Simulation of the responses of soil water, salt and maize yield to water-saving irrigation and salinity control regimes under mulched drip irrigation",
+        "volume": "38",
+        "author": "Zhang",
+        "year": "2022",
+        "journal-title": "Trans. CSAE."
+      }
+    ],
+    "container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168169926003169?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168169926003169?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          23
+        ]
+      ],
+      "date-time": "2026-04-23T04:50:13Z",
+      "timestamp": 1776919813000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168169926003169"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "references-count": 41,
+    "alternative-id": [
+      "S0168169926003169"
+    ],
+    "URL": "https://doi.org/10.1016/j.compag.2026.111721",
+    "relation": {},
+    "ISSN": [
+      "0168-1699"
+    ],
+    "issn-type": [
+      {
+        "value": "0168-1699",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A two-layer intelligent decision-making framework for optimizing irrigation and fertilization scheduling in irrigated farmland systems",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Computers and Electronics in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.compag.2026.111721",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "111721"
+  }
+}

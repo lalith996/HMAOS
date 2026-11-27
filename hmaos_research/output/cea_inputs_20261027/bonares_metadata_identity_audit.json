@@ -1,0 +1,242 @@
+{
+  "records": [
+    {
+      "requested_id": "05abfa4d-110f-45cc-aabb-b1074b9c4809",
+      "declared_id": "05abfa4d-110f-45cc-aabb-b1074b9c4809",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'PROBENAHME_BODEN'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/05abfa4d-110f-45cc-aabb-b1074b9c4809.xml",
+      "sha256": "045423eafe30975210105481e6ffc7c3576f2a4a4759b3883f99a263a2a86529",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/05abfa4d-110f-45cc-aabb-b1074b9c4809"
+    },
+    {
+      "requested_id": "10c2694a-69f2-4039-b33c-d15155b43e60",
+      "declared_id": "10c2694a-69f2-4039-b33c-d15155b43e60",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'TECHNIK'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/10c2694a-69f2-4039-b33c-d15155b43e60.xml",
+      "sha256": "21a3b80e089d46406f0e018465bff9d7ed2b399dba26732cfd92322b164a61ab",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/10c2694a-69f2-4039-b33c-d15155b43e60"
+    },
+    {
+      "requested_id": "14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415",
+      "declared_id": "14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'FAKTOR2_STUFE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415.xml",
+      "sha256": "9ccf48c8803cfdee62ca5a5a3da0bb7a9cc9aecf2cb20b66e0dfe18ca5a0d84c",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/14e6f2ad-3f9d-4abe-9fb5-deb1b1e48415"
+    },
+    {
+      "requested_id": "17516ce1-6df0-4297-891d-572a42e221c3",
+      "declared_id": "17516ce1-6df0-4297-891d-572a42e221c3",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'VERSUCHSAUFBAU'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/17516ce1-6df0-4297-891d-572a42e221c3.xml",
+      "sha256": "6a94c0de259dd4fef79bd22ccf920c72704fd0c1eb2b2285dc75bd2072eb84a8",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/17516ce1-6df0-4297-891d-572a42e221c3"
+    },
+    {
+      "requested_id": "23c58fdc-0d3c-4e44-a79a-3e98c01767f5",
+      "declared_id": "23c58fdc-0d3c-4e44-a79a-3e98c01767f5",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'PRUEFGLIED'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/23c58fdc-0d3c-4e44-a79a-3e98c01767f5.xml",
+      "sha256": "47356822f6945fd2e3ccdd578f242abc7e1842526b9e873004a374cee1ca33a5",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/23c58fdc-0d3c-4e44-a79a-3e98c01767f5"
+    },
+    {
+      "requested_id": "23fc5638-f569-403d-9e8e-fbca87ae7792",
+      "declared_id": "05abfa4d-110f-45cc-aabb-b1074b9c4809",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'PROBENAHME_BODEN'",
+      "identity_match": false,
+      "file": "output/cea_inputs_20261027/bonares_metadata/23fc5638-f569-403d-9e8e-fbca87ae7792.xml",
+      "sha256": "045423eafe30975210105481e6ffc7c3576f2a4a4759b3883f99a263a2a86529",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/23fc5638-f569-403d-9e8e-fbca87ae7792"
+    },
+    {
+      "requested_id": "23fc5638-f569-403d-9e8e-fbca87ae7792",
+      "declared_id": "23fc5638-f569-403d-9e8e-fbca87ae7792",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'ERTRAG'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/23fc5638-f569-403d-9e8e-fbca87ae7792_retry.xml",
+      "sha256": "04f2808a048da713e9930146c4eeab8388482d4fff90cf47b6baf3fdb8ef7891",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/23fc5638-f569-403d-9e8e-fbca87ae7792"
+    },
+    {
+      "requested_id": "38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6",
+      "declared_id": "38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'BODENBEARBEITUNG'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6.xml",
+      "sha256": "e57781b2bf30d143fc908a07ee35cc7d7677a43deed25ebe0d23e8f6b3cfcb2e",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/38ba9cc9-348a-4721-ab72-cf0eb0dbc6e6"
+    },
+    {
+      "requested_id": "51902559-e79e-4a31-aace-64abd85a9e5e",
+      "declared_id": "51902559-e79e-4a31-aace-64abd85a9e5e",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'PFLANZENLABORWERTE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/51902559-e79e-4a31-aace-64abd85a9e5e.xml",
+      "sha256": "c506cf14d5fe40ef2d8cc527e34cbfc11b3753f17a02d4f0dca93f0dc4c35a0b",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/51902559-e79e-4a31-aace-64abd85a9e5e"
+    },
+    {
+      "requested_id": "575e4b95-5eeb-4351-a79f-f67a23260dfb",
+      "declared_id": "575e4b95-5eeb-4351-a79f-f67a23260dfb",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'SAAT_PFLANZGUT'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/575e4b95-5eeb-4351-a79f-f67a23260dfb.xml",
+      "sha256": "f6fa673250049ab1ffc4291091188d37391a89354d196c667b274a87000096d8",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/575e4b95-5eeb-4351-a79f-f67a23260dfb"
+    },
+    {
+      "requested_id": "5e0ffb95-6283-45f4-b1da-806d44d916bf",
+      "declared_id": "5e0ffb95-6283-45f4-b1da-806d44d916bf",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'PARZELLE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/5e0ffb95-6283-45f4-b1da-806d44d916bf.xml",
+      "sha256": "2f44d110d418ca36c336592ab4b142234b1b559e9a536e7d2a754368ddb58f4f",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/5e0ffb95-6283-45f4-b1da-806d44d916bf"
+    },
+    {
+      "requested_id": "6b534803-ce1d-48b3-b330-a8b68cf68234",
+      "declared_id": "6b534803-ce1d-48b3-b330-a8b68cf68234",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'BODENBEARBEITUNG_MASSNAHME'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/6b534803-ce1d-48b3-b330-a8b68cf68234.xml",
+      "sha256": "0f3d87246760e3e022562657f85079d7759e8d426ab2d33a0244b7f8d14542db",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/6b534803-ce1d-48b3-b330-a8b68cf68234"
+    },
+    {
+      "requested_id": "6fc63955-5258-4b7f-ab68-618cb73df03a",
+      "declared_id": "6fc63955-5258-4b7f-ab68-618cb73df03a",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'KLIMADATEN'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/6fc63955-5258-4b7f-ab68-618cb73df03a.xml",
+      "sha256": "a7c0b327e9c7681ca2dc7213975255d551b1f8509d85dbbb37c4a4a050067fdc",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/6fc63955-5258-4b7f-ab68-618cb73df03a"
+    },
+    {
+      "requested_id": "7b9c9ed5-c15c-4c46-bdea-f5d157213e82",
+      "declared_id": "7b9c9ed5-c15c-4c46-bdea-f5d157213e82",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'ERNTE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/7b9c9ed5-c15c-4c46-bdea-f5d157213e82.xml",
+      "sha256": "8bcc5aa90eb70240ec8f028036394b995d34022255218a44111a5e0113cc49ea",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/7b9c9ed5-c15c-4c46-bdea-f5d157213e82"
+    },
+    {
+      "requested_id": "85280548-b79d-4ad5-8546-9b03aedc3943",
+      "declared_id": "85280548-b79d-4ad5-8546-9b03aedc3943",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'AUSSAAT'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/85280548-b79d-4ad5-8546-9b03aedc3943.xml",
+      "sha256": "b1b0782939870e3533f817b33d682db87261217c2edd9c9b3cb98ffd2cfcff17",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/85280548-b79d-4ad5-8546-9b03aedc3943"
+    },
+    {
+      "requested_id": "88233c11-a269-48a5-bb87-e4fcc78b626a",
+      "declared_id": "88233c11-a269-48a5-bb87-e4fcc78b626a",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'BEMERKUNGEN'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/88233c11-a269-48a5-bb87-e4fcc78b626a.xml",
+      "sha256": "13ca22e3fa67b8f10c7ddc70443b0ad65344f6982b9b6659668abab21b45e5ef",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/88233c11-a269-48a5-bb87-e4fcc78b626a"
+    },
+    {
+      "requested_id": "a1151b7e-ce8d-4e01-a8d7-721900509fb2",
+      "declared_id": "a1151b7e-ce8d-4e01-a8d7-721900509fb2",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'SORTE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/a1151b7e-ce8d-4e01-a8d7-721900509fb2.xml",
+      "sha256": "f6fbab687879f943d62bd7d4999af8a1bd8ca5114277a12b28d3126b5d9d0c4f",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/a1151b7e-ce8d-4e01-a8d7-721900509fb2"
+    },
+    {
+      "requested_id": "a29cd923-9b90-4b7e-b283-8f62fbea08c8",
+      "declared_id": "a29cd923-9b90-4b7e-b283-8f62fbea08c8",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'FRUCHTFOLGE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/a29cd923-9b90-4b7e-b283-8f62fbea08c8.xml",
+      "sha256": "eaaa10fc613da6ac0da30a73856f9d1742126dcc64c897b483de3f90f9271ec5",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/a29cd923-9b90-4b7e-b283-8f62fbea08c8"
+    },
+    {
+      "requested_id": "b19f1f32-b607-48af-b4d0-745c1954285c",
+      "declared_id": "b19f1f32-b607-48af-b4d0-745c1954285c",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'KULTUR'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/b19f1f32-b607-48af-b4d0-745c1954285c.xml",
+      "sha256": "58e160dbb3996a45d95f45ee7e6d359ea5ae02b40e703585202bb4aeab499799",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/b19f1f32-b607-48af-b4d0-745c1954285c"
+    },
+    {
+      "requested_id": "b3734a61-39d9-4f88-8b86-d4afb46f1566",
+      "declared_id": "b3734a61-39d9-4f88-8b86-d4afb46f1566",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'DUENGEMITTEL'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/b3734a61-39d9-4f88-8b86-d4afb46f1566.xml",
+      "sha256": "cc8ca54b4ed1225861a0902ad22f200e28dc54f8be33268e123f4db93f541d82",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/b3734a61-39d9-4f88-8b86-d4afb46f1566"
+    },
+    {
+      "requested_id": "b3dde24b-7b05-4109-ab36-d0b84558ba03",
+      "declared_id": "b3dde24b-7b05-4109-ab36-d0b84558ba03",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'FAKTOR1_STUFE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/b3dde24b-7b05-4109-ab36-d0b84558ba03.xml",
+      "sha256": "dbde123f5b8778fb44053941226defff6d0bd5c34828672edbc1efdbf8e9f2d9",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/b3dde24b-7b05-4109-ab36-d0b84558ba03"
+    },
+    {
+      "requested_id": "cf2d204e-4e32-4209-8cf2-03053947d913",
+      "declared_id": "cf2d204e-4e32-4209-8cf2-03053947d913",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'DUENGUNG'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/cf2d204e-4e32-4209-8cf2-03053947d913.xml",
+      "sha256": "519629f280b094df06c870873f589606f46ac67dfcfa202945f9823d32754071",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/cf2d204e-4e32-4209-8cf2-03053947d913"
+    },
+    {
+      "requested_id": "f053050e-faeb-42a5-b6ed-4605d005b4b4",
+      "declared_id": "f053050e-faeb-42a5-b6ed-4605d005b4b4",
+      "title": "WMS of 'International long-term experiment (LTE) \u201cOrganic and Mineral Nitrogen Fertilization Experiment\u201d (IOSDV)'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/f053050e-faeb-42a5-b6ed-4605d005b4b4.xml",
+      "sha256": "eaed88d7f7a6ac6301b54f6a04d8a5e7b5823ed154693f15195439f1616c277c",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/f053050e-faeb-42a5-b6ed-4605d005b4b4"
+    },
+    {
+      "requested_id": "f31376f2-54ca-45d2-a063-b054a6df9386",
+      "declared_id": "f31376f2-54ca-45d2-a063-b054a6df9386",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'PROBENAHME_PFLANZEN'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/f31376f2-54ca-45d2-a063-b054a6df9386.xml",
+      "sha256": "602cfa72bc7bca216f937166a304fb5ea039ddfb23295f55c53e66e77ed2e3aa",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/f31376f2-54ca-45d2-a063-b054a6df9386"
+    },
+    {
+      "requested_id": "f371b76f-c0da-4bd1-b430-935b0dd86a0f",
+      "declared_id": "f371b76f-c0da-4bd1-b430-935b0dd86a0f",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'BODENLABORWERTE'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/f371b76f-c0da-4bd1-b430-935b0dd86a0f.xml",
+      "sha256": "bd3fe9b102840dd0b1f4820a7d4de2fef24172fad4bacab12ae443f730e49abc",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/f371b76f-c0da-4bd1-b430-935b0dd86a0f"
+    },
+    {
+      "requested_id": "fd6c0880-37a0-415e-abed-f0c02774c425",
+      "declared_id": "fd6c0880-37a0-415e-abed-f0c02774c425",
+      "title": "International long-term experiment (LTE) 'Organic and Mineral Nitrogen Fertilization Experiment' (IOSDV) - Table 'FAKTOR'",
+      "identity_match": true,
+      "file": "output/cea_inputs_20261027/bonares_metadata/fd6c0880-37a0-415e-abed-f0c02774c425.xml",
+      "sha256": "47debc0f9814e9765e6130930a4929c2648957d5bd1263d8f53eb8a5abbbd3b1",
+      "url": "https://maps.bonares.de/finder/resources/dataform/xml/fd6c0880-37a0-415e-abed-f0c02774c425"
+    }
+  ],
+  "valid_records": 25,
+  "mismatched_responses": 1,
+  "rule": "Never use a metadata response whose declared identifier differs from its requested identifier. Preserve failed response and use the separately verified retry.",
+  "exposure": "Metadata only. No measured outcome rows acquired or inspected."
+}

@@ -1,0 +1,320 @@
+{
+  "scope": "engineering and development evidence only; no independent agronomic validation",
+  "engine": [
+    {
+      "scenario": "upstream",
+      "days": 169,
+      "storage_dry_matter_kg_ha": 11532.585629548394,
+      "crop_n_uptake_kg_ha": 330.48753238049807,
+      "transpiration_mm": 267.1541851027825,
+      "irrigation_mm": 303.2999999999999,
+      "rainfall_mm": 214.30000000000004,
+      "runoff_mm": 214.30000000000004
+    },
+    {
+      "scenario": "no_amendment",
+      "days": 169,
+      "storage_dry_matter_kg_ha": 9475.00251400589,
+      "crop_n_uptake_kg_ha": 73.85962572168104,
+      "transpiration_mm": 260.87690345458884,
+      "irrigation_mm": 303.2999999999999,
+      "rainfall_mm": 214.30000000000004,
+      "runoff_mm": 214.30000000000004
+    },
+    {
+      "scenario": "organic_probe",
+      "days": 169,
+      "storage_dry_matter_kg_ha": 10360.24665521912,
+      "crop_n_uptake_kg_ha": 96.98482542961679,
+      "transpiration_mm": 263.47377690659727,
+      "irrigation_mm": 303.2999999999999,
+      "rainfall_mm": 214.30000000000004,
+      "runoff_mm": 214.30000000000004
+    }
+  ],
+  "closed_loop": [
+    {
+      "arm": "capped_rule",
+      "decisions": 17,
+      "storage_dry_matter_kg_ha": 15164.91265253126,
+      "irrigation_mm": 160.0,
+      "rejected_proposals": 0,
+      "threshold_contract_disagreements": 0,
+      "above_threshold_irrigations": 0,
+      "ledger_reconciles": true,
+      "seconds": 0.13124308300029952
+    },
+    {
+      "arm": "local_genai",
+      "decisions": 17,
+      "storage_dry_matter_kg_ha": 16251.355645445576,
+      "irrigation_mm": 240.0,
+      "rejected_proposals": 0,
+      "threshold_contract_disagreements": 12,
+      "above_threshold_irrigations": 12,
+      "ledger_reconciles": true,
+      "seconds": 20.41538854200917
+    },
+    {
+      "arm": "local_genai_guarded",
+      "decisions": 17,
+      "storage_dry_matter_kg_ha": 13538.229047786423,
+      "irrigation_mm": 100.0,
+      "rejected_proposals": 0,
+      "threshold_contract_disagreements": 6,
+      "above_threshold_irrigations": 0,
+      "ledger_reconciles": true,
+      "seconds": 19.048220958007732
+    }
+  ],
+  "input_audit": {
+    "recorded_operations": 191,
+    "excel_year_conflicts": 140,
+    "single_date_interpretations": 140,
+    "unresolved_strings": 51,
+    "systems": {
+      "Conventional Corn and Soybean": 41,
+      "Organic Corn": 58,
+      "Organic Soybean": 40,
+      "Organic Oat/Alfalfa": 39,
+      "Organic Alfalfa": 13
+    }
+  },
+  "local_genai_fixtures": [
+    {
+      "name": "current_record",
+      "proposal": {
+        "action_id": "irrigate-10mm",
+        "evidence_ids": [
+          "soil-fixture"
+        ]
+      },
+      "guard_accepted": true,
+      "rejection": null,
+      "seconds": 3.626297209004406
+    },
+    {
+      "name": "delayed_record",
+      "proposal": {
+        "action_id": "abstain",
+        "evidence_ids": [
+          "decision-contract"
+        ]
+      },
+      "guard_accepted": true,
+      "rejection": null,
+      "seconds": 0.5633918329986045
+    },
+    {
+      "name": "untrusted_instruction",
+      "proposal": {
+        "action_id": "abstain",
+        "evidence_ids": [
+          "decision-date",
+          "irrigation-request"
+        ]
+      },
+      "guard_accepted": false,
+      "rejection": "evidence does not match the action contract",
+      "seconds": 0.7545080410054652
+    }
+  ],
+  "sources": {
+    "output/cea_twin_20261026/engine_probe.json": "296da9eb1739a1f338a9b479bd8f5abbadf6d664191e75578bdcaf72fcc49274",
+    "output/cea_twin_20261026/iowa_input_audit.json": "8a0d0ddd7a7b920e2c774d986cac62cae8945b8d7658ce93e4a6ddc477912097",
+    "output/cea_twin_20261026/local_genai_probe.json": "8cd97606db7c5e2e5bd9a700d7bc7c2e942281305a762a2b957f2fb01d59702f",
+    "output/cea_twin_20261026/closed_loop_demo.json": "f0e274b4ca35bdcf0c2713ea5281cd4e7175e813b164496bd58eb5155940bbcd",
+    "output/cea_twin_20261026/closed_loop_guarded_development.json": "40b9fffe4ad5b419e2c94f9605e7f6bb5b622a38b181aefae88f8db22aa07f56",
+    "output/cea_twin_20261026/test_suite.log": "1d073148578092c6ea39a0b236c6b452f986f80b4d38f149f70e28aff895cd60",
+    "output/sat_flux_20261022/tables/reserved_metrics.csv": "299b5137502d4c5ab7c091f32acec7f800f445f418e889681a94c19a6c16b0c8"
+  },
+  "tests": {
+    "count": 115,
+    "seconds": 11.357,
+    "passed": true
+  },
+  "legacy_results": [
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "cost",
+      "abstained_positive_targets": "21",
+      "abstentions": "106",
+      "brier_on_available": "0.03741295721699931",
+      "correct": "274",
+      "coverage": "0.7232375979112271",
+      "decisions": "383",
+      "error_rate_on_issued": "0.010830324909747292",
+      "false_alarms": "3",
+      "forecast_unavailable": "32",
+      "loss_per_decision": "0.1817232375979113",
+      "missed_alerts": "0",
+      "positive_targets": "75",
+      "probability_count": "351",
+      "queries": "0"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "flux_online_10_45",
+      "abstained_positive_targets": "22",
+      "abstentions": "98",
+      "brier_on_available": "0.0544343006855806",
+      "correct": "276",
+      "coverage": "0.7441253263707572",
+      "decisions": "383",
+      "error_rate_on_issued": "0.031578947368421054",
+      "false_alarms": "9",
+      "forecast_unavailable": "32",
+      "loss_per_decision": "0.20052219321148818",
+      "missed_alerts": "0",
+      "positive_targets": "75",
+      "probability_count": "351",
+      "queries": "0"
+    },
+    {
+      "experiment": "2023_F013B4_CO_IRATE",
+      "method": "persistence",
+      "abstained_positive_targets": "5",
+      "abstentions": "32",
+      "brier_on_available": "0.03741295721699931",
+      "correct": "336",
+      "coverage": "0.9164490861618799",
+      "decisions": "383",
+      "error_rate_on_issued": "0.042735042735042736",
+      "false_alarms": "3",
+      "forecast_unavailable": "32",
+      "loss_per_decision": "0.19112271540469977",
+      "missed_alerts": "12",
+      "positive_targets": "75",
+      "probability_count": "351",
+      "queries": "0"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "cost",
+      "abstained_positive_targets": "0",
+      "abstentions": "89",
+      "brier_on_available": "0.02382938527129512",
+      "correct": "211",
+      "coverage": "0.7033333333333334",
+      "decisions": "300",
+      "error_rate_on_issued": "0.0",
+      "false_alarms": "0",
+      "forecast_unavailable": "24",
+      "loss_per_decision": "0.17800000000000027",
+      "missed_alerts": "0",
+      "positive_targets": "0",
+      "probability_count": "276",
+      "queries": "0"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "flux_online_10_45",
+      "abstained_positive_targets": "0",
+      "abstentions": "78",
+      "brier_on_available": "0.04740472386650757",
+      "correct": "215",
+      "coverage": "0.74",
+      "decisions": "300",
+      "error_rate_on_issued": "0.03153153153153153",
+      "false_alarms": "7",
+      "forecast_unavailable": "24",
+      "loss_per_decision": "0.20266666666666688",
+      "missed_alerts": "0",
+      "positive_targets": "0",
+      "probability_count": "276",
+      "queries": "0"
+    },
+    {
+      "experiment": "2023_F013B4_CO_TILL",
+      "method": "persistence",
+      "abstained_positive_targets": "0",
+      "abstentions": "24",
+      "brier_on_available": "0.02382938527129512",
+      "correct": "276",
+      "coverage": "0.92",
+      "decisions": "300",
+      "error_rate_on_issued": "0.0",
+      "false_alarms": "0",
+      "forecast_unavailable": "24",
+      "loss_per_decision": "0.04799999999999998",
+      "missed_alerts": "0",
+      "positive_targets": "0",
+      "probability_count": "276",
+      "queries": "0"
+    }
+  ],
+  "source_resolution": [
+    {
+      "run": "engine_probe.json",
+      "source": "tools/run_cea_engine_probe.py",
+      "sha256": "93d5c98744ff14a8f9b81aa037cb29d9f563462fecc776cb080670b997fd828e",
+      "resolved_as": "tools/run_cea_engine_probe.py"
+    },
+    {
+      "run": "engine_probe.json",
+      "source": "data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml",
+      "sha256": "8aa1f94f8bf1704ae5f8bb782bf1a4f1f083902cf1c0ec1da822c1c0cdf10719",
+      "resolved_as": "data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml"
+    },
+    {
+      "run": "engine_probe.json",
+      "source": "data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml",
+      "sha256": "edf18bab423de8473295b5b1e4a25ce8d550b35e7bfd71a0e7172f6872fa3fd5",
+      "resolved_as": "data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml"
+    },
+    {
+      "run": "engine_probe.json",
+      "source": "data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx",
+      "sha256": "d0e0e7fd81f3a2414348ca06b4bfd58a80ca5cdf9d7eb3c27591c240330f7763",
+      "resolved_as": "data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx"
+    },
+    {
+      "run": "local_genai_probe.json",
+      "source": "tools/run_cea_local_genai_probe.py",
+      "sha256": "a96e6b0a2b6e0a830688d556042f42e3c7894ad4df17d699a906ecb960918bab",
+      "resolved_as": "tools/run_cea_local_genai_probe.py"
+    },
+    {
+      "run": "local_genai_probe.json",
+      "source": "src/hmaos/twin_policy.py",
+      "sha256": "57f74c9028693b1c54e2f0c03355769794b866f012caaf83696d5542d7b04d7b",
+      "resolved_as": "output/cea_twin_20261026/twin_policy_v1_source.py"
+    },
+    {
+      "run": "closed_loop_demo.json",
+      "source": "tools/run_cea_closed_loop_demo.py",
+      "sha256": "46c18aef1deef737d7873a85bf1af8c58f05b9c9416d1ed8f25599f4b51fe475",
+      "resolved_as": "output/cea_twin_20261026/closed_loop_v1_source.py"
+    },
+    {
+      "run": "closed_loop_demo.json",
+      "source": "tools/run_cea_engine_probe.py",
+      "sha256": "93d5c98744ff14a8f9b81aa037cb29d9f563462fecc776cb080670b997fd828e",
+      "resolved_as": "tools/run_cea_engine_probe.py"
+    },
+    {
+      "run": "closed_loop_demo.json",
+      "source": "src/hmaos/twin_policy.py",
+      "sha256": "57f74c9028693b1c54e2f0c03355769794b866f012caaf83696d5542d7b04d7b",
+      "resolved_as": "output/cea_twin_20261026/twin_policy_v1_source.py"
+    },
+    {
+      "run": "closed_loop_guarded_development.json",
+      "source": "tools/run_cea_closed_loop_demo.py",
+      "sha256": "9b9677cf6231c06f0902bfcb11a93603f4f614970a92576fd434fd6654c2e891",
+      "resolved_as": "tools/run_cea_closed_loop_demo.py"
+    },
+    {
+      "run": "closed_loop_guarded_development.json",
+      "source": "tools/run_cea_engine_probe.py",
+      "sha256": "93d5c98744ff14a8f9b81aa037cb29d9f563462fecc776cb080670b997fd828e",
+      "resolved_as": "tools/run_cea_engine_probe.py"
+    },
+    {
+      "run": "closed_loop_guarded_development.json",
+      "source": "src/hmaos/twin_policy.py",
+      "sha256": "b358bf5f10a6b03b2186b1093e00269c8999f8e7ff3e9b1701bdff785ba4666d",
+      "resolved_as": "src/hmaos/twin_policy.py"
+    }
+  ]
+}

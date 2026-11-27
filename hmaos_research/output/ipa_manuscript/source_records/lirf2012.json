@@ -1,0 +1,214 @@
+{
+  "doi": "10.15482/USDA.ADC/1439968",
+  "provider": "datacite",
+  "url": "https://api.datacite.org/dois/10.15482%2FUSDA.ADC%2F1439968",
+  "record": {
+    "data": {
+      "id": "10.15482/usda.adc/1439968",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.15482/usda.adc/1439968",
+        "prefix": "10.15482",
+        "suffix": "usda.adc/1439968",
+        "identifiers": [
+          {
+            "identifier": "1439968",
+            "identifierType": "OSTI ID"
+          }
+        ],
+        "alternateIdentifiers": [
+          {
+            "alternateIdentifierType": "OSTI ID",
+            "alternateIdentifier": "1439968"
+          }
+        ],
+        "creators": [
+          {
+            "name": "Comas, Louise",
+            "nameType": "Personal",
+            "givenName": "Louise",
+            "familyName": "Comas",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Trout, Thomas",
+            "nameType": "Personal",
+            "givenName": "Thomas",
+            "familyName": "Trout",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Banks, Garrett",
+            "nameType": "Personal",
+            "givenName": "Garrett",
+            "familyName": "Banks",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "DeJonge, Kendall",
+            "nameType": "Personal",
+            "givenName": "Kendall",
+            "familyName": "DeJonge",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Zhang, HuiHui",
+            "nameType": "Personal",
+            "givenName": "HuiHui",
+            "familyName": "Zhang",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Gleason, Sean",
+            "nameType": "Personal",
+            "givenName": "Sean",
+            "familyName": "Gleason",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "USDA-ARS Colorado Maize Water Productivity Dataset 2012-2013"
+          }
+        ],
+        "publisher": "Ag Data Commons",
+        "container": {},
+        "publicationYear": 2018,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2018",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "ris": "DATA",
+          "bibtex": "misc",
+          "citeproc": "dataset",
+          "schemaOrg": "Dataset",
+          "resourceType": "Database",
+          "resourceTypeGeneral": "Dataset"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48cmVzb3VyY2UgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeG1sbnM9Imh0dHA6Ly9kYXRhY2l0ZS5vcmcvc2NoZW1hL2tlcm5lbC00IiB4c2k6c2NoZW1hTG9jYXRpb249Imh0dHA6Ly9kYXRhY2l0ZS5vcmcvc2NoZW1hL2tlcm5lbC00IGh0dHA6Ly9zY2hlbWEuZGF0YWNpdGUub3JnL21ldGEva2VybmVsLTQvbWV0YWRhdGEueHNkIj48aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC4xNTQ4Mi9VU0RBLkFEQy8xNDM5OTY4PC9pZGVudGlmaWVyPjxjcmVhdG9ycz48Y3JlYXRvcj48Y3JlYXRvck5hbWU+Q29tYXMsIExvdWlzZTwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5Ucm91dCwgVGhvbWFzPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkJhbmtzLCBHYXJyZXR0PC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PGNyZWF0b3I+PGNyZWF0b3JOYW1lPkRlSm9uZ2UsIEtlbmRhbGw8L2NyZWF0b3JOYW1lPjwvY3JlYXRvcj48Y3JlYXRvcj48Y3JlYXRvck5hbWU+WmhhbmcsIEh1aUh1aTwvY3JlYXRvck5hbWU+PC9jcmVhdG9yPjxjcmVhdG9yPjxjcmVhdG9yTmFtZT5HbGVhc29uLCBTZWFuPC9jcmVhdG9yTmFtZT48L2NyZWF0b3I+PC9jcmVhdG9ycz48dGl0bGVzPjx0aXRsZT5VU0RBLUFSUyBDb2xvcmFkbyBNYWl6ZSBXYXRlciBQcm9kdWN0aXZpdHkgRGF0YXNldCAyMDEyLTIwMTM8L3RpdGxlPjwvdGl0bGVzPjxwdWJsaXNoZXI+QWcgRGF0YSBDb21tb25zPC9wdWJsaXNoZXI+PHB1YmxpY2F0aW9uWWVhcj4yMDE4PC9wdWJsaWNhdGlvblllYXI+PGxhbmd1YWdlPmVuPC9sYW5ndWFnZT48c3ViamVjdHM+PHN1YmplY3Q+PC9zdWJqZWN0Pjwvc3ViamVjdHM+PGFsdGVybmF0ZUlkZW50aWZpZXJzPjxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJPU1RJIElEIj4xNDM5OTY4PC9hbHRlcm5hdGVJZGVudGlmaWVyPjwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+PHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5EYXRhYmFzZTwvcmVzb3VyY2VUeXBlPjxkZXNjcmlwdGlvbnM+PGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPjwvZGVzY3JpcHRpb24+PC9kZXNjcmlwdGlvbnM+PC9yZXNvdXJjZT4=",
+        "url": "https://data.nal.usda.gov/dataset/usda-ars-colorado-maize-water-productivity-dataset-2012-2013",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": null,
+        "source": null,
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 9,
+        "viewsOverTime": [
+          {
+            "yearMonth": "2025-03",
+            "total": 1
+          },
+          {
+            "yearMonth": "2025-04",
+            "total": 4
+          },
+          {
+            "yearMonth": "2025-04",
+            "total": 4
+          }
+        ],
+        "downloadCount": 0,
+        "downloadsOverTime": [
+          {
+            "yearMonth": "2025-03",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-04",
+            "total": 0
+          },
+          {
+            "yearMonth": "2025-04",
+            "total": 0
+          }
+        ],
+        "referenceCount": 0,
+        "citationCount": 1,
+        "citationsOverTime": [
+          {
+            "year": "2022",
+            "total": 1
+          }
+        ],
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2018-06-04T14:49:18.000Z",
+        "registered": "2018-06-04T14:49:18.000Z",
+        "published": "2018",
+        "updated": "2025-05-01T05:18:08.000Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "usda.usda",
+            "type": "clients"
+          }
+        },
+        "provider": {
+          "data": {
+            "id": "usdag",
+            "type": "providers"
+          }
+        },
+        "media": {
+          "data": {
+            "id": "10.15482/usda.adc/1439968",
+            "type": "media"
+          }
+        },
+        "references": {
+          "data": []
+        },
+        "citations": {
+          "data": [
+            {
+              "id": "10.1061/(asce)ir.1943-4774.0001600",
+              "type": "dois"
+            }
+          ]
+        },
+        "parts": {
+          "data": []
+        },
+        "partOf": {
+          "data": []
+        },
+        "versions": {
+          "data": []
+        },
+        "versionOf": {
+          "data": []
+        }
+      }
+    }
+  }
+}

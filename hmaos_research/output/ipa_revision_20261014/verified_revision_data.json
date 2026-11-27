@@ -1,0 +1,596 @@
+{
+  "facts": {
+    "persistence_mae": "0.00815",
+    "ridge_mae": "0.01358",
+    "trend_mae": "0.00995",
+    "stable_n": "628",
+    "stable_coverage": "37.01",
+    "stable_disagreement": "0.17",
+    "stable_scored": "581",
+    "stable_missed": "169",
+    "delay3_before": "12.02",
+    "delay3_after": "36.71",
+    "delay3_queries": "726",
+    "delay3_gained": "419",
+    "delay3_per_query": "0.577",
+    "delay3_recovery_disagreement": "0.69"
+  },
+  "source_report_sha256": "ead5b2ff4487cfcb61fc5bded3e767fecee301884b7aa8925f08511a6d4c83b3",
+  "tables": {
+    "1": {
+      "title": "Targeted comparison with the fifteen papers identified in the review",
+      "headers": [
+        "Study",
+        "Verified subject",
+        "Implication for this benchmark"
+      ],
+      "rows": [
+        [
+          "A two-layer intelligent decision-making framework for optimizing irrigation and fertilization scheduling in irrigated farmland systems [4]",
+          "Agro-hydrological model plus multicriteria irrigation/fertilisation decisions.",
+          "An explicit agricultural objective is needed for hierarchy claims."
+        ],
+        [
+          "Optimizing irrigation decisions with Seq2Seq modeling and deep reinforcement learning [5]",
+          "Sequence-to-sequence moisture prediction combined with reinforcement-learning decisions.",
+          "Predictor improvement must be distinguished from policy improvement."
+        ],
+        [
+          "Integrating machine learning models with ground sensors to enhance soil moisture prediction in agroecosystems of Texas [8]",
+          "Sensor-based moisture prediction with several learned models and uncertainty assessment.",
+          "Comparable prediction tasks and validation partitions are necessary."
+        ],
+        [
+          "Autonomous construction of crop pest and disease knowledge graphs at scale via LLM-driven expert modeling [10]",
+          "CropKG knowledge construction and evidence-linked extraction.",
+          "Role names do not substitute for measured component contribution."
+        ],
+        [
+          "A human-centric framework for enhancing usability in a vineyard digital twin system [13]",
+          "People-led design and usability framework for a vineyard twin.",
+          "A methods framework needs an evaluated benefit."
+        ],
+        [
+          "An agent-Based service architecture for smart greenhouses: Telemetry analytics and decision support with RAG-grounded LLM agents [1]",
+          "Layered greenhouse agents, telemetry, retrieval and bounded interventions.",
+          "Architecture and RAG overlap directly with broad HMAOS claims."
+        ],
+        [
+          "Hybrid Large Language Model-quantitative model fusion framework for consistency tuning of open-field white radish planting-to-harvesting [3]",
+          "Quantitative models and language models for radish operation consistency.",
+          "Model fusion alone is not a distinctive contribution."
+        ],
+        [
+          "An integrated computer vision and RAG-based decision support system for stage-specific environmental control in strawberry greenhouses [2]",
+          "Growth-stage recognition linked to retrieval-based greenhouse guidance.",
+          "Passage retrieval is narrower than context-to-control evaluation."
+        ],
+        [
+          "Technical validation of the Predictive Optimal Water and Energy Irrigation (POWEIr) controller for solar-powered drip irrigation [6]",
+          "Operating irrigation controller evaluated for water, energy and yield.",
+          "Archive recommendations are not operating intervention measurements."
+        ],
+        [
+          "Digital twins in agriculture: A systematic literature review on modeling, semantics, and interoperability [14]",
+          "Review of twin modelling, semantics and interoperability.",
+          "Data support and source interfaces belong in the evaluation."
+        ],
+        [
+          "Can generative AI make farming decisions? Current status and future pathways \u2013 A case study in row crop production with ChatGPT [7]",
+          "Human-assisted generative-AI decisions in row-crop production.",
+          "Offline software evidence is narrower than applied farm decisions."
+        ],
+        [
+          "Integrating machine learning and large language models to enhance risk assessment and priority management for plant biosecurity [11]",
+          "Biosecurity risk workflow integrating ecological models, network analysis and retrieval.",
+          "Each component should serve the same risk question."
+        ],
+        [
+          "CropFusionNet: an interpretable deep learning framework for uncertainty-aware crop yield forecasting across Germany [9]",
+          "Uncertainty-aware interpretable yield forecasts with lead-time analysis.",
+          "Calibration, lead time and strong baselines matter."
+        ],
+        [
+          "Optimized modular transfer learning framework integrating PROSAIL and UAV-based hyperspectral reconstruction for cotton canopy water and nitrogen content retrieval [12]",
+          "Physical-model and transfer-learning estimation of cotton canopy status.",
+          "Documented physical constraints do not certify transfer."
+        ],
+        [
+          "Artificial intelligence in modern agriculture: recent advances, challenges, and future directions: a systematic review [15]",
+          "Review of agricultural AI and external-validation/deployment gaps.",
+          "Contextual review cannot replace direct matched comparison."
+        ]
+      ],
+      "note": "Primary abstracts and metadata support bounded comparisons. No inaccessible full-text feature is asserted absent; these are not head-to-head implementations."
+    },
+    "2": {
+      "title": "Source measurement support and permitted interpretation",
+      "headers": [
+        "Source",
+        "Measurement / grouping",
+        "What is evaluated",
+        "What remains unsupported"
+      ],
+      "rows": [
+        [
+          "Colorado / Bushland",
+          "Deficit and historical water records; 52 series, two sites",
+          "Declared input-contract sufficiency",
+          "Agronomic correctness of the one-day contract"
+        ],
+        [
+          "Flanders",
+          "15-cm daily VWC; four municipality proxies",
+          "Prediction and illustrative policy agreement",
+          "Root-zone storage, crop stress and application depth"
+        ],
+        [
+          "Cook Farm",
+          "30-cm channel; 42 locations, one farm",
+          "Prequential reliability under source-quality conventions",
+          "Farm-population reliability and intervention effect"
+        ]
+      ],
+      "note": "Archived observed data with assumed delivery times. Sensor targets are not error-free field truth."
+    },
+    "3": {
+      "title": "Original matched contract replay",
+      "headers": [
+        "Method",
+        "Issued / coverage %",
+        "Supported",
+        "Abstained",
+        "Unsupported",
+        "Cap violations"
+      ],
+      "rows": [
+        [
+          "HMAOS",
+          "1,453 / 19.74",
+          "1453",
+          "5907",
+          "0",
+          "0"
+        ],
+        [
+          "Same rule + same gate",
+          "1,453 / 19.74",
+          "1453",
+          "5907",
+          "0",
+          "0"
+        ],
+        [
+          "Capped rule, no gate",
+          "7,360 / 100.00",
+          "1453",
+          "0",
+          "5907",
+          "0"
+        ],
+        [
+          "Fixed schedule",
+          "7,360 / 100.00",
+          "1453",
+          "0",
+          "5907",
+          "0"
+        ]
+      ],
+      "note": "7,360 cases; 1,453 contract-sufficient and 5,907 insufficient. Both gated paths have zero unwarranted abstentions. HMAOS equals the equally gated rule.",
+      "source": "results/evidence_replay/report.json#/summary"
+    },
+    "4": {
+      "title": "Predictor comparison on the common nominal measured subset",
+      "headers": [
+        "Predictor",
+        "Matched targets",
+        "MAE VWC",
+        "Error risk %",
+        "Policy disagreement %"
+      ],
+      "rows": [
+        [
+          "persistence",
+          "877",
+          "0.00815",
+          "3.88",
+          "4.79"
+        ],
+        [
+          "trend",
+          "877",
+          "0.00995",
+          "6.27",
+          "6.61"
+        ],
+        [
+          "ridge",
+          "877",
+          "0.01358",
+          "8.44",
+          "11.52"
+        ]
+      ],
+      "note": "Error threshold 0.03 m\u00b3 m\u207b\u00b3; policy threshold 0.25. Same measured cases for all predictors. New comparisons are exploratory."
+    },
+    "7": {
+      "title": "Availability and declared-policy agreement without recovery",
+      "headers": [
+        "Delay / policy",
+        "Issued / scored",
+        "Coverage %",
+        "Policy error %",
+        "Missed positives"
+      ],
+      "rows": [
+        [
+          "0 / persistence age one",
+          "885 / 860",
+          "52.15",
+          "4.65",
+          "42"
+        ],
+        [
+          "0 / persistence decision stable",
+          "628 / 581",
+          "37.01",
+          "0.17",
+          "169"
+        ],
+        [
+          "0 / ridge decision stable",
+          "544 / 477",
+          "32.06",
+          "0.21",
+          "167"
+        ],
+        [
+          "0 / ridge fallback no recovery",
+          "678 / 604",
+          "39.95",
+          "0.17",
+          "146"
+        ],
+        [
+          "0 / persistence soil only no gate",
+          "1244 / 881",
+          "73.31",
+          "4.77",
+          "28"
+        ],
+        [
+          "0 / persistence soil only decision stable",
+          "634 / 583",
+          "37.36",
+          "0.17",
+          "167"
+        ],
+        [
+          "1 / persistence age one",
+          "0 / 0",
+          "0.00",
+          "Undefined",
+          "571"
+        ],
+        [
+          "1 / persistence decision stable",
+          "379 / 353",
+          "22.33",
+          "0.00",
+          "306"
+        ],
+        [
+          "1 / ridge decision stable",
+          "469 / 395",
+          "27.64",
+          "0.25",
+          "229"
+        ],
+        [
+          "1 / ridge fallback no recovery",
+          "534 / 457",
+          "31.47",
+          "0.22",
+          "212"
+        ],
+        [
+          "1 / persistence soil only no gate",
+          "1234 / 871",
+          "72.72",
+          "7.81",
+          "48"
+        ],
+        [
+          "1 / persistence soil only decision stable",
+          "500 / 455",
+          "29.46",
+          "0.22",
+          "241"
+        ],
+        [
+          "3 / persistence age one",
+          "0 / 0",
+          "0.00",
+          "Undefined",
+          "571"
+        ],
+        [
+          "3 / persistence decision stable",
+          "204 / 187",
+          "12.02",
+          "1.60",
+          "417"
+        ],
+        [
+          "3 / ridge decision stable",
+          "436 / 337",
+          "25.69",
+          "0.59",
+          "275"
+        ],
+        [
+          "3 / ridge fallback no recovery",
+          "460 / 356",
+          "27.11",
+          "0.84",
+          "267"
+        ],
+        [
+          "3 / persistence soil only no gate",
+          "1214 / 852",
+          "71.54",
+          "11.03",
+          "72"
+        ],
+        [
+          "3 / persistence soil only decision stable",
+          "204 / 187",
+          "12.02",
+          "1.60",
+          "417"
+        ]
+      ],
+      "note": "1,697 dates and 571 positive-reference targets per delay. Missed includes abstention or request-zero on positive targets. Error uses only scoreable issued cases; not crop-safety labels."
+    },
+    "6": {
+      "title": "Nominal interval calibration and location support",
+      "headers": [
+        "Municipality",
+        "Targets",
+        "Original ridge %",
+        "Persistence age %",
+        "Ridge age %",
+        "Trend age %"
+      ],
+      "rows": [
+        [
+          "Herent",
+          "374",
+          "65.24",
+          "97.86",
+          "94.65",
+          "97.33"
+        ],
+        [
+          "Kinrooi",
+          "133",
+          "86.47",
+          "89.47",
+          "88.72",
+          "90.23"
+        ],
+        [
+          "Kruisem",
+          "228",
+          "92.54",
+          "96.93",
+          "97.37",
+          "97.37"
+        ],
+        [
+          "Sint-Katelijne-Waver",
+          "142",
+          "70.42",
+          "93.66",
+          "90.14",
+          "95.07"
+        ]
+      ],
+      "note": "Nominal level 90%. Age radii use calibration-only worst-municipality quantiles; evaluation is retrospective on consumed targets. Percentages are empirical coverage, not guarantees."
+    },
+    "8": {
+      "title": "Controlled recovery and fallback accounting",
+      "headers": [
+        "Delay / workflow",
+        "Coverage %",
+        "Policy error %",
+        "Queries",
+        "Recovery issued",
+        "Fallback issued"
+      ],
+      "rows": [
+        [
+          "0 / persistence recovery",
+          "37.01",
+          "0.17",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0 / persistence age one recovery",
+          "52.15",
+          "4.65",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0 / ridge recovery no fallback",
+          "32.06",
+          "0.21",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0 / ridge recovery with fallback",
+          "39.95",
+          "0.17",
+          "0",
+          "0",
+          "134"
+        ],
+        [
+          "0 / persistence soil only recovery",
+          "37.36",
+          "0.17",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1 / persistence recovery",
+          "36.54",
+          "0.17",
+          "528",
+          "241",
+          "0"
+        ],
+        [
+          "1 / persistence age one recovery",
+          "52.15",
+          "4.65",
+          "885",
+          "885",
+          "0"
+        ],
+        [
+          "1 / ridge recovery no fallback",
+          "33.06",
+          "0.21",
+          "483",
+          "92",
+          "0"
+        ],
+        [
+          "1 / ridge recovery with fallback",
+          "40.54",
+          "0.16",
+          "483",
+          "92",
+          "127"
+        ],
+        [
+          "1 / persistence soil only recovery",
+          "38.07",
+          "0.17",
+          "431",
+          "146",
+          "0"
+        ],
+        [
+          "3 / persistence recovery",
+          "36.71",
+          "0.69",
+          "726",
+          "419",
+          "0"
+        ],
+        [
+          "3 / persistence age one recovery",
+          "52.15",
+          "4.65",
+          "924",
+          "885",
+          "0"
+        ],
+        [
+          "3 / ridge recovery no fallback",
+          "34.59",
+          "0.62",
+          "564",
+          "151",
+          "0"
+        ],
+        [
+          "3 / ridge recovery with fallback",
+          "42.19",
+          "0.50",
+          "564",
+          "151",
+          "129"
+        ],
+        [
+          "3 / persistence soil only recovery",
+          "36.89",
+          "0.68",
+          "738",
+          "422",
+          "0"
+        ]
+      ],
+      "note": "Query exposes at most one valid past delayed record under ideal immediate-access assumptions. Recovery and fallback contributions are counted separately. No measured latency or monetary cost is available."
+    },
+    "5": {
+      "title": "Nominal prediction error at matched measured-subset coverage",
+      "headers": [
+        "Predictor / ranking",
+        "25% risk",
+        "50% risk",
+        "75% risk",
+        "100% risk"
+      ],
+      "rows": [
+        [
+          "persistence age",
+          "4.09",
+          "5.01",
+          "4.26",
+          "3.88"
+        ],
+        [
+          "persistence radius",
+          "4.09",
+          "5.01",
+          "4.26",
+          "3.88"
+        ],
+        [
+          "ridge age",
+          "6.82",
+          "9.34",
+          "8.97",
+          "8.44"
+        ],
+        [
+          "ridge radius",
+          "6.82",
+          "9.34",
+          "8.97",
+          "8.44"
+        ],
+        [
+          "trend age",
+          "4.55",
+          "7.29",
+          "6.53",
+          "6.27"
+        ],
+        [
+          "trend radius",
+          "4.55",
+          "7.29",
+          "6.53",
+          "6.27"
+        ]
+      ],
+      "note": "Common measured eligible subset n=877. Rankings do not use errors; evaluation-subset selection uses target availability. This is a diagnostic, not an all-date issuance threshold. Age and radius ranks coincide."
+    }
+  },
+  "previous_inputs_unchanged": true,
+  "main_references": 28,
+  "supplement_references": 11,
+  "citation_occurrences": 60
+}

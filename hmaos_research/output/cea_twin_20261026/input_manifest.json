@@ -1,0 +1,62 @@
+{
+  "notebook_commit": "0956456e154e78d977dbb2c87f6b7e59ccf18f04",
+  "files": [
+    {
+      "file": "data/raw/cea_twin_20261026/iowa/Field_Operations.xlsx",
+      "url": "https://ndownloader.figshare.com/files/62313466",
+      "role": "management input",
+      "sha256": "7fb71f6f3f6deb7dfbd9bff5db65d9e5b170825035a4be948dbbe9fe44a4f7f8",
+      "bytes": 13057
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/iowa/Metadata_Yield.csv",
+      "url": "https://ndownloader.figshare.com/files/62313808",
+      "role": "metadata only",
+      "sha256": "26c02bcd07dc417e2e646f494ae1880e6cc892ca21ff7211ea97877a27e9583d",
+      "bytes": 520
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/iowa/Metadata_Nitrate.csv",
+      "url": "https://ndownloader.figshare.com/files/62015176",
+      "role": "metadata only",
+      "sha256": "e94d98a3ee172dff4fdb5496e36b24f55b3984cf9cb91b54e618317d45bd6620",
+      "bytes": 749
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/pcse_example/input/crop/crops.yaml",
+      "url": "https://raw.githubusercontent.com/ajwdewit/pcse_notebooks/0956456e154e78d977dbb2c87f6b7e59ccf18f04/data/wofost81/input/crop/crops.yaml",
+      "role": "upstream demonstration input; not field validation",
+      "sha256": "de2f7e875820ea806d3e46cf4a1c42576942bdf6fec0a4227dfe9e906765f19a",
+      "bytes": 25
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/pcse_example/input/crop/potato.yaml",
+      "url": "https://raw.githubusercontent.com/ajwdewit/pcse_notebooks/0956456e154e78d977dbb2c87f6b7e59ccf18f04/data/wofost81/input/crop/potato.yaml",
+      "role": "upstream demonstration input; not field validation",
+      "sha256": "edf18bab423de8473295b5b1e4a25ce8d550b35e7bfd71a0e7172f6872fa3fd5",
+      "bytes": 50273
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/pcse_example/input/agro/example_agro.yaml",
+      "url": "https://raw.githubusercontent.com/ajwdewit/pcse_notebooks/0956456e154e78d977dbb2c87f6b7e59ccf18f04/data/wofost81/input/agro/example_agro.yaml",
+      "role": "upstream demonstration input; not field validation",
+      "sha256": "8aa1f94f8bf1704ae5f8bb782bf1a4f1f083902cf1c0ec1da822c1c0cdf10719",
+      "bytes": 7959
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/pcse_example/input/weather/example_weather.xlsx",
+      "url": "https://raw.githubusercontent.com/ajwdewit/pcse_notebooks/0956456e154e78d977dbb2c87f6b7e59ccf18f04/data/wofost81/input/weather/example_weather.xlsx",
+      "role": "upstream demonstration input; not field validation",
+      "sha256": "d0e0e7fd81f3a2414348ca06b4bfd58a80ca5cdf9d7eb3c27591c240330f7763",
+      "bytes": 84448
+    },
+    {
+      "file": "data/raw/cea_twin_20261026/pcse_example/vangenuchten.py",
+      "url": "https://raw.githubusercontent.com/ajwdewit/pcse_notebooks/0956456e154e78d977dbb2c87f6b7e59ccf18f04/data/wofost81/vangenuchten.py",
+      "role": "upstream demonstration input; not field validation",
+      "sha256": "d053dac0c0bbe4af328f553d4380720c57c71cf70f1c7e129941bc52210f9883",
+      "bytes": 1391
+    }
+  ],
+  "outcome_files_acquired": false
+}

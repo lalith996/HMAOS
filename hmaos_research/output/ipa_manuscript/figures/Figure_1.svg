@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="299.780809pt" viewBox="0 0 516.6 299.780809" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-03T21:25:36.727212</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 299.780809 
+L 516.6 299.780809 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.222 62.144449 
+L 112.662 62.144449 
+Q 120.195 62.144449 120.195 57.903289 
+L 120.195 25.387729 
+Q 120.195 21.146569 112.662 21.146569 
+L 12.222 21.146569 
+Q 4.689 21.146569 4.689 25.387729 
+L 4.689 57.903289 
+Q 4.689 62.144449 12.222 62.144449 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 125.217 62.144449 
+L 494.334 62.144449 
+Q 501.867 62.144449 501.867 57.903289 
+L 501.867 25.387729 
+Q 501.867 21.146569 494.334 21.146569 
+L 125.217 21.146569 
+Q 117.684 21.146569 117.684 25.387729 
+L 117.684 57.903289 
+Q 117.684 62.144449 125.217 62.144449 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 12.222 102.294097 
+L 112.662 102.294097 
+Q 120.195 102.294097 120.195 98.052937 
+L 120.195 65.537377 
+Q 120.195 61.296217 112.662 61.296217 
+L 12.222 61.296217 
+Q 4.689 61.296217 4.689 65.537377 
+L 4.689 98.052937 
+Q 4.689 102.294097 12.222 102.294097 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 125.217 102.294097 
+L 494.334 102.294097 
+Q 501.867 102.294097 501.867 98.052937 
+L 501.867 65.537377 
+Q 501.867 61.296217 494.334 61.296217 
+L 125.217 61.296217 
+Q 117.684 61.296217 117.684 65.537377 
+L 117.684 98.052937 
+Q 117.684 102.294097 125.217 102.294097 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 12.222 142.443745 
+L 112.662 142.443745 
+Q 120.195 142.443745 120.195 138.202585 
+L 120.195 105.687025 
+Q 120.195 101.445865 112.662 101.445865 
+L 12.222 101.445865 
+Q 4.689 101.445865 4.689 105.687025 
+L 4.689 138.202585 
+Q 4.689 142.443745 12.222 142.443745 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 125.217 142.443745 
+L 494.334 142.443745 
+Q 501.867 142.443745 501.867 138.202585 
+L 501.867 105.687025 
+Q 501.867 101.445865 494.334 101.445865 
+L 125.217 101.445865 
+Q 117.684 101.445865 117.684 105.687025 
+L 117.684 138.202585 
+Q 117.684 142.443745 125.217 142.443745 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 12.222 182.593393 
+L 112.662 182.593393 
+Q 120.195 182.593393 120.195 178.352233 
+L 120.195 145.836673 
+Q 120.195 141.595513 112.662 141.595513 
+L 12.222 141.595513 
+Q 4.689 141.595513 4.689 145.836673 
+L 4.689 178.352233 
+Q 4.689 182.593393 12.222 182.593393 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 125.217 182.593393 
+L 494.334 182.593393 
+Q 501.867 182.593393 501.867 178.352233 
+L 501.867 145.836673 
+Q 501.867 141.595513 494.334 141.595513 
+L 125.217 141.595513 
+Q 117.684 141.595513 117.684 145.836673 
+L 117.684 178.352233 
+Q 117.684 182.593393 125.217 182.593393 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 12.222 222.743041 
+L 112.662 222.743041 
+Q 120.195 222.743041 120.195 218.501881 
+L 120.195 185.986321 
+Q 120.195 181.745161 112.662 181.745161 
+L 12.222 181.745161 
+Q 4.689 181.745161 4.689 185.986321 
+L 4.689 218.501881 
+Q 4.689 222.743041 12.222 222.743041 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 125.217 222.743041 
+L 494.334 222.743041 
+Q 501.867 222.743041 501.867 218.501881 
+L 501.867 185.986321 
+Q 501.867 181.745161 494.334 181.745161 
+L 125.217 181.745161 
+Q 117.684 181.745161 117.684 185.986321 
+L 117.684 218.501881 
+Q 117.684 222.743041 125.217 222.743041 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 12.222 262.892689 
+L 112.662 262.892689 
+Q 120.195 262.892689 120.195 258.651529 
+L 120.195 226.135969 
+Q 120.195 221.894809 112.662 221.894809 
+L 12.222 221.894809 
+Q 4.689 221.894809 4.689 226.135969 
+L 4.689 258.651529 
+Q 4.689 262.892689 12.222 262.892689 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 125.217 262.892689 
+L 494.334 262.892689 
+Q 501.867 262.892689 501.867 258.651529 
+L 501.867 226.135969 
+Q 501.867 221.894809 494.334 221.894809 
+L 125.217 221.894809 
+Q 117.684 221.894809 117.684 226.135969 
+L 117.684 258.651529 
+Q 117.684 262.892689 125.217 262.892689 
+z
+" clip-path="url(#pf2f1372ef5)" style="fill: #eef3f7; stroke: #b3c1cc; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="62.442" y="44.243556" transform="rotate(-0 62.442 44.243556)">Sensing</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(215.677688 38.58252)">SoilSensor · WeatherSensor · CropMonitor</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(187.8705 49.384981)">YieldPredictor · DeficiencyDetector · AnomalyDetector</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="62.442" y="84.393204" transform="rotate(-0 62.442 84.393204)">Field</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(266.813156 78.732168)">IrrigationScheduler</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(270.749953 89.534629)">NutrientAmender</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="62.442" y="124.542852" transform="rotate(-0 62.442 124.542852)">Core planning</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(265.928625 118.881816)">No configured roles</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(182.500734 129.684277)">CropRecommender · HarvestPlanner · RotationOptimiser</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="62.442" y="164.6925" transform="rotate(-0 62.442 164.6925)">Supply</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(265.928625 159.031464)">No configured roles</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(163.727297 169.833925)">InventoryAgent · ColdChainAgent · LogisticsAgent · QualityAgent</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="62.442" y="204.842148" transform="rotate(-0 62.442 204.842148)">Market</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(265.928625 199.181112)">No configured roles</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(268.426125 209.983573)">DemandTranslator</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="62.442" y="244.991796" transform="rotate(-0 62.442 244.991796)">Policy / audit</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(254.09925 239.33076)">PolicyAgent · AuditAgent</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(263.911359 250.133221)">No unavailable roles</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #236b8e" x="125.217" y="14.077969" transform="rotate(-0 125.217 14.077969)">First line: configured operational roles | Second line: unavailable roles</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf2f1372ef5">
+   <rect x="7.2" y="9.836809" width="502.2" height="282.744"/>
+  </clipPath>
+ </defs>
+</svg>

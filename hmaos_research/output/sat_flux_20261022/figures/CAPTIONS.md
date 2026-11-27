@@ -1,0 +1,9 @@
+# Figure captions
+
+All numerical figures are generated from development.json or reserved_report.json; Table CSV files provide their underlying values. Soil measurements are from USDA-ARS Maricopa, DOI 10.15482/USDA.ADC/33213621.v1. Receipt delays and costs are hypothetical study settings.
+
+1. Study design. Eight previously inspected development experiments precede a locally hashed freeze and two later 2023 experiments at the same research centre. The 18-role HMAOS architecture is implementation context and is not a tested causal factor.
+2. Development loss. Leave-one-experiment-out resampling of already inspected data. Lower is better; this figure is not an independent test. The shown methods are a readable subset; all 19 configurations are in development_metrics.csv.
+3. Reserved loss and coverage. Eleven methods on identical eligible plot-dates. Red identifies the development-selected candidate. All initial missing-history abstentions are included. IRATE contains 75 positive proxy targets; TILL contains zero, so its false-negative sensitivity cannot be estimated.
+4. Matched-coverage errors. Probability-ranked retrospective comparison on the common forecast-available subset (351 IRATE, 276 TILL). The ranking does not use labels; the selected coverage uses the full batch and is not a live policy. Methods can issue advice on different records at equal counts. Query costs are omitted from this diagnostic and included in primary loss. Lines summarize observed rates; they are not confidence intervals or independent-farm estimates.
+5. Cost sensitivity. Frozen probability forecasts with advice reissued under each declared cost combination. Positive values mean lower selected-model loss than the named comparator. False-alert cost remains 2; missed-alert and abstention costs vary. These are utility assumptions, not money or actual crop damage. No model is retuned using these panels.

@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "artifact_audit": "PASS 40 checks\n",
+  "stage_tests": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.000s\n\nOK\n"
+}

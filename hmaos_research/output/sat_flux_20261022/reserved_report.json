@@ -1,0 +1,970 @@
+{
+  "by_experiment": {
+    "2023_F013B4_CO_IRATE": {
+      "always_abstain": {
+        "abstained_positive_targets": 75,
+        "abstentions": 383,
+        "brier_on_available": null,
+        "correct": 0,
+        "coverage": 0.0,
+        "decisions": 383,
+        "error_rate_on_issued": null,
+        "false_alarms": 0,
+        "forecast_unavailable": 383,
+        "loss_per_decision": 0.5999999999999962,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 0,
+        "queries": 0
+      },
+      "cost": {
+        "abstained_positive_targets": 21,
+        "abstentions": 106,
+        "brier_on_available": 0.03741295721699931,
+        "correct": 274,
+        "coverage": 0.7232375979112271,
+        "decisions": 383,
+        "error_rate_on_issued": 0.010830324909747292,
+        "false_alarms": 3,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.1817232375979113,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 0
+      },
+      "fixed_flux": {
+        "abstained_positive_targets": 21,
+        "abstentions": 101,
+        "brier_on_available": 0.05193521439380848,
+        "correct": 276,
+        "coverage": 0.7362924281984334,
+        "decisions": 383,
+        "error_rate_on_issued": 0.02127659574468085,
+        "false_alarms": 6,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.189556135770235,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 0
+      },
+      "flux_no_abstention": {
+        "abstained_positive_targets": 5,
+        "abstentions": 32,
+        "brier_on_available": 0.05055095099396359,
+        "correct": 317,
+        "coverage": 0.9164490861618799,
+        "decisions": 383,
+        "error_rate_on_issued": 0.09686609686609686,
+        "false_alarms": 29,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.2537859007832897,
+        "missed_alerts": 5,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 0
+      },
+      "flux_online_10_45": {
+        "abstained_positive_targets": 22,
+        "abstentions": 98,
+        "brier_on_available": 0.0544343006855806,
+        "correct": 276,
+        "coverage": 0.7441253263707572,
+        "decisions": 383,
+        "error_rate_on_issued": 0.031578947368421054,
+        "false_alarms": 9,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.20052219321148818,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstained_positive_targets": 19,
+        "abstentions": 104,
+        "brier_on_available": 0.03634385470936477,
+        "correct": 276,
+        "coverage": 0.7284595300261096,
+        "decisions": 383,
+        "error_rate_on_issued": 0.010752688172043012,
+        "false_alarms": 3,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.1801566579634466,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 5
+      },
+      "persistence": {
+        "abstained_positive_targets": 5,
+        "abstentions": 32,
+        "brier_on_available": 0.03741295721699931,
+        "correct": 336,
+        "coverage": 0.9164490861618799,
+        "decisions": 383,
+        "error_rate_on_issued": 0.042735042735042736,
+        "false_alarms": 3,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.19112271540469977,
+        "missed_alerts": 12,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstained_positive_targets": 19,
+        "abstentions": 99,
+        "brier_on_available": 0.036585695885218074,
+        "correct": 281,
+        "coverage": 0.741514360313316,
+        "decisions": 383,
+        "error_rate_on_issued": 0.01056338028169014,
+        "false_alarms": 3,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.17451697127937352,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 12
+      },
+      "query_all": {
+        "abstained_positive_targets": 19,
+        "abstentions": 101,
+        "brier_on_available": 0.03581649137073101,
+        "correct": 279,
+        "coverage": 0.7362924281984334,
+        "decisions": 383,
+        "error_rate_on_issued": 0.010638297872340425,
+        "false_alarms": 3,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.1986422976501304,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 79
+      },
+      "training_climatology": {
+        "abstained_positive_targets": 75,
+        "abstentions": 383,
+        "brier_on_available": 0.18709719655413132,
+        "correct": 0,
+        "coverage": 0.0,
+        "decisions": 383,
+        "error_rate_on_issued": null,
+        "false_alarms": 0,
+        "forecast_unavailable": 0,
+        "loss_per_decision": 0.5999999999999962,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 383,
+        "queries": 0
+      },
+      "value_of_record": {
+        "abstained_positive_targets": 19,
+        "abstentions": 100,
+        "brier_on_available": 0.036132966959607785,
+        "correct": 280,
+        "coverage": 0.7389033942558747,
+        "decisions": 383,
+        "error_rate_on_issued": 0.01060070671378092,
+        "false_alarms": 3,
+        "forecast_unavailable": 32,
+        "loss_per_decision": 0.17827676240208884,
+        "missed_alerts": 0,
+        "positive_targets": 75,
+        "probability_count": 351,
+        "queries": 19
+      }
+    },
+    "2023_F013B4_CO_TILL": {
+      "always_abstain": {
+        "abstained_positive_targets": 0,
+        "abstentions": 300,
+        "brier_on_available": null,
+        "correct": 0,
+        "coverage": 0.0,
+        "decisions": 300,
+        "error_rate_on_issued": null,
+        "false_alarms": 0,
+        "forecast_unavailable": 300,
+        "loss_per_decision": 0.5999999999999966,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 0,
+        "queries": 0
+      },
+      "cost": {
+        "abstained_positive_targets": 0,
+        "abstentions": 89,
+        "brier_on_available": 0.02382938527129512,
+        "correct": 211,
+        "coverage": 0.7033333333333334,
+        "decisions": 300,
+        "error_rate_on_issued": 0.0,
+        "false_alarms": 0,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.17800000000000027,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 0
+      },
+      "fixed_flux": {
+        "abstained_positive_targets": 0,
+        "abstentions": 78,
+        "brier_on_available": 0.046793133715694005,
+        "correct": 214,
+        "coverage": 0.74,
+        "decisions": 300,
+        "error_rate_on_issued": 0.036036036036036036,
+        "false_alarms": 8,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.2093333333333336,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 0
+      },
+      "flux_no_abstention": {
+        "abstained_positive_targets": 0,
+        "abstentions": 24,
+        "brier_on_available": 0.04482934968860873,
+        "correct": 245,
+        "coverage": 0.92,
+        "decisions": 300,
+        "error_rate_on_issued": 0.11231884057971014,
+        "false_alarms": 31,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.2546666666666667,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 0
+      },
+      "flux_online_10_45": {
+        "abstained_positive_targets": 0,
+        "abstentions": 78,
+        "brier_on_available": 0.04740472386650757,
+        "correct": 215,
+        "coverage": 0.74,
+        "decisions": 300,
+        "error_rate_on_issued": 0.03153153153153153,
+        "false_alarms": 7,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.20266666666666688,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 0
+      },
+      "near_threshold": {
+        "abstained_positive_targets": 0,
+        "abstentions": 89,
+        "brier_on_available": 0.02382938527129512,
+        "correct": 211,
+        "coverage": 0.7033333333333334,
+        "decisions": 300,
+        "error_rate_on_issued": 0.0,
+        "false_alarms": 0,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.17800000000000027,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 0
+      },
+      "persistence": {
+        "abstained_positive_targets": 0,
+        "abstentions": 24,
+        "brier_on_available": 0.02382938527129512,
+        "correct": 276,
+        "coverage": 0.92,
+        "decisions": 300,
+        "error_rate_on_issued": 0.0,
+        "false_alarms": 0,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.04799999999999998,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 0
+      },
+      "query_abstain": {
+        "abstained_positive_targets": 0,
+        "abstentions": 81,
+        "brier_on_available": 0.023074956505942323,
+        "correct": 219,
+        "coverage": 0.73,
+        "decisions": 300,
+        "error_rate_on_issued": 0.0,
+        "false_alarms": 0,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.16560000000000022,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 9
+      },
+      "query_all": {
+        "abstained_positive_targets": 0,
+        "abstentions": 81,
+        "brier_on_available": 0.02211093333032251,
+        "correct": 219,
+        "coverage": 0.73,
+        "decisions": 300,
+        "error_rate_on_issued": 0.0,
+        "false_alarms": 0,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.1860000000000001,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 60
+      },
+      "training_climatology": {
+        "abstained_positive_targets": 0,
+        "abstentions": 300,
+        "brier_on_available": 0.13537284527401552,
+        "correct": 0,
+        "coverage": 0.0,
+        "decisions": 300,
+        "error_rate_on_issued": null,
+        "false_alarms": 0,
+        "forecast_unavailable": 0,
+        "loss_per_decision": 0.5999999999999966,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 300,
+        "queries": 0
+      },
+      "value_of_record": {
+        "abstained_positive_targets": 0,
+        "abstentions": 81,
+        "brier_on_available": 0.02288660170994867,
+        "correct": 219,
+        "coverage": 0.73,
+        "decisions": 300,
+        "error_rate_on_issued": 0.0,
+        "false_alarms": 0,
+        "forecast_unavailable": 24,
+        "loss_per_decision": 0.1672000000000002,
+        "missed_alerts": 0,
+        "positive_targets": 0,
+        "probability_count": 276,
+        "queries": 13
+      }
+    }
+  },
+  "candidate": "flux_online_10_45",
+  "cost_sensitivity": {
+    "2023_F013B4_CO_IRATE": {
+      "false_alarm=2,miss=2.0,abstain=0.3": {
+        "cost": {
+          "coverage": 0.6449086161879896,
+          "loss": 0.10652741514360305
+        },
+        "fixed_flux": {
+          "coverage": 0.7023498694516971,
+          "loss": 0.09451697127937339
+        },
+        "flux_online_10_45": {
+          "coverage": 0.6997389033942559,
+          "loss": 0.09007832898172331
+        }
+      },
+      "false_alarm=2,miss=2.0,abstain=0.6": {
+        "cost": {
+          "coverage": 0.8537859007832899,
+          "loss": 0.12428198433420379
+        },
+        "fixed_flux": {
+          "coverage": 0.804177545691906,
+          "loss": 0.16449086161879917
+        },
+        "flux_online_10_45": {
+          "coverage": 0.7963446475195822,
+          "loss": 0.17441253263707582
+        }
+      },
+      "false_alarm=2,miss=2.0,abstain=1.0": {
+        "cost": {
+          "coverage": 0.9164490861618799,
+          "loss": 0.1566579634464752
+        },
+        "fixed_flux": {
+          "coverage": 0.9164490861618799,
+          "loss": 0.2245430809399478
+        },
+        "flux_online_10_45": {
+          "coverage": 0.9164490861618799,
+          "loss": 0.2193211488250653
+        }
+      },
+      "false_alarm=2,miss=4.0,abstain=0.3": {
+        "cost": {
+          "coverage": 0.4699738903394256,
+          "loss": 0.15900783289817175
+        },
+        "fixed_flux": {
+          "coverage": 0.6631853785900783,
+          "loss": 0.10626631853785892
+        },
+        "flux_online_10_45": {
+          "coverage": 0.6344647519582245,
+          "loss": 0.10966057441253253
+        }
+      },
+      "false_alarm=2,miss=4.0,abstain=0.6": {
+        "cost": {
+          "coverage": 0.7232375979112271,
+          "loss": 0.1817232375979113
+        },
+        "fixed_flux": {
+          "coverage": 0.7362924281984334,
+          "loss": 0.189556135770235
+        },
+        "flux_online_10_45": {
+          "coverage": 0.7441253263707572,
+          "loss": 0.20052219321148818
+        }
+      },
+      "false_alarm=2,miss=4.0,abstain=1.0": {
+        "cost": {
+          "coverage": 0.856396866840731,
+          "loss": 0.195822454308094
+        },
+        "fixed_flux": {
+          "coverage": 0.8381201044386423,
+          "loss": 0.28720626631853785
+        },
+        "flux_online_10_45": {
+          "coverage": 0.835509138381201,
+          "loss": 0.2689295039164491
+        }
+      },
+      "false_alarm=2,miss=8.0,abstain=0.3": {
+        "cost": {
+          "coverage": 0.3133159268929504,
+          "loss": 0.20600522193211385
+        },
+        "fixed_flux": {
+          "coverage": 0.5744125326370757,
+          "loss": 0.13289817232375944
+        },
+        "flux_online_10_45": {
+          "coverage": 0.5691906005221932,
+          "loss": 0.12924281984334174
+        }
+      },
+      "false_alarm=2,miss=8.0,abstain=0.6": {
+        "cost": {
+          "coverage": 0.5483028720626631,
+          "loss": 0.2866840731070487
+        },
+        "fixed_flux": {
+          "coverage": 0.6971279373368147,
+          "loss": 0.21305483028720607
+        },
+        "flux_online_10_45": {
+          "coverage": 0.6788511749347258,
+          "loss": 0.23968668407310664
+        }
+      },
+      "false_alarm=2,miss=8.0,abstain=1.0": {
+        "cost": {
+          "coverage": 0.7180156657963447,
+          "loss": 0.3133159268929504
+        },
+        "fixed_flux": {
+          "coverage": 0.783289817232376,
+          "loss": 0.32114882506527415
+        },
+        "flux_online_10_45": {
+          "coverage": 0.783289817232376,
+          "loss": 0.32114882506527415
+        }
+      }
+    },
+    "2023_F013B4_CO_TILL": {
+      "false_alarm=2,miss=2.0,abstain=0.3": {
+        "cost": {
+          "coverage": 0.7033333333333334,
+          "loss": 0.08900000000000013
+        },
+        "fixed_flux": {
+          "coverage": 0.7133333333333334,
+          "loss": 0.08600000000000013
+        },
+        "flux_online_10_45": {
+          "coverage": 0.7166666666666667,
+          "loss": 0.08500000000000013
+        }
+      },
+      "false_alarm=2,miss=2.0,abstain=0.6": {
+        "cost": {
+          "coverage": 0.8533333333333334,
+          "loss": 0.08800000000000006
+        },
+        "fixed_flux": {
+          "coverage": 0.82,
+          "loss": 0.16133333333333347
+        },
+        "flux_online_10_45": {
+          "coverage": 0.7933333333333333,
+          "loss": 0.17066666666666686
+        }
+      },
+      "false_alarm=2,miss=2.0,abstain=1.0": {
+        "cost": {
+          "coverage": 0.92,
+          "loss": 0.1
+        },
+        "fixed_flux": {
+          "coverage": 0.92,
+          "loss": 0.20666666666666667
+        },
+        "flux_online_10_45": {
+          "coverage": 0.92,
+          "loss": 0.18
+        }
+      },
+      "false_alarm=2,miss=4.0,abstain=0.3": {
+        "cost": {
+          "coverage": 0.3466666666666667,
+          "loss": 0.1959999999999993
+        },
+        "fixed_flux": {
+          "coverage": 0.6333333333333333,
+          "loss": 0.11000000000000014
+        },
+        "flux_online_10_45": {
+          "coverage": 0.6466666666666666,
+          "loss": 0.10600000000000018
+        }
+      },
+      "false_alarm=2,miss=4.0,abstain=0.6": {
+        "cost": {
+          "coverage": 0.7033333333333334,
+          "loss": 0.17800000000000027
+        },
+        "fixed_flux": {
+          "coverage": 0.74,
+          "loss": 0.2093333333333336
+        },
+        "flux_online_10_45": {
+          "coverage": 0.74,
+          "loss": 0.20266666666666688
+        }
+      },
+      "false_alarm=2,miss=4.0,abstain=1.0": {
+        "cost": {
+          "coverage": 0.84,
+          "loss": 0.18
+        },
+        "fixed_flux": {
+          "coverage": 0.8433333333333334,
+          "loss": 0.2833333333333333
+        },
+        "flux_online_10_45": {
+          "coverage": 0.8133333333333334,
+          "loss": 0.2866666666666667
+        }
+      },
+      "false_alarm=2,miss=8.0,abstain=0.3": {
+        "cost": {
+          "coverage": 0.09,
+          "loss": 0.2729999999999986
+        },
+        "fixed_flux": {
+          "coverage": 0.53,
+          "loss": 0.14099999999999985
+        },
+        "flux_online_10_45": {
+          "coverage": 0.5666666666666667,
+          "loss": 0.12999999999999995
+        }
+      },
+      "false_alarm=2,miss=8.0,abstain=0.6": {
+        "cost": {
+          "coverage": 0.3466666666666667,
+          "loss": 0.3919999999999986
+        },
+        "fixed_flux": {
+          "coverage": 0.66,
+          "loss": 0.25733333333333325
+        },
+        "flux_online_10_45": {
+          "coverage": 0.67,
+          "loss": 0.2446666666666667
+        }
+      },
+      "false_alarm=2,miss=8.0,abstain=1.0": {
+        "cost": {
+          "coverage": 0.67,
+          "loss": 0.35
+        },
+        "fixed_flux": {
+          "coverage": 0.76,
+          "loss": 0.36666666666666664
+        },
+        "flux_online_10_45": {
+          "coverage": 0.7466666666666667,
+          "loss": 0.35333333333333333
+        }
+      }
+    }
+  },
+  "decisions_sha256": "29e25c39d271ec4aba4ba1434a743e737ce28a6aec9af02eb3b47970f4c588db",
+  "matched_coverage": {
+    "2023_F013B4_CO_IRATE": {
+      "common_cases": 351,
+      "curves": {
+        "cost": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19943019943019943,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 70
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39886039886039887,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 140
+          },
+          {
+            "classification_loss_per_issued": 0.009523809523809525,
+            "coverage_fraction_of_common": 0.5982905982905983,
+            "error_rate": 0.004761904761904762,
+            "errors": 1,
+            "issued": 210
+          },
+          {
+            "classification_loss_per_issued": 0.02142857142857143,
+            "coverage_fraction_of_common": 0.7977207977207977,
+            "error_rate": 0.010714285714285714,
+            "errors": 3,
+            "issued": 280
+          },
+          {
+            "classification_loss_per_issued": 0.12535612535612536,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.05128205128205128,
+            "errors": 18,
+            "issued": 351
+          }
+        ],
+        "fixed_flux": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19943019943019943,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 70
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39886039886039887,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 140
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5982905982905983,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 210
+          },
+          {
+            "classification_loss_per_issued": 0.04285714285714286,
+            "coverage_fraction_of_common": 0.7977207977207977,
+            "error_rate": 0.02142857142857143,
+            "errors": 6,
+            "issued": 280
+          },
+          {
+            "classification_loss_per_issued": 0.22792022792022792,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.09971509971509972,
+            "errors": 35,
+            "issued": 351
+          }
+        ],
+        "flux_online_10_45": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19943019943019943,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 70
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39886039886039887,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 140
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5982905982905983,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 210
+          },
+          {
+            "classification_loss_per_issued": 0.05714285714285714,
+            "coverage_fraction_of_common": 0.7977207977207977,
+            "error_rate": 0.02857142857142857,
+            "errors": 8,
+            "issued": 280
+          },
+          {
+            "classification_loss_per_issued": 0.21082621082621084,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.10256410256410256,
+            "errors": 36,
+            "issued": 351
+          }
+        ],
+        "query_all": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19943019943019943,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 70
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39886039886039887,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 140
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5982905982905983,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 210
+          },
+          {
+            "classification_loss_per_issued": 0.014285714285714285,
+            "coverage_fraction_of_common": 0.7977207977207977,
+            "error_rate": 0.007142857142857143,
+            "errors": 2,
+            "issued": 280
+          },
+          {
+            "classification_loss_per_issued": 0.13105413105413105,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.05413105413105413,
+            "errors": 19,
+            "issued": 351
+          }
+        ]
+      },
+      "query_fee_excluded_from_classification_curve": true
+    },
+    "2023_F013B4_CO_TILL": {
+      "common_cases": 276,
+      "curves": {
+        "cost": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19927536231884058,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 55
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39855072463768115,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 110
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5978260869565217,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 165
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.7971014492753623,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 220
+          },
+          {
+            "classification_loss_per_issued": 0.12318840579710146,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.06159420289855073,
+            "errors": 17,
+            "issued": 276
+          }
+        ],
+        "fixed_flux": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19927536231884058,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 55
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39855072463768115,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 110
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5978260869565217,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 165
+          },
+          {
+            "classification_loss_per_issued": 0.07272727272727272,
+            "coverage_fraction_of_common": 0.7971014492753623,
+            "error_rate": 0.03636363636363636,
+            "errors": 8,
+            "issued": 220
+          },
+          {
+            "classification_loss_per_issued": 0.2246376811594203,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.11231884057971014,
+            "errors": 31,
+            "issued": 276
+          }
+        ],
+        "flux_online_10_45": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19927536231884058,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 55
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39855072463768115,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 110
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5978260869565217,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 165
+          },
+          {
+            "classification_loss_per_issued": 0.06363636363636363,
+            "coverage_fraction_of_common": 0.7971014492753623,
+            "error_rate": 0.031818181818181815,
+            "errors": 7,
+            "issued": 220
+          },
+          {
+            "classification_loss_per_issued": 0.2826086956521739,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.14130434782608695,
+            "errors": 39,
+            "issued": 276
+          }
+        ],
+        "query_all": [
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.19927536231884058,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 55
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.39855072463768115,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 110
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.5978260869565217,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 165
+          },
+          {
+            "classification_loss_per_issued": 0.0,
+            "coverage_fraction_of_common": 0.7971014492753623,
+            "error_rate": 0.0,
+            "errors": 0,
+            "issued": 220
+          },
+          {
+            "classification_loss_per_issued": 0.12318840579710146,
+            "coverage_fraction_of_common": 1.0,
+            "error_rate": 0.06159420289855073,
+            "errors": 17,
+            "issued": 276
+          }
+        ]
+      },
+      "query_fee_excluded_from_classification_curve": true
+    }
+  },
+  "parser": {
+    "2023_F013B4_CO_IRATE": {
+      "exclusions": {
+        "outside_crop_season": 16
+      },
+      "plots": 16,
+      "tubes": 16,
+      "valid_plot_dates": 383
+    },
+    "2023_F013B4_CO_TILL": {
+      "exclusions": {},
+      "plots": 12,
+      "tubes": 36,
+      "valid_plot_dates": 300
+    }
+  },
+  "prespecified_success": false,
+  "primary_comparison": {
+    "2023_F013B4_CO_IRATE": {
+      "advantage": -0.02600522193211466,
+      "best_baseline": "query_abstain",
+      "best_baseline_loss": 0.17451697127937352,
+      "candidate_loss": 0.20052219321148818,
+      "passes_margin": false
+    },
+    "2023_F013B4_CO_TILL": {
+      "advantage": -0.1546666666666669,
+      "best_baseline": "persistence",
+      "best_baseline_loss": 0.04799999999999998,
+      "candidate_loss": 0.20266666666666688,
+      "passes_margin": false
+    }
+  },
+  "raw_sha256": {
+    "data/raw/sat_next_candidate/maricopa/geojson/2023_F013B4_CO_IRATE/2023_F013B4_CO_IRATE_Plot.geojson": "e294b18b45997b6e8df1780a7c0825242a0f38996f085b08005f16d10347a17b",
+    "data/raw/sat_next_candidate/maricopa/geojson/2023_F013B4_CO_IRATE/2023_F013B4_CO_IRATE_SoilWaterContent.geojson": "7d2b6bee9eac4ab8d5ff4ce26af9e41181f6e3d2fbcfcad90a41d48dc8d84a40",
+    "data/raw/sat_next_candidate/maricopa/geojson/2023_F013B4_CO_TILL/2023_F013B4_CO_TILL_Plot.geojson": "6c6eea6d55d33120d676d8ee487bbd39f81dfc493c168968b0f77ece24f3e1e2",
+    "data/raw/sat_next_candidate/maricopa/geojson/2023_F013B4_CO_TILL/2023_F013B4_CO_TILL_SoilWaterContent.geojson": "dc16eb87797b7388425a5185682ec108d03351dde8e75ae7dcdcf6fd76b0952e"
+  },
+  "status": "once_scored_reserved_later_experiments"
+}

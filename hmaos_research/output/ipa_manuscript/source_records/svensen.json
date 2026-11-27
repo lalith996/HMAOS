@@ -1,0 +1,643 @@
+{
+  "doi": "10.1016/j.compag.2023.108578",
+  "provider": "crossref",
+  "url": "https://api.crossref.org/works/10.1016%2Fj.compag.2023.108578",
+  "record": {
+    "status": "ok",
+    "message-type": "work",
+    "message-version": "1.0.0",
+    "message": {
+      "indexed": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            8
+          ]
+        ],
+        "date-time": "2026-09-08T06:19:31Z",
+        "timestamp": 1788848371645,
+        "version": "build-2803163510"
+      },
+      "reference-count": 37,
+      "publisher": "Elsevier BV",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                2,
+                1
+              ]
+            ],
+            "date-time": "2024-02-01T00:00:00Z",
+            "timestamp": 1706745600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                12,
+                28
+              ]
+            ],
+            "date-time": "2023-12-28T00:00:00Z",
+            "timestamp": 1703721600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        }
+      ],
+      "funder": [
+        {
+          "DOI": "10.13039/501100003246",
+          "name": "Dutch Research Council",
+          "doi-asserted-by": "publisher",
+          "id": [
+            {
+              "id": "10.13039/501100003246",
+              "id-type": "DOI",
+              "asserted-by": "publisher"
+            }
+          ]
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "elsevier.com",
+          "sciencedirect.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Computers and Electronics in Agriculture"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "DOI": "10.1016/j.compag.2023.108578",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            1,
+            2
+          ]
+        ],
+        "date-time": "2024-01-02T15:42:11Z",
+        "timestamp": 1704210131000
+      },
+      "page": "108578",
+      "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 34,
+      "special_numbering": "C",
+      "title": [
+        "Chance-constrained stochastic MPC of greenhouse production systems with parametric uncertainty"
+      ],
+      "prefix": "10.1016",
+      "volume": "217",
+      "author": [
+        {
+          "given": "Jan Lorenz",
+          "family": "Svensen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaodong",
+          "family": "Cheng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sjoerd",
+          "family": "Boersma",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0852-6491",
+          "authenticated-orcid": false,
+          "given": "Congcong",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/j.compag.2023.108578_b1",
+          "doi-asserted-by": "crossref",
+          "first-page": "1",
+          "DOI": "10.1007/s12532-018-0139-4",
+          "article-title": "CasADi: a software framework for nonlinear optimization and optimal control",
+          "volume": "11",
+          "author": "Andersson",
+          "year": "2019",
+          "journal-title": "Math. Program. Comput."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b2",
+          "series-title": "Proceedings of the 2001 American Control Conference.(Cat. No. 01CH37148), Vol. 3",
+          "first-page": "2015",
+          "article-title": "Design of decoupled PID controllers for MIMO systems",
+          "author": "Astrom",
+          "year": "2001"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.compag.2023.108578_b3",
+          "doi-asserted-by": "crossref",
+          "first-page": "49",
+          "DOI": "10.1016/j.compag.2006.12.001",
+          "article-title": "Model-based predictive control of greenhouse climate for reducing energy and water consumption",
+          "volume": "55",
+          "author": "Blasco",
+          "year": "2007",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b4",
+          "series-title": "IFAC Conference",
+          "article-title": "Robust sample-based model predictive control of a greenhouse system with parametric uncertainty",
+          "author": "Boersma",
+          "year": "2022"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b5",
+          "series-title": "The Commercial Greenhouse",
+          "author": "Boodley",
+          "year": "1996"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b6",
+          "series-title": "Deep learning-aided MPC of wind farms for AGC considering the dynamic wake effect",
+          "author": "Chen",
+          "year": "2020"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b7",
+          "doi-asserted-by": "crossref",
+          "first-page": "104",
+          "DOI": "10.1016/j.compag.2018.06.004",
+          "article-title": "Model predictive control and its application in agriculture: A review",
+          "volume": "51",
+          "author": "Ding",
+          "year": "2018",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "issue": "17",
+          "key": "10.1016/j.compag.2023.108578_b8",
+          "doi-asserted-by": "crossref",
+          "first-page": "2947",
+          "DOI": "10.1049/iet-cta.2017.0228",
+          "article-title": "Adaptive tube-based model predictive control for linear systems with parametric uncertainty",
+          "volume": "11",
+          "author": "Fesharaki",
+          "year": "2017",
+          "journal-title": "IET Control Theory Appl."
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.compag.2023.108578_b9",
+          "doi-asserted-by": "crossref",
+          "first-page": "435",
+          "DOI": "10.1002/oca.2080",
+          "article-title": "Robust constrained economic receding horizon control applied to the two time-scale dynamics problem of a greenhouse",
+          "volume": "35",
+          "author": "Gonzalez",
+          "year": "2013",
+          "journal-title": "Optim. Control Appl. Methods"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b10",
+          "doi-asserted-by": "crossref",
+          "first-page": "504",
+          "DOI": "10.1016/j.jprocont.2014.01.010",
+          "article-title": "Chance-constrained model predictive control for drinking waternetworks",
+          "volume": "24",
+          "author": "Grosso",
+          "year": "2014",
+          "journal-title": "J. Process Control"
+        },
+        {
+          "issue": "4",
+          "key": "10.1016/j.compag.2023.108578_b11",
+          "doi-asserted-by": "crossref",
+          "first-page": "354",
+          "DOI": "10.1016/j.conengprac.2010.12.004",
+          "article-title": "Nonlinear MPC based on a Volterra series model for greenhouse temperature control using natural ventilation",
+          "volume": "19",
+          "author": "Gruber",
+          "year": "2011",
+          "journal-title": "Control Eng. Pract."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b12",
+          "first-page": "1",
+          "article-title": "Robust T-S fuzzy constrained predictive control design for greenhouse micro-climate",
+          "volume": "13",
+          "author": "Hamza",
+          "year": "2019",
+          "journal-title": "Int. J. Sci. Res. Eng. Technol."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b13",
+          "series-title": "Mediterranean Conference on Control & Automation",
+          "article-title": "Greenhouse temperature control with wooden pellet heater via model predictive control approach",
+          "author": "Ito",
+          "year": "2012"
+        },
+        {
+          "issue": "6",
+          "key": "10.1016/j.compag.2023.108578_b14",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.3390/s20061756",
+          "article-title": "Model predictive control via output feedback neural network for improved multi-window greenhouse ventilation control",
+          "volume": "20",
+          "author": "Jung",
+          "year": "2020",
+          "journal-title": "Sensors"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b15",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.agsy.2022.103388",
+          "article-title": "Process-based greenhouse climate models: Genealogy, current status, and future directions",
+          "volume": "198",
+          "author": "Katzin",
+          "year": "2022",
+          "journal-title": "Agric. Syst.",
+          "ISSN": "https://id.crossref.org/issn/0308-521X",
+          "issn-type": "print"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b16",
+          "doi-asserted-by": "crossref",
+          "first-page": "83",
+          "DOI": "10.17660/ActaHortic.2014.1037.6",
+          "article-title": "Greenhouse concept with high insulating double glass with coatings and new climate control strategies; from design to results from tomato experiments",
+          "volume": "1037",
+          "author": "Kempkes",
+          "year": "2014",
+          "journal-title": "Acta Hort."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b17",
+          "series-title": "Conference on Decision and Control",
+          "article-title": "Sample-average model predictive control of uncertain linear systems",
+          "author": "Kircher",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b18",
+          "series-title": "Model Predictive Control - Classical, Robust and Stochastic",
+          "author": "Kouvaritakis",
+          "year": "2016"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b19",
+          "unstructured": "Lafont, F., Pessel, N., Balmat, J.F., Fliess, M., 2013. On the model-free control of an experimental greenhouse. In: International Conference on Modeling, Simulation and Control. San Francisco, United States."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b20",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.compag.2023.108337",
+          "article-title": "A hierarchical optimization strategy in the intelligent ecological control of the greenhouse downy mildew",
+          "volume": "214",
+          "author": "Liu",
+          "year": "2023",
+          "journal-title": "Comput. Electron. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b21",
+          "series-title": "Predictive Control: With Constraints",
+          "author": "Maciejowski",
+          "year": "2002"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b22",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.apenergy.2023.121190",
+          "article-title": "Data-driven robust model predictive control for greenhouse temperature control and energy utilisation assessment",
+          "volume": "343",
+          "author": "Mahmood",
+          "year": "2023",
+          "journal-title": "Appl. Energy"
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b23",
+          "doi-asserted-by": "crossref",
+          "first-page": "116",
+          "DOI": "10.1016/j.compag.2016.02.014",
+          "article-title": "A hybrid-controlled approach for maintaining nocturnal greenhouse temperature: simulation study",
+          "volume": "123",
+          "author": "Montoya",
+          "year": "2016",
+          "journal-title": "Comput. Electr. Agric."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b24",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.18637/jss.v016.c02",
+          "article-title": "R programs for computing truncated distributions",
+          "volume": "16",
+          "author": "Nadarajah",
+          "year": "2006",
+          "journal-title": "J. Stat. Softw."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b25",
+          "series-title": "IFAC Conference",
+          "article-title": "Robust predictive control for a greenhouse using input/output linearization and linear matrix inequalities",
+          "author": "Pi\u00f1\u00f3n",
+          "year": "2001"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.compag.2023.108578_b26",
+          "doi-asserted-by": "crossref",
+          "first-page": "447",
+          "DOI": "10.1080/00207179.2016.1183176",
+          "article-title": "A stochastic PID controller for a class of MIMO systems",
+          "volume": "90",
+          "author": "Saab",
+          "year": "2017",
+          "journal-title": "Internat. J. Control"
+        },
+        {
+          "issue": "2",
+          "key": "10.1016/j.compag.2023.108578_b27",
+          "doi-asserted-by": "crossref",
+          "first-page": "20",
+          "DOI": "10.1109/MRA.2010.936957",
+          "article-title": "Learning control in robotics",
+          "volume": "17",
+          "author": "Schaal",
+          "year": "2010",
+          "journal-title": "IEEE Robot. Autom. Mag."
+        },
+        {
+          "issue": "8",
+          "key": "10.1016/j.compag.2023.108578_b28",
+          "doi-asserted-by": "crossref",
+          "first-page": "1743",
+          "DOI": "10.1002/aic.690450811",
+          "article-title": "Chance-constrained model predictive control",
+          "volume": "45",
+          "author": "Schwarm",
+          "year": "1999",
+          "journal-title": "AIChE J."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b29",
+          "doi-asserted-by": "crossref",
+          "DOI": "10.1016/j.conengprac.2021.104900",
+          "article-title": "Chance-constrained stochastic MPC of astlingen urban drainage benchmark network",
+          "volume": "115",
+          "author": "Svensen",
+          "year": "2021",
+          "journal-title": "Control Eng. Pract."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b30",
+          "series-title": "Greenhouse Climate Management: An Optimal Control Approach",
+          "author": "van Henten",
+          "year": "1994"
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.compag.2023.108578_b31",
+          "doi-asserted-by": "crossref",
+          "first-page": "355",
+          "DOI": "10.1016/S1537-5110(03)00068-0",
+          "article-title": "Sensitivity analysis of an optimal control problem in greenhouse climate management",
+          "volume": "85",
+          "author": "Van Henten",
+          "year": "2003",
+          "journal-title": "Biosyst. Eng."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b32",
+          "series-title": "IFAC Conference",
+          "article-title": "Optimal control of greenhouse climate",
+          "author": "van Henten",
+          "year": "1991"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/j.compag.2023.108578_b33",
+          "doi-asserted-by": "crossref",
+          "first-page": "349",
+          "DOI": "10.3182/20020721-6-ES-1901.00139",
+          "article-title": "Tuning decentralized PID controllers for MIMO systems with decouplers",
+          "volume": "35",
+          "author": "V\u00e1zquez",
+          "year": "2002",
+          "journal-title": "IFAC Proc. Vol."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b34",
+          "doi-asserted-by": "crossref",
+          "first-page": "25",
+          "DOI": "10.1007/s10107-004-0559-y",
+          "article-title": "On the implementation of an interior-point filter line-search algorithm for large-scale nonlinear programming",
+          "volume": "106",
+          "author": "W\u00e4chter",
+          "year": "2006",
+          "journal-title": "Math. Program."
+        },
+        {
+          "key": "10.1016/j.compag.2023.108578_b35",
+          "series-title": "Computer and Computing Technologies in Agriculture VI",
+          "first-page": "43",
+          "article-title": "A greenhouse control with sectional-control strategy based on mpt intelligent algorithm",
+          "volume": "vol. 392",
+          "author": "Wang",
+          "year": "2013"
+        },
+        {
+          "issue": "7",
+          "key": "10.1016/j.compag.2023.108578_b36",
+          "first-page": "188",
+          "article-title": "Modelling of greenhouse temperature-humid system and model predictive control based on switching system control",
+          "volume": "24",
+          "author": "Wang",
+          "year": "2008",
+          "journal-title": "Trans. Chin. Soc. Agric. Eng."
+        },
+        {
+          "issue": "3",
+          "key": "10.1016/j.compag.2023.108578_b37",
+          "doi-asserted-by": "crossref",
+          "first-page": "93",
+          "DOI": "10.1016/j.compag.2018.02.001",
+          "article-title": "Adaptive two time-scale receding horizon optimal control for greenhouselettuce cultivation",
+          "volume": "146",
+          "author": "Xu",
+          "year": "2018",
+          "journal-title": "Comput. Electron. Agric."
+        }
+      ],
+      "container-title": [
+        "Computers and Electronics in Agriculture"
+      ],
+      "original-title": [],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0168169923009663?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0168169923009663?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            29
+          ]
+        ],
+        "date-time": "2025-09-29T13:52:20Z",
+        "timestamp": 1759153940000
+      },
+      "score": 1,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168169923009663"
+        }
+      },
+      "subtitle": [],
+      "short-title": [],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "references-count": 37,
+      "alternative-id": [
+        "S0168169923009663"
+      ],
+      "URL": "https://doi.org/10.1016/j.compag.2023.108578",
+      "relation": {},
+      "ISSN": [
+        "0168-1699"
+      ],
+      "issn-type": [
+        {
+          "value": "0168-1699",
+          "type": "print"
+        }
+      ],
+      "subject": [],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "Elsevier",
+          "name": "publisher",
+          "label": "This article is maintained by"
+        },
+        {
+          "value": "Chance-constrained stochastic MPC of greenhouse production systems with parametric uncertainty",
+          "name": "articletitle",
+          "label": "Article Title"
+        },
+        {
+          "value": "Computers and Electronics in Agriculture",
+          "name": "journaltitle",
+          "label": "Journal Title"
+        },
+        {
+          "value": "https://doi.org/10.1016/j.compag.2023.108578",
+          "name": "articlelink",
+          "label": "CrossRef DOI link to publisher maintained version"
+        },
+        {
+          "value": "article",
+          "name": "content_type",
+          "label": "Content Type"
+        },
+        {
+          "value": "\u00a9 2023 The Author(s). Published by Elsevier B.V.",
+          "name": "copyright",
+          "label": "Copyright"
+        }
+      ],
+      "article-number": "108578"
+    }
+  }
+}

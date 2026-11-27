@@ -1,0 +1,654 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          3
+        ]
+      ],
+      "date-time": "2026-09-03T14:54:28Z",
+      "timestamp": 1788447268245,
+      "version": "build-2803163510"
+    },
+    "reference-count": 35,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2026-03-01T00:00:00Z",
+          "timestamp": 1772323200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              25
+            ]
+          ],
+          "date-time": "2026-01-25T00:00:00Z",
+          "timestamp": 1769299200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100008078",
+        "name": "University of Strathclyde",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100008078",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.compag.2026.111490",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          27
+        ]
+      ],
+      "date-time": "2026-01-27T21:12:22Z",
+      "timestamp": 1769548342000
+    },
+    "page": "111490",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "special_numbering": "C",
+    "title": [
+      "A human-centric framework for enhancing usability in a vineyard digital twin system"
+    ],
+    "prefix": "10.1016",
+    "volume": "244",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-5637-1746",
+        "authenticated-orcid": false,
+        "given": "Meysam",
+        "family": "Zareiee",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Baixiang",
+        "family": "Zhao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claire",
+        "family": "Palmer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mahsa",
+        "family": "Mehrad",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yee Mey",
+        "family": "Goh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rebecca",
+        "family": "Grant",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ella-Mae",
+        "family": "Hubbard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J\u00f6rn",
+        "family": "Mehnen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anja",
+        "family": "Maier",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.compag.2026.111490_b0005",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.autcon.2023.104749",
+        "article-title": "Digital Twin: Where do humans fit in?",
+        "volume": "148",
+        "author": "Agrawal",
+        "year": "2023",
+        "journal-title": "Autom. Constr."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0010",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2022.107183",
+        "article-title": "Digital Twins in greenhouse horticulture: A review",
+        "volume": "199",
+        "author": "Ariesen-Verschuur",
+        "year": "2022",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0015",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.eja.2023.126809",
+        "article-title": "Smart agriculture and digital twins: Applications and challenges in a vision of sustainability",
+        "volume": "146",
+        "author": "Cesco",
+        "year": "2023",
+        "journal-title": "Eur. J. Agron."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0020",
+        "unstructured": "Coll, L.C., Lauer-Schmaltz, M.W., Cash, P., Hansen, J.P., Maier, A., 2025. Towards the Digital Me: a vision of authentic conversational agents powered by personal Human Digital Twins. arXiv preprint arXiv:2506.23826. https://doi.org/10.48550/arXiv.2506.23826."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0025",
+        "doi-asserted-by": "crossref",
+        "first-page": "2039",
+        "DOI": "10.1017/pds.2024.206",
+        "article-title": "A survey on the industry\u2019s perception of digital twins \u2013 A follow-up to the digital twin workshop at the DESIGN conference 2022",
+        "volume": "4",
+        "author": "Fett",
+        "year": "2024",
+        "journal-title": "Proc. De. Soc."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0030",
+        "series-title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+        "first-page": "1209",
+        "article-title": "Personas and decision making in the design process: an ethnographic case study",
+        "author": "Friess",
+        "year": "2012"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0035",
+        "doi-asserted-by": "crossref",
+        "first-page": "3009",
+        "DOI": "10.3390/s23063009",
+        "article-title": "An extended AI-experience: industry 5.0 in creative product innovation",
+        "volume": "23",
+        "author": "Grech",
+        "year": "2023",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0040",
+        "unstructured": "Grieves, M., 2014. Digital twin: manufacturing excellence through virtual factory replication, White Paper, vol. 1."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0045",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.3390/informatics11040097",
+        "article-title": "The influence of stakeholder involvement in the adoption of digital technologies in the UK construction industry",
+        "volume": "11",
+        "author": "Hwabamungu",
+        "year": "2024",
+        "journal-title": "Informatics"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0050",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compind.2024.104135",
+        "article-title": "Digital twin stakeholder communication: characteristics, challenges, and best practices",
+        "volume": "161",
+        "author": "Kober",
+        "year": "2024",
+        "journal-title": "Comput. Ind."
+      },
+      {
+        "issue": "7",
+        "key": "10.1016/j.compag.2026.111490_b0055",
+        "doi-asserted-by": "crossref",
+        "first-page": "2232",
+        "DOI": "10.3390/s24072232",
+        "article-title": "Towards a human-centric digital twin for human\u2013machine collaboration: A review on enabling technologies and methods",
+        "volume": "24",
+        "author": "Krupas",
+        "year": "2024",
+        "journal-title": "Sensors"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0060",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compind.2024.104181",
+        "article-title": "Product digital twins: An umbrella review and research agenda for understanding their value",
+        "volume": "164",
+        "author": "Medina",
+        "year": "2025",
+        "journal-title": "Comput. Ind."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0065",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Mehnen, J., 2026. Chapter 35 - Tools and Techniques for Implementing Industry 4.0 and Industry 5.0. In: Micro and Nano Technologies, Micromanufacturing Engineering and Technology (Third Edition), William Andrew Publishing, pp. 781\u2013792, ISBN 9780443154492, https://doi.org/10.1016/B978-0-443-15449-2.00036-4.",
+        "DOI": "10.1016/B978-0-443-15449-2.00036-4"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0070",
+        "doi-asserted-by": "crossref",
+        "first-page": "417",
+        "DOI": "10.1016/j.destud.2011.03.003",
+        "article-title": "Personas and user-centered design: How can personas benefit product design processes?",
+        "volume": "32",
+        "author": "Miaskiewicz",
+        "year": "2011",
+        "journal-title": "Des. Stud."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0075",
+        "first-page": "357",
+        "article-title": "The Use of data-driven personas to facilitate organizational adoption \u2013 A case study",
+        "volume": "20",
+        "author": "Miaskiewicz",
+        "year": "2017",
+        "journal-title": "Des. J."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "1096",
+        "DOI": "10.1080/0144929X.2023.2196598",
+        "article-title": "Adopting information systems at work: a longitudinal examination of trust dynamics, antecedents, and outcomes",
+        "volume": "43",
+        "author": "M\u00fcller",
+        "year": "2023",
+        "journal-title": "Behav. Inform. Technol."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111490_b0085",
+        "doi-asserted-by": "crossref",
+        "first-page": "371",
+        "DOI": "10.1080/14639220500098821",
+        "article-title": "Analysing activity in complex systems with cognitive work analysis: concepts, guidelines and case study for control task analysis",
+        "volume": "7",
+        "author": "Naikar",
+        "year": "2006",
+        "journal-title": "Theor. Issues Ergon. Sci."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0090",
+        "article-title": "The digital twin framework: A roadmap to the development of user- centred digital twin in the built environment",
+        "volume": "98",
+        "author": "Osama",
+        "year": "2024",
+        "journal-title": "J. Build. Eng."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0095",
+        "first-page": "519",
+        "article-title": "Digital twinning remote laboratories for online practical learning,",
+        "volume": "20",
+        "author": "Palmer",
+        "year": "2022",
+        "journal-title": "Prod. Manuf. Res."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0100",
+        "series-title": "Proceedings of Leveraging Transdisciplinary Engineering in a Changing and Connected World",
+        "first-page": "873",
+        "article-title": "The need for a symbiotic interface for a digital twin",
+        "author": "Palmer",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0105",
+        "article-title": "Personas to inform cognitive interaction with a Digital Twin",
+        "volume": "47",
+        "author": "Palmer",
+        "year": "2025",
+        "journal-title": "J. Ind. Inf. Integr."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0110",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Peruzzini, M., Bilancia, P., Maji\u0107, T., Ostrosi, E., Stjepandi\u0107, J., 2023. Human-centric digital twin: A transdisciplinary view. In: Leveraging Transdisciplinary Engineering in a Changing and Connected World, pp. 923\u2013932, https://doi.org/10.3233/ATDE230690.",
+        "DOI": "10.3233/ATDE230690"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0115",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2020.105942",
+        "article-title": "Introducing digital twins to agriculture",
+        "volume": "184",
+        "author": "Pylianidis",
+        "year": "2021",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0120",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compind.2021.103469",
+        "article-title": "Digital twin paradigm: A systematic literature review",
+        "volume": "130",
+        "author": "Semeraro",
+        "year": "2021",
+        "journal-title": "Comput. Ind."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0125",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Shorrock, S., Williams. C., 2016. Human Factors and Ergonomics in Practice: Improving System Performance and Human Well-being in the Real World. CRC press, https://doi.org/10.1201/9781315587332.",
+        "DOI": "10.1201/9781315587332"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0130",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Stjepandi\u0107, J., Sommer, M., Denkena, B., 2022. DigiTwin: An Approach for Production Process Optimization in a Built Environment. Springer, https://doi.org/10.1007/978-3-030-77539-1.",
+        "DOI": "10.1007/978-3-030-77539-1"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.compag.2026.111490_b0135",
+        "doi-asserted-by": "crossref",
+        "first-page": "169",
+        "DOI": "10.1016/j.cirp.2018.04.055",
+        "article-title": "Digital twin driven prognostics and health management for complex equipment",
+        "volume": "67",
+        "author": "Tao",
+        "year": "2018",
+        "journal-title": "CIRP Ann."
+      },
+      {
+        "issue": "4",
+        "key": "10.1016/j.compag.2026.111490_b0140",
+        "doi-asserted-by": "crossref",
+        "first-page": "2405",
+        "DOI": "10.1109/TII.2018.2873186",
+        "article-title": "Digital twin in industry: state-of-the-Art",
+        "volume": "15",
+        "author": "Tao",
+        "year": "2019",
+        "journal-title": "IEEE Trans. Ind. Inf."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0145",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tooth, J., Tuptuk, N., Watson, C., Jeremy,D.M., 2024. Transdisciplinary Perspectives on Navigating Digital Twin Adoption. IOS Press, pp. 453\u2013462, https://doi.org/10.3233/ATDE240892.",
+        "DOI": "10.3233/ATDE240892"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0150",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.agsy.2020.103046",
+        "article-title": "Digital twins in smart farming",
+        "volume": "189",
+        "author": "Verdouw",
+        "year": "2021",
+        "journal-title": "Agr. Syst."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0155",
+        "series-title": "Cognitive Work Analysis: Toward Safe, Productive, and Healthy Computer-Based Work",
+        "author": "Vicente",
+        "year": "1999"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0160",
+        "article-title": "Digital twins in agriculture: A state-of-the-art review",
+        "volume": "3",
+        "author": "Warren",
+        "year": "2023",
+        "journal-title": "Smart Agric. Technol."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0165",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.cities.2020.103064",
+        "article-title": "A digital twin smart city for citizen feedback",
+        "volume": "110",
+        "author": "White",
+        "year": "2021",
+        "journal-title": "Cities"
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0170",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compag.2023.108243",
+        "article-title": "Design and research of digital twin system for multi-environmental variable mapping in plant factory",
+        "volume": "213",
+        "author": "Zhang",
+        "year": "2023",
+        "journal-title": "Comput. Electron. Agric."
+      },
+      {
+        "key": "10.1016/j.compag.2026.111490_b0175",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhao, B., Yan, Y.X., Mehnen, J., 2024. A novel non-intrusive mental workload evaluation concept in human-robot collaboration. In: 21st International Conference on Manufacturing Research - Glasgow, United Kingdom, MATEC Web of Conferences, vol. 401, 6 pages, https://doi.org/10.1051/matecconf/202440112002.",
+        "DOI": "10.1051/matecconf/202440112002"
+      }
+    ],
+    "container-title": [
+      "Computers and Electronics in Agriculture"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168169926000852?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S0168169926000852?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          18
+        ]
+      ],
+      "date-time": "2026-02-18T18:00:09Z",
+      "timestamp": 1771437609000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0168169926000852"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "references-count": 35,
+    "alternative-id": [
+      "S0168169926000852"
+    ],
+    "URL": "https://doi.org/10.1016/j.compag.2026.111490",
+    "relation": {},
+    "ISSN": [
+      "0168-1699"
+    ],
+    "issn-type": [
+      {
+        "value": "0168-1699",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A human-centric framework for enhancing usability in a vineyard digital twin system",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Computers and Electronics in Agriculture",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.compag.2026.111490",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2026 The Authors. Published by Elsevier B.V.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "111490"
+  }
+}

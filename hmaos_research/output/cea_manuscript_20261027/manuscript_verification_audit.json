@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "total_checks": 42,
+  "passed_checks": 42,
+  "pdf_pages": 32,
+  "deliverables": {
+    "top_level_docx": "/Users/lalithmachavarapu/Downloads/hmaos/HMAOS_CEA_Manuscript_2026.docx",
+    "top_level_pdf": "/Users/lalithmachavarapu/Downloads/hmaos/HMAOS_CEA_Manuscript_2026.pdf",
+    "top_level_md": "/Users/lalithmachavarapu/Downloads/hmaos/HMAOS_CEA_Manuscript_2026.md",
+    "top_level_response_docx": "/Users/lalithmachavarapu/Downloads/hmaos/HMAOS_CEA_Response_to_Strict_Review_2026.docx",
+    "top_level_submission_folder": "/Users/lalithmachavarapu/Downloads/hmaos/Elsevier_CEA_Submission_Package",
+    "markdown": "output/cea_manuscript_20261027/HMAOS_CEA_Manuscript_2026.md",
+    "docx": "output/cea_manuscript_20261027/HMAOS_CEA_Manuscript_2026.docx",
+    "pdf": "output/cea_manuscript_20261027/HMAOS_CEA_Manuscript_2026.pdf",
+    "verified_json": "output/cea_manuscript_20261027/verified_cea_results.json",
+    "elsevier_submission_package": [
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_CRediT_and_Declarations.docx",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_CRediT_and_Declarations.md",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Cover_Letter.docx",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Cover_Letter.md",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Graphical_Abstract.png",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Graphical_Abstract.svg",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Highlights.docx",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Highlights.md",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Latex_Source.tex",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Response_to_Strict_Review_2026.docx",
+      "output/cea_manuscript_20261027/elsevier_submission_package/HMAOS_CEA_Response_to_Strict_Review_2026.md",
+      "output/cea_manuscript_20261027/elsevier_submission_package/references.bib"
+    ]
+  },
+  "deliverable_sha256": {
+    "HMAOS_CEA_Manuscript_2026.md": "759bef44d658ec587714a0c6dc1cbdd43e1b3f5291208d64ce47e3232c057aa0",
+    "HMAOS_CEA_Manuscript_2026.docx": "d7db7693c16585eab3b5de9bf9df54d61f5ef92214320dcc14c742f20c298813",
+    "HMAOS_CEA_Manuscript_2026.pdf": "792647c996849b52ca380be8da007da0e60eeca2fc46e621847f03385f9d4efc",
+    "HMAOS_CEA_Response_to_Strict_Review_2026.docx": "254d00012c0586b09c660991ddf7620ec7f71648224f073f72ad9b941a134b64"
+  },
+  "checks": [
+    {
+      "check": "Controller HMAOS-Full yield 10773.2 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller HMAOS-Full utility 10339.4 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Flat-MPC-Exhaustive yield 10994.4 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Flat-MPC-Exhaustive utility 10352.1 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller HMAOS-DetProposer yield 10175.8 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller HMAOS-DetProposer utility 9622.8 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Flat-Greedy-K24 yield 10364.7 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Flat-Greedy-K24 utility 9786.0 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Random-Rollout-K24 yield 9503.2 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Random-Rollout-K24 utility 8916.1 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Unguarded-GenAI yield 8313.8 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Unguarded-GenAI utility 7560.2 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller HMAOS-NoRAG yield 6846.0 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller HMAOS-NoRAG utility 6199.3 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Gated-Capped-Rule yield 8337.0 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Gated-Capped-Rule utility 7746.8 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Fixed-Organic-Schedule yield 8062.0 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Controller Fixed-Organic-Schedule utility 7411.2 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Multi-cultivar HMAOS-Full yield 10094.9 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Multi-cultivar Flat-MPC-Exhaustive yield 10379.7 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Multi-cultivar Flat-Greedy-K24 yield 10092.5 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Multi-cultivar HMAOS-DetProposer yield 9773.6 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Multi-cultivar Gated-Capped-Rule yield 8071.7 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Multi-cultivar Unguarded-GenAI yield 8354.6 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "LIRF 9-year HMAOS-Full utility 6323.7 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "LIRF 9-year Constrained-RL-Lagrangian utility 4798.0 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "LIRF 9-year HMAOS-DetProposer utility 5888.9 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "LIRF 9-year Gated-Capped-Rule utility 4138.6 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "LIRF 9-year Unguarded-GenAI utility 4139.3 in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "All 11 manuscript figures embedded in DOCX",
+      "passed": true
+    },
+    {
+      "check": "All 21 references cited in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "All 138 unit tests passed",
+      "passed": true
+    },
+    {
+      "check": "Zero budget violations across all primary episodes",
+      "passed": true
+    },
+    {
+      "check": "5-Pool SNOMIN mass-balance residual <= 1e-9",
+      "passed": true
+    },
+    {
+      "check": "TOST noninferiority p_TOST = 0.0055 verified in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "SOERE-PRO out-of-sample R2 = 0.9028 verified in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Bushland lysimeter NSE = 0.9840 verified in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "Constrained-RL-Lagrangian (Baja et al., 2025) verified in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "HMAOS-CoupledRerank and HMAOS-NoRAG-Guarded verified in MD & DOCX",
+      "passed": true
+    },
+    {
+      "check": "No '0.0000' p-value strings in MD or DOCX",
+      "passed": true
+    },
+    {
+      "check": "Elsevier Highlights all <= 85 chars",
+      "passed": true
+    },
+    {
+      "check": "PDF generated with >= 22 pages",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "findings": "All final page PNGs inspected. No clipped labels, split tables, overlapping text or title border remain. Figures distinguish engineering outputs and planned validation.",
+  "docx_sha256": "86ffc840de361698bd3f81e127ac5bc0d911e8743fe6f01adc83912d1b834f21",
+  "pdf_sha256": "87eaadb2a09ffced28288ef7fd2a59fa8e6e2bd5b56dc256f9c7239c907812fb"
+}

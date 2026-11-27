@@ -1,0 +1,341 @@
+TY  - JOUR
+AU  - Zhai, Z
+AU  - Martínez, JF
+AU  - Beltran, V
+AU  - Martínez, NL
+TI  - Decision support systems for agriculture 4.0: Survey and challenges
+PY  - 2020
+JO  - Computers and Electronics in Agriculture
+UR  - https://www.sciencedirect.com/science/article/pii/S0168169919316497
+DO  - 10.1016/j.compag.2020.105256
+VL  - 170
+SP  - 105256
+ER  - 
+
+TY  - JOUR
+AU  - Drury, B
+AU  - Fernandes, R
+AU  - Moura, MF
+AU  - de Andrade Lopes, A
+TI  - A survey of semantic web technology for agriculture
+PY  - 2019
+JO  - Information Processing in Agriculture
+UR  - https://doi.org/10.1016/j.inpa.2019.02.001
+DO  - 10.1016/j.inpa.2019.02.001
+VL  - 6
+IS  - 4
+SP  - 487-501
+ER  - 
+
+TY  - JOUR
+AU  - Verdouw, C
+AU  - Tekinerdogan, B
+AU  - Beulens, A
+AU  - Wolfert, S
+TI  - Digital twins in smart farming
+PY  - 2021
+JO  - Agricultural Systems
+UR  - https://edepot.wur.nl/541204
+DO  - 10.1016/j.agsy.2020.103046
+VL  - 189
+SP  - 103046
+ER  - 
+
+TY  - JOUR
+AU  - Escribà-Gelonch, M
+AU  - Liang, S
+AU  - van Schalkwyk, P
+AU  - Fisk, I
+AU  - Long, NVD
+AU  - Hessel, V
+TI  - Digital Twins in Agriculture: Orchestration and Applications
+PY  - 2024
+JO  - Journal of Agricultural and Food Chemistry
+UR  - https://doi.org/10.1021/acs.jafc.4c01934
+DO  - 10.1021/acs.jafc.4c01934
+VL  - 72
+IS  - 19
+SP  - 10737-10752
+ER  - 
+
+TY  - JOUR
+AU  - Conde, G
+AU  - Guzmán, SM
+AU  - Athelly, A
+TI  - Adaptive and predictive decision support system for irrigation scheduling: An approach integrating humans in the control loop
+PY  - 2024
+JO  - Computers and Electronics in Agriculture
+UR  - https://doi.org/10.1016/j.compag.2024.108640
+DO  - 10.1016/j.compag.2024.108640
+VL  - 217
+SP  - 108640
+ER  - 
+
+TY  - JOUR
+AU  - Svensen, JL
+AU  - Cheng, X
+AU  - Boersma, S
+AU  - Sun, C
+TI  - Chance-constrained stochastic MPC of greenhouse production systems with parametric uncertainty
+PY  - 2024
+JO  - Computers and Electronics in Agriculture
+UR  - https://doi.org/10.1016/j.compag.2023.108578
+DO  - 10.1016/j.compag.2023.108578
+VL  - 217
+SP  - 108578
+ER  - 
+
+TY  - JOUR
+AU  - Geifman, Y
+AU  - El-Yaniv, R
+TI  - SelectiveNet: A deep neural network with an integrated reject option
+PY  - 2019
+JO  - Proceedings of Machine Learning Research
+UR  - https://proceedings.mlr.press/v97/geifman19a.html
+VL  - 97
+SP  - 2151–2159
+ER  - 
+
+TY  - JOUR
+AU  - Wang, Y
+AU  - Zhao, K
+AU  - Li, H
+AU  - Wang, R
+AU  - Chen, W
+TI  - A condition-aware retrieval-augmented decision support framework for tomato cultivation management
+PY  - 2026
+JO  - Frontiers in Plant Science
+UR  - https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1802748/full
+DO  - 10.3389/fpls.2026.1802748
+VL  - 17
+SP  - 1802748
+ER  - 
+
+TY  - JOUR
+AU  - di Scala, DL
+AU  - de Boer, MHT
+TI  - Harvesting Trust Indicators: A Method for Evaluating Trustworthiness of RAG-Driven Advice
+PY  - 2026
+JO  - Frontiers in Artificial Intelligence and Applications
+UR  - https://doi.org/10.3233/FAIA260518
+DO  - 10.3233/FAIA260518
+ER  - 
+
+TY  - DATA
+AU  - Trout, T
+TI  - USDA-ARS Colorado Maize Water Productivity Dataset 2008-2011
+PY  - 2016
+JO  - Ag Data Commons
+UR  - https://doi.org/10.15482/USDA.ADC/1254006
+DO  - 10.15482/USDA.ADC/1254006
+ER  - 
+
+TY  - DATA
+AU  - Comas, L
+AU  - Trout, T
+AU  - Banks, G
+AU  - DeJonge, K
+AU  - Zhang, H
+AU  - Gleason, S
+TI  - USDA-ARS Colorado Maize Water Productivity Dataset 2012-2013
+PY  - 2018
+JO  - Ag Data Commons
+UR  - https://doi.org/10.15482/USDA.ADC/1439968
+DO  - 10.15482/USDA.ADC/1439968
+ER  - 
+
+TY  - DATA
+AU  - Trout, T
+AU  - Comas, L
+AU  - DeJonge, K
+AU  - Zhang, H
+TI  - USDA-ARS Colorado Sunflower Water Use and Productivity Dataset
+PY  - 2025
+JO  - Ag Data Commons
+UR  - https://doi.org/10.15482/USDA.ADC/28586066.v2
+DO  - 10.15482/USDA.ADC/28586066.v2
+ER  - 
+
+TY  - DATA
+AU  - Evett, S
+AU  - Marek, G
+AU  - Copeland, K
+AU  - Howell, TAS
+AU  - Colaizzi, P
+AU  - Brauer, D
+AU  - Ruthardt, B
+TI  - Soil Water Content Data for The Bushland, Texas Large Weighing Lysimeter Experiments
+PY  - 2022
+JO  - Ag Data Commons
+UR  - https://doi.org/10.15482/USDA.ADC/1526332
+DO  - 10.15482/USDA.ADC/1526332
+ER  - 
+
+TY  - DATA
+AU  - Evett, S
+AU  - Marek, G
+AU  - Copeland, K
+AU  - Howell, TAS
+AU  - Colaizzi, P
+AU  - Brauer, D
+AU  - Ruthardt, B
+TI  - Evapotranspiration, Irrigation, Dew/frost - Water Balance Data for The Bushland, Texas Sunflower Datasets
+PY  - 2022
+JO  - Ag Data Commons
+UR  - https://doi.org/10.15482/USDA.ADC/1528081
+DO  - 10.15482/USDA.ADC/1528081
+ER  - 
+
+TY  - DATA
+AU  - Hendrickx, M
+AU  - Diels, J
+AU  - Vanderborght, J
+AU  - Bombeke, S
+AU  - Matthyssen, E
+AU  - Waverijn, A
+AU  - Janssens, P
+TI  - Soil moisture measurements and field data from agricultural fields in Flanders (2021–2023)
+PY  - 2025
+JO  - KU Leuven RDR
+UR  - https://doi.org/10.48804/FQAAAM
+DO  - 10.48804/FQAAAM
+ER  - 
+
+TY  - JOUR
+AU  - Hendrickx, MGA
+AU  - Vanderborght, J
+AU  - Janssens, P
+AU  - Bombeke, S
+AU  - Matthyssen, E
+AU  - Waverijn, A
+AU  - Diels, J
+TI  - Pooled error variance and covariance estimation of sparse in situ soil moisture sensor measurements in agricultural fields in Flanders
+PY  - 2025
+JO  - SOIL
+UR  - https://doi.org/10.5194/soil-11-435-2025
+DO  - 10.5194/soil-11-435-2025
+VL  - 11
+IS  - 1
+SP  - 435-456
+ER  - 
+
+TY  - JOUR
+AU  - Gasch, CK
+AU  - Brown, DJ
+AU  - Campbell, CS
+AU  - Cobos, DR
+AU  - Brooks, ES
+AU  - Chahal, M
+AU  - Poggio, M
+TI  - A Field‐Scale Sensor Network Data Set for Monitoring and Modeling the Spatial and Temporal Variation of Soil Water Content in a Dryland Agricultural Field
+PY  - 2017
+JO  - Water Resources Research
+UR  - https://doi.org/10.1002/2017WR021307
+DO  - 10.1002/2017WR021307
+VL  - 53
+IS  - 12
+SP  - 10878-10887
+ER  - 
+
+TY  - DATA
+AU  - Gasch, C
+AU  - Brown, D
+TI  - Data from: A field-scale sensor network data set for monitoring and modeling the spatial and temporal variation of soil moisture in a dryland agricultural field
+PY  - 2017
+JO  - Ag Data Commons
+UR  - https://doi.org/10.15482/USDA.ADC/1349683
+DO  - 10.15482/USDA.ADC/1349683
+ER  - 
+
+TY  - DATA
+AU  - Campillo Torres, C
+AU  - Millán Arias, S
+AU  - MONTESINOS BARRIOS, C
+TI  - Data from "Use of a digital twin for water efficient management in a processing tomato commercial farm" from ET4DROUGHT (PID2021- 127345OR-C33) and DigiSPAC (TED2021-131237B-C22) Projects
+PY  - 2025
+JO  - Zenodo
+UR  - https://doi.org/10.5281/zenodo.17598316
+DO  - 10.5281/zenodo.17598316
+ER  - 
+
+TY  - JOUR
+AU  - Gibbs, I
+AU  - Candès, E
+TI  - Adaptive conformal inference under distribution shift
+PY  - 2021
+JO  - Advances in Neural Information Processing Systems
+UR  - https://papers.neurips.cc/paper_files/paper/2021/hash/0d441de75945e5acbc865406fc9a2559-Abstract.html
+VL  - 34
+ER  - 
+
+TY  - BOOK
+AU  - Allen, RG
+AU  - Pereira, LS
+AU  - Raes, D
+AU  - Smith, M
+TI  - Crop evapotranspiration: Guidelines for computing crop water requirements
+PY  - 1998
+JO  - FAO Irrigation and Drainage Paper 56. Rome: Food and Agriculture Organization
+UR  - https://www.fao.org/4/x0490e/x0490e00.htm
+ER  - 
+
+TY  - JOUR
+AU  - Anapalli, SS
+AU  - Ahuja, LR
+AU  - Gowda, PH
+AU  - Ma, L
+AU  - Marek, G
+AU  - Evett, SR
+AU  - Howell, TA
+TI  - Simulation of crop evapotranspiration and crop coefficients with data in weighing lysimeters
+PY  - 2016
+JO  - Agricultural Water Management
+UR  - https://doi.org/10.1016/j.agwat.2016.08.009
+DO  - 10.1016/j.agwat.2016.08.009
+VL  - 177
+SP  - 274-283
+ER  - 
+
+TY  - DATA
+AU  - Abendroth, LJ
+AU  - Herzmann, DE
+AU  - Chighladze, G
+AU  - Kladivko, EJ
+AU  - Helmers, MJ
+AU  - Bowling, L
+AU  - Castellano, M
+AU  - Cruse, RM
+AU  - Dick, WA
+AU  - Fausey, NR
+AU  - Frankenberger, J
+AU  - Gassmann, AJ
+AU  - Kravchenko, A
+AU  - Lal, R
+AU  - Lauer, JG
+AU  - Mueller, DS
+AU  - Nafziger, ED
+AU  - Nkongolo, N
+AU  - O'Neal, M
+AU  - Sawyer, JE
+AU  - Scharf, P
+AU  - Strock, JS
+AU  - Villamil, MB
+TI  - Sustainable Corn CAP Research Data (USDA-NIFA Award No. 2011-68002-30190)
+PY  - 2016
+JO  - National Agricultural Library - ARS - USDA
+UR  - https://doi.org/10.15482/USDA.ADC/1411953
+DO  - 10.15482/USDA.ADC/1411953
+ER  - 
+
+TY  - JOUR
+AU  - Robertson, S
+AU  - Zaragoza, H
+TI  - The Probabilistic Relevance Framework: BM25 and Beyond
+PY  - 2009
+JO  - Foundations and Trends® in Information Retrieval
+UR  - https://www.nowpublishers.com/article/Details/INR-019
+DO  - 10.1561/1500000019
+VL  - 3
+IS  - 4
+SP  - 333–389
+ER  - 
